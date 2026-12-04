@@ -1165,12 +1165,9 @@ class="hidden lg:flex items-center gap-6 text-[15px]"
 
   <!-- ==================== MAIN CONTENT ==================== -->
 <main id="main">
-  <!-- HERO -->
+  <!-- HERO IMAGE -->
   <section class="mb-0">
-    <div
-      class="relative w-full overflow-hidden"
-      style="aspect-ratio: 1503 / 426"
-    >
+    <div class="relative w-full overflow-hidden" style="aspect-ratio: 1503 / 426">
       <img
         src="assets/portfolio-images/catriona-portfolio-grid.jpg"
         alt="Une grille de photographies de jardins, photographiées par L by Lian."
@@ -1181,47 +1178,50 @@ class="hidden lg:flex items-center gap-6 text-[15px]"
         decoding="async"
         fetchpriority="high"
       />
-      <div class="absolute inset-0 flex items-center">
-        <div class="edge-x w-full">
-          <div class="wrap mx-auto text-center lg:text-left">
-            <h1
-              class="mt-2 text-white leading-[0.95] tracking-[-0.02em]
-                     text-[clamp(1.9rem,4.8vw,4.4rem)]"
-              style="font-family: 'Syne', sans-serif;"
-            >
-              Votre site mérite mieux.
-            </h1>
-
-            <div class="hero-ruler-wrap mx-auto lg:mx-0 mt-3" aria-hidden="true">
-              <svg
-                class="hero-ruler"
-                viewBox="0 0 420 20"
-                preserveAspectRatio="none"
-              >
-                <circle cx="12" cy="10" r="5" fill="currentColor" />
-                <circle cx="66" cy="10" r="5" fill="currentColor" />
-                <circle cx="120" cy="10" r="5" fill="currentColor" />
-                <circle cx="174" cy="10" r="5" fill="currentColor" />
-                <circle cx="228" cy="10" r="5" fill="currentColor" />
-                <circle cx="282" cy="10" r="5" fill="currentColor" />
-                <circle cx="336" cy="10" r="5" fill="currentColor" />
-              </svg>
-            </div>
-
-            <div class="hero-support-row mt-4">
-              <p
-                class="text-white/85 leading-snug
-                       text-[clamp(1.2rem,2.6vw,2rem)]"
-                style="font-family: 'Syne', sans-serif;"
-              >
-                Un reset Squarespace, sans tout reconstruire.
-              </p>
-            </div>
-          </div>
-        </div>
-      </div>
     </div>
   </section>
+
+  <div class="edge-x">
+    <div class="wrap mx-auto pt-4 md:pt-6">
+      <section class="hero-clean">
+        <div class="text-center lg:text-left">
+          <h1
+            class="mt-2 text-brand-black leading-[0.95] tracking-[-0.02em]
+                   text-[clamp(1.9rem,4.8vw,4.4rem)]"
+            style="font-family: 'Syne', sans-serif;"
+          >
+            Votre site mérite mieux.
+          </h1>
+
+          <div class="hero-ruler-wrap mx-auto lg:mx-0 mt-3" aria-hidden="true">
+            <svg
+              class="hero-ruler"
+              viewBox="0 0 420 20"
+              preserveAspectRatio="none"
+            >
+              <circle cx="12" cy="10" r="5" fill="currentColor" />
+              <circle cx="66" cy="10" r="5" fill="currentColor" />
+              <circle cx="120" cy="10" r="5" fill="currentColor" />
+              <circle cx="174" cy="10" r="5" fill="currentColor" />
+              <circle cx="228" cy="10" r="5" fill="currentColor" />
+              <circle cx="282" cy="10" r="5" fill="currentColor" />
+              <circle cx="336" cy="10" r="5" fill="currentColor" />
+            </svg>
+          </div>
+
+          <div class="hero-support-row mt-4">
+            <p
+              class="text-brand-black/70 leading-snug
+                     text-[clamp(1.2rem,2.6vw,2rem)]"
+              style="font-family: 'Syne', sans-serif;"
+            >
+              Un reset Squarespace, sans tout reconstruire.
+            </p>
+          </div>
+        </div>
+      </section>
+    </div>
+  </div>
 
   <div class="edge-x">
     <div class="wrap mx-auto pt-4 md:pt-6 pb-12 md:pb-16">
