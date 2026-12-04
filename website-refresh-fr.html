@@ -1165,8 +1165,24 @@ class="hidden lg:flex items-center gap-6 text-[15px]"
 
   <!-- ==================== MAIN CONTENT ==================== -->
 <main id="main">
+  <!-- HERO IMAGE -->
+  <section class="mb-0">
+    <div class="relative w-full overflow-hidden" style="aspect-ratio: 1503 / 426">
+      <img
+        src="assets/portfolio-images/catriona-portfolio-grid.jpg"
+        alt="Une grille de photographies de jardins, photographiées par L by Lian."
+        width="1503"
+        height="426"
+        class="absolute inset-0 w-full h-full object-contain"
+        loading="eager"
+        decoding="async"
+        fetchpriority="high"
+      />
+    </div>
+  </section>
+
   <div class="edge-x">
-    <div class="wrap mx-auto pt-4 md:pt-6 pb-12 md:pb-16">
+    <div class="wrap mx-auto pt-4 md:pt-6">
       <section class="hero-clean">
         <div class="text-center lg:text-left">
           <h1
@@ -1176,7 +1192,7 @@ class="hidden lg:flex items-center gap-6 text-[15px]"
           >
             Votre site mérite mieux.
           </h1>
-        
+
           <div class="hero-ruler-wrap mx-auto lg:mx-0 mt-3" aria-hidden="true">
             <svg
               class="hero-ruler"
@@ -1192,18 +1208,23 @@ class="hidden lg:flex items-center gap-6 text-[15px]"
               <circle cx="336" cy="10" r="5" fill="currentColor" />
             </svg>
           </div>
-        
+
           <div class="hero-support-row mt-4">
             <p
               class="text-brand-black/70 leading-snug
                      text-[clamp(1.2rem,2.6vw,2rem)]"
               style="font-family: 'Syne', sans-serif;"
             >
-              Sans tout reconstruire.
+              Un reset Squarespace, sans tout reconstruire.
             </p>
           </div>
         </div>
       </section>
+    </div>
+  </div>
+
+  <div class="edge-x">
+    <div class="wrap mx-auto pt-4 md:pt-6 pb-12 md:pb-16">
 
       
               <section class="mt-0" aria-labelledby="services-title">
@@ -1211,9 +1232,9 @@ class="hidden lg:flex items-center gap-6 text-[15px]"
                   <div class="services-layout">
                     <div class="services-intro">
                       <p class="services-intro-text mt-8 md:mt-10">
-                        Il s'agit d'un service ciblé pour les sites existants
-                        qui paraissent datés, confus ou visuellement
-                        incohérents, sans pour autant nécessiter une refonte
+                        Je suis spécialisée dans la remise à niveau de sites
+                        Squarespace qui paraissent datés, confus ou
+                        visuellement incohérents, sans nécessiter une refonte
                         complète.
                       </p>
 
@@ -1226,9 +1247,23 @@ class="hidden lg:flex items-center gap-6 text-[15px]"
                       <div
                         class="mt-12 md:mt-14 w-fit rounded-2xl bg-white/80 pl-4 pr-6 py-6 ring-1 ring-brand-accent/50"
                       >
-                        <p class="text-black/80 max-w-[24ch]">
-                          <strong>Les projets de refonte commencent</strong> à
-                          partir d'environ 650 £, selon l'ampleur du travail.
+                        <p class="text-black/80 max-w-[26ch]">
+                          <strong>Les projets de remise à niveau commencent</strong>
+                          à 750 £, incluant une refonte de la page d'accueil,
+                          un nettoyage visuel et jusqu'à 2 à 3 pages clés.
+                        </p>
+
+                        <p class="text-black/80 max-w-[26ch] mt-3">
+                          <strong>Une restructuration plus large ou une revue
+                          complète de la plateforme</strong> est chiffrée au
+                          cas par cas, généralement à partir de 1 000 £.
+                        </p>
+
+                        <p class="text-black/80 max-w-[26ch] mt-3">
+                          <strong>Ce prix suppose que les fichiers et images
+                          arrivent nommés et organisés.</strong> Le tri de
+                          matériel non organisé est facturé séparément, à
+                          partir de 150 £.
                         </p>
 
                         <p class="text-black/80 max-w-[24ch] mt-3">
@@ -1266,6 +1301,11 @@ class="hidden lg:flex items-center gap-6 text-[15px]"
                           l'affaiblit. Il s'agit souvent de la structure, de la
                           hiérarchie, des espacements, de l'usage des images ou
                           d'un manque de direction d'ensemble.
+                        </p>
+                        <p>
+                          Vous repartez avec une liste claire de ce qui
+                          freine réellement le site, pas juste une impression
+                          vague que quelque chose cloche.
                         </p>
                       </article>
 
@@ -1308,6 +1348,10 @@ class="hidden lg:flex items-center gap-6 text-[15px]"
                           simplifiées si nécessaire, afin que le site se lise
                           plus clairement et que le travail soit plus facile à
                           comprendre au premier regard.
+                        </p>
+                        <p>
+                          Vos visiteurs trouvent ce qu'ils cherchent plus
+                          vite, sans avoir à déchiffrer votre menu d'abord.
                         </p>
                       </article>
 
@@ -1355,6 +1399,11 @@ class="hidden lg:flex items-center gap-6 text-[15px]"
                           et la présentation des images sont affinés pour que le
                           site paraisse plus calme, plus solide et plus résolu.
                         </p>
+                        <p>
+                          Le site se lit comme réfléchi plutôt qu'assemblé,
+                          ce qui compte le plus au moment où quelqu'un y
+                          arrive via une recommandation.
+                        </p>
                       </article>
 
                       <article class="service-card">
@@ -1391,10 +1440,14 @@ class="hidden lg:flex items-center gap-6 text-[15px]"
                         </div>
                         <h3>Mises à jour sur la plateforme existante</h3>
                         <p>
-                          Ce service convient surtout aux sites existants les
-                          plus simples, en particulier ceux créés sur
-                          Squarespace ou Weebly, où des améliorations ciblées
-                          peuvent avoir un vrai impact.
+                          Ce service est construit autour de Squarespace, avec
+                          du code sur mesure pour aller au-delà de ses blocs
+                          et templates standards là où c'est utile.
+                        </p>
+                        <p>
+                          Vous bénéficiez de changements de niveau expert
+                          dans la plateforme que vous utilisez déjà, sans
+                          rien avoir à apprendre ni à migrer.
                         </p>
                       </article>
 
@@ -1426,6 +1479,10 @@ class="hidden lg:flex items-center gap-6 text-[15px]"
                           réordonnées et préparées autrement afin de mieux
                           fonctionner en ligne, de se charger plus efficacement
                           et de soutenir la présentation générale.
+                        </p>
+                        <p>
+                          Votre photographie a la qualité qu'elle mérite,
+                          au lieu de lutter contre une mise en page.
                         </p>
                       </article>
 
@@ -1464,8 +1521,81 @@ class="hidden lg:flex items-center gap-6 text-[15px]"
                           retouches, mais de prendre un nombre plus restreint de
                           décisions claires qui renforcent visiblement le site.
                         </p>
+                        <p>
+                          Votre budget sert les quelques changements qui font
+                          vraiment la différence, pas une liste dispersée.
+                        </p>
                       </article>
                     </div>
+                  </div>
+                </div>
+              </section>
+
+              <section class="mt-14 md:mt-20" aria-labelledby="proof-title">
+                <div class="services-shell pt-10 md:pt-14">
+                  <div class="max-w-2xl mb-8">
+                    <h2
+                      id="proof-title"
+                      class="font-display text-3xl md:text-4xl font-semibold tracking-[-0.02em] text-brand-black"
+                    >
+                      Remise à niveau Squarespace récente
+                    </h2>
+                    <a
+                      href="https://lbylian.com/catriona-rowbotham-garden-design-case-study.html"
+                      class="mt-3 inline-block text-[13px] uppercase tracking-[0.14em] text-brand-black/70 underline underline-offset-4 hover:text-brand-black"
+                    >
+                      Lire l'étude de cas
+                    </a>
+                  </div>
+                  <div class="grid grid-cols-1 sm:grid-cols-3 gap-6 md:gap-8 items-start">
+                    <figure class="m-0">
+                      <div class="aspect-[3/5] overflow-hidden rounded-sm" style="aspect-ratio:3/5;">
+                        <img
+                          src="assets/portfolio-images/catriona-rowbotham-hero.jpg"
+                          alt="Catriona Rowbotham Garden Design, après une remise à niveau Squarespace"
+                          class="w-full h-full object-cover"
+                          loading="lazy"
+                        />
+                      </div>
+                      <figcaption
+                        class="mt-3 min-h-[2.2em] text-[12px] uppercase tracking-[0.18em] text-black/50"
+                      >
+                        Catriona Rowbotham Garden Design
+                        <span class="block mt-1 normal-case tracking-normal text-[11px] text-black/40">Remise à niveau Squarespace</span>
+                      </figcaption>
+                    </figure>
+                    <figure class="m-0">
+                      <div class="aspect-[3/5] overflow-hidden rounded-sm" style="aspect-ratio:3/5;">
+                        <img
+                          src="assets/portfolio-images/catriona-homeowner-portfolio-top.jpg"
+                          alt="La page Portfolio propriétaires de Catriona Rowbotham Garden Design, après remise à niveau"
+                          class="w-full h-full object-cover"
+                          loading="lazy"
+                        />
+                      </div>
+                      <figcaption
+                        class="mt-3 min-h-[2.2em] text-[12px] uppercase tracking-[0.18em] text-black/50"
+                      >
+                        Catriona Rowbotham Garden Design
+                        <span class="block mt-1 normal-case tracking-normal text-[11px] text-black/40">Portfolio propriétaires</span>
+                      </figcaption>
+                    </figure>
+                    <figure class="m-0">
+                      <div class="aspect-[3/5] overflow-hidden rounded-sm" style="aspect-ratio:3/5;">
+                        <img
+                          src="assets/portfolio-images/catriona-about-top.jpg"
+                          alt="La page À propos de Catriona Rowbotham Garden Design, après remise à niveau"
+                          class="w-full h-full object-cover"
+                          loading="lazy"
+                        />
+                      </div>
+                      <figcaption
+                        class="mt-3 min-h-[2.2em] text-[12px] uppercase tracking-[0.18em] text-black/50"
+                      >
+                        Catriona Rowbotham Garden Design
+                        <span class="block mt-1 normal-case tracking-normal text-[11px] text-black/40">Page À propos</span>
+                      </figcaption>
+                    </figure>
                   </div>
                 </div>
               </section>
@@ -1473,124 +1603,6 @@ class="hidden lg:flex items-center gap-6 text-[15px]"
               <div class="mt-10 md:mt-14 mb-12 md:mb-16" aria-hidden="true">
                 <div class="h-[2px] w-full bg-brand-accent"></div>
               </div>
-
-              <section class="pt-6 pb-16">
-                <div class="edge-x">
-                  <div class="wrap mx-auto">
-                    <div class="max-w-2xl mb-12">
-                      <h2
-                        class="font-display text-3xl md:text-4xl font-semibold tracking-[-0.02em] text-brand-black"
-                      >
-                        Ce qu'une refonte peut inclure
-                      </h2>
-                      <p class="mt-3 text-black/70">
-                        Cela dépend du site, mais le travail se concentre
-                        généralement sur ce qui peut faire la plus grande
-                        différence rapidement, sans transformer le projet en
-                        reconstruction complète.
-                      </p>
-                    </div>
-
-                    <div class="grid md:grid-cols-2 gap-x-10 gap-y-12">
-                      <article>
-                        <div class="rule-squares pb-3 corner text-brand-black">
-                          01
-                        </div>
-                        <h3
-                          class="mt-3 font-display text-2xl font-semibold tracking-[-0.01em]"
-                        >
-                          Reprise de la page d'accueil
-                        </h3>
-                        <p class="mt-1 text-black/70">
-                          Retravailler le message d'ouverture, la hiérarchie et
-                          le déroulé de la page pour que l'on comprenne bien
-                          plus vite ce que vous faites.
-                        </p>
-                      </article>
-
-                      <article>
-                        <div class="rule-squares pb-3 corner text-brand-black">
-                          02
-                        </div>
-                        <h3
-                          class="mt-3 font-display text-2xl font-semibold tracking-[-0.01em]"
-                        >
-                          Simplification de la navigation
-                        </h3>
-                        <p class="mt-1 text-black/70">
-                          Simplifier les menus et les intitulés de pages pour
-                          rendre le site plus intuitif et moins dispersé.
-                        </p>
-                      </article>
-
-                      <article>
-                        <div class="rule-squares pb-3 corner text-brand-black">
-                          03
-                        </div>
-                        <h3
-                          class="mt-3 font-display text-2xl font-semibold tracking-[-0.01em]"
-                        >
-                          Typographie et espacements
-                        </h3>
-                        <p class="mt-1 text-black/70">
-                          Ajuster le rythme, les espacements et la typographie
-                          pour que le site paraisse plus intentionnel, plus
-                          équilibré et plus lisible.
-                        </p>
-                      </article>
-
-                      <article>
-                        <div class="rule-squares pb-3 corner text-brand-black">
-                          04
-                        </div>
-                        <h3
-                          class="mt-3 font-display text-2xl font-semibold tracking-[-0.01em]"
-                        >
-                          Présentation des images
-                        </h3>
-                        <p class="mt-1 text-black/70">
-                          Améliorer la sélection, le cadrage, l'ordre et
-                          l'affichage des images pour qu'elles soutiennent le
-                          travail avec plus de clarté.
-                        </p>
-                      </article>
-
-                      <article>
-                        <div class="rule-squares pb-3 corner text-brand-black">
-                          05
-                        </div>
-                        <h3
-                          class="mt-3 font-display text-2xl font-semibold tracking-[-0.01em]"
-                        >
-                          Ajustement de pages clés
-                        </h3>
-                        <p class="mt-1 text-black/70">
-                          Mettre à jour des pages importantes comme À propos,
-                          Services ou Contact lorsque le texte ou la structure
-                          affaiblissent actuellement le site.
-                        </p>
-                      </article>
-
-                      <article>
-                        <div class="rule-squares pb-3 corner text-brand-black">
-                          06
-                        </div>
-                        <h3
-                          class="mt-3 font-display text-2xl font-semibold tracking-[-0.01em]"
-                        >
-                          Revue de la plateforme
-                        </h3>
-                        <p class="mt-1 text-black/70">
-                          Examiner ce que votre plateforme actuelle peut
-                          réellement permettre, et voir si une refonte est la
-                          bonne solution ou si une reconstruction serait plus
-                          pertinente.
-                        </p>
-                      </article>
-                    </div>
-                  </div>
-                </div>
-              </section>
 
               <section
                 class="section-line mt-14 pt-12 md:mt-20 md:pt-14"
@@ -1656,11 +1668,12 @@ class="hidden lg:flex items-center gap-6 text-[15px]"
                         >
                           <div class="overflow-hidden">
                             <div class="pb-5 pr-10 text-black/70">
-                              Il convient aux personnes qui ont déjà un site en
-                              ligne, mais qui sentent qu'il manque de clarté,
-                              qu'il paraît daté ou qu'il ne fonctionne pas tout
-                              à fait comme il devrait, sans vouloir encore
-                              investir dans un site entièrement sur mesure.
+                              Il convient aux personnes qui ont déjà un site
+                              Squarespace en ligne, mais qui sentent qu'elles
+                              l'ont dépassé, ou qu'il manque de clarté et ne
+                              fonctionne pas tout à fait comme il devrait, sans
+                              vouloir encore investir dans un site entièrement
+                              sur mesure.
                             </div>
                           </div>
                         </div>
@@ -1686,8 +1699,7 @@ class="hidden lg:flex items-center gap-6 text-[15px]"
                         >
                           <div class="overflow-hidden">
                             <div class="pb-5 pr-10 text-black/70">
-                              Les plateformes plus simples comme Squarespace ou
-                              Weebly conviennent généralement mieux. Pour
+                              Ce service est conçu pour Squarespace. Pour
                               WordPress ou des sites plus complexes, je préfère
                               d'abord examiner l'existant avant de conseiller la
                               meilleure voie.
