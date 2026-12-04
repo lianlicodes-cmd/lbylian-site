@@ -622,6 +622,18 @@
         }
       }
 
+      /* Pricing section only: show proof (portfolio strip) before price on mobile/tablet,
+         where the two-column layout collapses to one stacked column. Desktop keeps them
+         side by side, so this is left untouched above 899px. */
+      @media (max-width: 899px) {
+        #pricing-layout > .services-intro {
+          order: 2;
+        }
+        #pricing-layout > .services-intro ~ * {
+          order: 1;
+        }
+      }
+
       .rule-squares {
         display: block;
         width: 100%;
@@ -1399,7 +1411,7 @@
 
               <section class="mt-14 md:mt-20" aria-labelledby="pricing-title">
                 <div class="services-shell">
-                  <div class="services-layout">
+                  <div class="services-layout" id="pricing-layout">
                     <div class="services-intro">
                       <h2 id="pricing-title" class="sr-only">Tarifs</h2>
 
