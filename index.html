@@ -2386,6 +2386,18 @@ Web Design for UK Garden & Landscape Designers | L by Lian
                 ? ` onerror="this.onerror=null;this.src='${t.fallback}'"`
                 : "";
 
+              const statMarkup = t.stat
+                ? `
+                <div class="mt-6 inline-flex items-baseline gap-3 rounded-full border-2 border-brand-sulu bg-brand-sulu/10 px-5 py-2.5">
+                  <span class="font-headline text-3xl md:text-4xl text-brand-black">${escapeHtml(
+                    t.stat.value
+                  )}</span>
+                  <span class="text-[11px] uppercase tracking-[0.12em] text-brand-black/60">${escapeHtml(
+                    t.stat.label
+                  )}</span>
+                </div>`
+                : "";
+
               return `
               <figure class="max-w-none">
                 <div class="qwrap">
@@ -2394,6 +2406,7 @@ Web Design for UK Garden & Landscape Designers | L by Lian
                     ${escapeHtml(text)}
                   </blockquote>
                 </div>
+                ${statMarkup}
 
                 <figcaption class="mt-6 flex items-center gap-4 text-brand-black/70 text-sm md:text-base">
                   <img

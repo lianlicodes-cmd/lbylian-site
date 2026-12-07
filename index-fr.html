@@ -2301,10 +2301,11 @@
 
             const testimonials = [
               {
-  quote: `L'œil de Lian, formé à la photographie, se voit dans le résultat final — j'ai eu peu à faire, à part la laisser avancer sur les mises à jour qu'elle proposait, sans jamais avoir à relancer. Je suis ravie du nouveau look, les visites ont augmenté de 36 %, et le travail SEO a eu un vrai impact. Elle a apporté de la clarté à la structure et à la présentation, s'est occupée des images et de la performance, et a photographié neuf de mes projets. Si vous cherchez quelqu'un de créatif, de perspicace, et technique, je recommande vivement de contacter Lian!`,
-  translation: `Lian's background in photography means she has a keen eye for what looks good — I had little to do except let her get on with the updates she proposed, and I never had to chase for progress. I'm delighted with the new look, visitors are up 36%, and the SEO work has had real impact. She brought clarity to the structure and presentation, handled images and performance, and photographed nine of my projects. If you want someone creative, visually astute, and technically skilled, I'd highly recommend giving Lian a call!`,
+  quote: `L'œil de Lian, formé à la photographie, se voit dans le résultat final — j'ai eu peu à faire, à part la laisser avancer sur les mises à jour qu'elle proposait, sans jamais avoir à relancer. Je suis ravie du nouveau look, et le travail SEO a eu un vrai impact. Elle a apporté de la clarté à la structure et à la présentation, s'est occupée des images et de la performance, et a photographié neuf de mes projets. Si vous cherchez quelqu'un de créatif, de perspicace, et technique, je recommande vivement de contacter Lian!`,
+  translation: `Lian's background in photography means she has a keen eye for what looks good — I had little to do except let her get on with the updates she proposed, and I never had to chase for progress. I'm delighted with the new look, and the SEO work has had real impact. She brought clarity to the structure and presentation, handled images and performance, and photographed nine of my projects. If you want someone creative, visually astute, and technically skilled, I'd highly recommend giving Lian a call!`,
   author: "Catriona Rowbotham",
   role: "Catriona Rowbotham Garden Designs",
+  stat: { value: "+36 %", label: "Visites sur le site" },
   img: "assets/catriona-rowbotham-portrait.webp",
   fallback:
     "assets/catriona-rowbotham-portrait.webp",
@@ -2390,6 +2391,18 @@
                 ? ` onerror="this.onerror=null;this.src='${t.fallback}'"`
                 : "";
 
+              const statMarkup = t.stat
+                ? `
+          <div class="mt-6 inline-flex items-baseline gap-3 rounded-full border-2 border-brand-sulu bg-brand-sulu/10 px-5 py-2.5">
+            <span class="font-headline text-3xl md:text-4xl text-brand-black">${escapeHtml(
+              t.stat.value
+            )}</span>
+            <span class="text-[11px] uppercase tracking-[0.12em] text-brand-black/60">${escapeHtml(
+              t.stat.label
+            )}</span>
+          </div>`
+                : "";
+
               return `
         <figure class="max-w-none">
           <div class="qwrap">
@@ -2398,6 +2411,7 @@
               ${escapeHtml(text)}
             </blockquote>
           </div>
+          ${statMarkup}
 
           <figcaption class="mt-6 flex items-center gap-4 text-brand-black/70 text-sm md:text-base">
             <img
