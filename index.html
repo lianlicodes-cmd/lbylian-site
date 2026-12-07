@@ -324,6 +324,20 @@ Web Design for UK Garden & Landscape Designers | L by Lian
         line-height: 0.6;
         opacity: 0.18;
       }
+      .stat-highlight {
+        background-image: linear-gradient(
+          104deg,
+          rgba(191, 244, 123, 0) 0%,
+          rgba(191, 244, 123, 0) 3%,
+          rgba(191, 244, 123, 0.85) 3%,
+          rgba(191, 244, 123, 0.85) 92%,
+          rgba(191, 244, 123, 0) 92%,
+          rgba(191, 244, 123, 0) 100%
+        );
+        padding: 0.05em 0.3em;
+        box-decoration-break: clone;
+        -webkit-box-decoration-break: clone;
+      }
       .clip-band-angled {
         clip-path: polygon(0 0, 100% 0, 100% 78%, 0% 100%);
       }
@@ -1193,9 +1207,16 @@ Web Design for UK Garden & Landscape Designers | L by Lian
                 <div class="md:col-span-3 relative"></div>
 
                 <div class="md:col-span-9 md:pl-4 lg:pl-8">
+                  <!-- Eyebrow -->
+                  <p
+                    class="mt-6 text-[12px] uppercase tracking-[0.22em] text-brand-black/45"
+                  >
+                    Websites for garden &amp; landscape designers
+                  </p>
+
                   <!-- Headline -->
                   <h1
-                    class="mt-6 poster font-headline text-brand-black max-w-xl md:max-w-2xl xl:max-w-3xl leading-[1.08] md:leading-[1.02] tracking-[-0.02em]"
+                    class="mt-3 poster font-headline text-brand-black max-w-xl md:max-w-2xl xl:max-w-3xl leading-[1.08] md:leading-[1.02] tracking-[-0.02em]"
                   >
                     <span class="block">Your work is already good.</span>
                   </h1>
@@ -1208,25 +1229,129 @@ Web Design for UK Garden & Landscape Designers | L by Lian
                     I make it easier to see.
                   </p>
 
-                  <p
-                    class="mt-3 md:mt-4 text-sm md:text-base text-brand-black/70 max-w-xl md:max-w-2xl leading-relaxed"
+                  <div
+                    class="mt-5 md:mt-6 flex flex-wrap items-center gap-x-5 gap-y-2 text-[12px] text-brand-black/70"
                   >
-                    Custom built. No subscription. You own it.
-                  </p>
-                  <p
-                    class="mt-3 md:mt-4 text-sm md:text-base text-brand-black/70 max-w-xl md:max-w-2xl leading-relaxed"
-                  >
-                    I&rsquo;m a Sheffield-based brand &amp; web designer
-                    creating visually stunning, bespoke websites for garden
-                    &amp; landscape designers across the UK.
-                  </p>
-                  <p
-                    class="mt-3 md:mt-4 text-sm md:text-base text-brand-black/70 max-w-xl md:max-w-2xl leading-relaxed"
-                  >
-                    Designed to reflect your work beautifully. Built with SEO
-                    foundations to help the right clients find you.
-                  </p>
+                    <span class="inline-flex items-center gap-1.5">
+                      <svg
+                        width="15"
+                        height="15"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="#05e0e9"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        aria-hidden="true"
+                      >
+                        <path
+                          d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"
+                        />
+                      </svg>
+                      Custom built
+                    </span>
+                    <span class="inline-flex items-center gap-1.5">
+                      <svg
+                        width="15"
+                        height="15"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="#05e0e9"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        aria-hidden="true"
+                      >
+                        <circle cx="12" cy="12" r="9" />
+                        <path d="M5 5l14 14" />
+                      </svg>
+                      No subscription
+                    </span>
+                    <span class="inline-flex items-center gap-1.5">
+                      <svg
+                        width="15"
+                        height="15"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="#05e0e9"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        aria-hidden="true"
+                      >
+                        <rect x="4" y="11" width="16" height="9" rx="2" />
+                        <path d="M8 11V7a4 4 0 0 1 7.2-2.4" />
+                      </svg>
+                      You own it
+                    </span>
+                  </div>
                 </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- PROOF: selected clients -->
+          <div class="edge-x mt-12 md:mt-16">
+            <div class="wrap mx-auto grid grid-cols-1 md:grid-cols-12 md:gap-12 lg:gap-16">
+              <div class="md:col-span-3 relative"></div>
+              <div class="md:col-span-9 md:pl-4 lg:pl-8">
+              <p
+                class="text-[11px] uppercase tracking-[0.1em] text-brand-black/50"
+              >
+                Selected clients
+              </p>
+
+              <div class="mt-4 grid grid-cols-2 gap-4 md:gap-6 max-w-2xl md:max-w-3xl">
+                <a
+                  href="catriona-rowbotham-garden-design-case-study.html"
+                  class="group block"
+                >
+                  <div
+                    class="relative aspect-[4/3] overflow-hidden rounded-2xl"
+                  >
+                    <img
+                      src="assets/lbylian-catriona-website-hero.webp"
+                      alt="Catriona Rowbotham Garden Design website, viewed on an iMac"
+                      class="h-full w-full object-cover transition-transform duration-300 group-hover:scale-[1.03]"
+                      loading="lazy"
+                      decoding="async"
+                    />
+                  </div>
+                  <p class="mt-2 text-[13px] font-semibold text-brand-black">
+                    Catriona Rowbotham Garden Design
+                  </p>
+                </a>
+                <a href="web-design-case-studies.html" class="group block">
+                  <div
+                    class="relative aspect-[4/3] overflow-hidden rounded-2xl"
+                  >
+                    <img
+                      src="assets/creative-cultivation-hero.webp"
+                      alt="Creative Cultivation website for garden designer Will Tomson, viewed on an iMac"
+                      class="h-full w-full object-cover transition-transform duration-300 group-hover:scale-[1.03]"
+                      loading="lazy"
+                      decoding="async"
+                    />
+                  </div>
+                  <p class="mt-2 text-[13px] font-semibold text-brand-black">
+                    Will Tomson Garden Design
+                  </p>
+                </a>
+              </div>
+
+              <p
+                class="mt-10 md:mt-12 text-sm md:text-base text-brand-black/70 max-w-xl md:max-w-2xl leading-relaxed"
+              >
+                Designed to reflect your work beautifully. Built with SEO
+                foundations to help the right clients find you.
+              </p>
+
+              <a
+                href="contact.html"
+                class="mt-5 inline-flex items-center justify-center px-5 h-11 rounded-full bg-brand-sulu text-brand-black text-[15px] leading-none whitespace-nowrap font-display shadow-sm hover:bg-brand-sulu/90 active:translate-y-[1px] focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-black/40 transition"
+              >
+                Book a chat
+              </a>
               </div>
             </div>
           </div>
@@ -1296,30 +1421,16 @@ Web Design for UK Garden & Landscape Designers | L by Lian
                   What I do
                 </p>
 
-                <h2
-                  class="font-display text-2xl md:text-3xl font-semibold tracking-[-0.02em] text-brand-black"
+                <p
+                  class="font-display text-2xl md:text-3xl font-semibold tracking-[-0.02em] text-brand-black max-w-2xl"
                 >
-                  Work with more than one angle
-                </h2>
-
-                <p class="mt-3 text-black/70 text-sm md:text-base max-w-prose">
-                  Some work is strong, but not immediately understood. I change
-                  how it’s seen.
+                  I help strong work land.
                 </p>
 
                 <p class="mt-3 text-black/70 text-sm md:text-base max-w-prose">
-                  I work closely with you to decide what appears first, what
-                  holds attention, and what can be removed. I organise
-                  structure, refine hierarchy, and edit images so the work reads
-                  clearly and quickly.
+                  By shaping structure, hierarchy, content, and imagery, I make
+                  a site easier to read, navigate, and understand.
                 </p>
-
-                <ul class="mt-4 space-y-1.5 text-sm text-black/80 dot-list">
-                  <li>Clarifying what is seen first</li>
-                  <li>Restructuring pages so projects read instantly</li>
-                  <li>Editing content and images to remove friction</li>
-                  <li>Making the site feel coherent, not assembled</li>
-                </ul>
               </div>
             </div>
           </section>
@@ -1373,6 +1484,107 @@ Web Design for UK Garden & Landscape Designers | L by Lian
                         </svg>
                       </button>
                     </nav>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <!-- WHERE TO START: pricing ladder -->
+          <section class="py-12 md:py-16 border-t border-brand-accent/30">
+            <div class="edge-x">
+              <div class="wrap mx-auto">
+                <p
+                  class="text-[12px] uppercase tracking-[0.18em] text-black/50 mb-2"
+                >
+                  Where to start
+                </p>
+
+                <h2
+                  class="font-display text-2xl md:text-3xl font-semibold tracking-[-0.02em] text-brand-black"
+                >
+                  Three ways to work together
+                </h2>
+
+                <p class="mt-3 text-black/70 text-sm md:text-base max-w-prose">
+                  Depending on where your site is now.
+                </p>
+
+                <div class="mt-8 grid md:grid-cols-3 gap-6">
+                  <!-- Website Refresh -->
+                  <div class="rounded-2xl border border-brand-black/10 p-6">
+                    <h3 class="font-display text-xl font-semibold text-brand-black">
+                      Website Refresh
+                    </h3>
+                    <p class="mt-2 text-sm text-black/70">
+                      A site that undersells your work
+                    </p>
+                    <p class="mt-4 text-sm text-black/70">
+                      Rework your existing Squarespace site
+                    </p>
+                    <p class="mt-4 font-display text-2xl text-brand-black">
+                      From £750
+                    </p>
+                    <p class="mt-1 text-sm text-black/60">1–2 weeks</p>
+                    <a
+                      href="website-refresh.html"
+                      class="mt-4 inline-flex text-sm text-brand-black underline decoration-brand-accent decoration-2 underline-offset-4 hover:text-brand-black/70"
+                    >
+                      See what's included →
+                    </a>
+                  </div>
+
+                  <!-- Bespoke Website (recommended) -->
+                  <div
+                    class="rounded-2xl border-2 border-brand-sulu p-6 relative"
+                  >
+                    <p
+                      class="absolute -top-3 left-6 px-2 py-0.5 rounded-full bg-brand-sulu text-brand-black text-[11px] uppercase tracking-[0.1em] font-semibold"
+                    >
+                      Recommended
+                    </p>
+                    <h3 class="font-display text-xl font-semibold text-brand-black">
+                      Bespoke Website
+                    </h3>
+                    <p class="mt-2 text-sm text-black/70">
+                      A practice that needs a proper home
+                    </p>
+                    <p class="mt-4 text-sm text-black/70">
+                      Custom-built site you own, with no subscription
+                    </p>
+                    <p class="mt-4 font-display text-2xl text-brand-black">
+                      From £2,500
+                    </p>
+                    <p class="mt-1 text-sm text-black/60">3–5 weeks</p>
+                    <a
+                      href="bespoke-websites.html"
+                      class="mt-4 inline-flex text-sm text-brand-black underline decoration-brand-accent decoration-2 underline-offset-4 hover:text-brand-black/70"
+                    >
+                      See what's included →
+                    </a>
+                  </div>
+
+                  <!-- Brand + Bespoke -->
+                  <div class="rounded-2xl border border-brand-black/10 p-6">
+                    <h3 class="font-display text-xl font-semibold text-brand-black">
+                      Brand + Bespoke
+                    </h3>
+                    <p class="mt-2 text-sm text-black/70">
+                      A studio whose work has outgrown its identity
+                    </p>
+                    <p class="mt-4 text-sm text-black/70">
+                      Identity first, then a site built on it
+                    </p>
+                    <p class="mt-4 font-display text-2xl text-brand-black">
+                      From £5,500
+                    </p>
+                    <p class="mt-1 text-sm text-black/60">5–7 weeks</p>
+                    <a
+                      href="contact.html"
+                      class="mt-4 inline-flex text-sm text-brand-black underline decoration-brand-accent decoration-2 underline-offset-4 hover:text-brand-black/70"
+                    >
+                      Get in touch →
+                    </a>
                   </div>
                 </div>
               </div>
@@ -2099,9 +2311,10 @@ Web Design for UK Garden & Landscape Designers | L by Lian
 
             const testimonials = [
    {
-  quote: "Lian's background in photography means she has a keen eye for what looks good — I had little to do except let her get on with the updates she proposed, and I never had to chase for progress. I'm delighted with the new look, visitors are up 36%, and the SEO work has had real impact. She brought clarity to the structure and presentation, handled images and performance, and photographed nine of my projects. If you want someone creative, visually astute, and technically skilled, I'd highly recommend giving Lian a call!",
+  quote: "Lian's background in photography means she has a keen eye for what looks good — I had little to do except let her get on with the updates she proposed, and I never had to chase for progress. I'm delighted with the new look, and the SEO work has had real impact. She brought clarity to the structure and presentation, handled images and performance, and photographed nine of my projects. If you want someone creative, visually astute, and technically skilled, I'd highly recommend giving Lian a call!",
   author: "Catriona Rowbotham",
   role: "Catriona Rowbotham Garden Designs",
+  stat: { value: "36%", label: "Increase in website visitors" },
   img: "assets/catriona-rowbotham-portrait.webp",
   fallback:
     "assets/catriona-rowbotham-portrait.webp",
@@ -2117,17 +2330,6 @@ Web Design for UK Garden & Landscape Designers | L by Lian
                 fallback:
                   "https://raw.githubusercontent.com/lianlicodes-cmd/my-website/main/Will%20Tomson-1.jpg",
                 alt: "Portrait of Will Tomson",
-                noFrame: false,
-              },
-              {
-                quote:
-                  "Work that goes above and beyond the brief, showing depth of thinking and a clear grounding in real-world design practice.",
-                author: "Antony Conboy",
-                role: "Mentor, CourseCareers UI/UX Design",
-                img: "antonyconboy.png",
-                fallback:
-                  "https://raw.githubusercontent.com/lianlicodes-cmd/my-website/main/antonyconboy.png",
-                alt: "Portrait of Antony Conboy",
                 noFrame: false,
               },
               {
@@ -2198,14 +2400,30 @@ Web Design for UK Garden & Landscape Designers | L by Lian
                 ? ` onerror="this.onerror=null;this.src='${t.fallback}'"`
                 : "";
 
+              const statMarkup = t.stat
+                ? `
+                <div class="mt-6 inline-flex items-center gap-2">
+                  <svg viewBox="0 0 24 24" class="h-6 w-6 md:h-7 md:w-7 flex-shrink-0" aria-hidden="true">
+                    <path d="M6 15l6-7 6 7" fill="none" stroke="#010101" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                  <span class="font-headline text-3xl md:text-4xl text-brand-black stat-highlight">${escapeHtml(
+                    t.stat.value
+                  )}</span>
+                  <span class="text-[11px] uppercase tracking-[0.12em] text-brand-black/60">${escapeHtml(
+                    t.stat.label
+                  )}</span>
+                </div>`
+                : "";
+
               return `
               <figure class="max-w-none">
                 <div class="qwrap">
                   <span class="qmark">&ldquo;</span>
-                  <blockquote class="quote-close text-brand-black font-medium tracking-tight leading-[1.2] text-xl sm:text-3xl md:text-4xl lg:text-5xl w-full">
+                  <blockquote class="quote-close text-brand-black font-medium tracking-tight leading-[1.2] text-[17px] sm:text-[26px] md:text-[31px] lg:text-[41px] w-full">
                     ${escapeHtml(text)}
                   </blockquote>
                 </div>
+                ${statMarkup}
 
                 <figcaption class="mt-6 flex items-center gap-4 text-brand-black/70 text-sm md:text-base">
                   <img
