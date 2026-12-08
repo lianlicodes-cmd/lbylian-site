@@ -105,34 +105,6 @@
     />
 
     <!-- ==================== TAILWIND (CDN) ==================== -->
-    <script src="https://cdn.tailwindcss.com"></script>
-
-    <!-- ==================== TAILWIND CONFIG ==================== -->
-    <script>
-      tailwind.config = {
-        theme: {
-          extend: {
-            colors: {
-              brand: {
-                black: "#010101",
-                carrara: "#f1f2ec",
-                sulu: "#bff47b",
-                gray: "#444443",
-                dust: "#949492",
-                accent: "#05e0e9",
-                pink: "#ff1fa9",
-              },
-            },
-            fontFamily: {
-              sans: ['"Syne"', "ui-sans-serif", "system-ui"],
-              display: ['"Syne"', "ui-sans-serif", "system-ui"],
-            },
-            borderRadius: { xl: "1.25rem", "2xl": "1.5rem" },
-          },
-        },
-        safelist: ["rotate-180", "opacity-100"],
-      };
-    </script>
 
     <!-- ==================== CUSTOM STYLES ==================== -->
     <style>
@@ -421,6 +393,8 @@
         "mainEntityOfPage": "https://lbylian.com/case-study-website.html"
       }
     </script>
+    <!-- Site styles, built once from tailwind.config.js (replaces the Tailwind CDN) -->
+    <link rel="stylesheet" href="css/styles.css" />
   </head>
 
   <body class="text-brand-black font-sans overflow-x-hidden relative">
