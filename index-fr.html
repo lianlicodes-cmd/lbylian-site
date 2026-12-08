@@ -330,6 +330,9 @@
       }
       .price-tag-wrap {
         position: relative;
+        width: 100%;
+        max-width: 20rem;
+        margin-inline: auto;
         padding-top: 4.5rem;
         /* swing from the slot, like a hanging tag */
         transform-origin: 50% 5.75rem;
@@ -376,11 +379,12 @@
         margin-left: -60px;
         overflow: visible;
         pointer-events: none;
-        z-index: 2;
+        z-index: 0;
       }
       /* Pricing ladder: embossed paper swing tags */
       .price-tag {
         position: relative;
+        z-index: 1;
         overflow: hidden;
         border-radius: 2px;
         padding: 3.75rem 1.75rem 7rem;
@@ -406,8 +410,9 @@
         height: 0.5rem;
         margin-left: -0.875rem;
         border-radius: 999px;
-        background: #f1f2ec;
-        box-shadow: inset 0 1px 1px rgba(60, 52, 38, 0.25);
+        background: #ffffff;
+        box-shadow: inset 0 1px 1.5px rgba(60, 52, 38, 0.3),
+          0 0 0 0.5px #dcd8cc;
       }
       .price-tag__label {
         position: absolute;
@@ -1649,10 +1654,10 @@
                     <span class="price-tag__num" aria-hidden="true">01</span>
                   </div>
                     <svg class="price-tag__ribbon" viewBox="0 0 120 100" aria-hidden="true" focusable="false">
-                      <g transform="rotate(-8 60 94)">
-                        <path d="M57 96 L57 70 C57 40 30 8 60 8 C90 8 63 40 63 70 L63 96" fill="none" stroke="#d6d2c6" stroke-width="5.5" stroke-linecap="round" />
-                        <path d="M57 96 L57 70 C57 40 30 8 60 8 C90 8 63 40 63 70 L63 96" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round" />
-                        <rect x="53.5" y="64" width="13" height="20" rx="5" fill="#ffffff" stroke="#cfcbbf" stroke-width="0.8" />
+                      <g transform="rotate(-6 60 100)">
+                        <path d="M56 104 L56 52 C56 30 38 6 60 6 C82 6 64 30 64 52 L64 104" fill="none" stroke="#dcd8cc" stroke-width="8.5" stroke-linejoin="round" />
+                        <path d="M56 104 L56 52 C56 30 38 6 60 6 C82 6 64 30 64 52 L64 104" fill="none" stroke="#ffffff" stroke-width="7" stroke-linejoin="round" />
+                        <rect x="51" y="48" width="18" height="18" rx="6" fill="#ffffff" stroke="#cfcbbf" stroke-width="0.8" />
                       </g>
                     </svg>
                   </div>
@@ -1686,10 +1691,10 @@
                     <span class="price-tag__num" aria-hidden="true">02</span>
                   </div>
                     <svg class="price-tag__ribbon" viewBox="0 0 120 100" aria-hidden="true" focusable="false">
-                      <g transform="rotate(-8 60 94)">
-                        <path d="M57 96 L57 70 C57 40 30 8 60 8 C90 8 63 40 63 70 L63 96" fill="none" stroke="#d6d2c6" stroke-width="5.5" stroke-linecap="round" />
-                        <path d="M57 96 L57 70 C57 40 30 8 60 8 C90 8 63 40 63 70 L63 96" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round" />
-                        <rect x="53.5" y="64" width="13" height="20" rx="5" fill="#ffffff" stroke="#cfcbbf" stroke-width="0.8" />
+                      <g transform="rotate(-6 60 100)">
+                        <path d="M56 104 L56 52 C56 30 38 6 60 6 C82 6 64 30 64 52 L64 104" fill="none" stroke="#dcd8cc" stroke-width="8.5" stroke-linejoin="round" />
+                        <path d="M56 104 L56 52 C56 30 38 6 60 6 C82 6 64 30 64 52 L64 104" fill="none" stroke="#ffffff" stroke-width="7" stroke-linejoin="round" />
+                        <rect x="51" y="48" width="18" height="18" rx="6" fill="#ffffff" stroke="#cfcbbf" stroke-width="0.8" />
                       </g>
                     </svg>
                   </div>
@@ -1720,10 +1725,10 @@
                     <span class="price-tag__num" aria-hidden="true">03</span>
                   </div>
                     <svg class="price-tag__ribbon" viewBox="0 0 120 100" aria-hidden="true" focusable="false">
-                      <g transform="rotate(-8 60 94)">
-                        <path d="M57 96 L57 70 C57 40 30 8 60 8 C90 8 63 40 63 70 L63 96" fill="none" stroke="#d6d2c6" stroke-width="5.5" stroke-linecap="round" />
-                        <path d="M57 96 L57 70 C57 40 30 8 60 8 C90 8 63 40 63 70 L63 96" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round" />
-                        <rect x="53.5" y="64" width="13" height="20" rx="5" fill="#ffffff" stroke="#cfcbbf" stroke-width="0.8" />
+                      <g transform="rotate(-6 60 100)">
+                        <path d="M56 104 L56 52 C56 30 38 6 60 6 C82 6 64 30 64 52 L64 104" fill="none" stroke="#dcd8cc" stroke-width="8.5" stroke-linejoin="round" />
+                        <path d="M56 104 L56 52 C56 30 38 6 60 6 C82 6 64 30 64 52 L64 104" fill="none" stroke="#ffffff" stroke-width="7" stroke-linejoin="round" />
+                        <rect x="51" y="48" width="18" height="18" rx="6" fill="#ffffff" stroke="#cfcbbf" stroke-width="0.8" />
                       </g>
                     </svg>
                   </div>
