@@ -327,6 +327,40 @@ Web Design for UK Garden & Landscape Designers | L by Lian
       .price-tag-wrap {
         position: relative;
         padding-top: 4.5rem;
+        /* swing from the slot, like a hanging tag */
+        transform-origin: 50% 5.75rem;
+        transition: transform 400ms cubic-bezier(0.2, 0.8, 0.2, 1);
+      }
+      @media (hover: hover) {
+        .price-tag-wrap:hover {
+          transform: translateY(-4px) rotate(-1.2deg);
+        }
+        .price-tag-wrap:nth-child(even):hover {
+          transform: translateY(-4px) rotate(1.2deg);
+        }
+        .price-tag-wrap:hover .price-tag {
+          box-shadow: 0 0 0 0.5px #e6e3db, 0 2px 0 #eeebe4,
+            0 8px 16px -6px rgba(60, 52, 38, 0.14),
+            0 28px 56px -18px rgba(60, 52, 38, 0.34);
+        }
+      }
+      /* touch and keyboard */
+      .price-tag-wrap:active,
+      .price-tag-wrap:focus-within {
+        transform: translateY(-4px) rotate(-1.2deg);
+      }
+      .price-tag-wrap:nth-child(even):active,
+      .price-tag-wrap:nth-child(even):focus-within {
+        transform: translateY(-4px) rotate(1.2deg);
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .price-tag-wrap,
+        .price-tag-wrap:hover,
+        .price-tag-wrap:active,
+        .price-tag-wrap:focus-within {
+          transform: none !important;
+          transition: none;
+        }
       }
       /* ribbon loop through the slot: decorative only */
       .price-tag__ribbon {
@@ -346,11 +380,13 @@ Web Design for UK Garden & Landscape Designers | L by Lian
         overflow: hidden;
         border-radius: 2px;
         padding: 3.75rem 1.75rem 7rem;
-        background-color: #fdfcf9;
+        background-color: #fefefc;
         /* fine paper grain, drawn in code (no image download) */
-        background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.45 0 0 0 0 0.42 0 0 0 0 0.36 0 0 0 0.05 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
-        box-shadow: 0 0 0 0.5px #e2dfd6, 0 1.5px 0 #ebe8e0,
-          0 8px 22px -12px rgba(60, 52, 38, 0.18);
+        background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.45 0 0 0 0 0.42 0 0 0 0 0.36 0 0 0 0.03 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+        box-shadow: 0 0 0 0.5px #e6e3db, 0 2px 0 #eeebe4,
+          0 4px 10px -4px rgba(60, 52, 38, 0.12),
+          0 18px 40px -14px rgba(60, 52, 38, 0.3);
+        transition: box-shadow 400ms cubic-bezier(0.2, 0.8, 0.2, 1);
       }
       @media (min-width: 768px) {
         .price-tag {
@@ -385,8 +421,8 @@ Web Design for UK Garden & Landscape Designers | L by Lian
         line-height: 1;
         letter-spacing: -0.04em;
         color: transparent;
-        text-shadow: 1px 1px 0 rgba(255, 255, 255, 0.95),
-          -1px -1px 0 rgba(60, 52, 38, 0.16);
+        font-variant-numeric: lining-nums;
+        text-shadow: 1px 1px 0 #ffffff, -1px -1px 0 rgba(60, 52, 38, 0.09);
         pointer-events: none;
         user-select: none;
       }
