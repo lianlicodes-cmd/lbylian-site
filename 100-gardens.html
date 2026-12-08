@@ -91,6 +91,7 @@
       rel="stylesheet"
     />
 
+    <link rel="stylesheet" href="css/site.css" />
     <style>
       :root {
         --frame: 2mm;
@@ -135,23 +136,14 @@
         letter-spacing: -0.01em;
       }
 
-      @font-face {
-        font-family: "Tschichold";
-        src: url("fonts/tschichold.woff2") format("woff2");
-        font-weight: normal;
-        font-style: normal;
-        font-display: swap;
-      }
+      
 
       .by-lian {
         font-family: "Tschichold", serif;
         letter-spacing: 0.03em;
       }
 
-      .poster {
-        font-size: clamp(2.25rem, 7.5vw, 5rem);
-        line-height: 1.1;
-      }
+      
 
       .edge-x {
         padding-left: 1rem;
@@ -218,15 +210,7 @@
         }
       }
 
-      .gcard {
-        background: var(--paper);
-        border: var(--hairline);
-        border-radius: 16px;
-        overflow: hidden;
-        display: flex;
-        flex-direction: column;
-        min-width: 0;
-      }
+      
 
       .gcard-btn {
         display: block;
@@ -238,33 +222,13 @@
         text-align: left;
       }
 
-      .gmedia {
-        width: 100%;
-        aspect-ratio: 4 / 5;
-        overflow: hidden;
-        background: rgba(1, 1, 1, 0.03);
-      }
+      
 
-      .gmedia img {
-        width: 100%;
-        height: 100%;
-        object-fit: cover;
-        display: block;
-        transition: transform 0.25s ease;
-      }
+      
 
-      .gcard:hover .gmedia img,
-      .gcard:focus-within .gmedia img {
-        transform: scale(1.01);
-      }
+      
 
-      .gcap {
-        padding: 12px 14px 14px;
-        font-size: 0.95rem;
-        color: rgba(1, 1, 1, 0.66);
-        line-height: 1.55;
-        text-wrap: pretty;
-      }
+      
 
       .lightbox {
         position: fixed;
@@ -278,32 +242,11 @@
         display: block;
       }
 
-      .lb-stage {
-        position: relative;
-        width: 100%;
-        height: 100%;
-        color: #010101;
-      }
+      
 
-      .lb-top {
-        position: absolute;
-        top: 0;
-        left: 0;
-        right: 0;
-        padding: 10px 14px;
-        z-index: 30;
-        display: flex;
-        align-items: center;
-      }
+      
 
-      .lb-center {
-        position: absolute;
-        inset: 0;
-        overflow: hidden;
-        display: grid;
-        place-items: center;
-        padding: clamp(12px, 2vw, 24px);
-      }
+      
 
       .lb-shell {
         width: min(1400px, 96vw);
@@ -357,15 +300,7 @@
         padding: 0 10px 6px;
       }
 
-      .lb-nav {
-        position: absolute;
-        inset: 0;
-        z-index: 40;
-        display: flex;
-        align-items: center;
-        justify-content: space-between;
-        pointer-events: none;
-      }
+      
 
       .lb-btn,
       .lb-close {
@@ -390,19 +325,11 @@
         border: 0;
       }
 
-      .lb-btn:hover,
-      .lb-close:hover {
-        background: rgba(15, 23, 42, 0.16);
-        transform: translateY(-1px);
-      }
+      
 
-      .lb-left {
-        margin-left: clamp(10px, 2vw, 22px);
-      }
+      
 
-      .lb-right {
-        margin-right: clamp(10px, 2vw, 22px);
-      }
+      
 
       .lb-close {
         width: 56px;
@@ -413,10 +340,7 @@
         margin-left: auto;
       }
 
-      .lb-close svg {
-        width: 28px;
-        height: 28px;
-      }
+      
 
       @media (max-width: 640px) {
         .lb-shell {

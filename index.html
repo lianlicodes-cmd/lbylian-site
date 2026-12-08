@@ -114,6 +114,7 @@ Web Design for UK Garden & Landscape Designers | L by Lian
 
     <!-- Tailwind -->
 
+    <link rel="stylesheet" href="css/site.css" />
     <style>
       /* ============================================================
    CSS CUSTOM PROPERTIES & BASE STYLES
@@ -134,13 +135,7 @@ Web Design for UK Garden & Landscape Designers | L by Lian
         font-synthesis: none;
       }
 
-      @font-face {
-        font-family: "Tschichold";
-        src: url("fonts/tschichold.woff2") format("woff2");
-        font-weight: normal;
-        font-style: normal;
-        font-display: swap;
-      }
+      
 
       .by-lian {
         font-family: "Tschichold", Georgia, serif;
@@ -175,10 +170,7 @@ Web Design for UK Garden & Landscape Designers | L by Lian
         }
       }
 
-      .poster {
-        font-size: clamp(2.25rem, 7.5vw, 5rem);
-        line-height: 1.1;
-      }
+      
 
       .edge-x {
         padding-left: 1rem;
@@ -218,12 +210,7 @@ Web Design for UK Garden & Landscape Designers | L by Lian
         letter-spacing: -0.01em;
       }
 
-      .cta-triangle {
-        margin-left: 1.1rem;
-        display: inline-block;
-        width: clamp(2.8rem, 7vw, 3.6rem);
-        height: clamp(2.8rem, 7vw, 3.6rem);
-      }
+      
       .cta-triangle svg {
         display: block;
         width: 100%;
@@ -250,32 +237,13 @@ Web Design for UK Garden & Landscape Designers | L by Lian
         background: radial-gradient(#949492 1px, transparent 1px) 0 0/12px 12px;
         opacity: 0.35;
       }
-      .phone {
-        border-radius: 28px;
-        box-shadow: 0 30px 60px rgba(0, 0, 0, 0.35),
-          0 8px 20px rgba(0, 0, 0, 0.22),
-          inset 0 0 0 2px rgba(255, 255, 255, 0.06);
-        background: #111;
-        overflow: hidden;
-      }
-      @media (prefers-reduced-motion: reduce) {
-        .hero-animates * {
-          animation: none !important;
-          transition: none !important;
-        }
-      }
+      
+      
 
       /* ============================================================
    ANIMATIONS & MOTION (marquee, reduced-motion overrides)
    ============================================================ */
-      @keyframes marquee {
-        0% {
-          transform: translateX(0);
-        }
-        100% {
-          transform: translateX(-50%);
-        }
-      }
+      
       .marquee-track {
         animation: marquee 12s linear infinite;
       }
@@ -289,11 +257,7 @@ Web Design for UK Garden & Landscape Designers | L by Lian
    TESTIMONIALS / QUOTES SECTION STYLES
    ============================================================ */
 
-      .quote-mark {
-        font-size: clamp(80px, 14vw, 180px);
-        line-height: 0.6;
-        opacity: 0.18;
-      }
+      
       /* ============================================================
          PRICING LADDER: layered paper swing tags on a cotton string
          ============================================================ */
@@ -355,36 +319,10 @@ Web Design for UK Garden & Landscape Designers | L by Lian
         }
       }
       /* small round punched hole */
-      .price-tag__slot {
-        position: absolute;
-        top: 1.15rem;
-        left: 50%;
-        width: 1.5rem;
-        height: 0.55rem;
-        margin-left: -0.75rem;
-        border-radius: 999px;
-        background: #ebe7dd;
-        box-shadow: inset 0 1px 1.5px rgba(60, 52, 38, 0.35);
-      }
+      
       /* cotton string: decorative only */
-      .price-tag__string {
-        position: absolute;
-        top: 0;
-        left: 50%;
-        width: 12px;
-        height: 5.95rem;
-        margin-left: -6px;
-        overflow: visible;
-        pointer-events: none;
-        z-index: 2;
-        -webkit-mask-image: linear-gradient(to bottom, transparent, #000 55%);
-        mask-image: linear-gradient(to bottom, transparent, #000 55%);
-      }
-      .price-tag__label {
-        position: absolute;
-        top: 3.4rem;
-        left: 1.75rem;
-      }
+      
+      
       /* blind-embossed number: decorative only */
       .price-tag__num {
         position: absolute;
@@ -425,10 +363,7 @@ Web Design for UK Garden & Landscape Designers | L by Lian
       .price-tag-wrap:focus-within {
         transform: translateY(-4px) rotate(-1.2deg);
       }
-      .price-tag-wrap:nth-child(even):active,
-      .price-tag-wrap:nth-child(even):focus-within {
-        transform: translateY(-4px) rotate(1.2deg);
-      }
+      
       @media (prefers-reduced-motion: reduce) {
         .price-tag-wrap,
         .price-tag-wrap:hover,
@@ -438,23 +373,8 @@ Web Design for UK Garden & Landscape Designers | L by Lian
           transition: none;
         }
       }
-      .stat-highlight {
-        background-image: linear-gradient(
-          104deg,
-          rgba(191, 244, 123, 0) 0%,
-          rgba(191, 244, 123, 0) 3%,
-          rgba(191, 244, 123, 0.85) 3%,
-          rgba(191, 244, 123, 0.85) 92%,
-          rgba(191, 244, 123, 0) 92%,
-          rgba(191, 244, 123, 0) 100%
-        );
-        padding: 0.05em 0.3em;
-        box-decoration-break: clone;
-        -webkit-box-decoration-break: clone;
-      }
-      .clip-band-angled {
-        clip-path: polygon(0 0, 100% 0, 100% 78%, 0% 100%);
-      }
+      
+      
       .band-tight {
         padding-top: 2.5rem;
         padding-bottom: 3rem;
@@ -466,109 +386,27 @@ Web Design for UK Garden & Landscape Designers | L by Lian
         }
       }
 
-      .qwrap {
-        display: flex;
-        align-items: flex-start;
-        gap: 0.6rem;
-        flex-wrap: wrap;
-      }
-      .qmark {
-        color: #fff;
-        font-weight: 900;
-        font-size: clamp(28px, 5vw, 64px);
-        line-height: 0.8;
-        opacity: 0.9;
-        display: inline-block;
-        transform: translateY(0.05em);
-      }
+      
+      
 
-      .quote-arrows {
-        position: absolute;
-        left: 0;
-        right: 0;
-        bottom: clamp(14px, 2.8vw, 24px);
-        display: flex;
-        justify-content: center;
-        gap: 0.75rem;
-        pointer-events: none;
-      }
-      #quotes figure {
-        padding-bottom: clamp(3.5rem, 6vw, 4.5rem);
-      }
-      .quote-arrows > * {
-        pointer-events: auto;
-        display: flex;
-        gap: 0.75rem;
-        align-items: center;
-      }
+      
+      
+      
 
-      .arrow-btn {
-        width: 44px;
-        height: 44px;
-        border-radius: 999px;
-        display: inline-flex;
-        align-items: center;
-        justify-content: center;
-        background: rgba(191, 244, 123, 0.22);
-        border: 1.5px solid #bff47b;
-        color: #05e0e9;
-        transition: transform 120ms ease-out, background-color 120ms ease-out;
-      }
-      .arrow-btn:hover {
-        background: rgba(191, 244, 123, 0.32);
-        transform: translateY(-1px);
-      }
-      .arrow-btn:active {
-        transform: translateY(0);
-      }
-      .arrow-btn:focus-visible {
-        outline: 3px solid #05e0e9;
-        outline-offset: 3px;
-      }
-      .arrow-btn svg {
-        width: 30px;
-        height: 30px;
-        stroke: currentColor;
-      }
+      
+      
+      
+      
+      
 
-      .band-carrara {
-        background: #f1f2ec;
-        position: relative;
-      }
-      .band-carrara::before {
-        content: "";
-        position: absolute;
-        inset: 0;
-        z-index: 0;
-        background: radial-gradient(rgba(68, 68, 67, 0.18) 1px, transparent 1px)
-            0 0/14px 14px,
-          linear-gradient(
-            135deg,
-            transparent 0 70%,
-            rgba(5, 224, 233, 0.1) 70% 72%,
-            transparent 72%
-          ),
-          linear-gradient(
-            -135deg,
-            transparent 0 80%,
-            rgba(191, 244, 123, 0.1) 80% 82%,
-            transparent 82%
-          );
-        pointer-events: none;
-      }
+      
+      
       .band-carrara .edge-x {
         position: relative;
         z-index: 10;
       }
-      .band-carrara .quote-arrows {
-        position: relative;
-        z-index: 10;
-      }
-      .band-carrara .qmark,
-      .band-carrara .quote-close::after {
-        color: #bff47b !important;
-        opacity: 1;
-      }
+      
+      
 
       .belt-frame {
         position: relative;
@@ -579,15 +417,7 @@ Web Design for UK Garden & Landscape Designers | L by Lian
           padding: 2.2rem 2.6rem 2.1rem;
         }
       }
-      .belt-frame::before {
-        content: "";
-        position: absolute;
-        inset: 0.6rem 0.9rem;
-        border-radius: 1.5rem;
-        border: 2px solid #bff47b;
-        pointer-events: none;
-        z-index: 5;
-      }
+      
 
       /* ============================================================
    CLIENTS BELT / MARQUEE SECTION STYLES
@@ -613,38 +443,9 @@ Web Design for UK Garden & Landscape Designers | L by Lian
         bottom: 0;
       }
 
-      .clients-band {
-        position: relative;
-        background: #f1f2ec;
-      }
-      .clients-band::before {
-        content: "";
-        position: absolute;
-        inset: 0;
-        z-index: 0;
-        pointer-events: none;
-        background: radial-gradient(
-              rgba(5, 224, 233, 0.16) 1px,
-              transparent 1px
-            )
-            0 0/14px 14px,
-          linear-gradient(
-            120deg,
-            transparent 0 42%,
-            rgba(191, 244, 123, 0.18) 42% 44%,
-            transparent 44% 100%
-          ),
-          linear-gradient(
-            -120deg,
-            transparent 0 68%,
-            rgba(5, 224, 233, 0.18) 68% 70%,
-            transparent 70% 100%
-          );
-      }
-      .clients-band-inner {
-        position: relative;
-        z-index: 10;
-      }
+      
+      
+      
       .clients-band .edge-x {
         padding-left: 0;
         padding-right: 0;
@@ -652,53 +453,18 @@ Web Design for UK Garden & Landscape Designers | L by Lian
       .clients-band .wrap {
         max-width: none;
       }
-      .clients-belt {
-        position: relative;
-        overflow: hidden;
-      }
-      .clients-belt::before,
-      .clients-belt::after {
-        content: none !important;
-      }
+      
+      
 
-      .client-pill {
-        display: inline-flex;
-        align-items: center;
-        padding: 0.4rem 1rem;
-        border-radius: 999px;
-        border: none;
-        box-shadow: none;
-        background: #00063d;
-        font-family: "Syne", system-ui, sans-serif;
-        font-weight: 700;
-        font-size: 0.75rem;
-        letter-spacing: 0.18em;
-        text-transform: uppercase;
-        white-space: nowrap;
-        color: #fff;
-        transition: transform 150ms ease-out, background-color 150ms ease-out;
-      }
+      
 
-      .client-pill span {
-        opacity: 1;
-      }
+      
 
-      .client-pill:hover {
-        background: #050b55;
-        transform: translateY(-1px);
-      }
+      
 
-      .client-pill:focus-visible {
-        outline: 2px solid #05e0e9;
-        outline-offset: 2px;
-      }
+      
 
-      @media (min-width: 1024px) {
-        #quotes blockquote {
-          max-width: 78ch;
-          text-wrap: balance;
-        }
-      }
+      
 
       .dot-list {
         list-style: none;
@@ -3063,10 +2829,7 @@ Web Design for UK Garden & Landscape Designers | L by Lian
         transition: opacity 260ms cubic-bezier(0.2, 0.8, 0.2, 1),
           transform 260ms cubic-bezier(0.2, 0.8, 0.2, 1);
       }
-      .cookie-card[data-visible="true"] {
-        opacity: 1;
-        transform: translateY(0);
-      }
+      
       @media (prefers-reduced-motion: reduce) {
         .cookie-card {
           transition: none;
@@ -3081,62 +2844,15 @@ Web Design for UK Garden & Landscape Designers | L by Lian
           max-width: none;
         }
       }
-      .cookie-card__text {
-        margin: 0;
-        font-size: 15px;
-        line-height: 1.85;
-        color: #444443;
-        text-wrap: pretty;
-      }
-      .cookie-card__text a {
-        color: #444443;
-        text-decoration: underline;
-        text-decoration-color: #05e0e9;
-        text-decoration-thickness: 2px;
-        text-underline-offset: 3px;
-      }
-      .cookie-card__text a:hover {
-        color: #010101;
-      }
-      .cookie-card__actions {
-        display: flex;
-        align-items: center;
-        gap: 10px;
-      }
-      .cookie-btn {
-        cursor: pointer;
-        font-family: inherit;
-        font-size: 11.5px;
-        line-height: 1;
-        letter-spacing: 0.16em;
-        text-transform: uppercase;
-        padding: 0 22px;
-        min-height: 44px;
-        border-radius: 999px;
-        border: 1px solid #bff47b;
-        background: transparent;
-        color: #444443;
-        transition: background-color 150ms ease-out, color 150ms ease-out,
-          border-color 150ms ease-out;
-      }
-      .cookie-btn:hover {
-        background: #bff47b;
-        border-color: #bff47b;
-        color: #010101;
-      }
-      .cookie-btn:focus-visible {
-        outline: 2px solid #05e0e9;
-        outline-offset: 3px;
-      }
-      .cookie-btn--quiet {
-        border-color: transparent;
-        color: rgba(68, 68, 67, 0.7);
-      }
-      .cookie-btn--quiet:hover {
-        background: transparent;
-        border-color: rgba(68, 68, 67, 0.3);
-        color: #010101;
-      }
+      
+      
+      
+      
+      
+      
+      
+      
+      
     </style>
 
     <script>

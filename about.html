@@ -114,6 +114,7 @@
     <!-- Tailwind -->
 
     <!-- Shared styles -->
+    <link rel="stylesheet" href="css/site.css" />
     <style>
       :root {
         --frame: 2mm;
@@ -162,10 +163,7 @@
         }
       }
 
-      .poster {
-        font-size: clamp(2.25rem, 7.5vw, 5rem);
-        line-height: 1.1;
-      }
+      
 
       .edge-x {
         padding-left: 1rem;
@@ -204,25 +202,14 @@
         font-weight: 600;
         letter-spacing: -0.01em;
       }
-      @font-face {
-        font-family: "Tschichold";
-        src: url("fonts/tschichold.woff2") format("woff2");
-        font-weight: normal;
-        font-style: normal;
-        font-display: swap;
-      }
+      
 
       .by-lian {
         font-family: "Tschichold", serif;
         letter-spacing: 0.03em;
       }
 
-      .cta-triangle {
-        margin-left: 1.1rem;
-        display: inline-block;
-        width: clamp(2.8rem, 7vw, 3.6rem);
-        height: clamp(2.8rem, 7vw, 3.6rem);
-      }
+      
       .cta-triangle svg {
         display: block;
         width: 100%;
@@ -241,14 +228,7 @@
         }
       }
 
-      @keyframes marquee {
-        0% {
-          transform: translateX(0);
-        }
-        100% {
-          transform: translateX(-50%);
-        }
-      }
+      
       .marquee-track {
         animation: marquee 12s linear infinite;
       }
@@ -266,32 +246,18 @@
         background: transparent;
       }
 
-      .cta-title,
-      .cta-email {
-        color: var(--cta);
-      }
+      
 
-      .cta-gutters {
-        width: 100%;
-      }
+      
 
-      .hero-16x9 {
-        aspect-ratio: 16 / 9;
-      }
+      
 
       /* ==========================
          SAFARI-STABLE BELT
          (no cropping, stable height)
          ========================== */
 
-      @keyframes belt {
-        0% {
-          transform: translate3d(0, 0, 0);
-        }
-        100% {
-          transform: translate3d(-50%, 0, 0);
-        }
-      }
+      
 
       .belt {
         position: relative;
@@ -343,24 +309,9 @@
         -webkit-backface-visibility: hidden;
       }
 
-      .belt-set {
-        display: flex !important;
-        flex: 0 0 auto !important;
-        flex-shrink: 0 !important;
-        align-items: center;
-        height: 100%;
-        gap: 28px;
-        padding: 0 14px;
-        margin: 0;
-        list-style: none;
-      }
+      
 
-      .belt-item {
-        flex: 0 0 auto;
-        display: flex;
-        align-items: center;
-        height: 100%;
-      }
+      
 
       .belt-item img {
         height: 140px;
@@ -2011,10 +1962,7 @@
     transition: opacity 260ms cubic-bezier(0.2, 0.8, 0.2, 1),
       transform 260ms cubic-bezier(0.2, 0.8, 0.2, 1);
   }
-  .cookie-card[data-visible="true"] {
-    opacity: 1;
-    transform: translateY(0);
-  }
+  
   @media (prefers-reduced-motion: reduce) {
     .cookie-card { transition: none; }
   }
@@ -2027,60 +1975,15 @@
       max-width: none;
     }
   }
-  .cookie-card__text {
-    margin: 0;
-    font-size: 15px;
-    line-height: 1.85;
-    color: #444443;
-    text-wrap: pretty;
-  }
-  .cookie-card__text a {
-    color: #444443;
-    text-decoration: underline;
-    text-decoration-color: #05e0e9;
-    text-decoration-thickness: 2px;
-    text-underline-offset: 3px;
-  }
-  .cookie-card__text a:hover { color: #010101; }
-  .cookie-card__actions {
-    display: flex;
-    align-items: center;
-    gap: 10px;
-  }
-  .cookie-btn {
-    cursor: pointer;
-    font-family: inherit;
-    font-size: 11.5px;
-    line-height: 1;
-    letter-spacing: 0.16em;
-    text-transform: uppercase;
-    padding: 0 22px;
-    min-height: 44px;
-    border-radius: 999px;
-    border: 1px solid #bff47b;
-    background: transparent;
-    color: #444443;
-    transition: background-color 150ms ease-out, color 150ms ease-out,
-      border-color 150ms ease-out;
-  }
-  .cookie-btn:hover {
-    background: #bff47b;
-    border-color: #bff47b;
-    color: #010101;
-  }
-  .cookie-btn:focus-visible {
-    outline: 2px solid #05e0e9;
-    outline-offset: 3px;
-  }
-  .cookie-btn--quiet {
-    border-color: transparent;
-    color: rgba(68, 68, 67, 0.7);
-  }
-  .cookie-btn--quiet:hover {
-    background: transparent;
-    border-color: rgba(68, 68, 67, 0.3);
-    color: #010101;
-  }
+  
+  
+  
+  
+  
+  
+  
+  
+  
 </style>
 
 <script>
