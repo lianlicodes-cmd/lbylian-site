@@ -328,17 +328,33 @@
         line-height: 0.6;
         opacity: 0.18;
       }
+      .price-tag-wrap {
+        position: relative;
+        padding-top: 4.5rem;
+      }
+      /* ribbon loop through the slot: decorative only */
+      .price-tag__ribbon {
+        position: absolute;
+        top: 0;
+        left: 50%;
+        width: 120px;
+        height: 100px;
+        margin-left: -60px;
+        overflow: visible;
+        pointer-events: none;
+        z-index: 2;
+      }
       /* Pricing ladder: embossed paper swing tags */
       .price-tag {
         position: relative;
         overflow: hidden;
         border-radius: 2px;
         padding: 3.75rem 1.75rem 7rem;
-        background-color: #f9f7f1;
+        background-color: #fdfcf9;
         /* fine paper grain, drawn in code (no image download) */
-        background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.45 0 0 0 0 0.42 0 0 0 0 0.36 0 0 0 0.09 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
-        box-shadow: 0 0 0 0.5px #d9d5c9, 0 1.5px 0 #e2ded3,
-          0 10px 24px -10px rgba(60, 52, 38, 0.28);
+        background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.45 0 0 0 0 0.42 0 0 0 0 0.36 0 0 0 0.05 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+        box-shadow: 0 0 0 0.5px #e2dfd6, 0 1.5px 0 #ebe8e0,
+          0 8px 22px -12px rgba(60, 52, 38, 0.18);
       }
       @media (min-width: 768px) {
         .price-tag {
@@ -1572,6 +1588,7 @@
 
                 <div class="mt-10 grid md:grid-cols-3 gap-8 lg:gap-10">
                   <!-- Refonte de site -->
+                  <div class="price-tag-wrap">
                   <div class="price-tag">
                     <span class="price-tag__slot" aria-hidden="true"></span>
                     <h3 class="font-display text-xl font-semibold text-brand-black">
@@ -1595,8 +1612,17 @@
                     </a>
                     <span class="price-tag__num" aria-hidden="true">01</span>
                   </div>
+                    <svg class="price-tag__ribbon" viewBox="0 0 120 100" aria-hidden="true" focusable="false">
+                      <g transform="rotate(-8 60 94)">
+                        <path d="M57 96 L57 70 C57 40 30 8 60 8 C90 8 63 40 63 70 L63 96" fill="none" stroke="#d6d2c6" stroke-width="5.5" stroke-linecap="round" />
+                        <path d="M57 96 L57 70 C57 40 30 8 60 8 C90 8 63 40 63 70 L63 96" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round" />
+                        <rect x="53.5" y="64" width="13" height="20" rx="5" fill="#ffffff" stroke="#cfcbbf" stroke-width="0.8" />
+                      </g>
+                    </svg>
+                  </div>
 
                   <!-- Web design sur mesure -->
+                  <div class="price-tag-wrap">
                   <div class="price-tag">
                     <span class="price-tag__slot" aria-hidden="true"></span>
                     <p class="price-tag__label text-[11px] uppercase tracking-[0.16em] text-brand-black">
@@ -1623,8 +1649,17 @@
                     </a>
                     <span class="price-tag__num" aria-hidden="true">02</span>
                   </div>
+                    <svg class="price-tag__ribbon" viewBox="0 0 120 100" aria-hidden="true" focusable="false">
+                      <g transform="rotate(-8 60 94)">
+                        <path d="M57 96 L57 70 C57 40 30 8 60 8 C90 8 63 40 63 70 L63 96" fill="none" stroke="#d6d2c6" stroke-width="5.5" stroke-linecap="round" />
+                        <path d="M57 96 L57 70 C57 40 30 8 60 8 C90 8 63 40 63 70 L63 96" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round" />
+                        <rect x="53.5" y="64" width="13" height="20" rx="5" fill="#ffffff" stroke="#cfcbbf" stroke-width="0.8" />
+                      </g>
+                    </svg>
+                  </div>
 
                   <!-- Identité + Sur mesure -->
+                  <div class="price-tag-wrap">
                   <div class="price-tag">
                     <span class="price-tag__slot" aria-hidden="true"></span>
                     <h3 class="font-display text-xl font-semibold text-brand-black">
@@ -1647,6 +1682,14 @@
                       Me contacter →
                     </a>
                     <span class="price-tag__num" aria-hidden="true">03</span>
+                  </div>
+                    <svg class="price-tag__ribbon" viewBox="0 0 120 100" aria-hidden="true" focusable="false">
+                      <g transform="rotate(-8 60 94)">
+                        <path d="M57 96 L57 70 C57 40 30 8 60 8 C90 8 63 40 63 70 L63 96" fill="none" stroke="#d6d2c6" stroke-width="5.5" stroke-linecap="round" />
+                        <path d="M57 96 L57 70 C57 40 30 8 60 8 C90 8 63 40 63 70 L63 96" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round" />
+                        <rect x="53.5" y="64" width="13" height="20" rx="5" fill="#ffffff" stroke="#cfcbbf" stroke-width="0.8" />
+                      </g>
+                    </svg>
                   </div>
                 </div>
               </div>
