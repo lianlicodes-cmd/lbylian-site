@@ -324,6 +324,150 @@ Web Design for UK Garden & Landscape Designers | L by Lian
         line-height: 0.6;
         opacity: 0.18;
       }
+      /* ============================================================
+         PRICING LADDER: layered paper swing tags on a cotton string
+         ============================================================ */
+      .price-tag-wrap {
+        position: relative;
+        width: 100%;
+        max-width: 20rem;
+        margin-inline: auto;
+        padding-top: 4.5rem;
+        padding-bottom: 2.75rem;
+        /* swing from the hole, like a hanging tag */
+        transform-origin: 50% 6rem;
+        transition: transform 400ms cubic-bezier(0.2, 0.8, 0.2, 1);
+      }
+      /* second, larger card underneath */
+      .price-tag-wrap::before {
+        content: "";
+        position: absolute;
+        top: 4.5rem;
+        left: -0.9rem;
+        right: -0.9rem;
+        bottom: 0;
+      }
+      @media (min-width: 768px) {
+        .price-tag-wrap::before {
+          left: -1.5rem;
+          right: -1.5rem;
+        }
+      }
+      .price-tag-wrap::before {
+        z-index: 0;
+        border-radius: 6px;
+        background-color: #fefefc;
+        box-shadow: 0 0 0 0.5px #e6e3db, 0 2px 0 #eeebe4,
+          0 4px 10px -4px rgba(60, 52, 38, 0.12),
+          0 18px 40px -14px rgba(60, 52, 38, 0.3);
+        transition: box-shadow 400ms cubic-bezier(0.2, 0.8, 0.2, 1);
+      }
+      .price-tag {
+        --paper-grain: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.45 0 0 0 0 0.42 0 0 0 0 0.36 0 0 0 0.03 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+        position: relative;
+        z-index: 1;
+        overflow: hidden;
+        border-radius: 6px;
+        padding: 5.75rem 1.75rem 7rem;
+        font-variant-numeric: lining-nums;
+        background-color: #fefefc;
+        background-image: var(--paper-grain);
+        /* front card casts a light shadow onto the card beneath */
+        box-shadow: 0 0 0 0.5px #e6e3db, 0 3px 8px -3px rgba(60, 52, 38, 0.16);
+      }
+      .price-tag-wrap::before {
+        background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.45 0 0 0 0 0.42 0 0 0 0 0.36 0 0 0 0.03 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+      }
+      @media (min-width: 768px) {
+        .price-tag {
+          min-height: 32rem;
+          padding-bottom: 9rem;
+        }
+      }
+      /* small round punched hole */
+      .price-tag__slot {
+        position: absolute;
+        top: 1.15rem;
+        left: 50%;
+        width: 1.5rem;
+        height: 0.55rem;
+        margin-left: -0.75rem;
+        border-radius: 999px;
+        background: #ebe7dd;
+        box-shadow: inset 0 1px 1.5px rgba(60, 52, 38, 0.35);
+      }
+      /* cotton string: decorative only */
+      .price-tag__string {
+        position: absolute;
+        top: 0;
+        left: 50%;
+        width: 12px;
+        height: 5.95rem;
+        margin-left: -6px;
+        overflow: visible;
+        pointer-events: none;
+        z-index: 2;
+        -webkit-mask-image: linear-gradient(to bottom, transparent, #000 55%);
+        mask-image: linear-gradient(to bottom, transparent, #000 55%);
+      }
+      .price-tag__label {
+        position: absolute;
+        top: 3.4rem;
+        left: 1.75rem;
+      }
+      /* blind-embossed number: decorative only */
+      .price-tag__num {
+        position: absolute;
+        bottom: 1.25rem;
+        left: 1.5rem;
+        font-family: "Syne", system-ui, sans-serif;
+        font-weight: 700;
+        font-size: 5rem;
+        line-height: 1;
+        letter-spacing: -0.04em;
+        font-variant-numeric: lining-nums;
+        color: transparent;
+        text-shadow: 1px 1px 0 #ffffff, -1px -1px 0 rgba(60, 52, 38, 0.09);
+        pointer-events: none;
+        user-select: none;
+      }
+      @media (min-width: 768px) {
+        .price-tag__num {
+          font-size: 7rem;
+          bottom: 1.5rem;
+        }
+      }
+      /* motion: lift and swing on hover, tap or keyboard focus */
+      @media (hover: hover) {
+        .price-tag-wrap:hover {
+          transform: translateY(-4px) rotate(-1.2deg);
+        }
+        .price-tag-wrap:nth-child(even):hover {
+          transform: translateY(-4px) rotate(1.2deg);
+        }
+        .price-tag-wrap:hover::before {
+          box-shadow: 0 0 0 0.5px #e6e3db, 0 2px 0 #eeebe4,
+            0 8px 16px -6px rgba(60, 52, 38, 0.14),
+            0 28px 56px -18px rgba(60, 52, 38, 0.34);
+        }
+      }
+      .price-tag-wrap:active,
+      .price-tag-wrap:focus-within {
+        transform: translateY(-4px) rotate(-1.2deg);
+      }
+      .price-tag-wrap:nth-child(even):active,
+      .price-tag-wrap:nth-child(even):focus-within {
+        transform: translateY(-4px) rotate(1.2deg);
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .price-tag-wrap,
+        .price-tag-wrap:hover,
+        .price-tag-wrap:active,
+        .price-tag-wrap:focus-within {
+          transform: none !important;
+          transition: none;
+        }
+      }
       .stat-highlight {
         background-image: linear-gradient(
           104deg,
@@ -1510,81 +1654,101 @@ Web Design for UK Garden & Landscape Designers | L by Lian
                   Depending on where your site is now.
                 </p>
 
-                <div class="mt-8 grid md:grid-cols-3 gap-6">
+                <div class="mt-10 grid md:grid-cols-3 gap-8 lg:gap-10">
                   <!-- Website Refresh -->
-                  <div class="rounded-2xl border border-brand-black/10 p-6">
+                  <div class="price-tag-wrap">
+                  <div class="price-tag">
+                    <span class="price-tag__slot" aria-hidden="true"></span>
                     <h3 class="font-display text-xl font-semibold text-brand-black">
                       Website Refresh
                     </h3>
-                    <p class="mt-2 text-sm text-black/70">
+                    <p class="mt-3 text-sm md:text-[15px] leading-relaxed text-brand-gray">
                       A site that undersells your work
                     </p>
-                    <p class="mt-4 text-sm text-black/70">
+                    <p class="mt-2 text-sm md:text-[15px] leading-relaxed text-brand-gray">
                       Rework your existing Squarespace site
                     </p>
-                    <p class="mt-4 font-display text-2xl text-brand-black">
+                    <p class="mt-8 font-display text-2xl text-brand-black">
                       From £750
                     </p>
-                    <p class="mt-1 text-sm text-black/60">1–2 weeks</p>
+                    <p class="mt-1 text-sm text-brand-gray">1–2 weeks</p>
                     <a
                       href="website-refresh.html"
-                      class="mt-4 inline-flex text-sm text-brand-black underline decoration-brand-accent decoration-2 underline-offset-4 hover:text-brand-black/70"
+                      class="mt-6 inline-flex text-sm text-brand-black underline decoration-brand-accent decoration-2 underline-offset-4 hover:text-brand-black/70"
                     >
                       See what's included →
                     </a>
+                    <span class="price-tag__num" aria-hidden="true">01</span>
+                  </div>
+                    <svg class="price-tag__string" viewBox="0 0 12 95" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+                      <path d="M6 0 L6 95" stroke="#cfc4af" stroke-width="5" stroke-linecap="round" />
+                      <path d="M6 0 L6 95" stroke="#e6ddcc" stroke-width="3.8" stroke-linecap="round" />
+                    </svg>
                   </div>
 
-                  <!-- Bespoke Website (recommended) -->
-                  <div
-                    class="rounded-2xl border-2 border-brand-sulu p-6 relative"
-                  >
-                    <p
-                      class="absolute -top-3 left-6 px-2 py-0.5 rounded-full bg-brand-sulu text-brand-black text-[11px] uppercase tracking-[0.1em] font-semibold"
-                    >
-                      Recommended
+                  <!-- Bespoke Website -->
+                  <div class="price-tag-wrap">
+                  <div class="price-tag">
+                    <span class="price-tag__slot" aria-hidden="true"></span>
+                    <p class="price-tag__label text-[11px] uppercase tracking-[0.16em] text-brand-black">
+                      <span class="bg-brand-sulu px-1">Recommended</span>
                     </p>
                     <h3 class="font-display text-xl font-semibold text-brand-black">
                       Bespoke Website
                     </h3>
-                    <p class="mt-2 text-sm text-black/70">
+                    <p class="mt-3 text-sm md:text-[15px] leading-relaxed text-brand-gray">
                       A practice that needs a proper home
                     </p>
-                    <p class="mt-4 text-sm text-black/70">
+                    <p class="mt-2 text-sm md:text-[15px] leading-relaxed text-brand-gray">
                       Custom-built site you own, with no subscription
                     </p>
-                    <p class="mt-4 font-display text-2xl text-brand-black">
+                    <p class="mt-8 font-display text-2xl text-brand-black">
                       From £2,500
                     </p>
-                    <p class="mt-1 text-sm text-black/60">3–5 weeks</p>
+                    <p class="mt-1 text-sm text-brand-gray">3–5 weeks</p>
                     <a
                       href="bespoke-websites.html"
-                      class="mt-4 inline-flex text-sm text-brand-black underline decoration-brand-accent decoration-2 underline-offset-4 hover:text-brand-black/70"
+                      class="mt-6 inline-flex text-sm text-brand-black underline decoration-brand-accent decoration-2 underline-offset-4 hover:text-brand-black/70"
                     >
                       See what's included →
                     </a>
+                    <span class="price-tag__num" aria-hidden="true">02</span>
+                  </div>
+                    <svg class="price-tag__string" viewBox="0 0 12 95" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+                      <path d="M6 0 L6 95" stroke="#cfc4af" stroke-width="5" stroke-linecap="round" />
+                      <path d="M6 0 L6 95" stroke="#e6ddcc" stroke-width="3.8" stroke-linecap="round" />
+                    </svg>
                   </div>
 
                   <!-- Brand + Bespoke -->
-                  <div class="rounded-2xl border border-brand-black/10 p-6">
+                  <div class="price-tag-wrap">
+                  <div class="price-tag">
+                    <span class="price-tag__slot" aria-hidden="true"></span>
                     <h3 class="font-display text-xl font-semibold text-brand-black">
                       Brand + Bespoke
                     </h3>
-                    <p class="mt-2 text-sm text-black/70">
+                    <p class="mt-3 text-sm md:text-[15px] leading-relaxed text-brand-gray">
                       A studio whose work has outgrown its identity
                     </p>
-                    <p class="mt-4 text-sm text-black/70">
+                    <p class="mt-2 text-sm md:text-[15px] leading-relaxed text-brand-gray">
                       Identity first, then a site built on it
                     </p>
-                    <p class="mt-4 font-display text-2xl text-brand-black">
+                    <p class="mt-8 font-display text-2xl text-brand-black">
                       From £5,500
                     </p>
-                    <p class="mt-1 text-sm text-black/60">5–7 weeks</p>
+                    <p class="mt-1 text-sm text-brand-gray">5–7 weeks</p>
                     <a
                       href="contact.html"
-                      class="mt-4 inline-flex text-sm text-brand-black underline decoration-brand-accent decoration-2 underline-offset-4 hover:text-brand-black/70"
+                      class="mt-6 inline-flex text-sm text-brand-black underline decoration-brand-accent decoration-2 underline-offset-4 hover:text-brand-black/70"
                     >
                       Get in touch →
                     </a>
+                    <span class="price-tag__num" aria-hidden="true">03</span>
+                  </div>
+                    <svg class="price-tag__string" viewBox="0 0 12 95" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+                      <path d="M6 0 L6 95" stroke="#cfc4af" stroke-width="5" stroke-linecap="round" />
+                      <path d="M6 0 L6 95" stroke="#e6ddcc" stroke-width="3.8" stroke-linecap="round" />
+                    </svg>
                   </div>
                 </div>
               </div>
