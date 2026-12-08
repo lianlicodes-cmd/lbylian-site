@@ -324,73 +324,50 @@ Web Design for UK Garden & Landscape Designers | L by Lian
         line-height: 0.6;
         opacity: 0.18;
       }
+      /* ============================================================
+         PRICING LADDER: layered paper swing tags on a cotton string
+         ============================================================ */
       .price-tag-wrap {
         position: relative;
         width: 100%;
         max-width: 20rem;
         margin-inline: auto;
         padding-top: 4.5rem;
-        /* swing from the slot, like a hanging tag */
-        transform-origin: 50% 5.75rem;
+        padding-bottom: 1.75rem;
+        /* swing from the hole, like a hanging tag */
+        transform-origin: 50% 6rem;
         transition: transform 400ms cubic-bezier(0.2, 0.8, 0.2, 1);
       }
-      @media (hover: hover) {
-        .price-tag-wrap:hover {
-          transform: translateY(-4px) rotate(-1.2deg);
-        }
-        .price-tag-wrap:nth-child(even):hover {
-          transform: translateY(-4px) rotate(1.2deg);
-        }
-        .price-tag-wrap:hover .price-tag {
-          box-shadow: 0 0 0 0.5px #e6e3db, 0 2px 0 #eeebe4,
-            0 8px 16px -6px rgba(60, 52, 38, 0.14),
-            0 28px 56px -18px rgba(60, 52, 38, 0.34);
-        }
-      }
-      /* touch and keyboard */
-      .price-tag-wrap:active,
-      .price-tag-wrap:focus-within {
-        transform: translateY(-4px) rotate(-1.2deg);
-      }
-      .price-tag-wrap:nth-child(even):active,
-      .price-tag-wrap:nth-child(even):focus-within {
-        transform: translateY(-4px) rotate(1.2deg);
-      }
-      @media (prefers-reduced-motion: reduce) {
-        .price-tag-wrap,
-        .price-tag-wrap:hover,
-        .price-tag-wrap:active,
-        .price-tag-wrap:focus-within {
-          transform: none !important;
-          transition: none;
-        }
-      }
-      /* ribbon loop through the slot: decorative only */
-      .price-tag__ribbon {
+      /* second, larger card underneath */
+      .price-tag-wrap::before {
+        content: "";
         position: absolute;
-        top: 0;
-        left: 50%;
-        width: 120px;
-        height: 100px;
-        margin-left: -60px;
-        overflow: visible;
-        pointer-events: none;
+        top: 4.5rem;
+        left: -0.9rem;
+        right: -0.9rem;
+        bottom: 0;
         z-index: 0;
-      }
-      /* Pricing ladder: embossed paper swing tags */
-      .price-tag {
-        position: relative;
-        z-index: 1;
-        overflow: hidden;
-        border-radius: 2px;
-        padding: 3.75rem 1.75rem 7rem;
+        border-radius: 6px;
         background-color: #fefefc;
-        /* fine paper grain, drawn in code (no image download) */
-        background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.45 0 0 0 0 0.42 0 0 0 0 0.36 0 0 0 0.03 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
         box-shadow: 0 0 0 0.5px #e6e3db, 0 2px 0 #eeebe4,
           0 4px 10px -4px rgba(60, 52, 38, 0.12),
           0 18px 40px -14px rgba(60, 52, 38, 0.3);
         transition: box-shadow 400ms cubic-bezier(0.2, 0.8, 0.2, 1);
+      }
+      .price-tag {
+        --paper-grain: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.45 0 0 0 0 0.42 0 0 0 0 0.36 0 0 0 0.03 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+        position: relative;
+        z-index: 1;
+        overflow: hidden;
+        border-radius: 6px;
+        padding: 3.75rem 1.75rem 7rem;
+        background-color: #fefefc;
+        background-image: var(--paper-grain);
+        /* front card casts a light shadow onto the card beneath */
+        box-shadow: 0 0 0 0.5px #e6e3db, 0 3px 8px -3px rgba(60, 52, 38, 0.16);
+      }
+      .price-tag-wrap::before {
+        background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.45 0 0 0 0 0.42 0 0 0 0 0.36 0 0 0 0.03 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
       }
       @media (min-width: 768px) {
         .price-tag {
@@ -398,17 +375,29 @@ Web Design for UK Garden & Landscape Designers | L by Lian
           padding-bottom: 9rem;
         }
       }
+      /* small round punched hole */
       .price-tag__slot {
         position: absolute;
-        top: 1.25rem;
+        top: 1.15rem;
         left: 50%;
-        width: 1.75rem;
-        height: 0.5rem;
-        margin-left: -0.875rem;
-        border-radius: 999px;
-        background: #ffffff;
-        box-shadow: inset 0 1px 1.5px rgba(60, 52, 38, 0.3),
-          0 0 0 0.5px #dcd8cc;
+        width: 0.6rem;
+        height: 0.6rem;
+        margin-left: -0.3rem;
+        border-radius: 50%;
+        background: #ebe7dd;
+        box-shadow: inset 0 1px 1.5px rgba(60, 52, 38, 0.35);
+      }
+      /* cotton string: decorative only */
+      .price-tag__string {
+        position: absolute;
+        top: 0;
+        left: 50%;
+        width: 12px;
+        height: 5.95rem;
+        margin-left: -6px;
+        overflow: visible;
+        pointer-events: none;
+        z-index: 2;
       }
       .price-tag__label {
         position: absolute;
@@ -425,8 +414,8 @@ Web Design for UK Garden & Landscape Designers | L by Lian
         font-size: 5rem;
         line-height: 1;
         letter-spacing: -0.04em;
-        color: transparent;
         font-variant-numeric: lining-nums;
+        color: transparent;
         text-shadow: 1px 1px 0 #ffffff, -1px -1px 0 rgba(60, 52, 38, 0.09);
         pointer-events: none;
         user-select: none;
@@ -435,6 +424,37 @@ Web Design for UK Garden & Landscape Designers | L by Lian
         .price-tag__num {
           font-size: 7rem;
           bottom: 1.5rem;
+        }
+      }
+      /* motion: lift and swing on hover, tap or keyboard focus */
+      @media (hover: hover) {
+        .price-tag-wrap:hover {
+          transform: translateY(-4px) rotate(-1.2deg);
+        }
+        .price-tag-wrap:nth-child(even):hover {
+          transform: translateY(-4px) rotate(1.2deg);
+        }
+        .price-tag-wrap:hover::before {
+          box-shadow: 0 0 0 0.5px #e6e3db, 0 2px 0 #eeebe4,
+            0 8px 16px -6px rgba(60, 52, 38, 0.14),
+            0 28px 56px -18px rgba(60, 52, 38, 0.34);
+        }
+      }
+      .price-tag-wrap:active,
+      .price-tag-wrap:focus-within {
+        transform: translateY(-4px) rotate(-1.2deg);
+      }
+      .price-tag-wrap:nth-child(even):active,
+      .price-tag-wrap:nth-child(even):focus-within {
+        transform: translateY(-4px) rotate(1.2deg);
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .price-tag-wrap,
+        .price-tag-wrap:hover,
+        .price-tag-wrap:active,
+        .price-tag-wrap:focus-within {
+          transform: none !important;
+          transition: none;
         }
       }
       .stat-highlight {
@@ -1649,12 +1669,9 @@ Web Design for UK Garden & Landscape Designers | L by Lian
                     </a>
                     <span class="price-tag__num" aria-hidden="true">01</span>
                   </div>
-                    <svg class="price-tag__ribbon" viewBox="0 0 120 100" aria-hidden="true" focusable="false">
-                      <g transform="rotate(-6 60 100)">
-                        <path d="M56 104 L56 52 C56 30 38 6 60 6 C82 6 64 30 64 52 L64 104" fill="none" stroke="#dcd8cc" stroke-width="8.5" stroke-linejoin="round" />
-                        <path d="M56 104 L56 52 C56 30 38 6 60 6 C82 6 64 30 64 52 L64 104" fill="none" stroke="#ffffff" stroke-width="7" stroke-linejoin="round" />
-                        <rect x="51" y="48" width="18" height="18" rx="6" fill="#ffffff" stroke="#cfcbbf" stroke-width="0.8" />
-                      </g>
+                    <svg class="price-tag__string" viewBox="0 0 12 95" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+                      <path d="M6 0 L6 95" stroke="#e2dacb" stroke-width="2.4" stroke-linecap="round" />
+                      <path d="M6 0 L6 95" stroke="#c9bfab" stroke-width="2.4" stroke-dasharray="1 3" opacity="0.55" />
                     </svg>
                   </div>
 
@@ -1686,12 +1703,9 @@ Web Design for UK Garden & Landscape Designers | L by Lian
                     </a>
                     <span class="price-tag__num" aria-hidden="true">02</span>
                   </div>
-                    <svg class="price-tag__ribbon" viewBox="0 0 120 100" aria-hidden="true" focusable="false">
-                      <g transform="rotate(-6 60 100)">
-                        <path d="M56 104 L56 52 C56 30 38 6 60 6 C82 6 64 30 64 52 L64 104" fill="none" stroke="#dcd8cc" stroke-width="8.5" stroke-linejoin="round" />
-                        <path d="M56 104 L56 52 C56 30 38 6 60 6 C82 6 64 30 64 52 L64 104" fill="none" stroke="#ffffff" stroke-width="7" stroke-linejoin="round" />
-                        <rect x="51" y="48" width="18" height="18" rx="6" fill="#ffffff" stroke="#cfcbbf" stroke-width="0.8" />
-                      </g>
+                    <svg class="price-tag__string" viewBox="0 0 12 95" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+                      <path d="M6 0 L6 95" stroke="#e2dacb" stroke-width="2.4" stroke-linecap="round" />
+                      <path d="M6 0 L6 95" stroke="#c9bfab" stroke-width="2.4" stroke-dasharray="1 3" opacity="0.55" />
                     </svg>
                   </div>
 
@@ -1720,12 +1734,9 @@ Web Design for UK Garden & Landscape Designers | L by Lian
                     </a>
                     <span class="price-tag__num" aria-hidden="true">03</span>
                   </div>
-                    <svg class="price-tag__ribbon" viewBox="0 0 120 100" aria-hidden="true" focusable="false">
-                      <g transform="rotate(-6 60 100)">
-                        <path d="M56 104 L56 52 C56 30 38 6 60 6 C82 6 64 30 64 52 L64 104" fill="none" stroke="#dcd8cc" stroke-width="8.5" stroke-linejoin="round" />
-                        <path d="M56 104 L56 52 C56 30 38 6 60 6 C82 6 64 30 64 52 L64 104" fill="none" stroke="#ffffff" stroke-width="7" stroke-linejoin="round" />
-                        <rect x="51" y="48" width="18" height="18" rx="6" fill="#ffffff" stroke="#cfcbbf" stroke-width="0.8" />
-                      </g>
+                    <svg class="price-tag__string" viewBox="0 0 12 95" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+                      <path d="M6 0 L6 95" stroke="#e2dacb" stroke-width="2.4" stroke-linecap="round" />
+                      <path d="M6 0 L6 95" stroke="#c9bfab" stroke-width="2.4" stroke-dasharray="1 3" opacity="0.55" />
                     </svg>
                   </div>
                 </div>
