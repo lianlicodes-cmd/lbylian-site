@@ -1,7 +1,7 @@
 /* Custom styles shared by several pages.
    Rules that differ between pages stay inside each page. */
 
-@font-face { font-family: "Tschichold"; src: url("fonts/tschichold.woff2") format("woff2"); font-weight: normal; font-style: normal; font-display: swap; }
+@font-face { font-family: "Tschichold"; src: url("../fonts/tschichold.woff2") format("woff2"); font-weight: normal; font-style: normal; font-display: swap; }
 
 .poster { font-size: clamp(2.25rem, 7.5vw, 5rem); line-height: 1.1; }
 
