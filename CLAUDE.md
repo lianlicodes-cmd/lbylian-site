@@ -20,6 +20,14 @@ Then commit `css/styles.css` with the HTML change. If you skip this, new classes
 
 Exception for now: `website-refresh.html` still uses the CDN until its pending edits are finished. Switch it over then.
 
+## Custom styles: shared ones live in css/site.css
+
+- Custom CSS used on more than one page goes in `css/site.css`. Do not paste a copy into each page's `<style>` block.
+- Each page links to it just before its own `<style>` block:
+  `<link rel="stylesheet" href="css/site.css" />`
+- A page's own `<style>` block is only for styles that page alone uses.
+- Some older styles (for example `.by-lian`, `.font-headline`, the gallery and lightbox styles) still differ between pages and stay inline. Before moving one into `css/site.css`, check every page that uses it, because merging versions can change how a page looks.
+
 ## Working rules
 
 - GitHub `main` is the live site (Cloudflare Pages deploys it). Work on a branch; merge only when Lian says "merge".
