@@ -536,6 +536,160 @@
         }
       }
 
+      /* ============================================================
+         PRICING LADDER: layered paper swing tags on a cotton string
+         ============================================================ */
+      .price-tag-wrap {
+        position: relative;
+        width: 100%;
+        max-width: 20rem;
+        margin-inline: auto;
+        padding-top: 4.5rem;
+        padding-bottom: 2.75rem;
+        /* swing from the hole, like a hanging tag */
+        transform-origin: 50% 6rem;
+        transition: transform 400ms cubic-bezier(0.2, 0.8, 0.2, 1);
+      }
+      /* second, larger card underneath */
+      .price-tag-wrap::before {
+        content: "";
+        position: absolute;
+        top: 4.5rem;
+        left: -0.9rem;
+        right: -0.9rem;
+        bottom: 0;
+      }
+      @media (min-width: 768px) {
+        .price-tag-wrap::before {
+          left: -1.5rem;
+          right: -1.5rem;
+        }
+      }
+      .price-tag-wrap::before {
+        z-index: 0;
+        border-radius: 6px;
+        background-color: #fefefc;
+        box-shadow: 0 0 0 0.5px #e6e3db, 0 2px 0 #eeebe4,
+          0 4px 10px -4px rgba(60, 52, 38, 0.12),
+          0 18px 40px -14px rgba(60, 52, 38, 0.3);
+        transition: box-shadow 400ms cubic-bezier(0.2, 0.8, 0.2, 1);
+      }
+      .price-tag {
+        --paper-grain: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.45 0 0 0 0 0.42 0 0 0 0 0.36 0 0 0 0.03 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+        position: relative;
+        z-index: 1;
+        overflow: hidden;
+        border-radius: 6px;
+        padding: 5.75rem 1.75rem 7rem;
+        font-variant-numeric: lining-nums;
+        background-color: #fefefc;
+        background-image: var(--paper-grain);
+        /* front card casts a light shadow onto the card beneath */
+        box-shadow: 0 0 0 0.5px #e6e3db, 0 3px 8px -3px rgba(60, 52, 38, 0.16);
+      }
+      .price-tag-wrap::before {
+        background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.45 0 0 0 0 0.42 0 0 0 0 0.36 0 0 0 0.03 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+      }
+      @media (min-width: 768px) {
+        .price-tag {
+          min-height: 32rem;
+          padding-bottom: 9rem;
+        }
+      }
+      /* small round punched hole */
+      .price-tag__slot {
+        position: absolute;
+        top: 1.15rem;
+        left: 50%;
+        width: 1.5rem;
+        height: 0.55rem;
+        margin-left: -0.75rem;
+        border-radius: 999px;
+        background: #ebe7dd;
+        box-shadow: inset 0 1px 1.5px rgba(60, 52, 38, 0.35);
+      }
+      /* cotton string: decorative only */
+      .price-tag__string {
+        position: absolute;
+        top: 0;
+        left: 50%;
+        width: 12px;
+        height: 5.95rem;
+        margin-left: -6px;
+        overflow: visible;
+        pointer-events: none;
+        z-index: 2;
+        -webkit-mask-image: linear-gradient(to bottom, transparent, #000 55%);
+        mask-image: linear-gradient(to bottom, transparent, #000 55%);
+      }
+      .price-tag__label {
+        position: absolute;
+        top: 3.4rem;
+        left: 1.75rem;
+      }
+      /* blind-embossed number: decorative only */
+      .price-tag__num {
+        position: absolute;
+        bottom: 1.25rem;
+        left: 1.5rem;
+        font-family: "Syne", system-ui, sans-serif;
+        font-weight: 700;
+        font-size: 5rem;
+        line-height: 1;
+        letter-spacing: -0.04em;
+        font-variant-numeric: lining-nums;
+        color: transparent;
+        text-shadow: 1px 1px 0 #ffffff, -1px -1px 0 rgba(60, 52, 38, 0.09);
+        pointer-events: none;
+        user-select: none;
+      }
+      @media (min-width: 768px) {
+        .price-tag__num {
+          font-size: 7rem;
+          bottom: 1.5rem;
+        }
+      }
+      /* motion: lift and swing on hover, tap or keyboard focus */
+      @media (hover: hover) {
+        .price-tag-wrap:hover {
+          transform: translateY(-4px) rotate(-1.2deg);
+        }
+        .price-tag-wrap:nth-child(even):hover {
+          transform: translateY(-4px) rotate(1.2deg);
+        }
+        .price-tag-wrap:hover::before {
+          box-shadow: 0 0 0 0.5px #e6e3db, 0 2px 0 #eeebe4,
+            0 8px 16px -6px rgba(60, 52, 38, 0.14),
+            0 28px 56px -18px rgba(60, 52, 38, 0.34);
+        }
+      }
+      .price-tag-wrap:active,
+      .price-tag-wrap:focus-within {
+        transform: translateY(-4px) rotate(-1.2deg);
+      }
+      .price-tag-wrap:nth-child(even):active,
+      .price-tag-wrap:nth-child(even):focus-within {
+        transform: translateY(-4px) rotate(1.2deg);
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .price-tag-wrap,
+        .price-tag-wrap:hover,
+        .price-tag-wrap:active,
+        .price-tag-wrap:focus-within {
+          transform: none !important;
+          transition: none;
+        }
+      }
+      /* Bespoke page: wider tags to hold a tick list */
+      .price-tag-wrap--wide {
+        max-width: 24rem;
+      }
+      @media (min-width: 768px) {
+        .price-tag-wrap--wide .price-tag {
+          min-height: 40rem;
+        }
+      }
+
       .services-shell {
         border-top: 1px solid rgba(5, 224, 233, 0.45);
       }
@@ -1307,352 +1461,147 @@
 
           <div class="edge-x">
             <div class="wrap mx-auto pt-4 md:pt-6 pb-12 md:pb-16">
-              <!-- SERVICES -->
-              <section class="mt-14 md:mt-20" aria-labelledby="services-title">
-                <div class="services-shell">
-                  <div class="services-layout">
-                    <div class="services-intro">
-                      <h2 id="services-title" class="sr-only">
-                        Bespoke web design
-                      </h2>
+              <!-- INTRO + PRICING TAGS -->
+              <section class="mt-14 md:mt-20" aria-labelledby="bespoke-intro-title">
+                <div class="text-center max-w-2xl mx-auto">
+                  <p class="text-[12px] uppercase tracking-[0.18em] text-black/50 mb-3">
+                    Bespoke
+                  </p>
+                  <h2
+                    id="bespoke-intro-title"
+                    class="font-display text-3xl md:text-5xl font-semibold tracking-[-0.02em] leading-[1.1] text-brand-black"
+                  >
+                    Your work is already good. I make it easier to see.
+                  </h2>
+                  <p class="mt-5 text-base md:text-lg leading-relaxed text-brand-gray">
+                    Custom built. No subscription. You own&nbsp;it.
+                  </p>
+                </div>
 
-                      <p class="services-intro-text">
-                        Your work is already good.<br />
-                        I make it easier to see.
+                <div class="mt-10 md:mt-14 grid grid-cols-1 md:grid-cols-2 gap-14 md:gap-20 max-w-4xl mx-auto">
+                  <div class="price-tag-wrap price-tag-wrap--wide">
+                    <div class="price-tag">
+                      <span class="price-tag__slot" aria-hidden="true"></span>
+                      <p class="price-tag__label text-[11px] uppercase tracking-[0.16em] text-brand-black">
+                        <span class="bg-brand-sulu px-1">Recommended</span>
                       </p>
-
-                      <p class="services-intro-text mt-8 md:mt-10">
-                        Custom built. No subscription. You own&nbsp;it.
+                      <h3 class="font-display text-xl font-semibold text-brand-black">
+                        Bespoke Website
+                      </h3>
+                      <p class="mt-3 text-sm md:text-[15px] leading-relaxed text-brand-gray">
+                        For a practice that already has its look.
                       </p>
-
+                      <p class="mt-7 font-display text-2xl text-brand-black">
+                        From £2,500
+                      </p>
+                      <p class="mt-1 text-sm text-brand-gray">3 to 5 weeks</p>
+                      <ul class="mt-6 space-y-2.5 text-sm md:text-[15px] leading-snug text-brand-gray">
+                        <li class="flex gap-2.5">
+                          <svg class="mt-[5px] h-3.5 w-3.5 shrink-0 text-brand-black" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" /></svg>
+                          <span>Up to five pages and six case studies<span class="block mt-0.5 text-[13px] leading-snug text-black/55">Additional case studies are £75 to £150 each. Extra pages, copywriting, photography and complex functionality are quoted separately.</span></span>
+                        </li>
+                        <li class="flex gap-2.5">
+                          <svg class="mt-[5px] h-3.5 w-3.5 shrink-0 text-brand-black" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" /></svg>
+                          <span>Colour palette and custom fonts</span>
+                        </li>
+                        <li class="flex gap-2.5">
+                          <svg class="mt-[5px] h-3.5 w-3.5 shrink-0 text-brand-black" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" /></svg>
+                          <span>Custom-built code &amp; CMS</span>
+                        </li>
+                        <li class="flex gap-2.5">
+                          <svg class="mt-[5px] h-3.5 w-3.5 shrink-0 text-brand-black" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" /></svg>
+                          <span>Your images selected, prepared and given alt text<span class="block mt-0.5 text-[13px] leading-snug text-black/55">You send the photos you have. I pick the best and tidy them up for the website.</span></span>
+                        </li>
+                        <li class="flex gap-2.5">
+                          <svg class="mt-[5px] h-3.5 w-3.5 shrink-0 text-brand-black" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" /></svg>
+                          <span>Your name set as a simple logo<span class="block mt-0.5 text-[13px] leading-snug text-black/55">Your business name in a typeface we choose together. Initials or a drawn logo are part of Brand + Bespoke.</span></span>
+                        </li>
+                        <li class="flex gap-2.5">
+                          <svg class="mt-[5px] h-3.5 w-3.5 shrink-0 text-brand-black" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" /></svg>
+                          <span>Basic SEO</span>
+                        </li>
+                        <li class="flex gap-2.5">
+                          <svg class="mt-[5px] h-3.5 w-3.5 shrink-0 text-brand-black" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" /></svg>
+                          <span>One round of revisions</span>
+                        </li>
+                      </ul>
+                      <a
+                        href="contact.html"
+                        class="mt-7 inline-flex items-center justify-center h-10 px-5 rounded-full border-2 border-brand-accent text-sm text-brand-black font-display whitespace-nowrap hover:bg-brand-black hover:text-white focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-black/40 transition"
+                      >
+                        Book a chat
+                      </a>
+                      <span class="price-tag__num" aria-hidden="true">02</span>
                     </div>
-
-                    <div class="services-grid">
-                      <article class="service-card">
-                        <div class="service-icon" aria-hidden="true">
-                          <svg
-                            viewBox="0 0 72 72"
-                            fill="none"
-                            xmlns="http://www.w3.org/2000/svg"
-                          >
-                            <circle
-                              cx="31"
-                              cy="31"
-                              r="18"
-                              stroke="currentColor"
-                              stroke-width="3"
-                            />
-                            <path
-                              d="M44.5 44.5L57 57"
-                              stroke="currentColor"
-                              stroke-width="3"
-                              stroke-linecap="round"
-                            />
-                          </svg>
-                        </div>
-                        <h3>Structure</h3>
-                        <p>
-                          What is seen first, what is held back, and how people
-                          move through the work. Structure determines whether
-                          the work is understood or overlooked.
-                        </p>
-                        <p>
-                          Get this right and visitors understand the quality
-                          of your work immediately, without you having to
-                          explain it.
-                        </p>
-                      </article>
-
-                      <article class="service-card">
-                        <div class="service-icon" aria-hidden="true">
-                          <svg
-                            viewBox="0 0 72 72"
-                            fill="none"
-                            xmlns="http://www.w3.org/2000/svg"
-                          >
-                            <path
-                              d="M24 18H48"
-                              stroke="currentColor"
-                              stroke-width="3"
-                              stroke-linecap="round"
-                            />
-                            <path
-                              d="M18 30H54"
-                              stroke="currentColor"
-                              stroke-width="3"
-                              stroke-linecap="round"
-                            />
-                            <path
-                              d="M24 42H48"
-                              stroke="currentColor"
-                              stroke-width="3"
-                              stroke-linecap="round"
-                            />
-                            <path
-                              d="M30 54H42"
-                              stroke="currentColor"
-                              stroke-width="3"
-                              stroke-linecap="round"
-                            />
-                          </svg>
-                        </div>
-                        <h3>Visual direction</h3>
-                        <p>
-                          How the work is presented visually through
-                          typography, spacing and images, so it carries the
-                          right weight and presence.
-                        </p>
-                      </article>
-
-                      <article class="service-card">
-                        <div class="service-icon" aria-hidden="true">
-                          <svg
-                            viewBox="0 0 72 72"
-                            fill="none"
-                            xmlns="http://www.w3.org/2000/svg"
-                          >
-                            <rect
-                              x="14"
-                              y="16"
-                              width="44"
-                              height="32"
-                              rx="3"
-                              stroke="currentColor"
-                              stroke-width="3"
-                            />
-                            <path
-                              d="M24 56H48"
-                              stroke="currentColor"
-                              stroke-width="3"
-                              stroke-linecap="round"
-                            />
-                            <path
-                              d="M29 24L23 32L29 40"
-                              stroke="currentColor"
-                              stroke-width="3"
-                              stroke-linecap="round"
-                              stroke-linejoin="round"
-                            />
-                            <path
-                              d="M43 24L49 32L43 40"
-                              stroke="currentColor"
-                              stroke-width="3"
-                              stroke-linecap="round"
-                              stroke-linejoin="round"
-                            />
-                          </svg>
-                        </div>
-                        <h3>Bespoke development</h3>
-                        <p>
-                          Built from scratch in HTML, CSS and JavaScript, made
-                          specifically for your site.
-                        </p>
-                        <p>
-                          Nothing is boxed in by a template's limits, so the
-                          site can actually do what your business needs.
-                        </p>
-                      </article>
-
-                      <article class="service-card">
-                        <div class="service-icon" aria-hidden="true">
-                          <svg
-                            viewBox="0 0 72 72"
-                            fill="none"
-                            xmlns="http://www.w3.org/2000/svg"
-                          >
-                            <rect
-                              x="12"
-                              y="18"
-                              width="48"
-                              height="30"
-                              rx="3"
-                              stroke="currentColor"
-                              stroke-width="3"
-                            />
-                            <rect
-                              x="24"
-                              y="52"
-                              width="24"
-                              height="4"
-                              rx="2"
-                              fill="currentColor"
-                            />
-                            <path
-                              d="M36 18V48"
-                              stroke="currentColor"
-                              stroke-width="2.5"
-                              opacity="0.5"
-                            />
-                          </svg>
-                        </div>
-                        <h3>Responsive layout</h3>
-                        <p>
-                          Designed for desktop, tablet and mobile. Layout and
-                          spacing are adjusted for every screen size.
-                        </p>
-                        <p>
-                          Most enquiries start on a phone now, so this makes
-                          sure that first look holds up.
-                        </p>
-                      </article>
-
-                      <article class="service-card">
-                        <div class="service-icon" aria-hidden="true">
-                          <svg
-                            viewBox="0 0 72 72"
-                            fill="none"
-                            xmlns="http://www.w3.org/2000/svg"
-                          >
-                            <path
-                              d="M36 14L52 21V33C52 44 45.5 52.5 36 57C26.5 52.5 20 44 20 33V21L36 14Z"
-                              stroke="currentColor"
-                              stroke-width="3"
-                              stroke-linejoin="round"
-                            />
-                            <path
-                              d="M28 35L33 40L44 28"
-                              stroke="currentColor"
-                              stroke-width="3"
-                              stroke-linecap="round"
-                              stroke-linejoin="round"
-                            />
-                          </svg>
-                        </div>
-                        <h3>Image preparation</h3>
-                        <p>
-                          Your images are carefully prepared for the web so they
-                          stay sharp, load properly and present the work at the
-                          right quality. This includes resizing, optimisation
-                          and structured file naming for better performance and
-                          image SEO.
-                        </p>
-                      </article>
-
-                      <article class="service-card">
-                        <div class="service-icon" aria-hidden="true">
-                          <svg
-                            viewBox="0 0 72 72"
-                            fill="none"
-                            xmlns="http://www.w3.org/2000/svg"
-                          >
-                            <path
-                              d="M16 47L28 35L36 43L56 23"
-                              stroke="currentColor"
-                              stroke-width="3"
-                              stroke-linecap="round"
-                              stroke-linejoin="round"
-                            />
-                            <path
-                              d="M46 23H56V33"
-                              stroke="currentColor"
-                              stroke-width="3"
-                              stroke-linecap="round"
-                              stroke-linejoin="round"
-                            />
-                            <path
-                              d="M16 56H56"
-                              stroke="currentColor"
-                              stroke-width="3"
-                              stroke-linecap="round"
-                            />
-                          </svg>
-                        </div>
-                        <h3>Launch</h3>
-                        <p>
-                          Versioning and deployment via GitHub and
-                          Cloudflare, plus a simple editor so you can update
-                          your own text and images without needing me or any
-                          code.
-                        </p>
-                        <p>
-                          You stay in control of the site afterwards, without
-                          needing me for every small change.
-                        </p>
-                      </article>
+                    <svg class="price-tag__string" viewBox="0 0 12 95" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+                      <path d="M6 0 L6 95" stroke="#cfc4af" stroke-width="5" stroke-linecap="round" />
+                      <path d="M6 0 L6 95" stroke="#e6ddcc" stroke-width="3.8" stroke-linecap="round" />
+                    </svg>
+                  </div>
+                  <div class="price-tag-wrap price-tag-wrap--wide" id="brand-bespoke" style="scroll-margin-top:6rem">
+                    <div class="price-tag">
+                      <span class="price-tag__slot" aria-hidden="true"></span>
+                      <h3 class="font-display text-xl font-semibold text-brand-black">
+                        Brand + Bespoke
+                      </h3>
+                      <p class="mt-3 text-sm md:text-[15px] leading-relaxed text-brand-gray">
+                        For a practice whose work has moved on, but whose look hasn’t.
+                      </p>
+                      <p class="mt-7 font-display text-2xl text-brand-black">
+                        From £5,500
+                      </p>
+                      <p class="mt-1 text-sm text-brand-gray">5 to 7 weeks</p>
+                      <ul class="mt-6 space-y-2.5 text-sm md:text-[15px] leading-snug text-brand-gray">
+                        <li class="flex gap-2.5">
+                          <svg class="mt-[5px] h-3.5 w-3.5 shrink-0 text-brand-black" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" /></svg>
+                          <span>Everything in Bespoke</span>
+                        </li>
+                        <li class="flex gap-2.5">
+                          <svg class="mt-[5px] h-3.5 w-3.5 shrink-0 text-brand-black" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" /></svg>
+                          <span>What you stand for</span>
+                        </li>
+                        <li class="flex gap-2.5">
+                          <svg class="mt-[5px] h-3.5 w-3.5 shrink-0 text-brand-black" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" /></svg>
+                          <span>Your logo and look</span>
+                        </li>
+                        <li class="flex gap-2.5">
+                          <svg class="mt-[5px] h-3.5 w-3.5 shrink-0 text-brand-black" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" /></svg>
+                          <span>A style sheet you keep</span>
+                        </li>
+                        <li class="flex gap-2.5">
+                          <svg class="mt-[5px] h-3.5 w-3.5 shrink-0 text-brand-black" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" /></svg>
+                          <span>Photography direction and a shot list<span class="block mt-0.5 text-[13px] leading-snug text-black/55">A list of the new photos you still need.</span></span>
+                        </li>
+                      </ul>
+                      <a
+                        href="contact.html"
+                        class="mt-7 inline-flex items-center justify-center h-10 px-5 rounded-full border-2 border-brand-accent text-sm text-brand-black font-display whitespace-nowrap hover:bg-brand-black hover:text-white focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-black/40 transition"
+                      >
+                        Get in touch
+                      </a>
+                      <span class="price-tag__num" aria-hidden="true">03</span>
                     </div>
+                    <svg class="price-tag__string" viewBox="0 0 12 95" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+                      <path d="M6 0 L6 95" stroke="#cfc4af" stroke-width="5" stroke-linecap="round" />
+                      <path d="M6 0 L6 95" stroke="#e6ddcc" stroke-width="3.8" stroke-linecap="round" />
+                    </svg>
                   </div>
                 </div>
+
+                <p class="mt-12 md:mt-16 mx-auto max-w-2xl text-center text-[13px] leading-relaxed text-black/55">
+                  Prices assume your content and imagery are supplied. A
+                  hand-drawn or illustrated logo, logo variations and a style
+                  sheet belong to Brand + Bespoke. If you'd rather brief an
+                  outside designer, that's scoped separately.
+                </p>
               </section>
 
-              <section class="mt-14 md:mt-20" aria-labelledby="pricing-title">
-                <div class="services-shell">
-                  <div class="services-layout" id="pricing-layout">
-                    <div class="services-intro">
-                      <h2 id="pricing-title" class="sr-only">Pricing</h2>
-
-                      <div
-                        class="w-fit rounded-2xl bg-white/80 pl-4 pr-6 py-6 ring-1 ring-brand-accent/50"
-                      >
-                        <p class="text-black/60 max-w-[24ch] text-[13px] uppercase tracking-[0.1em]">
-                          Includes everything above: a custom-built, responsive site with a CMS
-                        </p>
-
-                        <p class="text-black/80 max-w-[34ch] mt-3">
-                          <strong>Projects start</strong> from around £2,500,
-                          and include:
-                        </p>
-
-                        <ul class="mt-3 space-y-2 max-w-[34ch]">
-                          <li class="flex gap-2 text-black/80">
-                            <span class="mt-[7px] h-1.5 w-1.5 rounded-full bg-brand-accent shrink-0"></span>
-                            <span>Colour palette</span>
-                          </li>
-                          <li class="flex gap-2 text-black/80">
-                            <span class="mt-[7px] h-1.5 w-1.5 rounded-full bg-brand-accent shrink-0"></span>
-                            <span>Custom fonts</span>
-                          </li>
-                          <li class="flex gap-2 text-black/80">
-                            <span class="mt-[7px] h-1.5 w-1.5 rounded-full bg-brand-accent shrink-0"></span>
-                            <span>Custom-built code &amp; CMS</span>
-                          </li>
-                          <li class="flex gap-2 text-black/80">
-                            <span class="mt-[7px] h-1.5 w-1.5 rounded-full bg-brand-accent shrink-0"></span>
-                            <span>Image SEO</span>
-                          </li>
-                          <li class="flex gap-2 text-black/80">
-                            <span class="mt-[7px] h-1.5 w-1.5 rounded-full bg-brand-accent shrink-0"></span>
-                            <span>Basic SEO</span>
-                          </li>
-                          <li class="flex gap-2 text-black/80">
-                            <span class="mt-[7px] h-1.5 w-1.5 rounded-full bg-brand-accent shrink-0"></span>
-                            <span>One round of revisions</span>
-                          </li>
-                        </ul>
-
-                        <p class="text-black/60 max-w-[34ch] mt-4 text-[14px]">
-                          A simple wordmark, set in your chosen typeface,
-                          is included. A hand-drawn or illustrated logo,
-                          logo variations and a style sheet belong to
-                          <a href="#brand-bespoke" class="underline decoration-brand-accent decoration-2 underline-offset-4">Brand + Bespoke</a>.
-                          If you'd rather brief an outside designer, that's
-                          scoped separately.
-                        </p>
-
-                        <p class="text-black/80 max-w-[34ch] mt-4">
-                          <strong>Scope</strong> up to five pages and six
-                          case studies, with your content and imagery
-                          supplied.
-                        </p>
-
-                        <p class="text-black/80 max-w-[34ch] mt-3">
-                          <strong>Turnaround</strong> 3 to 5 weeks, from start
-                          to launch.
-                        </p>
-
-                        <p class="text-black/80 max-w-[34ch] mt-3">
-                          <strong>Additional case studies</strong> £75–£150
-                          each, beyond the first six.
-                        </p>
-
-                        <p class="text-black/80 max-w-[34ch] mt-3">
-                          <strong>Beyond this scope</strong> extra pages,
-                          copywriting, photography and complex
-                          functionality are quoted separately.
-                        </p>
-                      </div>
-                    </div>
-
-                    <div class="grid grid-cols-1 sm:grid-cols-3 gap-6 md:gap-8 items-start">
+              <!-- VISUAL PROOF -->
+              <section class="mt-16 md:mt-24" aria-label="Selected work">
+                <p class="text-[12px] uppercase tracking-[0.18em] text-black/50 mb-6">
+                  Selected work
+                </p>
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-6 md:gap-8 items-start">
                       <figure class="m-0 self-start hidden sm:block">
                         <div class="aspect-[2/5] overflow-hidden rounded-sm" style="aspect-ratio:2/5;">
                           <img
@@ -1704,65 +1653,6 @@
                         </figcaption>
                       </figure>
                     </div>
-                  </div>
-                </div>
-              </section>
-
-              <div class="mt-10 md:mt-14 mb-12 md:mb-16" aria-hidden="true">
-                <div class="h-[2px] w-full bg-brand-accent"></div>
-              </div>
-
-              <section id="brand-bespoke" class="pt-6 pb-4 scroll-mt-24" aria-labelledby="brand-bespoke-title">
-                <div class="edge-x">
-                  <div class="wrap mx-auto">
-                    <p class="text-[12px] uppercase tracking-[0.18em] text-black/50 mb-2">
-                      Brand + Bespoke
-                    </p>
-                    <h2
-                      id="brand-bespoke-title"
-                      class="font-display text-2xl md:text-3xl font-semibold tracking-[-0.02em] text-brand-black max-w-2xl"
-                    >
-                      The brand first, then the site built on it
-                    </h2>
-                    <p class="mt-3 text-black/70 max-w-xl">
-                      For a practice whose work has moved on, but whose look
-                      hasn't. Everything in Bespoke, plus the identity work.
-                    </p>
-
-                    <ul class="mt-8 space-y-4 max-w-xl">
-                      <li class="flex gap-3 text-black/80">
-                        <span class="mt-[9px] h-1.5 w-1.5 rounded-full bg-brand-accent shrink-0"></span>
-                        <span><strong class="font-semibold text-brand-black">What you stand for.</strong> We work out what makes your practice different, and how it should sound in writing.</span>
-                      </li>
-                      <li class="flex gap-3 text-black/80">
-                        <span class="mt-[9px] h-1.5 w-1.5 rounded-full bg-brand-accent shrink-0"></span>
-                        <span><strong class="font-semibold text-brand-black">Your logo and look.</strong> A logo made for you, plus colours and typefaces chosen to work together.</span>
-                      </li>
-                      <li class="flex gap-3 text-black/80">
-                        <span class="mt-[9px] h-1.5 w-1.5 rounded-full bg-brand-accent shrink-0"></span>
-                        <span><strong class="font-semibold text-brand-black">A style sheet you keep.</strong> Your logo, colours and fonts, with versions for the web and in black and white, so anyone you work with later keeps it consistent.</span>
-                      </li>
-                      <li class="flex gap-3 text-black/80">
-                        <span class="mt-[9px] h-1.5 w-1.5 rounded-full bg-brand-accent shrink-0"></span>
-                        <span><strong class="font-semibold text-brand-black">Your photography.</strong> Choosing which images to use, and a shot list for what to photograph next.</span>
-                      </li>
-                      <li class="flex gap-3 text-black/80">
-                        <span class="mt-[9px] h-1.5 w-1.5 rounded-full bg-brand-accent shrink-0"></span>
-                        <span><strong class="font-semibold text-brand-black">Then the website,</strong> built on all of the above.</span>
-                      </li>
-                    </ul>
-
-                    <p class="mt-8 font-display text-2xl text-brand-black">From £5,500</p>
-                    <p class="mt-1 text-sm text-black/60">5 to 7 weeks</p>
-
-                    <a
-                      href="contact.html"
-                      class="mt-6 inline-flex text-sm text-brand-black underline decoration-brand-accent decoration-2 underline-offset-4 hover:text-brand-black/70"
-                    >
-                      Get in touch &rarr;
-                    </a>
-                  </div>
-                </div>
               </section>
 
               <div class="mt-10 md:mt-14 mb-12 md:mb-16" aria-hidden="true">
