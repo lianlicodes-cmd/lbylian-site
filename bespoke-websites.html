@@ -267,18 +267,13 @@
       }
     </script>
 
+    <link rel="stylesheet" href="css/site.css" />
     <style>
       :root {
         --frame: 2mm;
       }
 
-      @font-face {
-        font-family: "Tschichold";
-        src: url("fonts/tschichold.woff2") format("woff2");
-        font-weight: normal;
-        font-style: normal;
-        font-display: swap;
-      }
+      
 
       body {
         background: #bff47b;
@@ -351,57 +346,19 @@
         }
       }
 
-      .section-line {
-        border-top: 1px solid rgba(5, 224, 233, 0.45);
-      }
+      
 
-      .eyebrow {
-        font-size: 12px;
-        letter-spacing: 0.22em;
-        text-transform: uppercase;
-        color: rgba(1, 1, 1, 0.45);
-      }
+      
 
-      .lime-button {
-        display: inline-flex;
-        align-items: center;
-        justify-content: center;
-        border-radius: 999px;
-        background: #bff47b;
-        color: #010101;
-        padding: 0.9rem 1.35rem;
-        font-size: 0.95rem;
-        transition: transform 160ms ease, background 160ms ease;
-      }
+      
 
-      .lime-button:hover {
-        background: #b6ee70;
-        transform: translateY(-1px);
-      }
+      
 
-      .ghost-button {
-        display: inline-flex;
-        align-items: center;
-        justify-content: center;
-        border-radius: 999px;
-        border: 1px solid rgba(5, 224, 233, 0.5);
-        color: #010101;
-        padding: 0.9rem 1.35rem;
-        font-size: 0.95rem;
-        transition: background 160ms ease, color 160ms ease;
-      }
+      
 
-      .ghost-button:hover {
-        background: rgba(5, 224, 233, 0.08);
-      }
+      
 
-      .soft-panel {
-        position: relative;
-        border: 1px solid rgba(5, 224, 233, 0.42);
-        border-radius: 1.75rem;
-        background: rgba(255, 255, 255, 0.42);
-        overflow: hidden;
-      }
+      
 
       .dot-grid {
         background-image: radial-gradient(
@@ -569,36 +526,10 @@
         }
       }
       /* small round punched hole */
-      .price-tag__slot {
-        position: absolute;
-        top: 1.15rem;
-        left: 50%;
-        width: 1.5rem;
-        height: 0.55rem;
-        margin-left: -0.75rem;
-        border-radius: 999px;
-        background: #ebe7dd;
-        box-shadow: inset 0 1px 1.5px rgba(60, 52, 38, 0.35);
-      }
+      
       /* cotton string: decorative only */
-      .price-tag__string {
-        position: absolute;
-        top: 0;
-        left: 50%;
-        width: 12px;
-        height: 5.95rem;
-        margin-left: -6px;
-        overflow: visible;
-        pointer-events: none;
-        z-index: 2;
-        -webkit-mask-image: linear-gradient(to bottom, transparent, #000 55%);
-        mask-image: linear-gradient(to bottom, transparent, #000 55%);
-      }
-      .price-tag__label {
-        position: absolute;
-        top: 3.4rem;
-        left: 1.75rem;
-      }
+      
+      
       /* blind-embossed number: decorative only */
       .price-tag__num {
         position: absolute;
@@ -639,10 +570,7 @@
       .price-tag-wrap:focus-within {
         transform: translateY(-4px) rotate(-1.2deg);
       }
-      .price-tag-wrap:nth-child(even):active,
-      .price-tag-wrap:nth-child(even):focus-within {
-        transform: translateY(-4px) rotate(1.2deg);
-      }
+      
       @media (prefers-reduced-motion: reduce) {
         .price-tag-wrap,
         .price-tag-wrap:hover,
@@ -654,11 +582,7 @@
       }
       /* Bespoke page: larger tags to hold a tick list.
          Both tags stretch to the same height so the embossed numbers line up. */
-      .price-tag-wrap--wide {
-        max-width: 28rem;
-        display: flex;
-        flex-direction: column;
-      }
+      
       .price-tag-wrap--wide .price-tag {
         flex: 1 1 auto;
         padding-left: 2.25rem;
@@ -676,9 +600,7 @@
         }
       }
 
-      .services-shell {
-        border-top: 1px solid rgba(5, 224, 233, 0.45);
-      }
+      
 
       .services-layout {
         display: grid;
@@ -745,21 +667,9 @@
         color: #bff47b;
       }
 
-      .service-icon svg {
-        width: 100%;
-        height: 100%;
-        display: block;
-      }
+      
 
-      .service-card h3 {
-        margin-top: 1.25rem;
-        font-size: 1.5rem;
-        line-height: 1.08;
-        color: #010101;
-        text-decoration: underline;
-        text-underline-offset: 0.14em;
-        text-decoration-thickness: 1.5px;
-      }
+      
 
       .service-card p {
         margin-top: 0.85rem;
@@ -938,36 +848,19 @@
         );
       }
 
-      .faq-trigger {
-        transition: color 160ms ease;
-      }
+      
 
-      .faq-trigger:hover {
-        color: #010101;
-      }
+      
 
-      .faq-trigger:focus-visible {
-        outline: 2px solid rgba(5, 224, 233, 0.55);
-        outline-offset: 4px;
-        border-radius: 0.75rem;
-      }
+      
 
-      .faq-panel {
-        opacity: 0;
-      }
+      
 
-      .faq-item.is-open .faq-panel {
-        grid-template-rows: 1fr;
-        opacity: 1;
-      }
+      
 
-      .faq-icon {
-        transition: transform 180ms ease;
-      }
+      
 
-      .faq-item.is-open .faq-icon {
-        transform: rotate(45deg);
-      }
+      
     </style>
     <!-- Site styles, built once from tailwind.config.js (replaces the Tailwind CDN) -->
     <link rel="stylesheet" href="css/styles.css" />
@@ -2731,10 +2624,7 @@
     transition: opacity 260ms cubic-bezier(0.2, 0.8, 0.2, 1),
       transform 260ms cubic-bezier(0.2, 0.8, 0.2, 1);
   }
-  .cookie-card[data-visible="true"] {
-    opacity: 1;
-    transform: translateY(0);
-  }
+  
   @media (prefers-reduced-motion: reduce) {
     .cookie-card { transition: none; }
   }
@@ -2747,60 +2637,15 @@
       max-width: none;
     }
   }
-  .cookie-card__text {
-    margin: 0;
-    font-size: 15px;
-    line-height: 1.85;
-    color: #444443;
-    text-wrap: pretty;
-  }
-  .cookie-card__text a {
-    color: #444443;
-    text-decoration: underline;
-    text-decoration-color: #05e0e9;
-    text-decoration-thickness: 2px;
-    text-underline-offset: 3px;
-  }
-  .cookie-card__text a:hover { color: #010101; }
-  .cookie-card__actions {
-    display: flex;
-    align-items: center;
-    gap: 10px;
-  }
-  .cookie-btn {
-    cursor: pointer;
-    font-family: inherit;
-    font-size: 11.5px;
-    line-height: 1;
-    letter-spacing: 0.16em;
-    text-transform: uppercase;
-    padding: 0 22px;
-    min-height: 44px;
-    border-radius: 999px;
-    border: 1px solid #bff47b;
-    background: transparent;
-    color: #444443;
-    transition: background-color 150ms ease-out, color 150ms ease-out,
-      border-color 150ms ease-out;
-  }
-  .cookie-btn:hover {
-    background: #bff47b;
-    border-color: #bff47b;
-    color: #010101;
-  }
-  .cookie-btn:focus-visible {
-    outline: 2px solid #05e0e9;
-    outline-offset: 3px;
-  }
-  .cookie-btn--quiet {
-    border-color: transparent;
-    color: rgba(68, 68, 67, 0.7);
-  }
-  .cookie-btn--quiet:hover {
-    background: transparent;
-    border-color: rgba(68, 68, 67, 0.3);
-    color: #010101;
-  }
+  
+  
+  
+  
+  
+  
+  
+  
+  
 </style>
 
 <script>

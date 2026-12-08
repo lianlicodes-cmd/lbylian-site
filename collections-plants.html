@@ -105,6 +105,7 @@
       rel="stylesheet"
     />
 
+    <link rel="stylesheet" href="css/site.css" />
     <style>
       :root {
         --frame: 2mm;
@@ -151,13 +152,7 @@
         letter-spacing: -0.01em;
       }
 
-      @font-face {
-        font-family: "Tschichold";
-        src: url("fonts/tschichold.woff2") format("woff2");
-        font-weight: normal;
-        font-style: normal;
-        font-display: swap;
-      }
+      
 
       .by-lian {
         font-family: "Tschichold", serif;
@@ -207,12 +202,7 @@
         background: transparent;
       }
 
-      .cta-triangle {
-        margin-left: 1.1rem;
-        display: inline-block;
-        width: clamp(2.8rem, 7vw, 3.6rem);
-        height: clamp(2.8rem, 7vw, 3.6rem);
-      }
+      
 
       .cta-triangle svg {
         display: block;
@@ -220,9 +210,7 @@
         height: 100%;
       }
 
-      .cta-gutters {
-        width: 100%;
-      }
+      
 
       .gallery-grid {
         display: grid;
@@ -248,15 +236,7 @@
         }
       }
 
-      .gcard {
-        background: var(--paper);
-        border: var(--hairline);
-        border-radius: 16px;
-        overflow: hidden;
-        display: flex;
-        flex-direction: column;
-        min-width: 0;
-      }
+      
 
       .gcard-btn {
         display: block;
@@ -268,33 +248,13 @@
         text-align: left;
       }
 
-      .gmedia {
-        width: 100%;
-        aspect-ratio: 4 / 5;
-        overflow: hidden;
-        background: rgba(1, 1, 1, 0.03);
-      }
+      
 
-      .gmedia img {
-        width: 100%;
-        height: 100%;
-        object-fit: cover;
-        display: block;
-        transition: transform 0.25s ease;
-      }
+      
 
-      .gcard:hover .gmedia img,
-      .gcard:focus-within .gmedia img {
-        transform: scale(1.01);
-      }
+      
 
-      .gcap {
-        padding: 12px 14px 14px;
-        font-size: 0.95rem;
-        color: rgba(1, 1, 1, 0.66);
-        line-height: 1.55;
-        text-wrap: pretty;
-      }
+      
 
       .lightbox {
         position: fixed;
@@ -308,32 +268,11 @@
         display: block;
       }
 
-      .lb-stage {
-        position: relative;
-        width: 100%;
-        height: 100%;
-        color: #010101;
-      }
+      
 
-      .lb-top {
-        position: absolute;
-        top: 0;
-        left: 0;
-        right: 0;
-        padding: 10px 14px;
-        z-index: 30;
-        display: flex;
-        align-items: center;
-      }
+      
 
-      .lb-center {
-        position: absolute;
-        inset: 0;
-        overflow: hidden;
-        display: grid;
-        place-items: center;
-        padding: clamp(12px, 2vw, 24px);
-      }
+      
 
       .lb-shell {
         width: min(1400px, 96vw);
@@ -387,15 +326,7 @@
         padding: 0 10px 6px;
       }
 
-      .lb-nav {
-        position: absolute;
-        inset: 0;
-        z-index: 40;
-        display: flex;
-        align-items: center;
-        justify-content: space-between;
-        pointer-events: none;
-      }
+      
 
       .lb-btn,
       .lb-close {
@@ -420,19 +351,11 @@
         border: 0;
       }
 
-      .lb-btn:hover,
-      .lb-close:hover {
-        background: rgba(15, 23, 42, 0.16);
-        transform: translateY(-1px);
-      }
+      
 
-      .lb-left {
-        margin-left: clamp(10px, 2vw, 22px);
-      }
+      
 
-      .lb-right {
-        margin-right: clamp(10px, 2vw, 22px);
-      }
+      
 
       .lb-close {
         width: 56px;
@@ -443,10 +366,7 @@
         margin-left: auto;
       }
 
-      .lb-close svg {
-        width: 28px;
-        height: 28px;
-      }
+      
 
       @media (max-width: 640px) {
         .lb-shell {
@@ -1961,10 +1881,7 @@
     transition: opacity 260ms cubic-bezier(0.2, 0.8, 0.2, 1),
       transform 260ms cubic-bezier(0.2, 0.8, 0.2, 1);
   }
-  .cookie-card[data-visible="true"] {
-    opacity: 1;
-    transform: translateY(0);
-  }
+  
   @media (prefers-reduced-motion: reduce) {
     .cookie-card { transition: none; }
   }
@@ -1977,60 +1894,15 @@
       max-width: none;
     }
   }
-  .cookie-card__text {
-    margin: 0;
-    font-size: 15px;
-    line-height: 1.85;
-    color: #444443;
-    text-wrap: pretty;
-  }
-  .cookie-card__text a {
-    color: #444443;
-    text-decoration: underline;
-    text-decoration-color: #05e0e9;
-    text-decoration-thickness: 2px;
-    text-underline-offset: 3px;
-  }
-  .cookie-card__text a:hover { color: #010101; }
-  .cookie-card__actions {
-    display: flex;
-    align-items: center;
-    gap: 10px;
-  }
-  .cookie-btn {
-    cursor: pointer;
-    font-family: inherit;
-    font-size: 11.5px;
-    line-height: 1;
-    letter-spacing: 0.16em;
-    text-transform: uppercase;
-    padding: 0 22px;
-    min-height: 44px;
-    border-radius: 999px;
-    border: 1px solid #bff47b;
-    background: transparent;
-    color: #444443;
-    transition: background-color 150ms ease-out, color 150ms ease-out,
-      border-color 150ms ease-out;
-  }
-  .cookie-btn:hover {
-    background: #bff47b;
-    border-color: #bff47b;
-    color: #010101;
-  }
-  .cookie-btn:focus-visible {
-    outline: 2px solid #05e0e9;
-    outline-offset: 3px;
-  }
-  .cookie-btn--quiet {
-    border-color: transparent;
-    color: rgba(68, 68, 67, 0.7);
-  }
-  .cookie-btn--quiet:hover {
-    background: transparent;
-    border-color: rgba(68, 68, 67, 0.3);
-    color: #010101;
-  }
+  
+  
+  
+  
+  
+  
+  
+  
+  
 </style>
 
 <script>

@@ -64,6 +64,7 @@
     <!-- Tailwind -->
 
     <!-- Base utilities -->
+    <link rel="stylesheet" href="css/site.css" />
     <style>
       :root {
         --frame: 2mm;
@@ -119,13 +120,7 @@
         letter-spacing: -0.01em;
       }
 
-      @font-face {
-        font-family: "Tschichold";
-        src: url("fonts/tschichold.woff2") format("woff2");
-        font-weight: normal;
-        font-style: normal;
-        font-display: swap;
-      }
+      
 
       .by-lian {
         font-family: "Tschichold", serif;
@@ -140,17 +135,9 @@
         background: transparent;
       }
 
-      .cta-title,
-      .cta-email {
-        color: var(--cta);
-      }
+      
 
-      .cta-triangle {
-        margin-left: 1.1rem;
-        display: inline-block;
-        width: clamp(2.8rem, 7vw, 3.6rem);
-        height: clamp(2.8rem, 7vw, 3.6rem);
-      }
+      
 
       .cta-triangle svg {
         display: block;
@@ -158,9 +145,7 @@
         height: 100%;
       }
 
-      .cta-gutters {
-        width: 100%;
-      }
+      
 
       .article h2,
       .article h3 {
