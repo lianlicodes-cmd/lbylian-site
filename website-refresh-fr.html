@@ -594,6 +594,142 @@
       
 
       
+    
+      /* Price tags (same as the Bespoke page) */
+/* ============================================================
+         PRICING LADDER: layered paper swing tags on a cotton string
+         ============================================================ */
+      .price-tag-wrap {
+        position: relative;
+        width: 100%;
+        max-width: 20rem;
+        margin-inline: auto;
+        padding-top: 4.5rem;
+        padding-bottom: 2.75rem;
+        /* swing from the hole, like a hanging tag */
+        transform-origin: 50% 6rem;
+        transition: transform 400ms cubic-bezier(0.2, 0.8, 0.2, 1);
+      }
+/* second, larger card underneath */
+      .price-tag-wrap::before {
+        content: "";
+        position: absolute;
+        top: 4.5rem;
+        left: -0.9rem;
+        right: -0.9rem;
+        bottom: 0;
+      }
+@media (min-width: 768px) {
+        .price-tag-wrap::before {
+          left: -1.5rem;
+          right: -1.5rem;
+        }
+      }
+.price-tag-wrap::before {
+        z-index: 0;
+        border-radius: 6px;
+        background-color: #fefefc;
+        box-shadow: 0 0 0 0.5px #e6e3db, 0 2px 0 #eeebe4,
+          0 4px 10px -4px rgba(60, 52, 38, 0.12),
+          0 18px 40px -14px rgba(60, 52, 38, 0.3);
+        transition: box-shadow 400ms cubic-bezier(0.2, 0.8, 0.2, 1);
+      }
+.price-tag {
+        --paper-grain: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.45 0 0 0 0 0.42 0 0 0 0 0.36 0 0 0 0.03 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+        position: relative;
+        z-index: 1;
+        overflow: hidden;
+        border-radius: 6px;
+        padding: 5.75rem 1.75rem 7rem;
+        font-variant-numeric: lining-nums;
+        background-color: #fefefc;
+        background-image: var(--paper-grain);
+        /* front card casts a light shadow onto the card beneath */
+        box-shadow: 0 0 0 0.5px #e6e3db, 0 3px 8px -3px rgba(60, 52, 38, 0.16);
+      }
+.price-tag-wrap::before {
+        background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.45 0 0 0 0 0.42 0 0 0 0 0.36 0 0 0 0.03 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+      }
+@media (min-width: 768px) {
+        .price-tag {
+          min-height: 32rem;
+          padding-bottom: 9rem;
+        }
+      }
+/* small round punched hole */
+      
+      /* cotton string: decorative only */
+      
+      
+      /* blind-embossed number: decorative only */
+      .price-tag__num {
+        position: absolute;
+        bottom: 1.25rem;
+        left: 1.5rem;
+        font-family: "Syne", system-ui, sans-serif;
+        font-weight: 700;
+        font-size: 5rem;
+        line-height: 1;
+        letter-spacing: -0.04em;
+        font-variant-numeric: lining-nums;
+        color: transparent;
+        text-shadow: 1px 1px 0 #ffffff, -1px -1px 0 rgba(60, 52, 38, 0.09);
+        pointer-events: none;
+        user-select: none;
+      }
+@media (min-width: 768px) {
+        .price-tag__num {
+          font-size: 7rem;
+          bottom: 1.5rem;
+        }
+      }
+/* motion: lift and swing on hover, tap or keyboard focus */
+      @media (hover: hover) {
+        .price-tag-wrap:hover {
+          transform: translateY(-4px) rotate(-1.2deg);
+        }
+        .price-tag-wrap:nth-child(even):hover {
+          transform: translateY(-4px) rotate(1.2deg);
+        }
+        .price-tag-wrap:hover::before {
+          box-shadow: 0 0 0 0.5px #e6e3db, 0 2px 0 #eeebe4,
+            0 8px 16px -6px rgba(60, 52, 38, 0.14),
+            0 28px 56px -18px rgba(60, 52, 38, 0.34);
+        }
+      }
+.price-tag-wrap:active,
+      .price-tag-wrap:focus-within {
+        transform: translateY(-4px) rotate(-1.2deg);
+      }
+@media (prefers-reduced-motion: reduce) {
+        .price-tag-wrap,
+        .price-tag-wrap:hover,
+        .price-tag-wrap:active,
+        .price-tag-wrap:focus-within {
+          transform: none !important;
+          transition: none;
+        }
+      }
+/* Bespoke page: larger tags to hold a tick list.
+         Both tags stretch to the same height so the embossed numbers line up. */
+      
+      .price-tag-wrap--wide .price-tag {
+        flex: 1 1 auto;
+        padding-left: 2.25rem;
+        padding-right: 2.25rem;
+      }
+.price-tag-wrap--wide .price-tag__label {
+        left: 2.25rem;
+      }
+@media (min-width: 768px) {
+        .price-tag-wrap--wide .price-tag {
+          min-height: 46rem;
+        }
+        .price-tag-wrap--wide .price-tag__num {
+          left: 2rem;
+        }
+      }
+.services-layout--full{grid-template-columns:1fr !important}
     </style>
     <!-- Site styles, built once from tailwind.config.js (replaces the Tailwind CDN) -->
     <link rel="stylesheet" href="css/styles.css" />
@@ -1045,151 +1181,118 @@ class="hidden lg:flex items-center gap-6 text-[15px]"
 
   <!-- ==================== MAIN CONTENT ==================== -->
 <main id="main">
-  <!-- HERO IMAGE -->
-  <section class="mb-0">
-    <div class="relative w-full overflow-hidden" style="aspect-ratio: 1503 / 426">
-      <img
-        src="assets/portfolio-images/catriona-portfolio-grid.webp"
-        alt="Une grille de photographies de jardins, photographiées par L by Lian."
-        width="1503"
-        height="426"
-        class="absolute inset-0 w-full h-full object-contain"
-        loading="eager"
-        decoding="async"
-        fetchpriority="high"
-      />
-    </div>
-  </section>
+  <!-- HERO -->
+          <section class="mb-0">
+            <div class="relative w-full h-[46svh] sm:h-[54svh] md:h-[62svh] lg:h-[68svh] overflow-hidden">
+              <img src="assets/portfolio-images/catriona-portfolio-grid.webp" alt="Une grille de photographies de jardins, photographiées par L by Lian." width="1503" height="426" class="absolute inset-0 w-full h-full object-cover" loading="eager" decoding="async" fetchpriority="high" />
+              <div class="absolute inset-0 bg-brand-black/40" aria-hidden="true"></div>
+              <div class="absolute inset-0 flex items-end pb-6 md:pb-10">
+                <div class="edge-x w-full">
+                  <div class="wrap mx-auto text-left">
+                    <h1 class="mr-auto max-w-4xl font-display font-normal text-white leading-[1.05] tracking-[-0.02em] text-[clamp(1.75rem,5vw,3.75rem)]">Remise à niveau de site Squarespace</h1>
+                    <p class="mt-3 md:mt-4 mr-auto max-w-[44ch] text-white/85 text-base md:text-lg">Je suis spécialisée dans la remise à niveau de sites Squarespace qui paraissent datés, confus ou visuellement incohérents, sans nécessiter une refonte complète.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </section>
 
-  <div class="edge-x">
-    <div class="wrap mx-auto pt-4 md:pt-6">
-      <section class="hero-clean">
-        <div class="text-center lg:text-left">
-          <h1
-            class="mt-2 text-brand-black leading-[0.95] tracking-[-0.02em]
-                   text-[clamp(1.9rem,4.8vw,4.4rem)]"
-            style="font-family: 'Syne', sans-serif;"
-          >
-            Votre site mérite mieux.
-          </h1>
-
-          <div class="hero-ruler-wrap mx-auto lg:mx-0 mt-3" aria-hidden="true">
-            <svg
-              class="hero-ruler"
-              viewBox="0 0 420 20"
-              preserveAspectRatio="none"
-            >
-              <circle cx="12" cy="10" r="5" fill="currentColor" />
-              <circle cx="66" cy="10" r="5" fill="currentColor" />
-              <circle cx="120" cy="10" r="5" fill="currentColor" />
-              <circle cx="174" cy="10" r="5" fill="currentColor" />
-              <circle cx="228" cy="10" r="5" fill="currentColor" />
-              <circle cx="282" cy="10" r="5" fill="currentColor" />
-              <circle cx="336" cy="10" r="5" fill="currentColor" />
-            </svg>
-          </div>
-
-          <div class="hero-support-row mt-4">
-            <p
-              class="text-brand-black/70 leading-snug
-                     text-[clamp(1.2rem,2.6vw,2rem)]"
-              style="font-family: 'Syne', sans-serif;"
-            >
-              Un reset Squarespace, sans tout reconstruire.
-            </p>
-          </div>
-        </div>
-      </section>
-    </div>
-  </div>
-
-  <div class="edge-x">
+          <div class="edge-x">
     <div class="wrap mx-auto pt-4 md:pt-6 pb-12 md:pb-16">
 
       
-              <section class="mt-0" aria-labelledby="services-title">
-                <div class="services-shell">
-                  <div class="services-layout">
-                    <div class="services-intro">
-                      <p class="services-intro-text mt-8 md:mt-10">
-                        Je suis spécialisée dans la remise à niveau de sites
-                        Squarespace qui paraissent datés, confus ou
-                        visuellement incohérents, sans nécessiter une refonte
-                        complète.
+              <!-- INTRO + PRICING TAGS -->
+              <section class="mt-24 md:mt-36 mb-16 md:mb-24" aria-labelledby="refresh-intro-title">
+                <div class="text-center max-w-2xl mx-auto">
+                  <h2 id="refresh-intro-title" class="font-display text-3xl md:text-5xl font-semibold tracking-[-0.02em] leading-[1.1] text-brand-black">Pas une refonte. Un reset Squarespace.</h2>
+                  <p class="mt-5 text-base md:text-lg leading-relaxed text-brand-gray">Choisissez par où commencer. Chaque projet fait l&rsquo;objet de son propre cadrage et devis.</p>
+                </div>
+                <div class="mt-10 md:mt-14 grid grid-cols-1 md:grid-cols-2 gap-14 md:gap-20 max-w-5xl mx-auto">
+                  <div class="price-tag-wrap price-tag-wrap--wide">
+                    <div class="price-tag">
+                      <span class="price-tag__slot" aria-hidden="true"></span>
+                      <p class="price-tag__label text-[11px] uppercase tracking-[0.16em] text-brand-black">
+                        <span class="bg-brand-sulu px-1">Recommandé</span>
                       </p>
-
-                      <p class="services-intro-text mt-8 md:mt-10">
-                        Je retravaille la structure, la présentation et le
-                        rythme visuel pour que le site soit plus cohérent, plus
-                        abouti et plus facile à parcourir.
-                      </p>
-
-                      <div
-                        class="mt-12 md:mt-14 w-fit rounded-2xl bg-white/80 pl-4 pr-6 py-6 ring-1 ring-brand-accent/50"
-                      >
-                        <p class="text-black/80 max-w-[34ch]">
-                          <strong>Les projets de remise à niveau commencent</strong>
-                          à 900 €, et incluent :
-                        </p>
-
-                        <ul class="mt-3 space-y-2 max-w-[34ch]">
-                          <li class="flex gap-2 text-black/80">
-                            <span class="mt-[7px] h-1.5 w-1.5 rounded-full bg-brand-accent shrink-0"></span>
-                            <span>
-                              <strong>Refonte de la page d'accueil</strong>
-                              &ndash; la page a-t-elle besoin d'être plus
-                              immersive ? Images plus fortes, meilleur
-                              déroulé, message d'ouverture plus clair.
-                            </span>
-                          </li>
-                          <li class="flex gap-2 text-black/80">
-                            <span class="mt-[7px] h-1.5 w-1.5 rounded-full bg-brand-accent shrink-0"></span>
-                            <span>
-                              <strong>Nettoyage visuel</strong> &ndash; les
-                              photos sont-elles de qualité professionnelle,
-                              et quels projets ou études de cas devraient
-                              réellement être montrés ?
-                            </span>
-                          </li>
-                          <li class="flex gap-2 text-black/80">
-                            <span class="mt-[7px] h-1.5 w-1.5 rounded-full bg-brand-accent shrink-0"></span>
-                            <span>Jusqu'à 2 à 3 pages clés</span>
-                          </li>
-                          <li class="flex gap-2 text-black/80">
-                            <span class="mt-[7px] h-1.5 w-1.5 rounded-full bg-brand-accent shrink-0"></span>
-                            <span>SEO des images</span>
-                          </li>
-                          <li class="flex gap-2 text-black/80">
-                            <span class="mt-[7px] h-1.5 w-1.5 rounded-full bg-brand-accent shrink-0"></span>
-                            <span>Un tour de révisions</span>
-                          </li>
-                        </ul>
-
-                        <p class="text-black/80 max-w-[24ch] mt-4">
-                          <strong>Délai habituel</strong> : 1 à 2 semaines.
-                        </p>
-
-                        <p class="text-black/60 max-w-[34ch] mt-4 text-[14px]">
-                          Chaque projet fait l'objet de son propre cadrage et
-                          devis, pour que vous sachiez exactement ce qui est
-                          inclus avant le début du travail.
-                        </p>
-
-                        <p class="text-black/80 max-w-[34ch] mt-4">
-                          <strong>Une restructuration plus large ou une revue
-                          complète de la plateforme</strong> est chiffrée au
-                          cas par cas, généralement à partir de 1 200 €.
-                        </p>
-
-                        <p class="text-black/80 max-w-[34ch] mt-3">
-                          <strong>Ce prix suppose que les fichiers et images
-                          arrivent nommés et organisés.</strong> Le tri de
-                          matériel non organisé est facturé séparément, à
-                          partir de 180 €.
-                        </p>
-                      </div>
+                      <h3 class="font-display text-2xl font-semibold text-brand-black">Remise à niveau</h3>
+                      <p class="mt-3 text-[15px] md:text-base leading-relaxed text-brand-gray">Pour une pratique établie dont le site Squarespace ne la porte pas encore.</p>
+                      <p class="mt-7 font-display text-3xl text-brand-black">À partir de 900 €</p>
+                      <p class="mt-1 text-[15px] md:text-base text-brand-gray">1 à 2 semaines</p>
+                      <ul class="mt-6 space-y-3 text-[15px] md:text-base leading-snug text-brand-gray">
+                        <li class="flex gap-2.5">
+                          <svg class="mt-[5px] h-3.5 w-3.5 shrink-0 text-brand-black" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" /></svg>
+                          <span><strong class="font-semibold text-brand-black">Refonte de la page d&rsquo;accueil</strong><span class="block mt-1 text-[15px] leading-snug text-brand-gray">Images plus fortes, meilleur déroulé, message d&rsquo;ouverture plus clair.</span></span>
+                        </li>
+                        <li class="flex gap-2.5">
+                          <svg class="mt-[5px] h-3.5 w-3.5 shrink-0 text-brand-black" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" /></svg>
+                          <span><strong class="font-semibold text-brand-black">Nettoyage visuel</strong><span class="block mt-1 text-[15px] leading-snug text-brand-gray">Des photos de qualité professionnelle, et les projets qui doivent vraiment être montrés.</span></span>
+                        </li>
+                        <li class="flex gap-2.5">
+                          <svg class="mt-[5px] h-3.5 w-3.5 shrink-0 text-brand-black" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" /></svg>
+                          <span><strong class="font-semibold text-brand-black">Jusqu&rsquo;à 2 à 3 pages clés</strong></span>
+                        </li>
+                        <li class="flex gap-2.5">
+                          <svg class="mt-[5px] h-3.5 w-3.5 shrink-0 text-brand-black" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" /></svg>
+                          <span><strong class="font-semibold text-brand-black">SEO des images</strong></span>
+                        </li>
+                        <li class="flex gap-2.5">
+                          <svg class="mt-[5px] h-3.5 w-3.5 shrink-0 text-brand-black" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" /></svg>
+                          <span><strong class="font-semibold text-brand-black">Un tour de révisions</strong></span>
+                        </li>
+                      </ul>
+                      <a href="contact.html" class="mt-7 inline-flex items-center justify-center h-10 px-5 rounded-full border-2 border-brand-accent text-sm text-brand-black font-display whitespace-nowrap hover:bg-brand-black hover:text-white focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-black/40 transition">Demander un avis</a>
+                      <span class="price-tag__num" aria-hidden="true">01</span>
                     </div>
+                    <svg class="price-tag__string" viewBox="0 0 12 95" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+                      <path d="M6 0 L6 95" stroke="#cfc4af" stroke-width="5" stroke-linecap="round" />
+                      <path d="M6 0 L6 95" stroke="#e6ddcc" stroke-width="3.8" stroke-linecap="round" />
+                    </svg>
+                  </div>
+                  <div class="price-tag-wrap price-tag-wrap--wide">
+                    <div class="price-tag">
+                      <span class="price-tag__slot" aria-hidden="true"></span>
+                      <h3 class="font-display text-2xl font-semibold text-brand-black">Remise à niveau + restructuration</h3>
+                      <p class="mt-3 text-[15px] md:text-base leading-relaxed text-brand-gray">Pour un site qui a besoin de plus qu&rsquo;un nettoyage : nouvelle structure, plus de pages, une revue complète.</p>
+                      <p class="mt-7 font-display text-3xl text-brand-black">À partir de 1 200 €</p>
+                      <p class="mt-1 text-[15px] md:text-base text-brand-gray">Chiffré au cas par cas</p>
+                      <ul class="mt-6 space-y-3 text-[15px] md:text-base leading-snug text-brand-gray">
+                        <li class="flex gap-2.5">
+                          <svg class="mt-[5px] h-3.5 w-3.5 shrink-0 text-brand-black" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" /></svg>
+                          <span><strong class="font-semibold text-brand-black">Tout ce qui est inclus dans la remise à niveau</strong></span>
+                        </li>
+                        <li class="flex gap-2.5">
+                          <svg class="mt-[5px] h-3.5 w-3.5 shrink-0 text-brand-black" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" /></svg>
+                          <span><strong class="font-semibold text-brand-black">Restructuration plus large</strong><span class="block mt-1 text-[15px] leading-snug text-brand-gray">Pages, sections et navigation simplifiées pour que le travail se comprenne plus facilement.</span></span>
+                        </li>
+                        <li class="flex gap-2.5">
+                          <svg class="mt-[5px] h-3.5 w-3.5 shrink-0 text-brand-black" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" /></svg>
+                          <span><strong class="font-semibold text-brand-black">Revue complète de la plateforme</strong><span class="block mt-1 text-[15px] leading-snug text-brand-gray">Ce que Squarespace peut et ne peut pas faire pour vous, avant de décider.</span></span>
+                        </li>
+                      </ul>
+                      <a href="contact.html" class="mt-7 inline-flex items-center justify-center h-10 px-5 rounded-full border-2 border-brand-accent text-sm text-brand-black font-display whitespace-nowrap hover:bg-brand-black hover:text-white focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-black/40 transition">Me contacter</a>
+                      <span class="price-tag__num" aria-hidden="true">01+</span>
+                    </div>
+                    <svg class="price-tag__string" viewBox="0 0 12 95" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+                      <path d="M6 0 L6 95" stroke="#cfc4af" stroke-width="5" stroke-linecap="round" />
+                      <path d="M6 0 L6 95" stroke="#e6ddcc" stroke-width="3.8" stroke-linecap="round" />
+                    </svg>
+                  </div>
+                </div>
+                <p class="mt-12 md:mt-16 mx-auto max-w-2xl text-center text-sm md:text-[15px] leading-relaxed text-brand-gray">Ces prix supposent que les fichiers et images arrivent nommés et organisés. Le tri de matériel non organisé est à partir de 180 €.</p>
+                <div class="mt-16 md:mt-20 max-w-3xl mx-auto rounded-lg border border-black/15 p-8 md:p-10">
+                  <p class="text-[12px] uppercase tracking-[0.18em] text-black/60">Où se situe cette offre</p>
+                  <h3 class="mt-3 font-display text-2xl font-semibold leading-snug text-brand-black">Votre site dépasse ce qu&rsquo;un template peut porter ?</h3>
+                  <p class="mt-4 text-base md:text-lg leading-relaxed text-brand-gray">Une remise à niveau travaille sur le site Squarespace que vous avez déjà. Si vous avez besoin d&rsquo;un système visuel complet, construit sur mesure autour de votre travail, c&rsquo;est un site sur mesure, à partir de 3 000 €.</p>
+                  <a href="bespoke-websitesfr.html" class="mt-7 inline-flex items-center justify-center h-10 px-5 rounded-full border-2 border-brand-accent text-sm text-brand-black font-display whitespace-nowrap hover:bg-brand-black hover:text-white focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-black/40 transition">Voir le site sur mesure &rarr;</a>
+                </div>
+              </section>
 
+              <section class="mt-0" aria-labelledby="services-title">
+                <div class="max-w-2xl mb-10">
+                  <h2 id="services-title" class="font-display text-3xl md:text-4xl font-semibold tracking-[-0.02em] text-brand-black">Ma méthode</h2>
+                </div>
+                <div class="services-shell">
+                  <div class="services-layout services-layout--full">
                     <div class="services-grid">
                       <article class="service-card">
                         <div class="service-icon" aria-hidden="true">

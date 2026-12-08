@@ -18,8 +18,6 @@ npx tailwindcss@3 -c tailwind.config.js -i src/tailwind.css -o css/styles.css --
 
 Then commit `css/styles.css` with the HTML change. If you skip this, new classes will have no effect.
 
-Exception for now: `website-refresh.html` still uses the CDN until its pending edits are finished. Switch it over then.
-
 ## Custom styles: shared ones live in css/site.css
 
 - Custom CSS used on more than one page goes in `css/site.css`. Do not paste a copy into each page's `<style>` block.
