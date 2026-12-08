@@ -77,26 +77,6 @@
 
 @media (min-width: 1024px) { #quotes blockquote { max-width: 78ch; text-wrap: balance; } }
 
-.cookie-card[data-visible="true"] { opacity: 1; transform: translateY(0); }
-
-.cookie-card__text { margin: 0; font-size: 15px; line-height: 1.85; color: #444443; text-wrap: pretty; }
-
-.cookie-card__text a { color: #444443; text-decoration: underline; text-decoration-color: #05e0e9; text-decoration-thickness: 2px; text-underline-offset: 3px; }
-
-.cookie-card__text a:hover { color: #010101; }
-
-.cookie-card__actions { display: flex; align-items: center; gap: 10px; }
-
-.cookie-btn { cursor: pointer; font-family: inherit; font-size: 11.5px; line-height: 1; letter-spacing: 0.16em; text-transform: uppercase; padding: 0 22px; min-height: 44px; border-radius: 999px; border: 1px solid #bff47b; background: transparent; color: #444443; transition: background-color 150ms ease-out, color 150ms ease-out, border-color 150ms ease-out; }
-
-.cookie-btn:hover { background: #bff47b; border-color: #bff47b; color: #010101; }
-
-.cookie-btn:focus-visible { outline: 2px solid #05e0e9; outline-offset: 3px; }
-
-.cookie-btn--quiet { border-color: transparent; color: rgba(68, 68, 67, 0.7); }
-
-.cookie-btn--quiet:hover { background: transparent; border-color: rgba(68, 68, 67, 0.3); color: #010101; }
-
 .section-line { border-top: 1px solid rgba(5, 224, 233, 0.45); }
 
 .eyebrow { font-size: 12px; letter-spacing: 0.22em; text-transform: uppercase; color: rgba(1, 1, 1, 0.45); }
