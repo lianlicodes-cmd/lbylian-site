@@ -183,3 +183,8 @@ html { background-color: #f1f2ec; }
   .bg-brand-sulu.p-\[var\(--frame\)\] { padding-top: 0; }
   .bg-brand-sulu.p-\[var\(--frame\)\] header.sticky { border-top: var(--frame) solid #bff47b; }
 }
+
+/* Mobile menu: when closed it slid only as far as its own width, so a
+   sliver of it (plus its shadow) still showed along the right edge on top
+   of the lime frame. Push it fully off screen, shadow included. */
+#siteMenu.translate-x-full { --tw-translate-x: calc(100% + var(--frame) + 3rem); }
