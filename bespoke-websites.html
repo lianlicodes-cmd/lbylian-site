@@ -429,140 +429,36 @@
       /* ============================================================
          PRICING LADDER: layered paper swing tags on a cotton string
          ============================================================ */
-      .price-tag-wrap {
-        position: relative;
-        width: 100%;
-        max-width: 20rem;
-        margin-inline: auto;
-        padding-top: 4.5rem;
-        padding-bottom: 2.75rem;
-      }
+      
       /* only the front card swings, pivoting on its punched slot;
          the larger card behind it stays still */
-      .price-tag {
-        transform-origin: 50% 1.4rem;
-        transition: transform 400ms cubic-bezier(0.2, 0.8, 0.2, 1);
-      }
+      
       /* second, larger card underneath */
-      .price-tag-wrap::before {
-        content: "";
-        position: absolute;
-        top: 4.5rem;
-        left: -0.9rem;
-        right: -0.9rem;
-        bottom: 0;
-      }
-      @media (min-width: 768px) {
-        .price-tag-wrap::before {
-          left: -1.5rem;
-          right: -1.5rem;
-        }
-      }
-      .price-tag-wrap::before {
-        z-index: 0;
-        border-radius: 6px;
-        background-color: #fefefc;
-        box-shadow: 0 0 0 0.5px #e6e3db, 0 2px 0 #eeebe4,
-          0 4px 10px -4px rgba(60, 52, 38, 0.12),
-          0 18px 40px -14px rgba(60, 52, 38, 0.3);
-        transition: box-shadow 400ms cubic-bezier(0.2, 0.8, 0.2, 1);
-      }
-      .price-tag {
-        --paper-grain: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.45 0 0 0 0 0.42 0 0 0 0 0.36 0 0 0 0.03 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
-        position: relative;
-        z-index: 1;
-        overflow: hidden;
-        border-radius: 6px;
-        padding: 5.75rem 1.75rem 7rem;
-        font-variant-numeric: lining-nums;
-        background-color: #fefefc;
-        background-image: var(--paper-grain);
-        /* front card casts a light shadow onto the card beneath */
-        box-shadow: 0 0 0 0.5px #e6e3db, 0 3px 8px -3px rgba(60, 52, 38, 0.16);
-      }
-      .price-tag-wrap::before {
-        background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.45 0 0 0 0 0.42 0 0 0 0 0.36 0 0 0 0.03 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
-      }
-      @media (min-width: 768px) {
-        .price-tag {
-          min-height: 32rem;
-          padding-bottom: 9rem;
-        }
-      }
+      
+      
+      
+      
+      
+      
       /* small round punched hole */
       
       /* cotton string: decorative only */
       
       
       /* blind-embossed number: decorative only */
-      .price-tag__num {
-        position: absolute;
-        bottom: 1.25rem;
-        left: 1.5rem;
-        font-family: "Syne", system-ui, sans-serif;
-        font-weight: 700;
-        font-size: 5rem;
-        line-height: 1;
-        letter-spacing: -0.04em;
-        font-variant-numeric: lining-nums;
-        color: transparent;
-        text-shadow: 1px 1px 0 #ffffff, -1px -1px 0 rgba(60, 52, 38, 0.09);
-        pointer-events: none;
-        user-select: none;
-      }
-      @media (min-width: 768px) {
-        .price-tag__num {
-          font-size: 7rem;
-          bottom: 1.5rem;
-        }
-      }
-      /* motion: lift and swing on hover, tap or keyboard focus */
-      @media (hover: hover) {
-        .price-tag-wrap:hover .price-tag {
-          transform: translateY(-4px) rotate(-1.2deg);
-        }
-        .price-tag-wrap:nth-child(even):hover .price-tag {
-          transform: translateY(-4px) rotate(1.2deg);
-        }
-        .price-tag-wrap:hover::before {
-          box-shadow: 0 0 0 0.5px #e6e3db, 0 2px 0 #eeebe4,
-            0 8px 16px -6px rgba(60, 52, 38, 0.14),
-            0 28px 56px -18px rgba(60, 52, 38, 0.34);
-        }
-      }
-      .price-tag-wrap:active .price-tag,
-      .price-tag-wrap:focus-within .price-tag {
-        transform: translateY(-4px) rotate(-1.2deg);
-      }
       
-      @media (prefers-reduced-motion: reduce) {
-        .price-tag-wrap,
-        .price-tag-wrap:hover,
-        .price-tag-wrap:active .price-tag,
-        .price-tag-wrap:focus-within .price-tag {
-          transform: none !important;
-          transition: none;
-        }
-      }
+      
+      /* motion: lift and swing on hover, tap or keyboard focus */
+      
+      
+      
+      
       /* Bespoke page: larger tags to hold a tick list.
          Both tags stretch to the same height so the embossed numbers line up. */
       
-      .price-tag-wrap--wide .price-tag {
-        flex: 1 1 auto;
-        padding-left: 2.25rem;
-        padding-right: 2.25rem;
-      }
-      .price-tag-wrap--wide .price-tag__label {
-        left: 2.25rem;
-      }
-      @media (min-width: 768px) {
-        .price-tag-wrap--wide .price-tag {
-          min-height: 46rem;
-        }
-        .price-tag-wrap--wide .price-tag__num {
-          left: 2rem;
-        }
-      }
+      
+      
+      
 
       
 
@@ -2218,6 +2114,28 @@
               </section>
             </div>
           </div>
+        <!-- Back to top -->
+          <button
+            id="backToTop"
+            class="fixed z-50 invisible opacity-0 pointer-events-none flex items-center justify-center rounded-full bg-brand-accent text-brand-black shadow-lg ring-1 ring-black/10 right-[calc(var(--frame)+16px)] bottom-[calc(var(--frame)+16px)] w-12 h-12 md:w-14 md:h-14 hover:bg-brand-accent/90 active:translate-y-[1px] focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-black/40"
+            aria-label="Back to top"
+            title="Back to top"
+            type="button"
+          >
+            <svg
+              viewBox="0 0 100 100"
+              class="w-6 h-6 md:w-7 md:h-7"
+              aria-hidden="true"
+            >
+              <path
+                d="M20 65 L50 35 L80 65 L70 65 L50 45 L30 65 Z"
+                fill="#ff1fa9"
+                stroke="#ff1fa9"
+                stroke-width="6"
+                stroke-linejoin="round"
+              />
+            </svg>
+          </button>
         </main>
 
         <footer
@@ -2560,5 +2478,6 @@
     </script>
 
 
+    <script src="js/back-to-top.js" defer></script>
   </body>
 </html>
