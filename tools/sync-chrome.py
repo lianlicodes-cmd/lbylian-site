@@ -6,8 +6,8 @@ Edit partials/footer-en.html or partials/footer-fr.html, then run:
     python3 tools/sync-chrome.py
 
 Other shared pieces use named markers; the name is the file in partials/:
-    <!-- SHARED:header-gallery START --> ... <!-- SHARED:header-gallery END -->
-    (filled from partials/header-gallery.html)
+    <!-- SHARED:header-en START --> ... <!-- SHARED:header-en END -->
+    (filled from partials/header-en.html; links to the page itself get aria-current="page")
 
 Each page holds its footer between these two markers:
     <!-- FOOTER:START ... -->  ...  <!-- FOOTER:END -->
@@ -29,6 +29,16 @@ def master(lang):
     return (ROOT / "partials" / name).read_text(encoding="utf-8").strip()
 
 
+def shared(name):
+    return (ROOT / "partials" / f"{name}.html").read_text(encoding="utf-8").strip()
+
+
+def mark_current(html, page):
+    """Add aria-current="page" to menu links that point at this page."""
+    pat = re.compile(r'<a\b(?![^>]*aria-current)([^>]*?)href="' + re.escape(page) + r'"')
+    return pat.sub(lambda m: '<a aria-current="page"' + m.group(1) + 'href="' + page + '"', html)
+
+
 def main():
     check = "--check" in sys.argv
     changed = []
@@ -38,7 +48,7 @@ def main():
             continue
         lang = re.search(r'<html lang="([^"]+)"', s).group(1)
         new = PAT.sub(lambda m: START + "\n        " + master(lang) + "\n        " + END, s, count=1)
-        new = SHARED.sub(lambda m: f"<!-- SHARED:{m.group(1)} START -->\n" + (ROOT / "partials" / f"{m.group(1)}.html").read_text(encoding="utf-8").strip() + f"\n<!-- SHARED:{m.group(1)} END -->", new)
+        new = SHARED.sub(lambda m: f"<!-- SHARED:{m.group(1)} START -->\n" + mark_current(shared(m.group(1)), path.name) + f"\n<!-- SHARED:{m.group(1)} END -->", new)
         if new != s:
             changed.append(path.name)
             if not check:
