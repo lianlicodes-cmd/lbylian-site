@@ -175,9 +175,9 @@ body.stepper-mode #headerStepper { opacity: 1; transform: translateY(0); pointer
 .font-hand { font-family: "Syne", system-ui, -apple-system, "Segoe UI", sans-serif; font-weight: 500; letter-spacing: 0.04em; font-synthesis: none; }
 
 /* Phones: Safari tints the status bar (time and battery) with the colour at the
-   very top of the page. Keep the lime frame on the sides and bottom, but start
-   the page with cream so the status bar is cream, not lime. */
+   very top of the page. Start the page with a thin cream strip so the status bar
+   is cream, then show the fine lime band under it as usual. */
 html { background-color: #f1f2ec; }
 @media (max-width: 767px) {
-  .bg-brand-sulu.p-\[var\(--frame\)\] { padding-top: 0; }
+  .bg-brand-sulu.p-\[var\(--frame\)\] { border-top: 6px solid #f1f2ec; }
 }
