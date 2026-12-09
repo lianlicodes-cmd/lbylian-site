@@ -173,3 +173,11 @@ body.stepper-mode #headerStepper { opacity: 1; transform: translateY(0); pointer
 .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
 
 .font-hand { font-family: "Syne", system-ui, -apple-system, "Segoe UI", sans-serif; font-weight: 500; letter-spacing: 0.04em; font-synthesis: none; }
+
+/* Phones: Safari tints the status bar (time and battery) with the colour at the
+   very top of the page. Keep the lime frame on the sides and bottom, but start
+   the page with cream so the status bar is cream, not lime. */
+html { background-color: #f1f2ec; }
+@media (max-width: 767px) {
+  .bg-brand-sulu.p-\[var\(--frame\)\] { padding-top: 0; }
+}
