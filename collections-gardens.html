@@ -903,6 +903,7 @@
         </section>
 
         <!-- FOOTER -->
+        <!-- FOOTER:START (shared: edit partials/footer-en.html or footer-fr.html, then run python3 tools/sync-chrome.py) -->
         <footer
           id="contact"
           class="border-t border-brand-accent/30 bg-white/40"
@@ -1031,6 +1032,7 @@
                 <!-- Legal -->
                 <div class="text-center text-xs text-brand-black space-y-1">
                   <div>© <span id="year"></span> L by Lian · Sheffield, UK</div>
+
                   <div
                     class="flex flex-wrap justify-center gap-x-4 gap-y-1 text-brand-black/70"
                   >
@@ -1038,20 +1040,26 @@
                       href="privacy-policy.html"
                       rel="nofollow"
                       class="underline decoration-brand-accent decoration-2 underline-offset-4 hover:text-brand-black"
-                      >Privacy Policy</a
                     >
+                      Privacy Policy
+                    </a>
+
                     <span aria-hidden="true">•</span>
+
                     <a
                       href="t-and-c.html"
                       rel="nofollow"
                       class="underline decoration-brand-accent decoration-2 underline-offset-4 hover:text-brand-black"
-                      >Terms &amp; Conditions</a
                     >
+                      Terms &amp; Conditions
+                    </a>
                   </div>
+
                   <div class="text-brand-black/60">
                     By using this website you agree to the Terms &amp;
                     Conditions.
                   </div>
+
                   <div class="text-brand-black/70">
                     Design &amp; photography by L by Lian.
                   </div>
@@ -1060,6 +1068,7 @@
             </div>
           </div>
         </footer>
+        <!-- FOOTER:END -->
 
         <!-- JS (menu + disclosure + year + image fallbacks) -->
         <script>

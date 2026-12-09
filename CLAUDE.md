@@ -34,6 +34,13 @@ Then commit `css/styles.css` with the HTML change. If you skip this, new classes
 - Use clean file names: lowercase, hyphens, no spaces.
 - **When you replace an image, give it a new file name** and update the links. Browsers keep images in `assets/` for a week (see `_headers`), so a changed image with the same name may not show for returning visitors.
 
+## Shared footer
+
+- The footer lives once, in `partials/footer-en.html` and `partials/footer-fr.html`.
+- Every page holds a copy between `<!-- FOOTER:START ... -->` and `<!-- FOOTER:END -->`. **Do not edit those copies.**
+- To change the footer: edit the master file, then run `python3 tools/sync-chrome.py`. It copies the right language into every page (`--check` shows what would change).
+- New pages: paste the two marker comments where the footer goes, then run the script.
+
 ## Working rules
 
 - GitHub `main` is the live site (Cloudflare Pages deploys it). Work on a branch; merge only when Lian says "merge".
