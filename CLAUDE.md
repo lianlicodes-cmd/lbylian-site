@@ -42,7 +42,7 @@ Then commit `css/styles.css` with the HTML change. If you skip this, new classes
 - English pages without a French version (the 6 galleries, Collections Gardens, Case Studies, Privacy, Terms) share their header and mobile menu: `partials/header-en.html` and `partials/menu-en.html`, between `<!-- SHARED:name START -->` and `<!-- SHARED:name END -->` markers. The script marks the link to the current page with `aria-current="page"` automatically. Same rule: edit the master, run the script.
 - About, Bespoke, Refresh and Contact share `partials/header-en-switch.html` (header with the EN/FR pill) and `partials/menu-en.html`. The FR link on each page comes from `FR_TWIN` in `tools/sync-chrome.py`: add a line there when a new page gets a French twin.
 - The French pages, the homepage (EN and FR) and the two case studies still have their own menus.
-- New pages: paste the marker comments where the shared piece goes, then run the script.
+- New pages: copy `templates/starter-page.html` to the main folder, rename it, and follow the note at its top. It already has the head, frame, shared header, menu, footer and back-to-top arrow. The script keeps the starter up to date too. `/templates/*` is redirected so visitors never see it.
 
 ## Working rules
 

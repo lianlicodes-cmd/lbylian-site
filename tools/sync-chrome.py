@@ -54,7 +54,7 @@ def mark_current(html, page):
 def main():
     check = "--check" in sys.argv
     changed = []
-    for path in sorted(ROOT.glob("*.html")):
+    for path in sorted(ROOT.glob("*.html")) + sorted(ROOT.glob("templates/*.html")):
         s = path.read_text(encoding="utf-8")
         if not PAT.search(s) and not SHARED.search(s):
             continue
