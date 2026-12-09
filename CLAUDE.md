@@ -34,12 +34,13 @@ Then commit `css/styles.css` with the HTML change. If you skip this, new classes
 - Use clean file names: lowercase, hyphens, no spaces.
 - **When you replace an image, give it a new file name** and update the links. Browsers keep images in `assets/` for a week (see `_headers`), so a changed image with the same name may not show for returning visitors.
 
-## Shared footer, and the gallery header and menu
+## Shared footer, header and menu
 
 - The footer lives once, in `partials/footer-en.html` and `partials/footer-fr.html`.
 - Every page holds a copy between `<!-- FOOTER:START ... -->` and `<!-- FOOTER:END -->`. **Do not edit those copies.**
 - To change the footer: edit the master file, then run `python3 tools/sync-chrome.py`. It copies the right language into every page (`--check` shows what would change).
-- The 6 photography gallery pages also share their header and mobile menu: `partials/header-gallery.html` and `partials/menu-gallery.html`, between `<!-- SHARED:name START -->` and `<!-- SHARED:name END -->` markers. Same rule: edit the master, run the script.
+- English pages without a French version (the 6 galleries, Collections Gardens, Case Studies, Privacy, Terms) share their header and mobile menu: `partials/header-en.html` and `partials/menu-en.html`, between `<!-- SHARED:name START -->` and `<!-- SHARED:name END -->` markers. The script marks the link to the current page with `aria-current="page"` automatically. Same rule: edit the master, run the script.
+- Pages with an EN/FR switch (home, about, Bespoke, Refresh, contact) and the two case studies still have their own menus.
 - New pages: paste the marker comments where the shared piece goes, then run the script.
 
 ## Working rules
