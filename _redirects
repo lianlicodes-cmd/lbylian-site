@@ -25,3 +25,5 @@
 /package.json / 301
 /tailwind.config.js / 301
 /src/* / 301
+/partials/* / 301
+/tools/* / 301

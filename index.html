@@ -1638,13 +1638,14 @@ Web Design for UK Garden & Landscape Designers | L by Lian
         </main>
 
         <!-- FOOTER -->
+        <!-- FOOTER:START (shared: edit partials/footer-en.html or footer-fr.html, then run python3 tools/sync-chrome.py) -->
         <footer
           id="contact"
           class="border-t border-brand-accent/30 bg-white/40"
         >
           <div class="edge-x">
-            <div class="wrap mx-auto pt-10 md:pt-12 pb-8">
-              <div class="flex flex-col items-center">
+            <div class="wrap mx-auto py-10 md:py-12">
+              <div class="flex flex-col items-center gap-8">
                 <!-- Logo -->
                 <div class="flex justify-center">
                   <svg
@@ -1671,111 +1672,98 @@ Web Design for UK Garden & Landscape Designers | L by Lian
                     <circle cx="232" cy="150" r="18" fill="#bff47b" />
                   </svg>
                 </div>
-              </div>
+
+                              </div>
             </div>
           </div>
 
           <!-- Contact / Location / Social row (full-bleed) -->
-                <div
-                  class="w-full flex flex-wrap items-stretch divide-y md:divide-y-0 md:divide-x divide-dotted divide-brand-accent/60 border-y border-dotted border-brand-accent/60"
-                >
-                  <!-- Contact -->
-                  <div
-                    class="flex-1 min-w-[220px] flex flex-col justify-center gap-1.5 py-5 px-6 text-sm text-brand-black"
-                  >
-                    <span class="text-brand-black/60">Contact us:</span>
-                    <a
-                      href="mailto:hello@lbylian.com"
-                      class="hover:text-brand-sulu transition"
-                    >
-                      hello@lbylian.com
-                    </a>
-                  </div>
+          <div
+            class="w-full flex flex-wrap items-stretch divide-y md:divide-y-0 md:divide-x divide-dotted divide-brand-accent/60 border-y border-dotted border-brand-accent/60"
+          >
+            <!-- Contact -->
+            <div
+              class="flex-1 min-w-[220px] flex flex-col justify-center gap-1.5 py-5 px-6 text-sm text-brand-black"
+            >
+              <span class="text-brand-black/60">Contact us:</span>
+              <a
+                href="mailto:hello@lbylian.com"
+                class="hover:text-brand-sulu transition"
+              >
+                hello@lbylian.com
+              </a>
+            </div>
 
-                  <!-- Location tag -->
-                  <div
-                    class="flex-1 min-w-[220px] flex items-center justify-center gap-3 py-5 px-6 text-sm text-brand-black"
-                  >
-                    <span class="text-brand-accent" aria-hidden="true">→</span>
-                    <span class="whitespace-nowrap">
-                      Web &amp; Brand Design — Sheffield &amp; Nationwide
-                    </span>
-                  </div>
+            <!-- Location tag -->
+            <div
+              class="flex-1 min-w-[220px] flex items-center justify-center gap-3 py-5 px-6 text-sm text-brand-black"
+            >
+              <span class="text-brand-accent" aria-hidden="true">&rarr;</span>
+              <span class="whitespace-nowrap">
+                Web &amp; Brand Design &mdash; Sheffield &amp; Nationwide
+              </span>
+            </div>
 
-                  <!-- Social -->
-                  <nav
-                    aria-label="Social"
-                    class="flex items-stretch flex-nowrap"
-                  >
-                    <!-- Instagram -->
-                    <a
-                      class="w-20 flex items-center justify-center text-brand-black hover:text-brand-sulu transition"
-                      href="https://www.instagram.com/lbylian/"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      aria-label="Instagram: @lbylian"
-                    >
-                      <svg
-                        viewBox="0 0 24 24"
-                        class="w-6 h-6"
-                        aria-hidden="true"
-                      >
-                        <path
-                          d="M7 3h10a4 4 0 0 1 4 4v10a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V7a4 4 0 0 1 4-4Z"
-                          fill="none"
-                          stroke="currentColor"
-                          stroke-width="1.8"
-                        />
-                        <circle
-                          cx="12"
-                          cy="12"
-                          r="3.5"
-                          fill="none"
-                          stroke="currentColor"
-                          stroke-width="1.8"
-                        />
-                        <circle
-                          cx="17.5"
-                          cy="6.5"
-                          r="1.2"
-                          fill="currentColor"
-                        />
-                      </svg>
-                    </a>
+            <!-- Social -->
+            <nav aria-label="Social" class="flex items-stretch flex-nowrap">
+              <!-- Instagram -->
+              <a
+                class="w-20 flex items-center justify-center text-brand-black hover:text-brand-sulu transition"
+                href="https://www.instagram.com/lbylian/"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Instagram: @lbylian"
+              >
+                <svg viewBox="0 0 24 24" class="w-6 h-6" aria-hidden="true">
+                  <path
+                    d="M7 3h10a4 4 0 0 1 4 4v10a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V7a4 4 0 0 1 4-4Z"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                  />
+                  <circle
+                    cx="12"
+                    cy="12"
+                    r="3.5"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                  />
+                  <circle cx="17.5" cy="6.5" r="1.2" fill="currentColor" />
+                </svg>
+              </a>
 
-                    <!-- LinkedIn -->
-                    <a
-                      class="w-20 flex items-center justify-center text-brand-black hover:text-brand-sulu transition border-l border-dotted border-brand-accent/60"
-                      href="https://www.linkedin.com/in/lianli23/"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      aria-label="LinkedIn: Lian Li"
-                    >
-                      <svg
-                        viewBox="0 0 24 24"
-                        class="w-6 h-6"
-                        aria-hidden="true"
-                      >
-                        <path
-                          d="M4 3h16a1 1 0 0 1 1 1v16a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1Z"
-                          fill="none"
-                          stroke="currentColor"
-                          stroke-width="1.8"
-                        />
-                        <path
-                          d="M7 17v-7m0-3v.01M11 17v-4.5a2.5 2.5 0 0 1 5 0V17"
-                          fill="none"
-                          stroke="currentColor"
-                          stroke-width="1.8"
-                        />
-                      </svg>
-                    </a>
-                  </nav>
-                </div>
+              <!-- LinkedIn -->
+              <a
+                class="w-20 flex items-center justify-center text-brand-black hover:text-brand-sulu transition border-l border-dotted border-brand-accent/60"
+                href="https://www.linkedin.com/in/lianli23/"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="LinkedIn: Lian Li"
+              >
+                <svg viewBox="0 0 24 24" class="w-6 h-6" aria-hidden="true">
+                  <path
+                    d="M4 3h16a1 1 0 0 1 1 1v16a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1Z"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                  />
+                  <path
+                    d="M7 17v-7m0-3v.01M11 17v-4.5a2.5 2.5 0 0 1 5 0V17"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                  />
+                </svg>
+              </a>
+            </nav>
+          </div>
 
           <div class="edge-x">
             <div class="wrap mx-auto pt-8 pb-10 md:pb-12">
               <div class="flex flex-col items-center gap-8">
+
+
                 <!-- Legal -->
                 <div class="text-center text-xs text-brand-black space-y-1">
                   <div>© <span id="year"></span> L by Lian · Sheffield, UK</div>
@@ -1815,6 +1803,7 @@ Web Design for UK Garden & Landscape Designers | L by Lian
             </div>
           </div>
         </footer>
+        <!-- FOOTER:END -->
 
         <!-- JS (menu + disclosure + year + image fallbacks) -->
         <script>
