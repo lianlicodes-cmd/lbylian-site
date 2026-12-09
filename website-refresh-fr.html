@@ -606,8 +606,11 @@
         margin-inline: auto;
         padding-top: 4.5rem;
         padding-bottom: 2.75rem;
-        /* swing from the hole, like a hanging tag */
-        transform-origin: 50% 6rem;
+      }
+      /* only the front card swings, pivoting on its punched slot;
+         the larger card behind it stays still */
+      .price-tag {
+        transform-origin: 50% 1.4rem;
         transition: transform 400ms cubic-bezier(0.2, 0.8, 0.2, 1);
       }
 /* second, larger card underneath */
@@ -685,10 +688,10 @@
       }
 /* motion: lift and swing on hover, tap or keyboard focus */
       @media (hover: hover) {
-        .price-tag-wrap:hover {
+        .price-tag-wrap:hover .price-tag {
           transform: translateY(-4px) rotate(-1.2deg);
         }
-        .price-tag-wrap:nth-child(even):hover {
+        .price-tag-wrap:nth-child(even):hover .price-tag {
           transform: translateY(-4px) rotate(1.2deg);
         }
         .price-tag-wrap:hover::before {
@@ -697,15 +700,15 @@
             0 28px 56px -18px rgba(60, 52, 38, 0.34);
         }
       }
-.price-tag-wrap:active,
-      .price-tag-wrap:focus-within {
+.price-tag-wrap:active .price-tag,
+      .price-tag-wrap:focus-within .price-tag {
         transform: translateY(-4px) rotate(-1.2deg);
       }
 @media (prefers-reduced-motion: reduce) {
         .price-tag-wrap,
         .price-tag-wrap:hover,
-        .price-tag-wrap:active,
-        .price-tag-wrap:focus-within {
+        .price-tag-wrap:active .price-tag,
+        .price-tag-wrap:focus-within .price-tag {
           transform: none !important;
           transition: none;
         }
