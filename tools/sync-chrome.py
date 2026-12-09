@@ -29,8 +29,20 @@ def master(lang):
     return (ROOT / "partials" / name).read_text(encoding="utf-8").strip()
 
 
-def shared(name):
-    return (ROOT / "partials" / f"{name}.html").read_text(encoding="utf-8").strip()
+# EN/FR switch targets for pages using a "-switch" master: page -> its French twin.
+FR_TWIN = {
+    "about.html": "about-fr.html",
+    "bespoke-websites.html": "bespoke-websitesfr.html",
+    "website-refresh.html": "website-refresh-fr.html",
+    "contact.html": "index-fr.html",  # no French contact page yet
+}
+
+
+def shared(name, page=""):
+    html = (ROOT / "partials" / f"{name}.html").read_text(encoding="utf-8").strip()
+    if "{{EN}}" in html or "{{FR}}" in html:
+        html = html.replace("{{EN}}", page).replace("{{FR}}", FR_TWIN[page])
+    return html
 
 
 def mark_current(html, page):
@@ -48,7 +60,7 @@ def main():
             continue
         lang = re.search(r'<html lang="([^"]+)"', s).group(1)
         new = PAT.sub(lambda m: START + "\n        " + master(lang) + "\n        " + END, s, count=1)
-        new = SHARED.sub(lambda m: f"<!-- SHARED:{m.group(1)} START -->\n" + mark_current(shared(m.group(1)), path.name) + f"\n<!-- SHARED:{m.group(1)} END -->", new)
+        new = SHARED.sub(lambda m: f"<!-- SHARED:{m.group(1)} START -->\n" + mark_current(shared(m.group(1), path.name), path.name) + f"\n<!-- SHARED:{m.group(1)} END -->", new)
         if new != s:
             changed.append(path.name)
             if not check:
