@@ -27,6 +27,12 @@ Then commit `css/styles.css` with the HTML change. If you skip this, new classes
 - **Paths inside files in `css/` are read from the `css/` folder**, not from the page. Fonts and images must start with `../`, for example `url("../fonts/tschichold.woff2")`. A path without `../` will silently fail (this broke the "by Lian" font once).
 - Some older styles (for example `.by-lian`, `.font-headline`, the gallery and lightbox styles) still differ between pages and stay inline. Before moving one into `css/site.css`, check every page that uses it, because merging versions can change how a page looks.
 
+## Images
+
+- All images and videos live in this repo, under `assets/` (gallery photos in `assets/portfolio-images/`).
+- **Never link to images in another repo or on raw.githubusercontent.com**, not even as an `onerror` fallback. The site once depended on an old repo for 35 gallery photos without anyone noticing.
+- Use clean file names: lowercase, hyphens, no spaces.
+
 ## Working rules
 
 - GitHub `main` is the live site (Cloudflare Pages deploys it). Work on a branch; merge only when Lian says "merge".
