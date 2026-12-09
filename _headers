@@ -1,0 +1,13 @@
+# Browser caching rules for Cloudflare Pages.
+# Fonts never change name, so browsers may keep them for a year.
+/fonts/*
+  Cache-Control: public, max-age=31536000, immutable
+
+# Images and videos: kept for one week. If you replace an image but keep
+# the same file name, returning visitors may see the old one for up to a week.
+# To show a change at once, give the new image a new file name.
+/assets/*
+  Cache-Control: public, max-age=604800
+
+# Pages, css/ and js/ are left on Cloudflare's default (always checked for
+# updates), so design changes show up straight away.
