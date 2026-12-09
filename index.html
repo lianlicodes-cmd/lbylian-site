@@ -697,6 +697,15 @@ Web Design for UK Garden & Landscape Designers | L by Lian
                           Website Refresh
                         </a>
                       </li>
+                      <li>
+                        <a
+                          href="index.html#pricing"
+                          class="block px-2.5 py-[6px] text-brand-black hover:bg-brand-accent/10 rounded-md text-center tracking-[0.01em]"
+                          role="menuitem"
+                        >
+                          Prices
+                        </a>
+                      </li>
                     </ul>
                   </div>
                 </div>
@@ -946,6 +955,14 @@ Web Design for UK Garden & Landscape Designers | L by Lian
                         Website Refresh
                       </a>
                     </li>
+                    <li>
+                      <a
+                        href="index.html#pricing"
+                        class="block py-1.5 text-brand-black hover:text-brand-sulu"
+                      >
+                        Prices
+                      </a>
+                    </li>
                   </ul>
                 </div>
               </li>
@@ -1049,18 +1066,12 @@ Web Design for UK Garden & Landscape Designers | L by Lian
                 <div class="md:col-span-3 relative"></div>
 
                 <div class="md:col-span-9 md:pl-4 lg:pl-8">
-                  <!-- Eyebrow -->
-                  <p
-                    class="mt-6 text-[12px] uppercase tracking-[0.22em] text-brand-black/60"
-                  >
-                    Websites for garden &amp; landscape designers
-                  </p>
-
-                  <!-- Headline -->
+                  <!-- Headline: the eyebrow sits inside the H1 so Google reads the service first; looks unchanged -->
                   <h1
-                    class="mt-3 poster font-headline text-brand-black max-w-xl md:max-w-2xl xl:max-w-3xl leading-[1.08] md:leading-[1.02] tracking-[-0.02em]"
+                    class="mt-6 poster font-headline text-brand-black max-w-xl md:max-w-2xl xl:max-w-3xl leading-[1.08] md:leading-[1.02] tracking-[-0.02em]"
                   >
-                    <span class="block">Your work is already good.</span>
+                    <span class="block font-sans font-normal text-[12px] leading-normal uppercase tracking-[0.22em] text-brand-black/60">Websites for garden &amp; landscape designers</span>
+                    <span class="block mt-3">Your work is already good.</span>
                   </h1>
 
                   <!-- Supporting copy -->
@@ -1336,7 +1347,7 @@ Web Design for UK Garden & Landscape Designers | L by Lian
           </section>
 
           <!-- WHERE TO START: pricing ladder -->
-          <section class="py-12 md:py-16 border-t border-brand-accent/30">
+          <section id="pricing" class="scroll-mt-24 py-12 md:py-16 border-t border-brand-accent/30">
             <div class="edge-x">
               <div class="wrap mx-auto">
                 <p
@@ -1951,6 +1962,8 @@ Web Design for UK Garden & Landscape Designers | L by Lian
             btn?.addEventListener("click", openMenu);
             closeBtn?.addEventListener("click", closeMenu);
             overlay?.addEventListener("click", closeMenu);
+            // Close the menu when a link jumps within this page (e.g. Prices)
+            menu?.querySelectorAll('a[href*="#pricing"]').forEach((a) => a.addEventListener("click", closeMenu));
 
             document.addEventListener("keydown", (e) => {
               if (e.key === "Escape") closeMenu();
