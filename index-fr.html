@@ -704,6 +704,15 @@
                           Refonte de site
                         </a>
                       </li>
+                      <li>
+                        <a
+                          href="index-fr.html#pricing"
+                          class="block px-2.5 py-[6px] text-brand-black hover:bg-brand-accent/10 rounded-md text-center tracking-[0.01em]"
+                          role="menuitem"
+                        >
+                          Tarifs
+                        </a>
+                      </li>
                     </ul>
                   </div>
                 </div>
@@ -950,6 +959,14 @@
                         class="block py-1.5 text-brand-black hover:text-brand-sulu"
                       >
                         Refonte de site
+                      </a>
+                    </li>
+                    <li>
+                      <a
+                        href="index-fr.html#pricing"
+                        class="block py-1.5 text-brand-black hover:text-brand-sulu"
+                      >
+                        Tarifs
                       </a>
                     </li>
                   </ul>
@@ -1337,7 +1354,7 @@
           </section>
 
           <!-- WHERE TO START: pricing ladder -->
-          <section class="py-12 md:py-16 border-t border-brand-accent/30">
+          <section id="pricing" class="scroll-mt-24 py-12 md:py-16 border-t border-brand-accent/30">
             <div class="edge-x">
               <div class="wrap mx-auto">
                 <p
@@ -1948,6 +1965,8 @@
             btn?.addEventListener("click", openMenu);
             closeBtn?.addEventListener("click", closeMenu);
             overlay?.addEventListener("click", closeMenu);
+            // Close the menu when a link jumps within this page (e.g. Prices)
+            menu?.querySelectorAll('a[href*="#pricing"]').forEach((a) => a.addEventListener("click", closeMenu));
 
             document.addEventListener("keydown", (e) => {
               if (e.key === "Escape") closeMenu();
