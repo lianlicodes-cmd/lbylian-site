@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>This page has overgrown · L by Lian</title>
+    <meta name="robots" content="noindex" />
+    <meta name="theme-color" content="#f1f2ec" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Absolute paths (/css/...) because this page is shown for any missing
+         address, including ones inside folders. -->
+    <link rel="stylesheet" href="/css/site.css" />
+    <style>
+      @font-face {
+        font-family: "Tschichold";
+        src: url("/fonts/tschichold.woff2") format("woff2");
+        font-display: swap;
+      }
+      .by-lian {
+        font-family: "Tschichold", Georgia, serif;
+        letter-spacing: 0.03em;
+        font-synthesis: none;
+      }
+    </style>
+    <link rel="stylesheet" href="/css/styles.css" />
+  </head>
+
+  <body class="font-sans antialiased text-[17px] leading-[1.65] text-brand-gray">
+    <div class="min-h-[100dvh] bg-brand-sulu p-[var(--frame)]">
+      <main
+        class="bg-brand-carrara min-h-[calc(100dvh-2*var(--frame))] flex flex-col items-center justify-center px-6 py-16 text-center"
+      >
+        <!-- Logo -->
+        <a
+          href="/index.html"
+          class="inline-flex items-center gap-3 whitespace-nowrap"
+          aria-label="L by Lian, home"
+        >
+          <svg
+            class="block h-20 w-20 md:h-24 md:w-24 text-brand-black"
+            viewBox="0 0 320 240"
+            aria-hidden="true"
+          >
+            <rect x="120" y="40" width="56" height="200" rx="6" fill="currentColor" />
+            <rect x="200" y="176" width="64" height="64" rx="4" fill="currentColor" />
+            <circle cx="232" cy="150" r="18" fill="#bff47b" />
+          </svg>
+          <span class="by-lian text-brand-gray text-[26px] md:text-[30px] leading-none">by&nbsp;lian</span>
+        </a>
+
+        <h1
+          class="mt-12 md:mt-16 font-display font-semibold text-brand-black text-4xl md:text-6xl tracking-[-0.02em] leading-[1.05]"
+        >
+          This page has overgrown.
+        </h1>
+        <p class="mt-4 text-base md:text-lg text-brand-gray" lang="fr">
+          Cette page a été envahie par la végétation.
+        </p>
+
+        <nav aria-label="Where to go next" class="mt-10 md:mt-12">
+          <ul class="flex flex-wrap items-center justify-center gap-3">
+            <li>
+              <a
+                href="/index.html"
+                class="inline-flex items-center justify-center h-11 px-6 rounded-full bg-brand-sulu text-brand-black font-display text-[15px] hover:bg-brand-sulu/90 focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-black/40 transition"
+                >Home</a
+              >
+            </li>
+            <li>
+              <a
+                href="/web-design-case-studies.html"
+                class="inline-flex items-center justify-center h-11 px-6 rounded-full border-2 border-brand-accent text-brand-black font-display text-[15px] hover:bg-brand-black hover:text-white focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-black/40 transition"
+                >Work</a
+              >
+            </li>
+            <li>
+              <a
+                href="/contact.html"
+                class="inline-flex items-center justify-center h-11 px-6 rounded-full border-2 border-brand-accent text-brand-black font-display text-[15px] hover:bg-brand-black hover:text-white focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-black/40 transition"
+                >Contact</a
+              >
+            </li>
+          </ul>
+        </nav>
+      </main>
+    </div>
+  </body>
+</html>
