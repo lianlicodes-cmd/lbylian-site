@@ -880,6 +880,28 @@
               </article>
             </div>
           </div>
+        <!-- Back to top -->
+          <button
+            id="backToTop"
+            class="fixed z-50 invisible opacity-0 pointer-events-none flex items-center justify-center rounded-full bg-brand-accent text-brand-black shadow-lg ring-1 ring-black/10 right-[calc(var(--frame)+16px)] bottom-[calc(var(--frame)+16px)] w-12 h-12 md:w-14 md:h-14 hover:bg-brand-accent/90 active:translate-y-[1px] focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-black/40"
+            aria-label="Back to top"
+            title="Back to top"
+            type="button"
+          >
+            <svg
+              viewBox="0 0 100 100"
+              class="w-6 h-6 md:w-7 md:h-7"
+              aria-hidden="true"
+            >
+              <path
+                d="M20 65 L50 35 L80 65 L70 65 L50 45 L30 65 Z"
+                fill="#ff1fa9"
+                stroke="#ff1fa9"
+                stroke-width="6"
+                stroke-linejoin="round"
+              />
+            </svg>
+          </button>
         </main>
 
         <!-- FOOTER -->
@@ -1248,5 +1270,6 @@
         }
       });
     </script>
+    <script src="js/back-to-top.js" defer></script>
   </body>
 </html>
