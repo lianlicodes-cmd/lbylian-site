@@ -32,6 +32,7 @@ Then commit `css/styles.css` with the HTML change. If you skip this, new classes
 - All images and videos live in this repo, under `assets/` (gallery photos in `assets/portfolio-images/`).
 - **Never link to images in another repo or on raw.githubusercontent.com**, not even as an `onerror` fallback. The site once depended on an old repo for 35 gallery photos without anyone noticing.
 - Use clean file names: lowercase, hyphens, no spaces.
+- **When you replace an image, give it a new file name** and update the links. Browsers keep images in `assets/` for a week (see `_headers`), so a changed image with the same name may not show for returning visitors.
 
 ## Working rules
 
