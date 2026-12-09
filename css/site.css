@@ -325,3 +325,9 @@ html { background-color: #f1f2ec; }
           left: 2rem;
         }
       }
+
+/* Back-to-top arrow: on phones, lift it above Safari's floating toolbar,
+   which otherwise covers the bottom-right corner. */
+@media (max-width: 767px) {
+  #backToTop { bottom: calc(var(--frame) + 88px); }
+}
