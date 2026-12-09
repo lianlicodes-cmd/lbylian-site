@@ -380,7 +380,8 @@
         <!-- ============================================================
              HEADER
         ============================================================ -->
-        <header
+        <!-- SHARED:header-en-switch START -->
+<header
           class="sticky top-0 z-30 bg-gradient-to-b from-brand-carrara/95 to-white/90 backdrop-blur"
         >
           <div class="edge-x">
@@ -552,10 +553,9 @@
                   </div>
                 </div>
 
-                <a
+                <a aria-current="page"
                   href="about.html"
                   class="text-brand-black hover:text-brand-sulu"
-                  aria-current="page"
                 >
                   About
                 </a>
@@ -571,11 +571,10 @@
                   class="hidden lg:flex items-center rounded-full border border-brand-accent/40 bg-white/70 px-1 py-1"
                   aria-label="Language selector"
                 >
-                  <a
+                  <a aria-current="page"
                     href="about.html"
                     hreflang="en"
                     lang="en"
-                    aria-current="page"
                     class="inline-flex items-center justify-center rounded-full bg-brand-sulu px-3 py-1 text-[13px] font-medium text-brand-black"
                     >EN</a
                   >
@@ -598,11 +597,10 @@
                   class="flex items-center rounded-full border border-brand-accent/40 bg-white/70 px-1 py-1"
                   aria-label="Language selector"
                 >
-                  <a
+                  <a aria-current="page"
                     href="about.html"
                     hreflang="en"
                     lang="en"
-                    aria-current="page"
                     class="inline-flex items-center justify-center rounded-full bg-brand-sulu px-3 py-1 text-[13px] font-medium text-brand-black"
                     >EN</a
                   >
@@ -646,9 +644,11 @@
             </div>
           </div>
         </header>
+<!-- SHARED:header-en-switch END -->
 
         <!-- ==================== MOBILE MENU ==================== -->
-        <nav
+        <!-- SHARED:menu-en START -->
+<nav
           id="siteMenu"
           class="fixed z-50 top-[var(--frame)] right-[var(--frame)] h-[calc(100dvh-2*var(--frame))] w-72 max-w-[80vw] bg-brand-carrara shadow-xl translate-x-full transition-transform duration-150"
           aria-label="Site menu"
@@ -693,9 +693,8 @@
                 <a
                   href="index.html"
                   class="block py-1.5 text-brand-black hover:text-brand-sulu"
+                  >Home</a
                 >
-                  Home
-                </a>
               </li>
 
               <!-- WORK DISCLOSURE (MOBILE) -->
@@ -734,17 +733,15 @@
                       <a
                         href="web-design-case-studies.html"
                         class="block py-1.5 text-brand-black hover:text-brand-sulu"
+                        >Web Design</a
                       >
-                        Web Design
-                      </a>
                     </li>
                     <li>
                       <a
-                        href="collections-gardens.html"
-                        class="block py-1.5 text-brand-black hover:text-brand-sulu"
-                      >
-                        Photography
-                      </a>
+  href="collections-gardens.html"
+  class="block py-1.5 text-brand-black hover:text-brand-sulu"
+  >Photography</a
+>
                     </li>
                   </ul>
                 </div>
@@ -811,26 +808,24 @@
               </li>
 
               <li>
-                <a
+                <a aria-current="page"
                   href="about.html"
                   class="block py-1.5 text-brand-black hover:text-brand-sulu"
-                  aria-current="page"
+                  >About</a
                 >
-                  About
-                </a>
               </li>
 
               <li>
                 <a
                   href="contact.html"
                   class="block py-1.5 text-brand-black hover:text-brand-sulu"
+                  >Contact</a
                 >
-                  Contact
-                </a>
               </li>
             </ul>
           </div>
         </nav>
+<!-- SHARED:menu-en END -->
 
         <!-- Overlay -->
         <div

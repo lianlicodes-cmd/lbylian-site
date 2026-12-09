@@ -181,14 +181,15 @@
         class="bg-brand-carrara text-brand-gray min-h-[calc(100dvh-2*var(--frame))] relative"
       >
         <!-- HEADER -->
-        <header
+        <!-- SHARED:header-en-switch START -->
+<header
           class="sticky top-0 z-30 bg-gradient-to-b from-brand-carrara/95 to-white/90 backdrop-blur"
         >
           <div class="edge-x">
             <div
               class="wrap mx-auto flex items-center justify-between pt-1 pb-[3px]"
             >
-              <!-- LOGO -->
+              <!-- Logo -->
               <div class="m-0">
                 <a
                   href="index.html"
@@ -218,6 +219,7 @@
                     />
                     <circle cx="232" cy="150" r="18" fill="#bff47b" />
                   </svg>
+
                   <span
                     class="by-lian shrink-0 text-brand-gray text-[18px] md:text-[19px] leading-none tracking-[0.04em]"
                   >
@@ -225,7 +227,6 @@
                   </span>
                 </a>
               </div>
-
               <!-- DESKTOP NAVIGATION -->
               <nav
                 aria-label="Primary"
@@ -234,10 +235,11 @@
                 <a
                   href="index.html"
                   class="text-brand-black hover:text-brand-sulu"
-                  >Home</a
                 >
+                  Home
+                </a>
 
-                <!-- WORK DROPDOWN -->
+                <!-- WORK DROPDOWN (DESKTOP) -->
                 <div class="relative group" id="desktopWorkGroup">
                   <button
                     id="desktopWorkButton"
@@ -273,22 +275,24 @@
                           href="web-design-case-studies.html"
                           class="block px-2.5 py-[6px] text-brand-black hover:bg-brand-accent/10 rounded-md text-center tracking-[0.01em]"
                           role="menuitem"
-                          >Web Design</a
                         >
+                          Web Design
+                        </a>
                       </li>
                       <li>
                         <a
                           href="collections-gardens.html"
                           class="block px-2.5 py-[6px] text-brand-black hover:bg-brand-accent/10 rounded-md text-center tracking-[0.01em]"
                           role="menuitem"
-                          >Photography</a
                         >
+                          Photography
+                        </a>
                       </li>
                     </ul>
                   </div>
                 </div>
 
-                <!-- SERVICES DROPDOWN -->
+                <!-- SERVICES DROPDOWN (DESKTOP) -->
                 <div class="relative group" id="desktopServicesGroup">
                   <button
                     id="desktopServicesButton"
@@ -324,24 +328,27 @@
                           href="bespoke-websites.html"
                           class="block px-2.5 py-[6px] text-brand-black hover:bg-brand-accent/10 rounded-md text-center tracking-[0.01em]"
                           role="menuitem"
-                          >Bespoke Websites</a
                         >
+                          Bespoke Websites
+                        </a>
                       </li>
                       <li>
                         <a
                           href="website-refresh.html"
                           class="block px-2.5 py-[6px] text-brand-black hover:bg-brand-accent/10 rounded-md text-center tracking-[0.01em]"
                           role="menuitem"
-                          >Website Refresh</a
                         >
+                          Website Refresh
+                        </a>
                       </li>
                       <li>
                         <a
                           href="index.html#pricing"
                           class="block px-2.5 py-[6px] text-brand-black hover:bg-brand-accent/10 rounded-md text-center tracking-[0.01em]"
                           role="menuitem"
-                          >Prices</a
                         >
+                          Prices
+                        </a>
                       </li>
                     </ul>
                   </div>
@@ -350,55 +357,62 @@
                 <a
                   href="about.html"
                   class="text-brand-black hover:text-brand-sulu"
-                  >About</a
                 >
-                <a
+                  About
+                </a>
+                <a aria-current="page"
                   href="contact.html"
                   class="text-brand-black hover:text-brand-sulu"
-                  aria-current="page"
-                  >Contact</a
                 >
+                  Contact
+                </a>
 
-                <!-- LANGUAGE TOGGLE -->
+                <!-- DESKTOP LANGUAGE TOGGLE -->
                 <div
-                  class="flex items-center gap-2 ml-4 text-[14px]"
+                  class="hidden lg:flex items-center rounded-full border border-brand-accent/40 bg-white/70 px-1 py-1"
                   aria-label="Language selector"
                 >
-                  <span
-                    class="text-brand-black font-semibold"
-                    aria-current="page"
+                  <a aria-current="page"
+                    href="contact.html"
+                    hreflang="en"
                     lang="en"
-                    >EN</span
+                    class="inline-flex items-center justify-center rounded-full bg-brand-sulu px-3 py-1 text-[13px] font-medium text-brand-black"
+                    >EN</a
                   >
-                  <span class="text-brand-black/60" aria-hidden="true">/</span>
+                  <span class="text-brand-black/30 text-xs" aria-hidden="true"
+                    >|</span
+                  >
                   <a
                     href="index-fr.html"
-                    lang="fr"
                     hreflang="fr"
-                    class="text-brand-black/70 hover:text-brand-sulu"
+                    lang="fr"
+                    class="inline-flex items-center justify-center rounded-full px-3 py-1 text-[13px] font-medium text-brand-black/70 transition hover:text-brand-black"
                     >FR</a
                   >
                 </div>
               </nav>
 
-              <!-- MOBILE LANGUAGE + MENU BUTTON -->
+              <!-- MOBILE / IPAD LANGUAGE + MENU BUTTON -->
               <div class="flex items-center gap-3 lg:hidden">
                 <div
-                  class="flex items-center gap-2 text-[13px] md:text-[14px]"
+                  class="flex items-center rounded-full border border-brand-accent/40 bg-white/70 px-1 py-1"
                   aria-label="Language selector"
                 >
-                  <span
-                    class="text-brand-black font-semibold"
-                    aria-current="page"
+                  <a aria-current="page"
+                    href="contact.html"
+                    hreflang="en"
                     lang="en"
-                    >EN</span
+                    class="inline-flex items-center justify-center rounded-full bg-brand-sulu px-3 py-1 text-[13px] font-medium text-brand-black"
+                    >EN</a
                   >
-                  <span class="text-brand-black/60" aria-hidden="true">/</span>
+                  <span class="text-brand-black/30 text-xs" aria-hidden="true"
+                    >|</span
+                  >
                   <a
                     href="index-fr.html"
-                    lang="fr"
                     hreflang="fr"
-                    class="text-brand-black/70 hover:text-brand-sulu"
+                    lang="fr"
+                    class="inline-flex items-center justify-center rounded-full px-3 py-1 text-[13px] font-medium text-brand-black/70 transition hover:text-brand-black"
                     >FR</a
                   >
                 </div>
@@ -412,6 +426,7 @@
                   type="button"
                 >
                   <svg
+                    xmlns="http://www.w3.org/2000/svg"
                     class="h-5 w-5"
                     fill="none"
                     viewBox="0 0 24 24"
@@ -430,9 +445,11 @@
             </div>
           </div>
         </header>
+<!-- SHARED:header-en-switch END -->
 
         <!-- MOBILE MENU -->
-        <nav
+        <!-- SHARED:menu-en START -->
+<nav
           id="siteMenu"
           class="fixed z-50 top-[var(--frame)] right-[var(--frame)] h-[calc(100dvh-2*var(--frame))] w-72 max-w-[80vw] bg-brand-carrara shadow-xl translate-x-full transition-transform duration-150"
           aria-label="Site menu"
@@ -440,6 +457,7 @@
           inert
         >
           <div class="flex h-full flex-col">
+            <!-- MOBILE MENU TOP BAR -->
             <div
               class="flex items-center justify-between p-4 border-b border-brand-accent/40"
             >
@@ -451,21 +469,24 @@
                 aria-label="Close menu"
               >
                 <svg
+                  xmlns="http://www.w3.org/2000/svg"
                   class="h-6 w-6"
                   fill="none"
                   viewBox="0 0 24 24"
                   stroke="currentColor"
+                  stroke-width="2"
+                  aria-hidden="true"
                 >
                   <path
                     stroke-linecap="round"
                     stroke-linejoin="round"
-                    stroke-width="2"
                     d="M6 18L18 6M6 6l12 12"
                   />
                 </svg>
               </button>
             </div>
 
+            <!-- MOBILE MENU LINKS -->
             <ul
               class="flex-grow overflow-y-auto px-4 py-5 space-y-2.5 text-[15px] leading-6"
             >
@@ -477,6 +498,7 @@
                 >
               </li>
 
+              <!-- WORK DISCLOSURE (MOBILE) -->
               <li>
                 <button
                   id="mobileWorkButton"
@@ -490,6 +512,7 @@
                     class="h-4 w-4 text-brand-accent transition-transform duration-150"
                     viewBox="0 0 20 20"
                     fill="currentColor"
+                    aria-hidden="true"
                   >
                     <path
                       fill-rule="evenodd"
@@ -501,7 +524,7 @@
 
                 <div
                   id="mobileWorkPanel"
-                  class="max-h-0 overflow-hidden transition-[max-height] duration-150"
+                  class="max-h-0 overflow-hidden transition-[max-height] duration-150 ease-in-out"
                   hidden
                 >
                   <ul
@@ -516,15 +539,16 @@
                     </li>
                     <li>
                       <a
-                        href="collections-gardens.html"
-                        class="block py-1.5 text-brand-black hover:text-brand-sulu"
-                        >Photography</a
-                      >
+  href="collections-gardens.html"
+  class="block py-1.5 text-brand-black hover:text-brand-sulu"
+  >Photography</a
+>
                     </li>
                   </ul>
                 </div>
               </li>
 
+              <!-- SERVICES DISCLOSURE (MOBILE) -->
               <li>
                 <button
                   id="mobileServicesButton"
@@ -538,6 +562,7 @@
                     class="h-4 w-4 text-brand-accent transition-transform duration-150"
                     viewBox="0 0 20 20"
                     fill="currentColor"
+                    aria-hidden="true"
                   >
                     <path
                       fill-rule="evenodd"
@@ -549,7 +574,7 @@
 
                 <div
                   id="mobileServicesPanel"
-                  class="max-h-0 overflow-hidden transition-[max-height] duration-150"
+                  class="max-h-0 overflow-hidden transition-[max-height] duration-150 ease-in-out"
                   hidden
                 >
                   <ul
@@ -559,22 +584,25 @@
                       <a
                         href="bespoke-websites.html"
                         class="block py-1.5 text-brand-black hover:text-brand-sulu"
-                        >Bespoke Websites</a
                       >
+                        Bespoke Websites
+                      </a>
                     </li>
                     <li>
                       <a
                         href="website-refresh.html"
                         class="block py-1.5 text-brand-black hover:text-brand-sulu"
-                        >Website Refresh</a
                       >
+                        Website Refresh
+                      </a>
                     </li>
                     <li>
                       <a
                         href="index.html#pricing"
                         class="block py-1.5 text-brand-black hover:text-brand-sulu"
-                        >Prices</a
                       >
+                        Prices
+                      </a>
                     </li>
                   </ul>
                 </div>
@@ -587,17 +615,18 @@
                   >About</a
                 >
               </li>
+
               <li>
-                <a
+                <a aria-current="page"
                   href="contact.html"
                   class="block py-1.5 text-brand-black hover:text-brand-sulu"
-                  aria-current="page"
                   >Contact</a
                 >
               </li>
             </ul>
           </div>
         </nav>
+<!-- SHARED:menu-en END -->
 
         <div
           id="menuOverlay"
