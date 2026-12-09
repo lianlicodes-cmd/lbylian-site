@@ -1,0 +1,177 @@
+<nav
+          id="siteMenu"
+          class="fixed z-50 top-[var(--frame)] right-[var(--frame)] h-[calc(100dvh-2*var(--frame))] w-72 max-w-[80vw] bg-brand-carrara shadow-xl translate-x-full transition-transform duration-150"
+          aria-label="Site menu"
+          aria-hidden="true"
+          inert
+        >
+          <div class="flex h-full flex-col">
+            <!-- MOBILE MENU TOP BAR -->
+            <div
+              class="flex items-center justify-between p-4 border-b border-brand-accent/40"
+            >
+              <span class="text-base font-display text-brand-black">Menu</span>
+              <button
+                id="menuClose"
+                type="button"
+                class="p-2 rounded-full text-brand-accent hover:bg-brand-gray/10 focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-accent/40"
+                aria-label="Close menu"
+              >
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  class="h-6 w-6"
+                  fill="none"
+                  viewBox="0 0 24 24"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  aria-hidden="true"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    d="M6 18L18 6M6 6l12 12"
+                  />
+                </svg>
+              </button>
+            </div>
+
+            <!-- MOBILE MENU LINKS -->
+            <ul
+              class="flex-grow overflow-y-auto px-4 py-5 space-y-2.5 text-[15px] leading-6"
+            >
+              <li>
+                <a
+                  href="index.html"
+                  class="block py-1.5 text-brand-black hover:text-brand-sulu"
+                  >Home</a
+                >
+              </li>
+
+              <!-- WORK DISCLOSURE (MOBILE) -->
+              <li>
+                <button
+                  id="mobileWorkButton"
+                  type="button"
+                  class="w-full flex items-center justify-between py-1.5 text-brand-black hover:text-brand-sulu"
+                  aria-expanded="false"
+                  aria-controls="mobileWorkPanel"
+                >
+                  <span>Work</span>
+                  <svg
+                    class="h-4 w-4 text-brand-accent transition-transform duration-150"
+                    viewBox="0 0 20 20"
+                    fill="currentColor"
+                    aria-hidden="true"
+                  >
+                    <path
+                      fill-rule="evenodd"
+                      d="M5.23 7.21a.75.75 0 011.06.02L10 10.17l3.71-2.94a.75.75 0 011.04 1.08l-4.23 3.35a.75.75 0 01-.94 0L5.21 8.31a.75.75 0 01.02-1.1z"
+                      clip-rule="evenodd"
+                    />
+                  </svg>
+                </button>
+
+                <div
+                  id="mobileWorkPanel"
+                  class="max-h-0 overflow-hidden transition-[max-height] duration-150 ease-in-out"
+                  hidden
+                >
+                  <ul
+                    class="pl-4 py-1 space-y-2 border-l border-brand-accent/40"
+                  >
+                    <li>
+                      <a
+                        href="web-design-case-studies.html"
+                        class="block py-1.5 text-brand-black hover:text-brand-sulu"
+                        >Web Design</a
+                      >
+                    </li>
+                    <li>
+                      <a
+  href="collections-gardens.html"
+  class="block py-1.5 text-brand-black hover:text-brand-sulu"
+  >Photography</a
+>
+                    </li>
+                  </ul>
+                </div>
+              </li>
+
+              <!-- SERVICES DISCLOSURE (MOBILE) -->
+              <li>
+                <button
+                  id="mobileServicesButton"
+                  type="button"
+                  class="w-full flex items-center justify-between py-1.5 text-brand-black hover:text-brand-sulu"
+                  aria-expanded="false"
+                  aria-controls="mobileServicesPanel"
+                >
+                  <span>Services</span>
+                  <svg
+                    class="h-4 w-4 text-brand-accent transition-transform duration-150"
+                    viewBox="0 0 20 20"
+                    fill="currentColor"
+                    aria-hidden="true"
+                  >
+                    <path
+                      fill-rule="evenodd"
+                      d="M5.23 7.21a.75.75 0 011.06.02L10 10.17l3.71-2.94a.75.75 0 011.04 1.08l-4.23 3.35a.75.75 0 01-.94 0L5.21 8.31a.75.75 0 01.02-1.1z"
+                      clip-rule="evenodd"
+                    />
+                  </svg>
+                </button>
+
+                <div
+                  id="mobileServicesPanel"
+                  class="max-h-0 overflow-hidden transition-[max-height] duration-150 ease-in-out"
+                  hidden
+                >
+                  <ul
+                    class="pl-4 py-1 space-y-2 border-l border-brand-accent/40"
+                  >
+                    <li>
+                      <a
+                        href="bespoke-websites.html"
+                        class="block py-1.5 text-brand-black hover:text-brand-sulu"
+                      >
+                        Bespoke Websites
+                      </a>
+                    </li>
+                    <li>
+                      <a
+                        href="website-refresh.html"
+                        class="block py-1.5 text-brand-black hover:text-brand-sulu"
+                      >
+                        Website Refresh
+                      </a>
+                    </li>
+                    <li>
+                      <a
+                        href="index.html#pricing"
+                        class="block py-1.5 text-brand-black hover:text-brand-sulu"
+                      >
+                        Prices
+                      </a>
+                    </li>
+                  </ul>
+                </div>
+              </li>
+
+              <li>
+                <a
+                  href="about.html"
+                  class="block py-1.5 text-brand-black hover:text-brand-sulu"
+                  >About</a
+                >
+              </li>
+
+              <li>
+                <a
+                  href="contact.html"
+                  class="block py-1.5 text-brand-black hover:text-brand-sulu"
+                  >Contact</a
+                >
+              </li>
+            </ul>
+          </div>
+        </nav>
