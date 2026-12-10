@@ -42,8 +42,10 @@ Recording: record every checked address (with a notice) or **chosen: only when t
 
 ## Decided with Lian
 - Name: **"How's your website doing?"** (page title and section heading).
-- Address box on: homepage section "Ready to make the site work harder?", and the closing sections of Bespoke ("Reveal your work.") and Refresh ("Start with the site you already have."), after the FAQ.
-- Homepage section: drop the "Share your work" button; keep Contact.
+- Homepage: the address box replaces the "Book a chat" button in the hero, under "Your work is already good. I make it easier to see." No "Book a chat" link in the hero (Lian: too soon). Contact stays in the menu and in the lower section.
+- Homepage lower section "Ready to make the site work harder?" stays exactly as it is now (Share your work and Contact). No second box.
+- Address box also in the closing sections of Bespoke ("Reveal your work.") and Refresh ("Start with the site you already have."), after the FAQ.
+- Button text: "Take a look". Subline: "Free. Takes about 30 seconds. No email needed."
 - Results on a new page, e.g. `website-check.html`.
 - Offer wording: "Want my notes on your website?"
 - Email only, with consent tickbox ("I'm happy to hear from L by Lian").
