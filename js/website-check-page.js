@@ -1,0 +1,170 @@
+/* "How's your website doing?" page (website-check.html).
+   Runs Google's PageSpeed check for the address typed in (or passed as
+   ?url=), shows four results, then offers Lian's notes by email.
+   Needs js/website-check-core.js loaded first. */
+(function () {
+  /* Free Google key, restricted to lbylian.com. Filled in Task 4. */
+  var PSI_KEY = "";
+  /* Form service key that forwards to hello@lbylian.com. Filled in Task 4. */
+  var FORM_KEY = "";
+  var FORM_ENDPOINT = "https://api.web3forms.com/submit";
+  var TIMEOUT_MS = 60000;
+
+  var W = window.WebsiteCheck;
+  var form = document.getElementById("check-form");
+  var input = document.getElementById("check-url");
+  var status = document.getElementById("check-status");
+  var retry = document.getElementById("check-retry");
+  var results = document.getElementById("check-results");
+  var notesForm = document.getElementById("notes-form");
+  var notesEmail = document.getElementById("notes-email");
+  var notesConsent = document.getElementById("notes-consent");
+  var notesError = document.getElementById("notes-error");
+  var notesDone = document.getElementById("notes-done");
+  if (!W || !form) return;
+
+  var last = null; /* { url, summary } of the latest successful check */
+  var running = false;
+
+  function show(el, on) {
+    el.hidden = !on;
+  }
+
+  function fill(kind, value, text) {
+    results.querySelector('[data-result="' + kind + '"]').textContent = value;
+    results.querySelector('[data-message="' + kind + '"]').textContent = text;
+  }
+
+  function render(summary) {
+    fill("speed", summary.speed, W.scoreMessage("speed", summary.speed));
+    fill(
+      "photos",
+      summary.imageSavingsMB > 0 ? summary.imageSavingsMB + " MB" : "0 MB",
+      W.scoreMessage("photos", summary.imageSavingsMB)
+    );
+    fill(
+      "accessibility",
+      summary.accessibility,
+      W.scoreMessage("accessibility", summary.accessibility)
+    );
+    fill("seo", summary.seo, W.scoreMessage("seo", summary.seo));
+  }
+
+  function fail(reason) {
+    status.textContent = W.errorMessage(reason);
+    show(retry, true);
+  }
+
+  function run(raw) {
+    if (running) return;
+    var url = W.normaliseUrl(raw);
+    show(retry, false);
+    show(results, false);
+    if (!url) {
+      status.textContent = W.errorMessage(400);
+      input.focus();
+      return;
+    }
+    input.value = url;
+    try {
+      history.replaceState(null, "", "?url=" + encodeURIComponent(url));
+    } catch (e) {}
+
+    running = true;
+    status.textContent = "Having a look…";
+    var controller = new AbortController();
+    var timer = setTimeout(function () {
+      controller.abort();
+    }, TIMEOUT_MS);
+
+    fetch(W.buildPsiUrl(url, PSI_KEY), { signal: controller.signal })
+      .then(function (res) {
+        if (!res.ok) throw { status: res.status };
+        return res.json();
+      })
+      .then(function (json) {
+        var summary = W.summarise(json);
+        last = { url: url, summary: summary };
+        render(summary);
+        status.textContent = "Here's how " + new URL(url).hostname + " is doing.";
+        show(results, true);
+      })
+      .catch(function (err) {
+        if (err && err.name === "AbortError") fail("timeout");
+        else if (err && typeof err.status === "number") fail(err.status);
+        else fail("network");
+      })
+      .finally(function () {
+        clearTimeout(timer);
+        running = false;
+      });
+  }
+
+  form.addEventListener("submit", function (e) {
+    e.preventDefault();
+    run(input.value);
+  });
+  retry.addEventListener("click", function () {
+    run(input.value);
+  });
+
+  /* Arriving from a box on another page: start straight away. */
+  var fromBox = new URLSearchParams(location.search).get("url");
+  if (fromBox) {
+    input.value = fromBox;
+    run(fromBox);
+  }
+
+  /* Notes request: only sent when the visitor asks, with consent. */
+  if (notesForm) {
+    notesEmail.addEventListener("input", function () {
+      notesError.textContent = "";
+    });
+    notesConsent.addEventListener("change", function () {
+      notesError.textContent = "";
+    });
+    notesForm.addEventListener("submit", function (e) {
+      e.preventDefault();
+      var problem = W.validateEmailForm({
+        email: notesEmail.value,
+        consent: notesConsent.checked,
+      });
+      if (problem) {
+        notesError.textContent = problem;
+        return;
+      }
+      if (!last) return;
+      var s = last.summary;
+      var body = {
+        access_key: FORM_KEY,
+        subject: "Website notes request: " + last.url,
+        from_name: "L by Lian website check",
+        email: notesEmail.value.trim(),
+        website: last.url,
+        speed: s.speed,
+        accessibility: s.accessibility,
+        seo: s.seo,
+        image_savings_mb: s.imageSavingsMB,
+        consent: "yes",
+        botcheck: notesForm.elements.botcheck.checked,
+      };
+      notesError.textContent = "Sending…";
+      fetch(FORM_ENDPOINT, {
+        method: "POST",
+        headers: { "Content-Type": "application/json", Accept: "application/json" },
+        body: JSON.stringify(body),
+      })
+        .then(function (res) {
+          if (!res.ok) throw new Error("form " + res.status);
+          notesError.textContent = "";
+          show(notesForm, false);
+          show(notesDone, true);
+          notesDone.focus();
+        })
+        .catch(function () {
+          notesError.textContent =
+            "Something went wrong. You can email me at hello@lbylian.com.";
+        });
+    });
+  }
+})();
