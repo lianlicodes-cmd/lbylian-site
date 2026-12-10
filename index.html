@@ -1115,12 +1115,17 @@ Web Design for UK Garden & Landscape Designers | L by Lian
                 foundations to help the right clients find you.
               </p>
 
-              <a
-                href="contact.html"
-                class="mt-10 md:mt-12 inline-flex items-center justify-center px-5 h-11 rounded-full bg-brand-sulu text-brand-black text-[15px] leading-none whitespace-nowrap font-display shadow-sm hover:bg-brand-sulu/90 active:translate-y-[1px] focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-black/40 transition"
-              >
-                Book a chat
-              </a>
+              <!-- Website check box: js/check-box.js sends visitors to website-check.html -->
+              <form class="check-box mt-16 md:mt-20" novalidate>
+                <h2 class="check-box-title">How&rsquo;s your website doing?</h2>
+                <div class="check-box-row">
+                  <label for="check-url-home" class="sr-only">Your website address</label>
+                  <input id="check-url-home" name="url" type="text" inputmode="url" autocomplete="url" placeholder="yourgardens.co.uk" class="check-box-input" />
+                  <button type="submit" class="check-box-button">Take a look</button>
+                </div>
+                <p class="check-box-note">Free. Takes about 30 seconds. No email needed.</p>
+                <p class="check-box-error" role="alert"></p>
+              </form>
               </div>
             </div>
           </div>
@@ -2652,5 +2657,7 @@ Web Design for UK Garden & Landscape Designers | L by Lian
     </div>
 
 
+    <script src="js/website-check-core.js" defer></script>
+    <script src="js/check-box.js" defer></script>
   </body>
 </html>
