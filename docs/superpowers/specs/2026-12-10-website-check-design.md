@@ -47,6 +47,7 @@ Recording: record every checked address (with a notice) or **chosen: only when t
 - Results on a new page, e.g. `website-check.html`.
 - Offer wording: "Want my notes on your website?"
 - Email only, with consent tickbox ("I'm happy to hear from L by Lian").
+- Reply promise under the email box: "I'll reply within 3 working days."
 
 ## Calls made by Claude (Lian can override)
 - Results come from Google's PageSpeed Insights API v5 (mobile): performance score, accessibility score, SEO score, and possible image savings (sum of image-related audit savings, shown in MB).
@@ -64,6 +65,3 @@ Recording: record every checked address (with a notice) or **chosen: only when t
 - Exact layout within the brand, reusing existing card and button styles.
 - Which image audits to sum, and rounding.
 - Testing with a few real garden designer sites, including Squarespace ones.
-
-## Open for Lian
-- How soon she promises to reply with notes (shown under the email box).
