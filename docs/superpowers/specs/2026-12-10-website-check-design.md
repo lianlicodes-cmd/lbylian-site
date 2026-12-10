@@ -1,6 +1,6 @@
 # "How's your website doing?" website check: design
 
-Date: 10 December 2026. Agreed with Lian in chat.
+Date: 10 December 2026. Agreed with Lian in chat. Approved 10 Dec 2026.
 
 ## Intent and why
 - Garden and landscape designers are curious about their own websites. A quick, free check invites them to try something on lbylian.com and, if they want, ask Lian for her notes.
@@ -45,6 +45,7 @@ Recording: record every checked address (with a notice) or **chosen: only when t
 - Homepage: the address box replaces the "Book a chat" button in the hero, under "Your work is already good. I make it easier to see." No "Book a chat" link in the hero (Lian: too soon). Contact stays in the menu and in the lower section.
 - Homepage lower section "Ready to make the site work harder?" stays exactly as it is now (Share your work and Contact). No second box.
 - Address box also in the closing sections of Bespoke ("Reveal your work.") and Refresh ("Start with the site you already have."), after the FAQ.
+- Generous breathing space between "Designed to reflect your work beautifully…" and "How's your website doing?" in the hero (Lian, on approval). The check must read as its own calm moment, not crammed under the intro.
 - Button text: "Take a look". Subline: "Free. Takes about 30 seconds. No email needed."
 - Results on a new page, e.g. `website-check.html`.
 - Offer wording: "Want my notes on your website?"
