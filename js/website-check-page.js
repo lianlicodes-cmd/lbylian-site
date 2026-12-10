@@ -4,7 +4,7 @@
    Needs js/website-check-core.js loaded first. */
 (function () {
   /* Free Google key, restricted to lbylian.com. Filled in Task 4. */
-  var PSI_KEY = "";
+  var PSI_KEY = "AIzaSyA85ueUhwUBB-7A4TjRuD0W6HVjMtFLGGE";
   /* Form service key that forwards to hello@lbylian.com. Filled in Task 4. */
   var FORM_KEY = "";
   var FORM_ENDPOINT = "https://api.web3forms.com/submit";
