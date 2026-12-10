@@ -1,0 +1,13 @@
+{
+  "lighthouseResult": {
+    "categories": {
+      "performance": { "score": 0.63 },
+      "accessibility": { "score": 1 },
+      "seo": { "score": 0.92 }
+    },
+    "audits": {
+      "image-delivery-insight": { "details": { "overallSavingsBytes": 524288 } },
+      "uses-optimized-images": { "details": { "overallSavingsBytes": 400000 } }
+    }
+  }
+}
