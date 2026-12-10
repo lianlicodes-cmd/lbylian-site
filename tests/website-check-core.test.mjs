@@ -39,9 +39,6 @@ test("buildPsiUrl asks Google for mobile scores in three categories", () => {
   );
   for (const part of [
     "strategy=mobile",
-    "category=performance",
-    "category=accessibility",
-    "category=seo",
     "key=K",
     "url=" + encodeURIComponent("https://a.com/"),
   ]) {
@@ -62,6 +59,7 @@ test("summarise with no image audits gives 0 MB", () => {
     accessibility: 86,
     seo: 92,
     imageSavingsMB: 0,
+    unreachable: false,
   });
 });
 test("summarise prefers the newer image insight", () => {
@@ -111,4 +109,61 @@ test("validateEmailForm", () => {
     "That email doesn't look right."
   );
   assert.equal(W.validateEmailForm({ email: "a@b.co", consent: true }), null);
+});
+
+test("buildPsiUrl uses Google's capitalised category names", () => {
+  const u = W.buildPsiUrl("https://a.com/", "K");
+  for (const c of ["PERFORMANCE", "ACCESSIBILITY", "SEO"]) {
+    assert.ok(u.includes("category=" + c), c);
+  }
+});
+test("summarise marks missing scores as null, not 0", () => {
+  const s = W.summarise({
+    lighthouseResult: { categories: { performance: { score: null } }, audits: {} },
+  });
+  assert.equal(s.speed, null);
+  assert.equal(s.accessibility, null);
+  assert.equal(s.seo, null);
+});
+test("summarise flags a page Google could not open", () => {
+  assert.equal(
+    W.summarise({
+      lighthouseResult: {
+        runtimeError: { code: "FAILED_DOCUMENT_REQUEST" },
+        categories: {},
+        audits: {},
+      },
+    }).unreachable,
+    true
+  );
+  assert.equal(W.summarise({}).unreachable, true);
+  assert.equal(W.summarise(psi(0.5, 0.5, 0.5)).unreachable, false);
+});
+test("summarise adds up insight items when the total is missing", () => {
+  const s = W.summarise(
+    psi(0.5, 0.5, 0.5, {
+      "image-delivery-insight": {
+        details: { items: [{ wastedBytes: 1048576 }, { wastedBytes: 524288 }] },
+      },
+    })
+  );
+  assert.equal(s.imageSavingsMB, 1.5);
+});
+test("scoreMessage for a missing score", () => {
+  assert.equal(W.scoreMessage("speed", null), "Google couldn't measure this one.");
+});
+test("errorMessage for a site Google can't open", () => {
+  assert.equal(
+    W.errorMessage("unreachable"),
+    "I couldn't open that website. Please check the address and try again."
+  );
+});
+test("isUnreachableError spots Google's page-load failures", () => {
+  assert.equal(
+    W.isUnreachableError({ error: { message: "Lighthouse returned error: FAILED_DOCUMENT_REQUEST. Lighthouse was unable to reliably load the page" } }),
+    true
+  );
+  assert.equal(W.isUnreachableError({ error: { message: "DNS_FAILURE" } }), true);
+  assert.equal(W.isUnreachableError({ error: { message: "Quota exceeded" } }), false);
+  assert.equal(W.isUnreachableError(null), false);
 });

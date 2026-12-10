@@ -31,40 +31,60 @@
     var params = new URLSearchParams();
     params.append("url", siteUrl);
     params.append("strategy", "mobile");
-    params.append("category", "performance");
-    params.append("category", "accessibility");
-    params.append("category", "seo");
+    params.append("category", "PERFORMANCE");
+    params.append("category", "ACCESSIBILITY");
+    params.append("category", "SEO");
     if (apiKey) params.append("key", apiKey);
     return API + "?" + params.toString();
   }
 
+  /* Bytes an audit says could be saved: its total if given, otherwise
+     the sum of its items (newer Lighthouse insights may only list items). */
   function savingsBytes(audit) {
     var d = audit && audit.details;
-    return d && typeof d.overallSavingsBytes === "number"
-      ? d.overallSavingsBytes
-      : 0;
+    if (!d) return 0;
+    if (typeof d.overallSavingsBytes === "number") return d.overallSavingsBytes;
+    return (d.items || []).reduce(function (sum, item) {
+      return sum + (item && typeof item.wastedBytes === "number" ? item.wastedBytes : 0);
+    }, 0);
   }
 
-  /* Picks the four numbers shown on the page out of Google's reply. */
+  var UNREACHABLE = /FAILED_DOCUMENT_REQUEST|ERRORED_DOCUMENT_REQUEST|DNS_FAILURE|NO_FCP|NOT_HTML|PROTOCOL_TIMEOUT/;
+
+  /* True when Google's error reply means it couldn't open the website. */
+  function isUnreachableError(body) {
+    var msg = body && body.error && body.error.message;
+    return typeof msg === "string" && UNREACHABLE.test(msg);
+  }
+
+  /* Picks the four numbers shown on the page out of Google's reply.
+     A score Google couldn't measure is null, never 0. */
   function summarise(psi) {
-    var lh = (psi && psi.lighthouseResult) || {};
+    var lh = (psi && psi.lighthouseResult) || null;
+    if (!lh) lh = { missing: true };
     var cats = lh.categories || {};
     var audits = lh.audits || {};
     function score(name) {
       var c = cats[name];
-      return c && typeof c.score === "number" ? Math.round(c.score * 100) : 0;
+      return c && typeof c.score === "number" ? Math.round(c.score * 100) : null;
     }
     var bytes = audits["image-delivery-insight"]
       ? savingsBytes(audits["image-delivery-insight"])
       : LEGACY_IMAGE_AUDITS.reduce(function (sum, id) {
           return sum + savingsBytes(audits[id]);
         }, 0);
-    return {
+    var result = {
       speed: score("performance"),
       accessibility: score("accessibility"),
       seo: score("seo"),
       imageSavingsMB: Math.round((bytes / 1048576) * 10) / 10,
     };
+    result.unreachable = Boolean(
+      lh.missing ||
+        lh.runtimeError ||
+        (result.speed === null && result.accessibility === null && result.seo === null)
+    );
+    return result;
   }
 
   var MESSAGES = {
@@ -88,6 +108,9 @@
   /* One plain line under each result. Bands follow Lighthouse:
      90 and over good, 50 to 89 middling, under 50 low. */
   function scoreMessage(kind, value) {
+    if (value === null || value === undefined) {
+      return "Google couldn't measure this one.";
+    }
     if (kind === "photos") {
       return value > 0
         ? "Could be saved. Lighter photos load faster and look just as good."
@@ -100,6 +123,9 @@
   function errorMessage(status) {
     if (status === 400) {
       return "I couldn't check that address. Please check it's your full website address, for example yourgardens.co.uk.";
+    }
+    if (status === "unreachable") {
+      return "I couldn't open that website. Please check the address and try again.";
     }
     if (status === "timeout") {
       return "That took longer than expected. Please try again in a moment.";
@@ -125,6 +151,7 @@
     summarise: summarise,
     scoreMessage: scoreMessage,
     errorMessage: errorMessage,
+    isUnreachableError: isUnreachableError,
     validateEmailForm: validateEmailForm,
   };
   if (typeof module !== "undefined" && module.exports) module.exports = api;

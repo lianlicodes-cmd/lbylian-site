@@ -31,7 +31,8 @@
   }
 
   function fill(kind, value, text) {
-    results.querySelector('[data-result="' + kind + '"]').textContent = value;
+    results.querySelector('[data-result="' + kind + '"]').textContent =
+      value === null ? "Not available" : value;
     results.querySelector('[data-message="' + kind + '"]').textContent = text;
   }
 
@@ -79,11 +80,20 @@
 
     fetch(W.buildPsiUrl(url, PSI_KEY), { signal: controller.signal })
       .then(function (res) {
-        if (!res.ok) throw { status: res.status };
-        return res.json();
+        if (res.ok) return res.json();
+        return res
+          .json()
+          .catch(function () {
+            return null;
+          })
+          .then(function (body) {
+            if (res.status === 403) console.warn("PageSpeed key problem", body);
+            throw { status: W.isUnreachableError(body) ? "unreachable" : res.status };
+          });
       })
       .then(function (json) {
         var summary = W.summarise(json);
+        if (summary.unreachable) throw { status: "unreachable" };
         last = { url: url, summary: summary };
         render(summary);
         status.textContent = "Here's how " + new URL(url).hostname + " is doing.";
@@ -91,7 +101,7 @@
       })
       .catch(function (err) {
         if (err && err.name === "AbortError") fail("timeout");
-        else if (err && typeof err.status === "number") fail(err.status);
+        else if (err && err.status !== undefined) fail(err.status);
         else fail("network");
       })
       .finally(function () {
