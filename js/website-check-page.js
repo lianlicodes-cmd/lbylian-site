@@ -22,6 +22,7 @@
 
   /* Counts seconds up while Google works; never promises an end time. */
   function startTimer() {
+    if (!progress || !seconds) return; /* an older copy of the page without the timer */
     var start = Date.now();
     seconds.textContent = "0";
     show(progress, true);
@@ -31,6 +32,7 @@
   }
   function stopTimer() {
     clearInterval(ticker);
+    if (!progress) return;
     show(progress, false);
   }
   var notesForm = document.getElementById("notes-form");
@@ -89,7 +91,7 @@
     } catch (e) {}
 
     running = true;
-    status.textContent = "Having a look…";
+    status.textContent = "Having a look\u2026";
     startTimer();
     var controller = new AbortController();
     var timer = setTimeout(function () {
@@ -177,7 +179,7 @@
         consent: "yes",
         botcheck: notesForm.elements.botcheck.checked,
       };
-      notesError.textContent = "Sending…";
+      notesError.textContent = "Sending\u2026";
       fetch(FORM_ENDPOINT, {
         method: "POST",
         headers: { "Content-Type": "application/json", Accept: "application/json" },
