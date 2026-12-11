@@ -82,6 +82,7 @@
     var url = W.normaliseUrl(raw);
     show(retry, false);
     show(results, false);
+    status.classList.remove("is-results");
     if (typeof hideBar === "function") hideBar();
     if (!url) {
       status.textContent = W.errorMessage(400);
@@ -119,7 +120,8 @@
         if (summary.unreachable) throw { status: "unreachable" };
         last = { url: url, summary: summary };
         render(summary);
-        status.textContent = "Here's how " + new URL(url).hostname + " is doing.";
+        status.textContent = "Your results";
+        status.classList.add("is-results");
         show(results, true);
         if (typeof scheduleBar === "function") scheduleBar();
       })
