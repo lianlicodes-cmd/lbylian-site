@@ -220,7 +220,6 @@
           setTimeout(hideBar, 5000);
         } else {
           hideBar();
-          notesDone.focus();
         }
       })
       .catch(function () {
