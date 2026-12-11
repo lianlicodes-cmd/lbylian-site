@@ -40,7 +40,6 @@
   }
   var notesForm = document.getElementById("notes-form");
   var notesEmail = document.getElementById("notes-email");
-  var notesConsent = document.getElementById("notes-consent");
   var notesError = document.getElementById("notes-error");
   var notesDone = document.getElementById("notes-done");
   if (!W || !form) return;
@@ -83,6 +82,7 @@
     var url = W.normaliseUrl(raw);
     show(retry, false);
     show(results, false);
+    if (typeof hideBar === "function") hideBar();
     if (!url) {
       status.textContent = W.errorMessage(400);
       input.focus();
@@ -121,6 +121,7 @@
         render(summary);
         status.textContent = "Here's how " + new URL(url).hostname + " is doing.";
         show(results, true);
+        if (typeof scheduleBar === "function") scheduleBar();
       })
       .catch(function (err) {
         if (err && err.name === "AbortError") fail("timeout");
@@ -149,56 +150,105 @@
     run(fromBox);
   }
 
-  /* Notes request: only sent when the visitor asks, with consent. */
-  if (notesForm) {
-    notesEmail.addEventListener("input", function () {
-      notesError.textContent = "";
-    });
-    notesConsent.addEventListener("change", function () {
-      notesError.textContent = "";
-    });
-    notesForm.addEventListener("submit", function (e) {
-      e.preventDefault();
-      var problem = W.validateEmailForm({
-        email: notesEmail.value,
-        consent: notesConsent.checked,
+  /* Notes request: only sent when the visitor asks. Two ways in: the bar
+     that fades in at the bottom, and the form under the results. */
+  var bar = document.getElementById("notes-bar");
+  var barForm = document.getElementById("notes-bar-form");
+  var barEmail = document.getElementById("notes-bar-email");
+  var barError = document.getElementById("notes-bar-error");
+  var barNote = document.getElementById("notes-bar-note");
+  var barClose = document.getElementById("notes-bar-close");
+  var BAR_DELAY_MS = 6000;
+  var barTimer = null;
+  var barDismissed = false;
+  var notesSent = false;
+
+  function hideBar() {
+    clearTimeout(barTimer);
+    if (!bar) return;
+    bar.classList.remove("is-shown");
+    show(bar, false);
+  }
+  function scheduleBar() {
+    clearTimeout(barTimer);
+    if (!bar || barDismissed || notesSent) return;
+    barTimer = setTimeout(function () {
+      show(bar, true);
+      requestAnimationFrame(function () {
+        bar.classList.add("is-shown");
       });
-      if (problem) {
-        notesError.textContent = problem;
-        return;
-      }
-      if (!last) return;
-      var s = last.summary;
-      var body = {
+    }, BAR_DELAY_MS);
+  }
+
+  function sendNotes(email, botcheck, errorEl) {
+    var problem = W.validateEmailForm({ email: email });
+    if (problem) {
+      errorEl.textContent = problem;
+      return;
+    }
+    if (!last) return;
+    var s = last.summary;
+    errorEl.textContent = "Sending\u2026";
+    fetch(FORM_ENDPOINT, {
+      method: "POST",
+      headers: { "Content-Type": "application/json", Accept: "application/json" },
+      body: JSON.stringify({
         access_key: FORM_KEY,
         subject: "Website notes request: " + last.url,
         from_name: "L by Lian website check",
-        email: notesEmail.value.trim(),
+        email: email.trim(),
         website: last.url,
         speed: s.speed,
         accessibility: s.accessibility,
         seo: s.seo,
         image_savings_mb: s.imageSavingsMB,
-        consent: "yes",
-        botcheck: notesForm.elements.botcheck.checked,
-      };
-      notesError.textContent = "Sending\u2026";
-      fetch(FORM_ENDPOINT, {
-        method: "POST",
-        headers: { "Content-Type": "application/json", Accept: "application/json" },
-        body: JSON.stringify(body),
-      })
-        .then(function (res) {
-          if (!res.ok) throw new Error("form " + res.status);
-          notesError.textContent = "";
+        botcheck: botcheck,
+      }),
+    })
+      .then(function (res) {
+        if (!res.ok) throw new Error("form " + res.status);
+        notesSent = true;
+        errorEl.textContent = "";
+        if (notesForm) {
           show(notesForm, false);
           show(notesDone, true);
+        }
+        if (bar && !bar.hidden) {
+          show(barForm, false);
+          barNote.textContent = "";
+          barError.textContent = "Thank you. I\u2019ll reply within 3 working days.";
+          setTimeout(hideBar, 5000);
+        } else {
+          hideBar();
           notesDone.focus();
-        })
-        .catch(function () {
-          notesError.textContent =
-            "Something went wrong. You can email me at hello@lbylian.com.";
-        });
+        }
+      })
+      .catch(function () {
+        errorEl.textContent =
+          "Something went wrong. You can email me at hello@lbylian.com.";
+      });
+  }
+
+  if (notesForm) {
+    notesEmail.addEventListener("input", function () {
+      notesError.textContent = "";
+    });
+    notesForm.addEventListener("submit", function (e) {
+      e.preventDefault();
+      sendNotes(notesEmail.value, notesForm.elements.botcheck.checked, notesError);
+    });
+  }
+  if (bar) {
+    barEmail.addEventListener("input", function () {
+      barError.textContent = "";
+    });
+    barForm.addEventListener("submit", function (e) {
+      e.preventDefault();
+      sendNotes(barEmail.value, barForm.elements.botcheck.checked, barError);
+    });
+    barClose.addEventListener("click", function () {
+      barDismissed = true;
+      hideBar();
     });
   }
 })();

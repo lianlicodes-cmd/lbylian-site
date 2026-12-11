@@ -100,10 +100,9 @@ test("errorMessage is calm and specific", () => {
 });
 
 test("validateEmailForm", () => {
-  assert.equal(
-    W.validateEmailForm({ email: "a@b.co", consent: false }),
-    "Please tick the box so I can reply."
-  );
+  assert.equal(W.validateEmailForm({ email: "a@b.co" }), null);
+  assert.equal(W.validateEmailForm({ email: "  a@b.co  " }), null);
+  assert.equal(W.validateEmailForm({ email: "" }), "That email doesn't look right.");
   assert.equal(
     W.validateEmailForm({ email: "nope", consent: true }),
     "That email doesn't look right."

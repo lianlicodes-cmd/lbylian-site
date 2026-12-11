@@ -141,7 +141,6 @@
     if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
       return "That email doesn't look right.";
     }
-    if (!form.consent) return "Please tick the box so I can reply.";
     return null;
   }
 

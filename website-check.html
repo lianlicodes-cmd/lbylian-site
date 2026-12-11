@@ -30,6 +30,44 @@
     <link rel="stylesheet" href="css/site.css" />
     <style>
 
+      /* Notes bar at the bottom of the screen */
+      .notes-bar {
+        position: fixed;
+        z-index: 60;
+        left: calc(var(--frame) + 12px);
+        right: calc(var(--frame) + 12px);
+        bottom: calc(var(--frame) + 12px);
+        display: flex;
+        justify-content: center;
+        opacity: 0;
+        transform: translateY(12px);
+        transition: opacity 600ms ease-out, transform 600ms ease-out;
+      }
+      .notes-bar[hidden] { display: none; }
+      .notes-bar.is-shown { opacity: 1; transform: none; }
+      .notes-bar-inner {
+        width: 100%;
+        max-width: 40rem;
+        background: #f1f2ec;
+        border: 2px solid #bff47b;
+        border-radius: 1.25rem;
+        padding: 1rem 1.25rem;
+        box-shadow: 0 12px 32px rgba(0, 6, 61, 0.15);
+      }
+      .notes-bar-close {
+        font-size: 1.6rem;
+        line-height: 1;
+        width: 2.25rem;
+        height: 2.25rem;
+        border-radius: 999px;
+        color: #00063d;
+        flex: none;
+      }
+      .notes-bar-close:focus-visible { outline: 2px solid #00063d; outline-offset: 2px; }
+      @media (prefers-reduced-motion: reduce) {
+        .notes-bar { transition: none; transform: none; }
+      }
+
       /* Waiting squares: twelve lime squares light up one after another, then loop */
       .check-squares {
         display: flex;
@@ -674,12 +712,9 @@
                     </div>
                     <!-- Honeypot for spam bots: real visitors never see it -->
                     <input type="checkbox" name="botcheck" class="hidden" tabindex="-1" autocomplete="off" />
-                    <label class="mt-4 flex items-start gap-3 text-sm text-brand-black">
-                      <input id="notes-consent" name="consent" type="checkbox" class="mt-1 h-4 w-4" />
-                      <span>I&rsquo;m happy to hear from L by Lian</span>
-                    </label>
+                    <p class="mt-3 text-sm text-black/60">I&rsquo;ll only use your email to send your notes.</p>
                     <p id="notes-error" class="mt-3 text-sm text-brand-black" role="alert"></p>
-                    <p class="mt-2 text-sm text-black/60">I&rsquo;ll reply within 3 working days.</p>
+                    <p class="mt-1 text-sm text-black/60">I&rsquo;ll reply within 3 working days.</p>
                   </form>
                   <p id="notes-done" class="mt-6 text-brand-black" hidden tabindex="-1">
                     Thank you. I&rsquo;ll reply within 3 working days.
@@ -697,6 +732,40 @@
               </section>
             </div>
           </div>
+        <!-- Notes bar: fades in at the bottom of the screen about 6 seconds after
+             results appear, so the offer is in view without scrolling.
+             js/website-check-page.js controls it. Same sending as the form above. -->
+        <div id="notes-bar" class="notes-bar" role="region" aria-label="Notes on your website" hidden>
+          <div class="notes-bar-inner">
+            <div class="flex items-start justify-between gap-4">
+              <p class="font-display text-[16px] md:text-[18px] text-brand-black leading-snug">
+                Want Lian to write 3 notes about your website?
+              </p>
+              <button id="notes-bar-close" type="button" class="notes-bar-close" aria-label="Close">&times;</button>
+            </div>
+            <form id="notes-bar-form" class="mt-3 flex flex-col sm:flex-row gap-2" novalidate>
+              <label for="notes-bar-email" class="sr-only">Your email</label>
+              <input
+                id="notes-bar-email"
+                name="email"
+                type="email"
+                autocomplete="email"
+                placeholder="your email"
+                class="w-full sm:flex-1 h-11 rounded-full bg-white px-5 text-[15px] text-brand-black ring-1 ring-brand-black/20 focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-black/50"
+              />
+              <input type="checkbox" name="botcheck" class="hidden" tabindex="-1" autocomplete="off" />
+              <button
+                type="submit"
+                class="h-11 px-6 rounded-full bg-brand-black text-white font-display text-[15px] hover:bg-brand-black/90 focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-black/40 transition"
+              >
+                Send
+              </button>
+            </form>
+            <p id="notes-bar-error" class="mt-2 text-sm text-brand-black" role="alert"></p>
+            <p id="notes-bar-note" class="mt-1 text-xs text-black/60">I&rsquo;ll only use your email to send your notes.</p>
+          </div>
+        </div>
+
         <!-- Back to top -->
           <button
             id="backToTop"
