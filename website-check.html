@@ -30,6 +30,27 @@
     <link rel="stylesheet" href="css/site.css" />
     <style>
 
+      /* Waiting timer: twelve lime squares light up one after another, then loop */
+      .check-squares {
+        display: flex;
+        gap: 6px;
+      }
+      .check-squares span {
+        width: 1.95mm;
+        height: 1.95mm;
+        background: #bff47b;
+        opacity: 0.25;
+        animation: check-square 2.4s linear infinite;
+        animation-delay: calc(var(--i) * 0.2s);
+      }
+      @keyframes check-square {
+        0%, 100% { opacity: 0.25; }
+        8%, 40% { opacity: 1; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .check-squares { display: none; }
+      }
+
       /* Dotted lime rule, copied from index.html (each page keeps its own copy, see CLAUDE.md) */
       .rule-squares {
         --sq: 1.5mm;
@@ -578,6 +599,12 @@
 
               <!-- Status and results: filled in by js/website-check-page.js -->
               <div id="check-status" class="text-brand-black" role="status" aria-live="polite"></div>
+              <!-- Timer while Google runs: seconds count up, lime squares light in turn.
+                   Hidden from screen readers; the status line above says "Having a look…". -->
+              <div id="check-progress" class="mt-4" hidden aria-hidden="true">
+                <p class="text-sm text-black/60"><span id="check-seconds">0</span> seconds</p>
+                <div class="check-squares mt-3"><span style="--i:0"></span><span style="--i:1"></span><span style="--i:2"></span><span style="--i:3"></span><span style="--i:4"></span><span style="--i:5"></span><span style="--i:6"></span><span style="--i:7"></span><span style="--i:8"></span><span style="--i:9"></span><span style="--i:10"></span><span style="--i:11"></span></div>
+              </div>
               <button
                 id="check-retry"
                 type="button"

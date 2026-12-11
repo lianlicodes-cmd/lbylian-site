@@ -16,6 +16,23 @@
   var status = document.getElementById("check-status");
   var retry = document.getElementById("check-retry");
   var results = document.getElementById("check-results");
+  var progress = document.getElementById("check-progress");
+  var seconds = document.getElementById("check-seconds");
+  var ticker = null;
+
+  /* Counts seconds up while Google works; never promises an end time. */
+  function startTimer() {
+    var start = Date.now();
+    seconds.textContent = "0";
+    show(progress, true);
+    ticker = setInterval(function () {
+      seconds.textContent = Math.floor((Date.now() - start) / 1000);
+    }, 1000);
+  }
+  function stopTimer() {
+    clearInterval(ticker);
+    show(progress, false);
+  }
   var notesForm = document.getElementById("notes-form");
   var notesEmail = document.getElementById("notes-email");
   var notesConsent = document.getElementById("notes-consent");
@@ -73,6 +90,7 @@
 
     running = true;
     status.textContent = "Having a look…";
+    startTimer();
     var controller = new AbortController();
     var timer = setTimeout(function () {
       controller.abort();
@@ -106,6 +124,7 @@
       })
       .finally(function () {
         clearTimeout(timer);
+        stopTimer();
         running = false;
       });
   }
