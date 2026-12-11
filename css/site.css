@@ -405,3 +405,44 @@ html { background-color: #f1f2ec; }
 .check-box-error:empty {
   display: none;
 }
+
+/* ============================================================
+   "SAY HELLO" SIDE TAB (added to every page through the shared footer)
+   Desktop and tablet only; hidden on the Contact page.
+   ============================================================ */
+.say-hello-tab {
+  display: none;
+}
+@media (min-width: 768px) {
+  .say-hello-tab {
+    display: block;
+    position: fixed;
+    z-index: 45;
+    right: var(--frame, 2mm);
+    top: 50%;
+    transform: translateY(-50%);
+    writing-mode: vertical-rl;
+    background: #00063d;
+    color: #fff;
+    font-family: "Syne", system-ui, -apple-system, "Segoe UI", sans-serif;
+    font-weight: 500;
+    font-size: 15px;
+    letter-spacing: 0.04em;
+    padding: 1.1rem 0.6rem;
+    border-radius: 0.75rem 0 0 0.75rem;
+    border: 2px solid #bff47b;
+    border-right: 0;
+    transition: background-color 150ms ease-out, padding 150ms ease-out;
+  }
+  .say-hello-tab:hover {
+    background: #050b55;
+    padding-right: 0.8rem;
+  }
+  .say-hello-tab:focus-visible {
+    outline: 3px solid #05e0e9;
+    outline-offset: 2px;
+  }
+}
+html:has(link[rel="canonical"][href$="/contact.html"]) .say-hello-tab {
+  display: none;
+}
