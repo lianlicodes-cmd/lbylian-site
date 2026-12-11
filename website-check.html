@@ -30,25 +30,28 @@
     <link rel="stylesheet" href="css/site.css" />
     <style>
 
-      /* Waiting timer: twelve lime squares light up one after another, then loop */
+      /* Waiting squares: twelve lime squares light up one after another, then loop */
       .check-squares {
         display: flex;
-        gap: 6px;
+        gap: 8px;
+      }
+      .check-squares[hidden] {
+        display: none;
       }
       .check-squares span {
-        width: 1.95mm;
-        height: 1.95mm;
+        width: 14px;
+        height: 14px;
         background: #bff47b;
-        opacity: 0.25;
+        opacity: 0.35;
         animation: check-square 2.4s linear infinite;
         animation-delay: calc(var(--i) * 0.2s);
       }
       @keyframes check-square {
-        0%, 100% { opacity: 0.25; }
-        8%, 40% { opacity: 1; }
+        0%, 100% { opacity: 0.35; }
+        8%, 40% { opacity: 1; background: #9bd94f; }
       }
       @media (prefers-reduced-motion: reduce) {
-        .check-squares { display: none; }
+        .check-squares span { animation: none; opacity: 1; }
       }
 
       /* Dotted lime rule, copied from index.html (each page keeps its own copy, see CLAUDE.md) */
@@ -585,12 +588,16 @@
                   class="w-full sm:flex-1 h-12 rounded-full bg-white px-5 text-[15px] text-brand-black ring-1 ring-brand-black/20 focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-black/50"
                 />
                 <button
+                  id="check-button"
                   type="submit"
                   class="h-12 px-6 rounded-full bg-brand-accent text-brand-black font-display text-[15px] whitespace-nowrap hover:bg-brand-accent/90 active:translate-y-[1px] focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-black/40 transition"
                 >
                   Take a look
                 </button>
               </form>
+              <!-- Waiting squares, right under the button while Google runs.
+                   The button itself shows "Looking… N seconds". -->
+              <div id="check-progress" class="check-squares mt-5" hidden aria-hidden="true"><span style="--i:0"></span><span style="--i:1"></span><span style="--i:2"></span><span style="--i:3"></span><span style="--i:4"></span><span style="--i:5"></span><span style="--i:6"></span><span style="--i:7"></span><span style="--i:8"></span><span style="--i:9"></span><span style="--i:10"></span><span style="--i:11"></span></div>
               <p class="mt-3 text-sm text-black/60">
                 Free. Takes about 30 seconds. No email needed.
               </p>
@@ -599,12 +606,6 @@
 
               <!-- Status and results: filled in by js/website-check-page.js -->
               <div id="check-status" class="text-brand-black" role="status" aria-live="polite"></div>
-              <!-- Timer while Google runs: seconds count up, lime squares light in turn.
-                   Hidden from screen readers; the status line above says "Having a look…". -->
-              <div id="check-progress" class="mt-4" hidden aria-hidden="true">
-                <p class="text-sm text-black/60"><span id="check-seconds">0</span> seconds</p>
-                <div class="check-squares mt-3"><span style="--i:0"></span><span style="--i:1"></span><span style="--i:2"></span><span style="--i:3"></span><span style="--i:4"></span><span style="--i:5"></span><span style="--i:6"></span><span style="--i:7"></span><span style="--i:8"></span><span style="--i:9"></span><span style="--i:10"></span><span style="--i:11"></span></div>
-              </div>
               <button
                 id="check-retry"
                 type="button"

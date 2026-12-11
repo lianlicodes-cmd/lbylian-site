@@ -17,22 +17,25 @@
   var retry = document.getElementById("check-retry");
   var results = document.getElementById("check-results");
   var progress = document.getElementById("check-progress");
-  var seconds = document.getElementById("check-seconds");
+  var button = document.getElementById("check-button");
   var ticker = null;
 
-  /* Counts seconds up while Google works; never promises an end time. */
+  /* While Google works, the button reads "Looking… N seconds" and lime
+     squares light up under it. Seconds count up, never promising an end. */
   function startTimer() {
-    if (!progress || !seconds) return; /* an older copy of the page without the timer */
+    if (!progress || !button) return; /* an older copy of the page */
     var start = Date.now();
-    seconds.textContent = "0";
+    button.textContent = "Looking\u2026 0 seconds";
     show(progress, true);
     ticker = setInterval(function () {
-      seconds.textContent = Math.floor((Date.now() - start) / 1000);
+      var n = Math.floor((Date.now() - start) / 1000);
+      button.textContent = "Looking\u2026 " + n + (n === 1 ? " second" : " seconds");
     }, 1000);
   }
   function stopTimer() {
     clearInterval(ticker);
-    if (!progress) return;
+    if (!progress || !button) return;
+    button.textContent = "Take a look";
     show(progress, false);
   }
   var notesForm = document.getElementById("notes-form");
