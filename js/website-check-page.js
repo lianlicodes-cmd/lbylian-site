@@ -120,7 +120,7 @@
         if (summary.unreachable) throw { status: "unreachable" };
         last = { url: url, summary: summary };
         render(summary);
-        status.textContent = "Your results";
+        status.textContent = "Here\u2019s how " + new URL(url).hostname + " is doing.";
         status.classList.add("is-results");
         show(results, true);
         if (typeof scheduleBar === "function") scheduleBar();
