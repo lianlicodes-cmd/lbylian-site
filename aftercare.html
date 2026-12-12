@@ -646,6 +646,21 @@
                 </div>
               </section>
 
+              <!-- WEBSITE CHECK -->
+              <section class="mb-8 md:mb-12" aria-label="Free website check">
+                <div class="max-w-xl mx-auto">
+                  <form class="check-box" novalidate>
+                    <h3 class="check-box-title">How&rsquo;s your website doing?</h3>
+                    <div class="check-box-row">
+                      <label for="check-url-aftercare" class="sr-only">Your website address</label>
+                      <input id="check-url-aftercare" name="url" type="text" inputmode="url" autocomplete="url" placeholder="yourgardens.co.uk" class="check-box-input" />
+                      <button type="submit" class="check-box-button">Take a look</button>
+                    </div>
+                    <p class="check-box-note">Free. Takes about 30 seconds. No email needed.</p>
+                    <p class="check-box-error" role="alert"></p>
+                  </form>
+                </div>
+              </section>
             </div>
           </div>
         <!-- Back to top -->
@@ -1040,5 +1055,7 @@
       });
     </script>
     <script src="js/back-to-top.js" defer></script>
+    <script src="js/website-check-core.js" defer></script>
+    <script src="js/check-box.js" defer></script>
   </body>
 </html>
