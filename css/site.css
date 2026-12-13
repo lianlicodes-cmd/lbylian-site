@@ -91,7 +91,6 @@
 
 .soft-panel { position: relative; border: 1px solid rgba(5, 224, 233, 0.42); border-radius: 1.75rem; background: rgba(255, 255, 255, 0.42); overflow: hidden; }
 
-.price-tag-wrap--wide { max-width: 28rem; display: flex; flex-direction: column; }
 
 .services-shell { border-top: 1px solid rgba(5, 224, 233, 0.45); }
 
@@ -306,6 +305,14 @@ html { background-color: #f1f2ec; }
           transition: none;
         }
       }
+
+/* Wide tags (Bespoke, Refresh, Aftercare). Must come after the base
+   .price-tag-wrap rule, or its 20rem max-width wins and the tag stays narrow. */
+.price-tag-wrap--wide { max-width: 28rem; display: flex; flex-direction: column; }
+
+@media (min-width: 768px) {
+  .price-tag-wrap--wide::before { left: -1rem; right: -1rem; }
+}
 
 .price-tag-wrap--wide .price-tag {
         flex: 1 1 auto;
