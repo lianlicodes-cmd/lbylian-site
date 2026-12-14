@@ -2179,7 +2179,7 @@
   translation: `Lian's background in photography means she has a keen eye for what looks good — I had little to do except let her get on with the updates she proposed, and I never had to chase for progress. I'm delighted with the new look, and the SEO work has had real impact. She brought clarity to the structure and presentation, handled images and performance, and photographed nine of my projects. If you want someone creative, visually astute, and technically skilled, I'd highly recommend giving Lian a call!`,
   author: "Catriona Rowbotham",
   role: "Catriona Rowbotham Garden Designs",
-  stat: { value: "36 %", label: "Hausse des visites sur le site" },
+  stat: { value: "36 %", label: "De visites en plus sur le site" },
   statAfter: ["le travail SEO a eu un vrai impact.", "the SEO work has had real impact."],
   img: "assets/catriona-rowbotham-portrait-128.webp",
   fallback:
@@ -2279,6 +2279,10 @@
 
               // so it reads as part of the client's own words.
 
+              // Inline version: same size as the quote, only the figure highlighted.
+              const statInlineMarkup = t.stat
+                ? `<span class="my-3 block"><span class="stat-highlight">${escapeHtml(t.stat.value)}</span> ${escapeHtml(t.stat.label.charAt(0).toLowerCase() + t.stat.label.slice(1))}</span>`
+                : "";
               const cut = (t.statAfter || [])
 
                 .map((x) => (text.indexOf(x) >= 0 ? text.indexOf(x) + x.length : -1))
@@ -2289,7 +2293,7 @@
 
               const quoteBody = statInline
 
-                ? `${escapeHtml(text.slice(0, cut))}${statMarkup.replace("mt-6 inline-flex", "my-4 flex w-fit")}${escapeHtml(text.slice(cut).trim())}`
+                ? `${escapeHtml(text.slice(0, cut))}${statInlineMarkup}${escapeHtml(text.slice(cut).trim())}`
 
                 : escapeHtml(text);
 

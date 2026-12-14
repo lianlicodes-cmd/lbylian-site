@@ -2290,12 +2290,16 @@ Web Design for UK Garden & Landscape Designers | L by Lian
 
               // The figure sits straight after the sentence it belongs to (statAfter),
               // so it reads as part of the client's own words.
+              // Inline version: same size as the quote, only the figure highlighted.
+              const statInlineMarkup = t.stat
+                ? `<span class="my-3 block"><span class="stat-highlight">${escapeHtml(t.stat.value)}</span> ${escapeHtml(t.stat.label.charAt(0).toLowerCase() + t.stat.label.slice(1))}</span>`
+                : "";
               const cut = (t.statAfter || [])
                 .map((x) => (text.indexOf(x) >= 0 ? text.indexOf(x) + x.length : -1))
                 .find((n) => n > 0);
               const statInline = t.stat && cut > 0;
               const quoteBody = statInline
-                ? `${escapeHtml(text.slice(0, cut))}${statMarkup.replace("mt-6 inline-flex", "my-4 flex w-fit")}${escapeHtml(text.slice(cut).trim())}`
+                ? `${escapeHtml(text.slice(0, cut))}${statInlineMarkup}${escapeHtml(text.slice(cut).trim())}`
                 : escapeHtml(text);
 
               return `
