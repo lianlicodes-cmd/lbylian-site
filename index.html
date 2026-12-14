@@ -1224,31 +1224,37 @@ Web Design for UK Garden & Landscape Designers | L by Lian
                   If one of these rings true, let&rsquo;s look at your site together.
                 </p>
                 </div>
-                <div class="md:col-span-6 grid grid-cols-2 gap-3 md:gap-4">
-                  <figure>
-                    <img
-                      src="assets/portfolio-images/catriona-before-phone-photo.webp"
-                      alt="Phone photo of a London front garden by Catriona Rowbotham Garden Design"
-                      width="928"
-                      height="611"
-                      class="w-full h-auto rounded-2xl"
-                      loading="lazy"
-                      decoding="async"
-                    />
-                    <figcaption class="mt-2 text-sm text-black/60">Phone photo</figcaption>
-                  </figure>
-                  <figure>
+                <div class="md:col-span-6">
+                  <div class="retouch-wrapper retouch-lg" data-retouch>
                     <img
                       src="assets/urban-front-garden-planting-astrantia-heuchera-grasses-london.webp"
-                      alt="The same front garden, professionally photographed: astrantia, heuchera and ornamental grasses"
+                      alt="After: the same London front garden, professionally photographed, with astrantia, heuchera and ornamental grasses. Design by Catriona Rowbotham Garden Design."
                       width="1600"
                       height="1066"
-                      class="w-full h-auto rounded-2xl"
                       loading="lazy"
                       decoding="async"
                     />
-                    <figcaption class="mt-2 text-sm text-black/60">Professional shoot</figcaption>
-                  </figure>
+                    <div class="retouch-overlay">
+                      <img
+                        src="assets/portfolio-images/catriona-before-phone-photo.webp"
+                        alt=""
+                        width="928"
+                        height="611"
+                        loading="lazy"
+                        decoding="async"
+                      />
+                    </div>
+                    <span class="retouch-label before">Before: Phone</span>
+                    <span class="retouch-label after">After: Pro Shoot</span>
+                    <input
+                      class="retouch-range"
+                      type="range"
+                      min="0"
+                      max="100"
+                      value="50"
+                      aria-label="Reveal before or after"
+                    />
+                  </div>
                 </div>
               </div>
             </div>
@@ -2748,5 +2754,6 @@ Web Design for UK Garden & Landscape Designers | L by Lian
 
     <script src="js/website-check-core.js" defer></script>
     <script src="js/check-box.js" defer></script>
+      <script src="js/retouch.js" defer></script>
   </body>
 </html>
