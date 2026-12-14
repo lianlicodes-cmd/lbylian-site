@@ -1255,13 +1255,12 @@
                   <div class="mx-auto lg:mx-0 w-full max-w-[300px] aspect-[9/16] overflow-hidden rounded-2xl bg-black/5">
                     <video
                       class="reel-loop h-full w-full object-cover"
-                      src="assets/lian-working-reel.mp4"
+                      data-src="assets/lian-working-reel.mp4"
                       poster="assets/lian-working-reel-poster.webp"
-                      autoplay
                       muted
                       loop
                       playsinline
-                      preload="metadata"
+                      preload="none"
                       aria-label="Lian à son bureau, en train de travailler sur un site"
                     ></video>
                   </div>
@@ -2755,12 +2754,28 @@
 
       <script src="js/retouch.js" defer></script>
       <script>
-      // Reel loop: stays still for visitors who ask for less motion.
-      document.querySelectorAll("video.reel-loop").forEach((v) => {
-        if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
-          v.removeAttribute("autoplay"); v.pause();
+      // Reel loop: loads only when it scrolls into view, pauses when out of view,
+      // and stays as a still for visitors who ask for less motion.
+      (() => {
+        const vids = document.querySelectorAll("video.reel-loop[data-src]");
+        if (!vids.length) return;
+        if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+        if (!("IntersectionObserver" in window)) {
+          vids.forEach((v) => { v.src = v.dataset.src; v.play().catch(() => {}); });
+          return;
         }
-      });
+        const io = new IntersectionObserver((entries) => {
+          entries.forEach(({ target: v, isIntersecting }) => {
+            if (isIntersecting) {
+              if (!v.src) v.src = v.dataset.src;
+              v.play().catch(() => {});
+            } else if (v.src) {
+              v.pause();
+            }
+          });
+        }, { rootMargin: "200px 0px" });
+        vids.forEach((v) => io.observe(v));
+      })();
     </script>
   </body>
 </html>
