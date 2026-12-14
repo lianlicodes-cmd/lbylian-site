@@ -2180,6 +2180,7 @@
   author: "Catriona Rowbotham",
   role: "Catriona Rowbotham Garden Designs",
   stat: { value: "36 %", label: "Hausse des visites sur le site" },
+  statAfter: ["le travail SEO a eu un vrai impact.", "the SEO work has had real impact."],
   img: "assets/catriona-rowbotham-portrait-128.webp",
   fallback:
     "assets/catriona-rowbotham-portrait-128.webp",
@@ -2274,15 +2275,34 @@
           </div>`
                 : "";
 
+              // The figure sits straight after the sentence it belongs to (statAfter),
+
+              // so it reads as part of the client's own words.
+
+              const cut = (t.statAfter || [])
+
+                .map((x) => (text.indexOf(x) >= 0 ? text.indexOf(x) + x.length : -1))
+
+                .find((n) => n > 0);
+
+              const statInline = t.stat && cut > 0;
+
+              const quoteBody = statInline
+
+                ? `${escapeHtml(text.slice(0, cut))}${statMarkup.replace("mt-6 inline-flex", "my-4 flex w-fit")}${escapeHtml(text.slice(cut).trim())}`
+
+                : escapeHtml(text);
+
+
               return `
         <figure class="max-w-none">
           <div class="qwrap">
             <span class="qmark">&ldquo;</span>
             <blockquote class="quote-close text-brand-black font-medium tracking-tight leading-[1.2] text-[17px] sm:text-[22px] md:text-[26px] lg:text-[28px] w-full">
-              ${escapeHtml(text)}
+              ${quoteBody}
             </blockquote>
           </div>
-          ${statMarkup}
+          ${statInline ? "" : statMarkup}
 
           <figcaption class="mt-6 flex items-center gap-4 text-brand-black/70 text-sm md:text-base">
             <img
