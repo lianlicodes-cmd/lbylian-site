@@ -589,3 +589,8 @@ html:has(link[rel="canonical"][href$="/contact.html"]) .say-hello-tab {
 .retouch-hint.hidden {
   display: none;
 }
+
+/* Homepage slider: taller than the case-study version, so it holds more of the page */
+.retouch-wrapper.retouch-tall {
+  aspect-ratio: 4 / 3;
+}
