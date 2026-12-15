@@ -503,7 +503,17 @@
           text-align: center;
         }
       }
-    </style>
+    
+      /* Case study before/after pairs (mock: after screenshots to come) */
+      .before-after-pair { display: grid; gap: 1rem; margin-top: 1.25rem; }
+      @media (min-width: 768px) { .before-after-pair { grid-template-columns: 1fr 1fr; } }
+      .before-after-pair figure { margin: 0; }
+      .after-placeholder {
+        aspect-ratio: 3 / 2; display: flex; align-items: center; justify-content: center;
+        text-align: center; border: 2px dashed #bff47b; border-radius: 14px;
+        background: #f1f2ec; color: #00063d; font-size: 0.95rem; line-height: 1.5; padding: 1rem;
+      }
+</style>
     <!-- Site styles, built once from tailwind.config.js (replaces the Tailwind CDN) -->
     <link rel="stylesheet" href="css/styles.css" />
   </head>
@@ -786,61 +796,61 @@
                   >
                     <li>
                       <a
-                        href="#challenge"
+                        href="#problem"
                         class="step-link inline-flex items-center gap-2 rounded-full px-2 py-1 hover:bg-black/5"
                         tabindex="-1"
                       >
                         <span class="step-dot">1</span>
                         <span class="hidden xl:inline text-xs text-brand-gray"
-                          >Challenge</span
+                          >Problem</span
                         >
                       </a>
                     </li>
                     <li>
                       <a
-                        href="#approach"
+                        href="#immersive"
                         class="step-link inline-flex items-center gap-2 rounded-full px-2 py-1 hover:bg-black/5"
                         tabindex="-1"
                       >
                         <span class="step-dot">2</span>
                         <span class="hidden xl:inline text-xs text-brand-gray"
-                          >Approach</span
+                          >Immersive pages</span
                         >
                       </a>
                     </li>
                     <li>
                       <a
-                        href="#photography"
+                        href="#story"
                         class="step-link inline-flex items-center gap-2 rounded-full px-2 py-1 hover:bg-black/5"
                         tabindex="-1"
                       >
                         <span class="step-dot">3</span>
                         <span class="hidden xl:inline text-xs text-brand-gray"
-                          >Photography</span
+                          >Her story</span
                         >
                       </a>
                     </li>
                     <li>
                       <a
-                        href="#image-seo"
+                        href="#proof"
                         class="step-link inline-flex items-center gap-2 rounded-full px-2 py-1 hover:bg-black/5"
                         tabindex="-1"
                       >
                         <span class="step-dot">4</span>
                         <span class="hidden xl:inline text-xs text-brand-gray"
-                          >Image SEO</span
+                          >Proof</span
                         >
                       </a>
                     </li>
                     <li>
                       <a
-                        href="#results"
+                        href="#result"
                         class="step-link inline-flex items-center gap-2 rounded-full px-2 py-1 hover:bg-black/5"
                         tabindex="-1"
                       >
                         <span class="step-dot">5</span>
                         <span class="hidden xl:inline text-xs text-brand-gray"
-                          >Results</span
+                          >Result</span
                         >
                       </a>
                     </li>
@@ -1059,24 +1069,23 @@
               <div class="wrap mx-auto">
 
                 <h1 class="font-headline hd1 mt-2 text-brand-black">
-                  How Professional Photography &amp; Image SEO Transformed a
-                  Garden Design Business
+                  A garden designer's website that now feels like her
+                  gardens
                 </h1>
 
                 <p class="lede mt-2">
-                  Catriona Rowbotham is a South London based garden designer and
+                  Catriona Rowbotham is a South London garden designer and
                   Course Director at The English Gardening School in Chelsea.
-                  She transforms urban plots and courtyards into calm, liveable
-                  spaces. By rebuilding her portfolio for visual search &amp;
-                  replacing phone snaps with professional photography, her craft
-                  now shines online.
+                  Her gardens are calm, layered and full of life. Her website
+                  now lets visitors step inside them, from the first page to
+                  the last.
                 </p>
 
                 <div class="mt-3 flex flex-wrap gap-2">
-                  <span class="pill">Professional Photography</span>
+                  <span class="pill">Website enhancement</span>
+                  <span class="pill">Art direction</span>
+                  <span class="pill">Garden photography</span>
                   <span class="pill">Image SEO</span>
-                  <span class="pill">Creative Direction</span>
-                  <span class="pill">Portfolio Optimisation</span>
                 </div>
 
                 <div
@@ -1089,15 +1098,11 @@
                   <ul
                     class="mt-3 space-y-2 text-brand-gray text-[0.98rem] leading-7"
                   >
+                    <li>Garden hero images across the site</li>
+                    <li>New About page hero portrait and video</li>
+                    <li>New "Kind words" section, each review with its garden</li>
                     <li>7 on-site garden photography shoots</li>
-                    <li>
-                      Web-ready image exports with sizing &amp; compression
-                    </li>
-                    <li>Image naming system and alt text guidance</li>
-                    <li>
-                      Portfolio image sequencing &amp; thumbnail selection
-                    </li>
-                    <li>Retouching on select images</li>
+                    <li>Image SEO and web-ready image files</li>
                   </ul>
                 </div>
               </div>
@@ -1141,8 +1146,7 @@
                     <dd
                       class="mt-1 text-sm md:text-base text-brand-gray leading-relaxed"
                     >
-                      Professional garden photography, image curation and image
-                      SEO for a garden design portfolio
+                      Making the website feel as immersive as the gardens
                     </dd>
                   </div>
 
@@ -1168,8 +1172,8 @@
                     <dd
                       class="mt-1 text-sm md:text-base text-brand-gray leading-relaxed"
                     >
-                      Photography, image curation, web-ready image preparation,
-                      alt text and visual search optimisation.
+                      Website enhancement on Squarespace, art direction,
+                      garden photography and image SEO.
                     </dd>
                   </div>
 
@@ -1182,8 +1186,8 @@
                     <dd
                       class="mt-1 text-sm md:text-base text-brand-gray leading-relaxed"
                     >
-                      Website design by Gemma Andrews · SEO strategy by 99
-                      Social
+                      Original website design by Gemma Andrews · SEO strategy
+                      by 99 Social
                     </dd>
                   </div>
 
@@ -1196,10 +1200,8 @@
                     <dd
                       class="mt-1 text-sm md:text-base text-brand-gray leading-relaxed max-w-prose"
                     >
-                      A visually stronger portfolio supported by professional
-                      photography and structured image curation and SEO, helping
-                      the designer present her work clearly & improve how
-                      projects appear in search.
+                      A website that feels like walking into her gardens, with
+                      her story and her clients' words in plain view.
                     </dd>
                   </div>
                 </dl>
@@ -1215,124 +1217,141 @@
             <div class="edge-x">
               <ol class="page-stepper" role="list">
                 <li>
-                  <a href="#challenge" class="step-link">
+                  <a href="#problem" class="step-link">
                     <span class="step-dot">1</span>
-                    <span class="step-label">Challenge</span>
+                    <span class="step-label">Problem</span>
                   </a>
                 </li>
                 <li>
-                  <a href="#approach" class="step-link">
+                  <a href="#immersive" class="step-link">
                     <span class="step-dot">2</span>
-                    <span class="step-label">Approach</span>
+                    <span class="step-label">Immersive pages</span>
                   </a>
                 </li>
                 <li>
-                  <a href="#photography" class="step-link">
+                  <a href="#story" class="step-link">
                     <span class="step-dot">3</span>
-                    <span class="step-label">Photography</span>
+                    <span class="step-label">Her story</span>
                   </a>
                 </li>
                 <li>
-                  <a href="#image-seo" class="step-link">
+                  <a href="#proof" class="step-link">
                     <span class="step-dot">4</span>
-                    <span class="step-label">Image SEO</span>
+                    <span class="step-label">Proof</span>
                   </a>
                 </li>
                 <li>
-                  <a href="#results" class="step-link">
+                  <a href="#result" class="step-link">
                     <span class="step-dot">5</span>
-                    <span class="step-label">Results</span>
+                    <span class="step-label">Result</span>
                   </a>
                 </li>
               </ol>
             </div>
           </section>
 
-          <section class="edge-x scroll-mt-24" id="challenge">
+          <section class="edge-x scroll-mt-24" id="problem">
             <div class="wrap mx-auto spread spread--split">
               <div>
-                <div class="kicker">The Challenge</div>
-
-                <h2 class="font-headline hd2 text-brand-black">
-                  Beautiful Work, Hard to Find
-                </h2>
-
-                <p>
-                  The site showcased strong projects, but images were mostly
-                  phone snapshots: flat light, limited dynamic range, and little
-                  material texture. Search results reflected that: few
-                  thumbnails, low click-throughs, &amp; established competitors
-                  owning London’s most valuable terms.
-                </p>
-
+                <div class="kicker">1 · The Problem</div>
+                <h2 class="font-headline hd2 text-brand-black">Beautiful gardens. A website that didn't show their potential.</h2>
+                <p>Catriona's gardens are calm, layered and full of life. Her website didn't let visitors feel that.</p>
                 <ul class="list-disc pl-5 text-[1rem] leading-7">
-                  <li>Portfolio images not optimised for search</li>
-                  <li>Phone photos lacked depth, texture, and consistency</li>
-                  <li>Minimal presence in Google Images/thumbnails</li>
-                  <li>Competing with long-established London firms</li>
+                  <li>Plain banners where her gardens should be</li>
+                  <li>Phone photos that flattened light and texture</li>
+                  <li>An About page with no welcome</li>
+                  <li>Kind words from clients, with no gardens to see</li>
                 </ul>
               </div>
-
               <figure>
-                <img
-                  src="assets/catrionarowbotham.webp"
-                  alt="Before redesign — client website: Catriona Rowbotham (screenshot)"
-                  loading="lazy"
-                  decoding="async"
-                />
-
-                <figcaption class="figcap-bleed">
-                  <span class="cap">Before</span>
-                  Beautiful portfolio, low search visibility.
-                </figcaption>
+                <img src="assets/catrionarowbotham.webp" alt="Catriona Rowbotham's website before the changes (screenshot)" loading="lazy" decoding="async" />
+                <figcaption class="figcap-bleed"><span class="cap">Before</span> Strong work, quiet website.</figcaption>
               </figure>
             </div>
           </section>
-
           <hr class="my-10 md:my-16 border-0 border-t border-brand-accent" />
 
-          <section class="edge-x scroll-mt-24" id="approach">
-            <div class="wrap mx-auto spread spread--reverse">
-              <figure>
-                <img
-                  src="assets/sheffield-ui-ux-web-designer-photographer-garden-courtyard-design.webp"
-                  alt="Courtyard garden design — Mediterranean feel, layered greenery, warm textures and natural light"
-                  loading="lazy"
-                  decoding="async"
-                />
-
-                <figcaption class="figcap-bleed">
-                  Art-directed shoots capturing layered greenery, warm stone,
-                  &amp; natural light.
-                </figcaption>
-              </figure>
-
+          <section class="edge-x scroll-mt-24" id="immersive">
+            <div class="wrap mx-auto spread">
               <div>
-                <div class="kicker">The Approach</div>
+                <div class="kicker">2 · Immersive pages</div>
+                <h2 class="font-headline hd2 text-brand-black">Her gardens open every page</h2>
+                <p>Pages that opened on a plain banner now open on one of Catriona's own gardens. Visitors are inside her work from the first second.</p>
+              </div>
+              <div class="before-after-pair">
+                <figure>
+                  <img src="assets/catriona-old-services-page-before.webp" alt="Catriona's old Services page: a plain beige banner with a title and no photo (screenshot)" loading="lazy" decoding="async" />
+                  <figcaption class="figcap-bleed"><span class="cap">Before</span> A plain banner, no garden.</figcaption>
+                </figure>
+                <figure>
+                  <div class="after-placeholder" role="img" aria-label="Placeholder for after screenshot">
+                    <span>After screenshot<br />new Services page</span>
+                  </div>
+                  <figcaption class="figcap-bleed"><span class="cap">After</span> A garden hero sets the mood.</figcaption>
+                </figure>
+              </div>
+            </div>
+          </section>
+          <hr class="my-10 md:my-16 border-0 border-t border-brand-accent" />
 
+          <section class="edge-x scroll-mt-24" id="story">
+            <div class="wrap mx-auto spread">
+              <div>
+                <div class="kicker">3 · Her story</div>
+                <h2 class="font-headline hd2 text-brand-black">Meet Catriona before you meet her</h2>
+                <p>The About page had no hero. It now opens with a warm portrait, then a short video that follows her journey from architecture to garden design.</p>
+              </div>
+              <div class="before-after-pair">
+                <figure>
+                  <img src="assets/catriona-old-about-page-before.webp" alt="Catriona's old About page: empty space at the top and a small portrait (screenshot)" loading="lazy" decoding="async" />
+                  <figcaption class="figcap-bleed"><span class="cap">Before</span> Empty space, small portrait.</figcaption>
+                </figure>
+                <figure>
+                  <div class="after-placeholder" role="img" aria-label="Placeholder for after screenshot">
+                    <span>After screenshot<br />new About page with portrait and video</span>
+                  </div>
+                  <figcaption class="figcap-bleed"><span class="cap">After</span> Portrait hero and her story on video.</figcaption>
+                </figure>
+              </div>
+            </div>
+          </section>
+          <hr class="my-10 md:my-16 border-0 border-t border-brand-accent" />
+
+          <section class="edge-x scroll-mt-24" id="proof">
+            <div class="wrap mx-auto spread">
+              <div>
+                <div class="kicker">4 · Proof</div>
+                <h2 class="font-headline hd2 text-brand-black">Kind words, shown with the gardens they describe</h2>
+                <p>Client reviews used to sit alone in text boxes. Each one now sits under a photo of the garden Catriona designed for that client, so the words and the work prove each other.</p>
+              </div>
+              <div class="before-after-pair">
+                <figure>
+                  <img src="assets/catriona-old-kind-words-before.webp" alt="Catriona's old Kind words section: three text-only testimonial cards (screenshot)" loading="lazy" decoding="async" />
+                  <figcaption class="figcap-bleed"><span class="cap">Before</span> Words without the gardens.</figcaption>
+                </figure>
+                <figure>
+                  <div class="after-placeholder" role="img" aria-label="Placeholder for after screenshot">
+                    <span>After screenshot<br />new Kind words section</span>
+                  </div>
+                  <figcaption class="figcap-bleed"><span class="cap">After</span> Each review under its garden.</figcaption>
+                </figure>
+              </div>
+            </div>
+          </section>
+          <hr class="my-10 md:my-16 border-0 border-t border-brand-accent" />
+
+          <section class="edge-x scroll-mt-24" id="result">
+            <div class="wrap mx-auto spread">
+              <div>
+                <div class="kicker">5 · The Result</div>
                 <h2 class="font-headline hd2 text-brand-black">
-                  Treat Images as the SEO Engine
+                  A website that feels like walking into her gardens
                 </h2>
-
                 <p class="lede">
-                  Seven on-site shoots for depth &amp; materials, then a
-                  portfolio rebuild so each project can rank on its own.
+                  Visitors now see the gardens first, meet Catriona, and read
+                  her clients' words beside the work. The photography and
+                  image SEO below are what make it hold together.
                 </p>
-
-                <ol class="list-decimal pl-5 text-[1rem] leading-7">
-                  <li>
-                    <strong>Filenames:</strong> homeowner-language terms (e.g.
-                    <em>georgian-townhouse-garden.jpg</em>).
-                  </li>
-                  <li>
-                    <strong>Alt text:</strong> location, style, &amp; elements
-                    for accessibility + topical relevance.
-                  </li>
-                  <li>
-                    <strong>Structure:</strong> keyword-focused project URLs so
-                    styles can earn targeted rankings.
-                  </li>
-                </ol>
               </div>
             </div>
           </section>
@@ -1850,7 +1869,7 @@
             </div>
           </section>
 
-          <section class="edge-x scroll-mt-24" id="results">
+          <section class="edge-x scroll-mt-24" id="search-results">
             <div class="wrap mx-auto spread" style="margin-top: 24px">
               <div>
                 <div class="kicker">The Results</div>
@@ -1860,9 +1879,9 @@
                 </h2>
 
                 <p class="lede">
-                  The combination of professional photography + image SEO
-                  increased visual presence in search results and improved
-                  rankings across high-intent garden design queries.
+                  Working alongside Catriona's SEO specialist, 99 Social, the
+                  new photography and image SEO helped her gardens show up
+                  visually in search.
                 </p>
 
                 <div
