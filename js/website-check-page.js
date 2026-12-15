@@ -70,6 +70,14 @@
       W.scoreMessage("accessibility", summary.accessibility)
     );
     fill("seo", summary.seo, W.scoreMessage("seo", summary.seo));
+
+    /* Speed offer: shown only for scores under 90. */
+    var offer = document.getElementById("speed-offer");
+    var offerText = W.speedOffer(summary.speed);
+    if (offer) {
+      if (offerText) offer.querySelector("[data-offer-text]").textContent = offerText;
+      offer.hidden = !offerText;
+    }
   }
 
   function fail(reason) {
