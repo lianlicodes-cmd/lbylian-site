@@ -75,10 +75,8 @@
       type="font/woff2"
       crossorigin
     />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&display=swap"
-      rel="stylesheet"
-    />
+    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&display=swap" onload="this.onload=null;this.rel='stylesheet'" />
+    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&display=swap" /></noscript>
 
     <!-- Tailwind -->
 
@@ -803,11 +801,11 @@ aria-hidden="true"
                     loop
                     playsinline
                     preload="auto"
-                    poster="assets/about-me-poster.webp"
+                    poster="assets/about-me-poster-720.webp"
                     aria-label="Courte vidéo en boucle montrant Lian Li au travail"
                   >
                     <source
-                      src="assets/about-me.mp4"
+                      src="assets/about-me-720.mp4"
                       type="video/mp4"
                     />
                   </video>
@@ -928,7 +926,7 @@ aria-hidden="true"
                     <ul class="belt-set" aria-hidden="false">
                       <li class="belt-item">
                         <img
-                          src="assets/portfolio-images/20-ans-magazine-cheese-burger-fries-fashion-editorial-01-2.jpg"
+                          src="assets/portfolio-images/20-ans-magazine-cheese-burger-fries-fashion-editorial-01-2-belt.webp"
                           alt="Éditorial de mode pour le magazine 20 Ans avec mise en scène autour d’un burger et de frites"
                           width="1200"
                           height="1200"
@@ -939,7 +937,7 @@ aria-hidden="true"
 
                       <li class="belt-item">
                         <img
-                          src="assets/portfolio-images/biba-magazine-fashion-editorial-20-ans-04-18.jpg"
+                          src="assets/portfolio-images/biba-magazine-fashion-editorial-20-ans-04-18-belt.webp"
                           alt="Éditorial de mode pour le magazine Biba"
                           width="1200"
                           height="1200"
@@ -950,7 +948,7 @@ aria-hidden="true"
 
                       <li class="belt-item">
                         <img
-                          src="assets/portfolio-images/carrie-ostwald-living-north-resident-magazine-01-21.jpg"
+                          src="assets/portfolio-images/carrie-ostwald-living-north-resident-magazine-01-21-belt.webp"
                           alt="Portrait de Carrie Ostwald pour Living North Resident magazine"
                           width="1200"
                           height="1200"
@@ -961,7 +959,7 @@ aria-hidden="true"
 
                       <li class="belt-item">
                         <img
-                          src="assets/portfolio-images/london-fashion-week-street-style-editorial-02-14.jpg"
+                          src="assets/portfolio-images/london-fashion-week-street-style-editorial-02-14-belt.webp"
                           alt="Street style à la London Fashion Week"
                           width="1200"
                           height="1200"
@@ -972,7 +970,7 @@ aria-hidden="true"
 
                       <li class="belt-item">
                         <img
-                          src="assets/portfolio-images/clementine-dupontavice-author-birdcage-portrait-fashion-editorial-01-3.jpg"
+                          src="assets/portfolio-images/clementine-dupontavice-author-birdcage-portrait-fashion-editorial-01-3-belt.webp"
                           alt="Portrait de Clémentine Dupontavice avec une cage à oiseaux pour un éditorial de mode"
                           width="1200"
                           height="1200"
@@ -983,7 +981,7 @@ aria-hidden="true"
 
                       <li class="belt-item">
                         <img
-                          src="assets/portfolio-images/depeche-mode-editorial-magazine-01-19.jpg"
+                          src="assets/portfolio-images/depeche-mode-editorial-magazine-01-19-belt.webp"
                           alt="Portrait de Depeche Mode pour un éditorial de magazine"
                           width="1200"
                           height="1200"
@@ -994,7 +992,7 @@ aria-hidden="true"
 
                       <li class="belt-item">
                         <img
-                          src="assets/portfolio-images/george-davis-portrait-you-magazine-01-20.jpg"
+                          src="assets/portfolio-images/george-davis-portrait-you-magazine-01-20-belt.webp"
                           alt="Portrait de George Davis pour You Magazine"
                           width="1200"
                           height="1200"
@@ -1005,7 +1003,7 @@ aria-hidden="true"
 
                       <li class="belt-item">
                         <img
-                          src="assets/portfolio-images/nova-magazine-cover-02-29.jpg"
+                          src="assets/portfolio-images/nova-magazine-cover-02-29-belt.webp"
                           alt="Couverture mode pour Nova Magazine"
                           width="1200"
                           height="1200"
@@ -1016,7 +1014,7 @@ aria-hidden="true"
 
                       <li class="belt-item">
                         <img
-                          src="assets/portfolio-images/ines-de-la-fressange-fifi-chachnil-editorial-madame-figaro-03-24.jpg"
+                          src="assets/portfolio-images/ines-de-la-fressange-fifi-chachnil-editorial-madame-figaro-03-24-belt.webp"
                           alt="Inès de la Fressange et Fifi Chachnil pour un éditorial de Madame Figaro"
                           width="1200"
                           height="1200"
@@ -1027,7 +1025,7 @@ aria-hidden="true"
 
                       <li class="belt-item">
                         <img
-                          src="assets/portfolio-images/irina-volkonskii-red-shoes-artist-studio-fashion-editorial-01-5.jpg"
+                          src="assets/portfolio-images/irina-volkonskii-red-shoes-artist-studio-fashion-editorial-01-5-belt.webp"
                           alt="Portrait de mode d’Irina Volkonskii dans un atelier d’artiste avec des chaussures rouges"
                           width="1200"
                           height="1200"
@@ -1038,7 +1036,7 @@ aria-hidden="true"
 
                       <li class="belt-item">
                         <img
-                          src="assets/portfolio-images/jenny-mannerheim-portrait-madame-figaro-01-22.jpg"
+                          src="assets/portfolio-images/jenny-mannerheim-portrait-madame-figaro-01-22-belt.webp"
                           alt="Portrait de Jenny Mannerheim pour Madame Figaro"
                           width="1200"
                           height="1200"
@@ -1049,7 +1047,7 @@ aria-hidden="true"
 
                       <li class="belt-item">
                         <img
-                          src="assets/portfolio-images/jessie-chorley-buddug-humphrey-designer-editorial-01-9.jpg"
+                          src="assets/portfolio-images/jessie-chorley-buddug-humphrey-designer-editorial-01-9-belt.webp"
                           alt="Portrait de Jessie Chorley et Buddug Humphrey pour un éditorial autour du design"
                           width="1200"
                           height="1200"
@@ -1060,7 +1058,7 @@ aria-hidden="true"
 
                       <li class="belt-item">
                         <img
-                          src="assets/portfolio-images/julia-fashion-editorial-nova-magazine-01-15.jpg"
+                          src="assets/portfolio-images/julia-fashion-editorial-nova-magazine-01-15-belt.webp"
                           alt="Portrait de mode de Julia pour un éditorial de Nova Magazine"
                           width="1200"
                           height="1200"
@@ -1071,7 +1069,7 @@ aria-hidden="true"
 
                       <li class="belt-item">
                         <img
-                          src="assets/portfolio-images/lolita-lempicka-generational-portrait-madame-figaro-01-16.jpg"
+                          src="assets/portfolio-images/lolita-lempicka-generational-portrait-madame-figaro-01-16-belt.webp"
                           alt="Portrait générationnel de Lolita Lempicka pour Madame Figaro"
                           width="1200"
                           height="1200"
@@ -1082,7 +1080,7 @@ aria-hidden="true"
 
                       <li class="belt-item">
                         <img
-                          src="assets/portfolio-images/london-fashion-week-street-style-editorial-01-13.jpg"
+                          src="assets/portfolio-images/london-fashion-week-street-style-editorial-01-13-belt.webp"
                           alt="Portrait street style à la London Fashion Week"
                           width="1200"
                           height="1200"
@@ -1093,7 +1091,7 @@ aria-hidden="true"
 
                       <li class="belt-item">
                         <img
-                          src="assets/portfolio-images/madame-figaro-fashion-spread-portrait-01-23.jpg"
+                          src="assets/portfolio-images/madame-figaro-fashion-spread-portrait-01-23-belt.webp"
                           alt="Double page portrait de mode pour Madame Figaro"
                           width="1200"
                           height="1200"
@@ -1104,7 +1102,7 @@ aria-hidden="true"
 
                       <li class="belt-item">
                         <img
-                          src="assets/portfolio-images/nova-magazine-cover-spliff-smoking-issue-01-30.jpg"
+                          src="assets/portfolio-images/nova-magazine-cover-spliff-smoking-issue-01-30-belt.webp"
                           alt="Couverture de Nova Magazine autour d’un thème smoking"
                           width="1200"
                           height="1200"
@@ -1115,7 +1113,7 @@ aria-hidden="true"
 
                       <li class="belt-item">
                         <img
-                          src="assets/portfolio-images/mademoiselle-magazine-fashion-editorial-01-25.jpg"
+                          src="assets/portfolio-images/mademoiselle-magazine-fashion-editorial-01-25-belt.webp"
                           alt="Éditorial de mode pour Mademoiselle magazine"
                           width="1200"
                           height="1200"
@@ -1126,7 +1124,7 @@ aria-hidden="true"
 
                       <li class="belt-item">
                         <img
-                          src="assets/portfolio-images/martin-parr-shoes-editorial-madame-figaro-07jpg-11.jpg"
+                          src="assets/portfolio-images/martin-parr-shoes-editorial-madame-figaro-07jpg-11-belt.webp"
                           alt="Éditorial de mode autour de chaussures par Martin Parr pour Madame Figaro"
                           width="1200"
                           height="1200"
@@ -1137,7 +1135,7 @@ aria-hidden="true"
 
                       <li class="belt-item">
                         <img
-                          src="assets/portfolio-images/matthew-truscott-portrait-eurostar-magazine-01-10.jpg"
+                          src="assets/portfolio-images/matthew-truscott-portrait-eurostar-magazine-01-10-belt.webp"
                           alt="Portrait de Matthew Truscott pour Eurostar Magazine"
                           width="1200"
                           height="1200"
@@ -1150,7 +1148,7 @@ aria-hidden="true"
                     <ul class="belt-set" aria-hidden="true">
                       <li class="belt-item">
                         <img
-                          src="assets/portfolio-images/20-ans-magazine-cheese-burger-fries-fashion-editorial-01-2.jpg"
+                          src="assets/portfolio-images/20-ans-magazine-cheese-burger-fries-fashion-editorial-01-2-belt.webp"
                           alt=""
                           width="1200"
                           height="1200"
@@ -1161,7 +1159,7 @@ aria-hidden="true"
 
                       <li class="belt-item">
                         <img
-                          src="assets/portfolio-images/biba-magazine-fashion-editorial-20-ans-04-18.jpg"
+                          src="assets/portfolio-images/biba-magazine-fashion-editorial-20-ans-04-18-belt.webp"
                           alt=""
                           width="1200"
                           height="1200"
@@ -1172,7 +1170,7 @@ aria-hidden="true"
 
                       <li class="belt-item">
                         <img
-                          src="assets/portfolio-images/carrie-ostwald-living-north-resident-magazine-01-21.jpg"
+                          src="assets/portfolio-images/carrie-ostwald-living-north-resident-magazine-01-21-belt.webp"
                           alt=""
                           width="1200"
                           height="1200"
@@ -1183,7 +1181,7 @@ aria-hidden="true"
 
                       <li class="belt-item">
                         <img
-                          src="assets/portfolio-images/london-fashion-week-street-style-editorial-02-14.jpg"
+                          src="assets/portfolio-images/london-fashion-week-street-style-editorial-02-14-belt.webp"
                           alt=""
                           width="1200"
                           height="1200"
@@ -1194,7 +1192,7 @@ aria-hidden="true"
 
                       <li class="belt-item">
                         <img
-                          src="assets/portfolio-images/clementine-dupontavice-author-birdcage-portrait-fashion-editorial-01-3.jpg"
+                          src="assets/portfolio-images/clementine-dupontavice-author-birdcage-portrait-fashion-editorial-01-3-belt.webp"
                           alt=""
                           width="1200"
                           height="1200"
@@ -1205,7 +1203,7 @@ aria-hidden="true"
 
                       <li class="belt-item">
                         <img
-                          src="assets/portfolio-images/depeche-mode-editorial-magazine-01-19.jpg"
+                          src="assets/portfolio-images/depeche-mode-editorial-magazine-01-19-belt.webp"
                           alt=""
                           width="1200"
                           height="1200"
@@ -1216,7 +1214,7 @@ aria-hidden="true"
 
                       <li class="belt-item">
                         <img
-                          src="assets/portfolio-images/george-davis-portrait-you-magazine-01-20.jpg"
+                          src="assets/portfolio-images/george-davis-portrait-you-magazine-01-20-belt.webp"
                           alt=""
                           width="1200"
                           height="1200"
@@ -1227,7 +1225,7 @@ aria-hidden="true"
 
                       <li class="belt-item">
                         <img
-                          src="assets/portfolio-images/nova-magazine-cover-02-29.jpg"
+                          src="assets/portfolio-images/nova-magazine-cover-02-29-belt.webp"
                           alt=""
                           width="1200"
                           height="1200"
@@ -1238,7 +1236,7 @@ aria-hidden="true"
 
                       <li class="belt-item">
                         <img
-                          src="assets/portfolio-images/ines-de-la-fressange-fifi-chachnil-editorial-madame-figaro-03-24.jpg"
+                          src="assets/portfolio-images/ines-de-la-fressange-fifi-chachnil-editorial-madame-figaro-03-24-belt.webp"
                           alt=""
                           width="1200"
                           height="1200"
@@ -1249,7 +1247,7 @@ aria-hidden="true"
 
                       <li class="belt-item">
                         <img
-                          src="assets/portfolio-images/irina-volkonskii-red-shoes-artist-studio-fashion-editorial-01-5.jpg"
+                          src="assets/portfolio-images/irina-volkonskii-red-shoes-artist-studio-fashion-editorial-01-5-belt.webp"
                           alt=""
                           width="1200"
                           height="1200"
@@ -1260,7 +1258,7 @@ aria-hidden="true"
 
                       <li class="belt-item">
                         <img
-                          src="assets/portfolio-images/jenny-mannerheim-portrait-madame-figaro-01-22.jpg"
+                          src="assets/portfolio-images/jenny-mannerheim-portrait-madame-figaro-01-22-belt.webp"
                           alt=""
                           width="1200"
                           height="1200"
@@ -1271,7 +1269,7 @@ aria-hidden="true"
 
                       <li class="belt-item">
                         <img
-                          src="assets/portfolio-images/jessie-chorley-buddug-humphrey-designer-editorial-01-9.jpg"
+                          src="assets/portfolio-images/jessie-chorley-buddug-humphrey-designer-editorial-01-9-belt.webp"
                           alt=""
                           width="1200"
                           height="1200"
@@ -1282,7 +1280,7 @@ aria-hidden="true"
 
                       <li class="belt-item">
                         <img
-                          src="assets/portfolio-images/julia-fashion-editorial-nova-magazine-01-15.jpg"
+                          src="assets/portfolio-images/julia-fashion-editorial-nova-magazine-01-15-belt.webp"
                           alt=""
                           width="1200"
                           height="1200"
@@ -1293,7 +1291,7 @@ aria-hidden="true"
 
                       <li class="belt-item">
                         <img
-                          src="assets/portfolio-images/lolita-lempicka-generational-portrait-madame-figaro-01-16.jpg"
+                          src="assets/portfolio-images/lolita-lempicka-generational-portrait-madame-figaro-01-16-belt.webp"
                           alt=""
                           width="1200"
                           height="1200"
@@ -1304,7 +1302,7 @@ aria-hidden="true"
 
                       <li class="belt-item">
                         <img
-                          src="assets/portfolio-images/london-fashion-week-street-style-editorial-01-13.jpg"
+                          src="assets/portfolio-images/london-fashion-week-street-style-editorial-01-13-belt.webp"
                           alt=""
                           width="1200"
                           height="1200"
@@ -1315,7 +1313,7 @@ aria-hidden="true"
 
                       <li class="belt-item">
                         <img
-                          src="assets/portfolio-images/madame-figaro-fashion-spread-portrait-01-23.jpg"
+                          src="assets/portfolio-images/madame-figaro-fashion-spread-portrait-01-23-belt.webp"
                           alt=""
                           width="1200"
                           height="1200"
@@ -1326,7 +1324,7 @@ aria-hidden="true"
 
                       <li class="belt-item">
                         <img
-                          src="assets/portfolio-images/nova-magazine-cover-spliff-smoking-issue-01-30.jpg"
+                          src="assets/portfolio-images/nova-magazine-cover-spliff-smoking-issue-01-30-belt.webp"
                           alt=""
                           width="1200"
                           height="1200"
@@ -1337,7 +1335,7 @@ aria-hidden="true"
 
                       <li class="belt-item">
                         <img
-                          src="assets/portfolio-images/mademoiselle-magazine-fashion-editorial-01-25.jpg"
+                          src="assets/portfolio-images/mademoiselle-magazine-fashion-editorial-01-25-belt.webp"
                           alt=""
                           width="1200"
                           height="1200"
@@ -1348,7 +1346,7 @@ aria-hidden="true"
 
                       <li class="belt-item">
                         <img
-                          src="assets/portfolio-images/martin-parr-shoes-editorial-madame-figaro-07jpg-11.jpg"
+                          src="assets/portfolio-images/martin-parr-shoes-editorial-madame-figaro-07jpg-11-belt.webp"
                           alt=""
                           width="1200"
                           height="1200"
@@ -1359,7 +1357,7 @@ aria-hidden="true"
 
                       <li class="belt-item">
                         <img
-                          src="assets/portfolio-images/matthew-truscott-portrait-eurostar-magazine-01-10.jpg"
+                          src="assets/portfolio-images/matthew-truscott-portrait-eurostar-magazine-01-10-belt.webp"
                           alt=""
                           width="1200"
                           height="1200"

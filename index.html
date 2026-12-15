@@ -76,10 +76,8 @@ Web Design for UK Garden & Landscape Designers | L by Lian
       type="font/woff2"
       crossorigin
     />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700&display=swap"
-      rel="stylesheet"
-    />
+    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700&display=swap" onload="this.onload=null;this.rel='stylesheet'" />
+    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700&display=swap" /></noscript>
 
     <!-- Preload hero image (LCP) -->
     <link rel="preload" as="image" href="assets/lbylian-catriona-website-hero.webp" />
@@ -1219,7 +1217,9 @@ Web Design for UK Garden & Landscape Designers | L by Lian
                 <div class="lg:col-span-7 lg:col-start-6 lg:row-start-1 lg:self-start">
                   <div class="retouch-wrapper retouch-lg retouch-tall" data-retouch>
                     <img
-                      src="assets/urban-front-garden-planting-astrantia-heuchera-grasses-london.webp"
+                      src="assets/urban-front-garden-slider-1200.webp"
+                      srcset="assets/urban-front-garden-slider-700.webp 700w, assets/urban-front-garden-slider-1200.webp 1200w"
+                      sizes="(min-width: 1024px) 55vw, 100vw"
                       alt="After: the same London front garden, professionally photographed, with astrantia, heuchera and ornamental grasses. Design by Catriona Rowbotham Garden Design."
                       width="1600"
                       height="1066"
@@ -1228,7 +1228,9 @@ Web Design for UK Garden & Landscape Designers | L by Lian
                     />
                     <div class="retouch-overlay">
                       <img
-                        src="assets/portfolio-images/catriona-before-phone-photo.webp"
+                        src="assets/portfolio-images/catriona-before-phone-slider-928.webp"
+                        srcset="assets/portfolio-images/catriona-before-phone-slider-700.webp 700w, assets/portfolio-images/catriona-before-phone-slider-928.webp 928w"
+                        sizes="(min-width: 1024px) 55vw, 100vw"
                         alt=""
                         width="928"
                         height="611"
@@ -2443,12 +2445,14 @@ Web Design for UK Garden & Landscape Designers | L by Lian
               {
                 type: "image",
                 src: "assets/lbylian-will-contact-hero-soft-v3.webp",
+                srcset: "assets/lbylian-will-contact-hero-soft-v3-900.webp 900w, assets/lbylian-will-contact-hero-soft-v3.webp 1448w",
                 alt: "iMac displaying the Creative Cultivation contact page, a bespoke website built for garden designer Will Tomson.",
                 fallback: "assets/hero.jpg",
               },
               {
                 type: "image",
                 src: "assets/lbylian-gardens-ipad-hero-soft-v3.webp",
+                srcset: "assets/lbylian-gardens-ipad-hero-soft-v3-900.webp 900w, assets/lbylian-gardens-ipad-hero-soft-v3.webp 1448w",
                 alt: "iPad displaying the Gardens photography collection page.",
                 fallback: "assets/hero.jpg",
               },
@@ -2478,6 +2482,10 @@ Web Design for UK Garden & Landscape Designers | L by Lian
               if (source.bg) wrap.style.backgroundColor = source.bg;
 
               const img = document.createElement("img");
+              if (source.srcset) {
+                img.srcset = source.srcset;
+                img.sizes = "100vw";
+              }
               img.src = source.src;
               img.alt = source.alt || "";
               img.loading = "eager";
@@ -2525,6 +2533,7 @@ Web Design for UK Garden & Landscape Designers | L by Lian
                 if (source.fallback) {
                   img.onerror = () => {
                     img.onerror = null;
+                    img.removeAttribute("srcset");
                     img.src = source.fallback;
                     if (img.complete && img.naturalWidth > 0) return done(true);
                     img.onload = () => done(true);
