@@ -92,6 +92,18 @@ test("scoreMessage wording", () => {
   );
 });
 
+test("photos: small savings count as well sized", () => {
+  assert.equal(W.scoreMessage("photos", 0.2), "Your photos are already well sized.");
+  assert.equal(
+    W.scoreMessage("photos", 0.3),
+    "Could be saved. Lighter photos load faster and look just as good."
+  );
+  assert.equal(W.photosValue(0), "Well sized");
+  assert.equal(W.photosValue(0.2), "Well sized");
+  assert.equal(W.photosValue(0.5), "0.5 MB to save");
+  assert.equal(W.photosValue(null), "Not available");
+});
+
 test("errorMessage is calm and specific", () => {
   assert.match(W.errorMessage(400), /address/i);
   assert.match(W.errorMessage(429), /busy/i);

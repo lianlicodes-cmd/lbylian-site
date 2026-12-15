@@ -61,7 +61,7 @@
     fill("speed", summary.speed, W.scoreMessage("speed", summary.speed));
     fill(
       "photos",
-      summary.imageSavingsMB > 0 ? summary.imageSavingsMB + " MB" : "0 MB",
+      W.photosValue(summary.imageSavingsMB),
       W.scoreMessage("photos", summary.imageSavingsMB)
     );
     fill(
