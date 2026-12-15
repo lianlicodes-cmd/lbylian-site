@@ -122,7 +122,7 @@
     }
     if (kind === "photos") {
       return value >= PHOTO_SAVINGS_LIMIT_MB
-        ? "Could be saved. Lighter photos load faster and look just as good."
+        ? "Lighter photos load faster and look just as good."
         : "Your photos are already well sized.";
     }
     var band = value >= 90 ? 0 : value >= 50 ? 1 : 2;

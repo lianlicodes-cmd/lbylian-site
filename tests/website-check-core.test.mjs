@@ -96,7 +96,7 @@ test("photos: small savings count as well sized", () => {
   assert.equal(W.scoreMessage("photos", 0.2), "Your photos are already well sized.");
   assert.equal(
     W.scoreMessage("photos", 0.3),
-    "Could be saved. Lighter photos load faster and look just as good."
+    "Lighter photos load faster and look just as good."
   );
   assert.equal(W.photosValue(0), "Well sized");
   assert.equal(W.photosValue(0.2), "Well sized");
