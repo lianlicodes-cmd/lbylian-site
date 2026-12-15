@@ -514,6 +514,19 @@
         background: #f1f2ec; color: #00063d; font-size: 0.95rem; line-height: 1.5; padding: 1rem;
       }
       .step-sub { font-size: clamp(1.15rem, 2vw, 1.4rem); line-height: 1.4; color: #00063d; margin: 0.25rem 0 0.75rem; }
+
+      /* Airy, readable steps + tap targets (Dec 2026) */
+      .spread > * { min-width: 0; }
+      #problem .spread > div > p, #problem .spread > div > ul,
+      #immersive .spread > div > p, #story .spread > div > p,
+      #proof .spread > div > p, #result .spread > div > p { max-width: 65ch; }
+      #problem .spread > div > p:not(.step-sub), #problem .spread > div > ul,
+      #immersive .spread > div > p:not(.step-sub), #story .spread > div > p:not(.step-sub),
+      #proof .spread > div > p:not(.step-sub), #result .spread > div > p.lede { font-size: 1.0625rem; }
+      .step-sub { margin-bottom: 1.25rem; }
+      .before-after-pair { margin-top: 2rem; }
+      #immersive figure.mt-5 { margin-top: 2rem; }
+      .step-link { min-width: 44px; min-height: 44px; }
 </style>
     <!-- Site styles, built once from tailwind.config.js (replaces the Tailwind CDN) -->
     <link rel="stylesheet" href="css/styles.css" />
@@ -1051,7 +1064,7 @@
             <figure class="relative h-[65vh] sm:h-[75vh] md:h-[85vh]">
               <img
                 id="gg-image"
-                src="assets/sheffield-ui-ux-web-designer-photographer-garden-urban-oasis.webp"
+                src="assets/sheffield-ui-ux-web-designer-photographer-garden-urban-oasis-1600w.webp" srcset="assets/sheffield-ui-ux-web-designer-photographer-garden-urban-oasis-800w.webp 800w, assets/sheffield-ui-ux-web-designer-photographer-garden-urban-oasis-1600w.webp 1600w" sizes="100vw"
                 alt="Urban courtyard garden with layered perennials, pollinator-friendly planting and warm stone paving — professional photo by Lian Li."
                 class="absolute inset-0 h-full w-full object-cover"
                 fetchpriority="high"
@@ -1247,8 +1260,8 @@
                 <p>Her homepage now opens on a full-width carousel of four gardens. Pages that once had a plain banner open on her own gardens too.</p>
                 <figure class="mt-5">
                   <video
-                    src="assets/catriona-homepage-hero-carousel.mp4"
-                    poster="assets/catriona-homepage-hero-carousel-poster.webp"
+                    src="assets/catriona-homepage-carousel-light.mp4"
+                    poster="assets/catriona-homepage-carousel-poster-light.webp"
                     autoplay muted loop playsinline preload="metadata"
                     aria-label="Catriona's new homepage: a full-width carousel showing four of her gardens"
                     style="width:100%;height:auto;border-radius:14px;display:block"
@@ -1272,7 +1285,7 @@
                   class="mt-5 rounded-[14px] border border-black/10 bg-white overflow-hidden"
                 >
                   <img
-                    src="assets/catriona-rowbotham-garden-design-website-gallery-layout-lian-li.webp"
+                    src="assets/catriona-rowbotham-garden-design-website-gallery-layout-lian-li-1600w.webp" srcset="assets/catriona-rowbotham-garden-design-website-gallery-layout-lian-li-800w.webp 800w, assets/catriona-rowbotham-garden-design-website-gallery-layout-lian-li-1600w.webp 1600w" sizes="(max-width: 900px) 100vw, 90vw"
                     alt="Screenshot of Catriona Rowbotham’s garden design website gallery showing multiple garden projects arranged in a horizontal image layout, sequenced and organised by Lian Li."
                     loading="lazy"
                     decoding="async"
@@ -1301,7 +1314,7 @@
                   <figcaption class="figcap-bleed"><span class="cap">Before</span> Empty space, small portrait.</figcaption>
                 </figure>
                 <figure>
-                  <img src="assets/catriona-new-about-page-after.webp" alt="Catriona's new About page: a portrait hero in her garden, then her story on video (screenshot)" loading="lazy" decoding="async" />
+                  <img src="assets/catriona-new-about-page-after-1200w.webp" srcset="assets/catriona-new-about-page-after-800w.webp 800w, assets/catriona-new-about-page-after-1200w.webp 1200w" sizes="(max-width: 768px) 100vw, 50vw" alt="Catriona's new About page: a portrait hero in her garden, then her story on video (screenshot)" loading="lazy" decoding="async" />
                   <figcaption class="figcap-bleed"><span class="cap">After</span> Portrait hero and her story on video.</figcaption>
                 </figure>
               </div>
@@ -1353,7 +1366,7 @@
               <div>
                 <div class="retouch-wrapper retouch-lg" data-retouch>
                   <img
-                    src="assets/urban-front-garden-planting-astrantia-heuchera-grasses-london.webp"
+                    src="assets/urban-front-garden-planting-astrantia-heuchera-grasses-london-1600w.webp" srcset="assets/urban-front-garden-planting-astrantia-heuchera-grasses-london-800w.webp 800w, assets/urban-front-garden-planting-astrantia-heuchera-grasses-london-1600w.webp 1600w" sizes="(max-width: 900px) 100vw, 90vw"
                     alt="After (professional shoot): urban front garden planting in London featuring astrantia, heuchera, and ornamental grasses"
                   />
 
@@ -1423,7 +1436,7 @@
 
                 <div class="retouch-wrapper retouch-lg" data-retouch>
                   <img
-                    src="assets/05-modern-garden-facade.webp"
+                    src="assets/05-modern-garden-facade-1600w.webp" srcset="assets/05-modern-garden-facade-800w.webp 800w, assets/05-modern-garden-facade-1600w.webp 1600w" sizes="(max-width: 900px) 100vw, 90vw"
                     alt="After retouch: distracting stacked chairs behind the glass doors have been removed for a cleaner composition."
                     loading="lazy"
                     decoding="async"
@@ -1431,7 +1444,7 @@
 
                   <div class="retouch-overlay">
                     <img
-                      src="assets/05-before-modern-garden-facade.webp"
+                      src="assets/05-before-modern-garden-facade-1140w.webp" srcset="assets/05-before-modern-garden-facade-800w.webp 800w, assets/05-before-modern-garden-facade-1140w.webp 1140w" sizes="(max-width: 900px) 100vw, 90vw"
                       alt=""
                       loading="lazy"
                       decoding="async"
@@ -1542,7 +1555,7 @@
                   class="mt-10 md:mt-14 rounded-[14px] border border-brand-accent/40 bg-white p-3"
                 >
                   <img
-                    src="assets/image-seo-alt-text-implementation-catriona-rowbotham.webp"
+                    src="assets/image-seo-alt-text-implementation-catriona-rowbotham-1600w.webp" srcset="assets/image-seo-alt-text-implementation-catriona-rowbotham-800w.webp 800w, assets/image-seo-alt-text-implementation-catriona-rowbotham-1600w.webp 1600w" sizes="(max-width: 900px) 100vw, 90vw"
                     alt="Screenshot showing descriptive alt text implementation for garden photography on Catriona Rowbotham’s website as part of image SEO and file preparation by Lian Li."
                     loading="lazy"
                     decoding="async"
@@ -1685,7 +1698,7 @@
                       <a
                         href="collections-gardens.html"
                         class="inline-flex items-center justify-center px-4 sm:px-5 h-10 sm:h-11 rounded-full bg-brand-sulu text-brand-black text-sm sm:text-[15px] leading-none whitespace-nowrap font-display shadow-sm hover:bg-brand-sulu/90 active:translate-y-[1px] focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-black/40 transition"
-                        >View photography</a
+                        style="min-height:44px">View photography</a
                       >
                     </div>
                   </article>
@@ -1768,7 +1781,7 @@
                       class="card-media-wrap relative aspect-[4/3] overflow-hidden"
                     >
                       <img
-                        src="assets/portfolio-images/ephrussi_de_rothchild_gardens_1112.webp"
+                        src="assets/portfolio-images/ephrussi_de_rothchild_gardens_1112-1600w.webp" srcset="assets/portfolio-images/ephrussi_de_rothchild_gardens_1112-800w.webp 800w, assets/portfolio-images/ephrussi_de_rothchild_gardens_1112-1600w.webp 1600w" sizes="(max-width: 900px) 100vw, 50vw"
                         alt="Mediterranean garden on the French Riviera with sunlit terraces and coastal planting."
                         class="card-media absolute inset-0 h-full w-full object-cover transition-transform duration-300 group-hover:scale-[1.03]"
                         loading="lazy"
