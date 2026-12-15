@@ -979,20 +979,20 @@
                 <div class="md:col-span-3 relative"></div>
 
                 <div class="md:col-span-9 md:pl-4 lg:pl-8">
-                  <!-- Headline: the eyebrow sits inside the H1 so Google reads the service first; looks unchanged -->
+                  <!-- Headline: the service line is hidden on screen but stays inside the H1 so Google and screen readers still get it -->
                   <h1
                     class="mt-6 poster font-headline text-brand-black max-w-xl md:max-w-none leading-[1.12] md:leading-[1.05] tracking-[-0.02em]"
                   >
-                    <span class="block font-sans font-normal text-[12px] leading-normal uppercase tracking-[0.22em] text-brand-black/60">Sites web pour paysagistes &amp; concepteurs de jardins</span>
-                    <span class="block mt-3">Votre travail tient déjà.</span>
+                    <span class="sr-only">Sites web pour paysagistes &amp; concepteurs de jardins : </span>
+                    <span class="block">Votre travail tient déjà.</span>
                   </h1>
 
                   <!-- Supporting copy -->
                   <p
                     id="subline"
-                    class="mt-6 md:mt-8 text-xl md:text-2xl lg:text-3xl text-brand-black/80 max-w-xl md:max-w-2xl leading-snug opacity-0 translate-y-3 transition-all duration-[1200ms] ease-[cubic-bezier(.2,.8,.2,1)]"
+                    class="mt-6 md:mt-8 text-lg md:text-2xl text-brand-black/80 max-w-xl md:max-w-2xl leading-snug opacity-0 translate-y-3 transition-all duration-[1200ms] ease-[cubic-bezier(.2,.8,.2,1)]"
                   >
-                    Je le rends plus lisible.
+                    Pour les paysagistes et concepteurs de jardins très occupés, dont le site ne rend plus justice à leur travail. Envoyez-moi ce que vous avez, je m&rsquo;occupe du reste.
                   </p>
 
                   <div
@@ -1055,6 +1055,25 @@
               </div>
             </div>
           </div>
+
+          <!-- SOUND FAMILIAR (the problem, straight after the headline) -->
+          <section class="pb-4 md:pb-8" style="padding-top:clamp(3.5rem,8vw,6rem)" aria-labelledby="sound-familiar-title">
+            <div class="edge-x">
+              <div class="wrap mx-auto">
+                <h2
+                  id="sound-familiar-title"
+                  class="font-display text-2xl md:text-3xl font-semibold tracking-[-0.02em] text-brand-black max-w-2xl"
+                >
+                  Ça vous parle ?
+                </h2>
+                <ul class="mt-6 space-y-7 text-black/70 text-base md:text-lg leading-[1.8] max-w-prose dot-list">
+                  <li><strong class="font-semibold text-brand-black">On vous a recommandé.</strong> On vous cherche en ligne, et vous espérez qu’on ne regarde pas de trop près.</li>
+                  <li><strong class="font-semibold text-brand-black">Vous comptez reprendre votre site dès que vous aurez du temps.</strong> Les projets, l’administratif et la vie vous occupent.</li>
+                  <li><strong class="font-semibold text-brand-black">Vos jardins ne ressemblent à aucun autre.</strong> Votre site ressemble à tous les autres.</li>
+                </ul>
+              </div>
+            </div>
+          </section>
 
           <!-- PROOF: selected clients -->
           <div class="edge-x mt-12 md:mt-16">
@@ -1150,23 +1169,11 @@
                     loading="lazy"
                     decoding="async"
                   />
-
-                  <figcaption class="mt-2 text-sm text-black/60">
-                    Creative Cultivation : un site sur mesure pour le concepteur de jardins Will Tomson.
-                  </figcaption>
                 </figure>
 
                 <div class="pt-1">
-
-                  <h2
-                    class="font-display text-3xl font-semibold tracking-[-0.01em]"
-                  >
-                    Design web
-                  </h2>
-
-                  <p class="mt-5 text-black/70 leading-[1.8] max-w-prose">
-                    pour paysagistes et concepteurs de jardins
-                  </p>
+                  <h2 class="font-display text-3xl font-semibold tracking-[-0.01em]">Creative Cultivation</h2>
+                  <p class="mt-5 text-black/70 leading-[1.8] max-w-prose">Un site et une identité sur mesure pour le concepteur de jardins Will Tomson.</p>
 
                   <a
                     href="web-design-case-studies.html"
@@ -1179,50 +1186,36 @@
             </div>
           </section>
 
-          <!-- SOUND FAMILIAR -->
-          <section class="pt-24 pb-20 md:pt-44 md:pb-28" aria-labelledby="sound-familiar-title">
+          <!-- BEFORE / AFTER: a website, not a photo -->
+          <section class="pt-24 pb-20 md:pt-44 md:pb-28" aria-label="Avant et après">
             <div class="edge-x">
               <div class="wrap mx-auto grid lg:grid-cols-12 gap-y-12 lg:gap-x-12 lg:gap-y-0">
-                <div class="lg:col-span-5 lg:col-start-1 lg:row-start-1">
-                <h2
-                  id="sound-familiar-title"
-                  class="font-display text-2xl md:text-3xl font-semibold tracking-[-0.02em] text-brand-black max-w-2xl"
-                >
-                  Ça vous parle ?
-                </h2>
-                <ul class="mt-6 space-y-7 text-black/70 text-base md:text-lg leading-[1.8] max-w-prose dot-list">
-                  <li><strong class="font-semibold text-brand-black">On vous a recommandé.</strong> On vous cherche en ligne, et vous espérez qu’on ne regarde pas de trop près.</li>
-                  <li><strong class="font-semibold text-brand-black">Vous comptez reprendre votre site dès que vous aurez du temps.</strong> Les projets, l’administratif et la vie vous occupent.</li>
-                  <li><strong class="font-semibold text-brand-black">Vos jardins ne ressemblent à aucun autre.</strong> Votre site ressemble à tous les autres.</li>
-                </ul>
-
-                </div>
                 <div class="lg:col-span-7 lg:col-start-6 lg:row-start-1 lg:self-start">
                   <div class="retouch-wrapper retouch-lg retouch-tall" data-retouch>
                     <img
-                      src="assets/urban-front-garden-slider-1200.webp"
-                      srcset="assets/urban-front-garden-slider-700.webp 700w, assets/urban-front-garden-slider-1200.webp 1200w"
+                      src="assets/catriona-new-portfolio-page-after.webp"
+                      srcset="assets/catriona-new-portfolio-page-after-700w.webp 700w, assets/catriona-new-portfolio-page-after.webp 1200w"
                       sizes="(min-width: 1024px) 55vw, 100vw"
-                      alt="Après : le même jardin de devant à Londres, photographié par une professionnelle, avec astrances, heuchères et graminées. Conception : Catriona Rowbotham Garden Design."
-                      width="1600"
-                      height="1066"
+                      alt="Après : la page portfolio de Catriona Rowbotham s&rsquo;ouvre sur l&rsquo;un de ses jardins, éclairé au crépuscule."
+                      width="1200"
+                      height="795"
                       loading="lazy"
                       decoding="async"
                     />
                     <div class="retouch-overlay">
                       <img
-                        src="assets/portfolio-images/catriona-before-phone-slider-928.webp"
-                        srcset="assets/portfolio-images/catriona-before-phone-slider-700.webp 700w, assets/portfolio-images/catriona-before-phone-slider-928.webp 928w"
+                        src="assets/catriona-old-portfolio-page-before.webp"
+                        srcset="assets/catriona-old-portfolio-page-before-700w.webp 700w, assets/catriona-old-portfolio-page-before.webp 1200w"
                         sizes="(min-width: 1024px) 55vw, 100vw"
                         alt=""
-                        width="928"
-                        height="611"
+                        width="1200"
+                        height="795"
                         loading="lazy"
                         decoding="async"
                       />
                     </div>
-                    <span class="retouch-label before">Avant : mobile</span>
-                    <span class="retouch-label after">Après : shooting pro</span>
+                    <span class="retouch-label before">Avant</span>
+                    <span class="retouch-label after">Après</span>
                     <input
                       class="retouch-range"
                       type="range"
@@ -1232,9 +1225,9 @@
                       aria-label="Révéler l’avant ou l’après"
                     />
                   </div>
-                  <p class="mt-2 text-sm text-black/60">Le jardin conçu par Catriona Rowbotham, sublimé par la photographie professionnelle.</p>
+                  <p class="mt-2 text-sm text-black/60">La page portfolio de Catriona Rowbotham : un simple bandeau avant, son propre jardin après.</p>
                 </div>
-                <div class="lg:col-span-5 lg:col-start-1 lg:row-start-2 lg:pt-16">
+                <div class="lg:col-span-5 lg:col-start-1 lg:row-start-1">
                 <h3 class="font-display text-2xl md:text-3xl font-semibold tracking-[-0.02em] text-brand-black max-w-2xl">
                   Votre travail, vu comme il le mérite.
                 </h3>
@@ -1253,20 +1246,6 @@
                   C’est ce que j’apporte à votre site.
                 </p>
                 <a href="contact.html" class="lime-button mt-8 font-display">Parlez-moi de votre site</a>
-                </div>
-                <div class="lg:col-span-7 lg:col-start-6 lg:row-start-2 lg:pt-16 lg:self-start">
-                  <div class="mx-auto lg:mx-0 w-full max-w-[300px] aspect-[9/16] overflow-hidden rounded-2xl bg-black/5">
-                    <video
-                      class="reel-loop h-full w-full object-cover"
-                      data-src="assets/lian-working-reel.mp4"
-                      poster="assets/lian-working-reel-poster.webp"
-                      muted
-                      loop
-                      playsinline
-                      preload="none"
-                      aria-label="Lian à son bureau, en train de travailler sur un site"
-                    ></video>
-                  </div>
                 </div>
               </div>
             </div>
@@ -1448,7 +1427,8 @@
           <section class="pt-20 pb-12 md:pt-28 md:pb-16">
             <div class="edge-x">
               <div class="wrap mx-auto">
-                <div class="max-w-2xl mb-12">
+                <div class="grid md:grid-cols-12 gap-10 md:items-center mb-12">
+                <div class="md:col-span-7 max-w-2xl">
                   <h2
                     class="font-display text-3xl md:text-4xl font-semibold tracking-[-0.02em] text-brand-black"
                   >
@@ -1461,6 +1441,21 @@
                     et ce qui donne envie de continuer. Je vous aide à mettre
                     cela en place.
                   </p>
+                </div>
+                <div class="md:col-span-5">
+                  <div class="mx-auto w-full max-w-[300px] aspect-[9/16] overflow-hidden rounded-2xl bg-black/5">
+                    <video
+                      class="reel-loop h-full w-full object-cover"
+                      data-src="assets/lian-working-reel.mp4"
+                      poster="assets/lian-working-reel-poster.webp"
+                      muted
+                      loop
+                      playsinline
+                      preload="none"
+                      aria-label="Lian à son bureau, en train de travailler sur un site"
+                    ></video>
+                  </div>
+                </div>
                 </div>
 
                 <div class="grid md:grid-cols-3 gap-x-10 gap-y-12">
