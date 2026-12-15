@@ -178,3 +178,10 @@ test("isUnreachableError spots Google's page-load failures", () => {
   assert.equal(W.isUnreachableError({ error: { message: "Quota exceeded" } }), false);
   assert.equal(W.isUnreachableError(null), false);
 });
+
+test("speedOffer shows only when speed is under 90", () => {
+  assert.equal(W.speedOffer(89), "Slow sites hide good gardens.");
+  assert.equal(W.speedOffer(56), "Slow sites hide good gardens.");
+  assert.equal(W.speedOffer(90), null);
+  assert.equal(W.speedOffer(null), null);
+});

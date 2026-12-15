@@ -114,6 +114,12 @@
     return mb < PHOTO_SAVINGS_LIMIT_MB ? "Well sized" : mb + " MB to save";
   }
 
+  /* Offer line under the results, only when speed is below "good" (90). */
+  function speedOffer(speed) {
+    if (speed === null || speed === undefined || speed >= 90) return null;
+    return "Slow sites hide good gardens.";
+  }
+
   /* One plain line under each result. Bands follow Lighthouse:
      90 and over good, 50 to 89 middling, under 50 low. */
   function scoreMessage(kind, value) {
@@ -159,6 +165,7 @@
     summarise: summarise,
     scoreMessage: scoreMessage,
     photosValue: photosValue,
+    speedOffer: speedOffer,
     errorMessage: errorMessage,
     isUnreachableError: isUnreachableError,
     validateEmailForm: validateEmailForm,
