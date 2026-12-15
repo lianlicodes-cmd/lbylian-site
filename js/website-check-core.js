@@ -105,6 +105,15 @@
     ],
   };
 
+  /* Savings under this many MB are too small to be worth a client's time. */
+  var PHOTO_SAVINGS_LIMIT_MB = 0.3;
+
+  /* The big text on the photos card: a saving, not a total size. */
+  function photosValue(mb) {
+    if (mb === null || mb === undefined) return "Not available";
+    return mb < PHOTO_SAVINGS_LIMIT_MB ? "Well sized" : mb + " MB to save";
+  }
+
   /* One plain line under each result. Bands follow Lighthouse:
      90 and over good, 50 to 89 middling, under 50 low. */
   function scoreMessage(kind, value) {
@@ -112,8 +121,8 @@
       return "Google couldn't measure this one.";
     }
     if (kind === "photos") {
-      return value > 0
-        ? "Could be saved. Lighter photos load faster and look just as good."
+      return value >= PHOTO_SAVINGS_LIMIT_MB
+        ? "Lighter photos load faster and look just as good."
         : "Your photos are already well sized.";
     }
     var band = value >= 90 ? 0 : value >= 50 ? 1 : 2;
@@ -149,6 +158,7 @@
     buildPsiUrl: buildPsiUrl,
     summarise: summarise,
     scoreMessage: scoreMessage,
+    photosValue: photosValue,
     errorMessage: errorMessage,
     isUnreachableError: isUnreachableError,
     validateEmailForm: validateEmailForm,
