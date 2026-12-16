@@ -594,3 +594,30 @@ html:has(link[rel="canonical"][href$="/contact.html"]) .say-hello-tab {
 .retouch-wrapper.retouch-tall {
   aspect-ratio: 4 / 3;
 }
+
+/* ==== Price tags: prices with more authority (Dec 2026) ====
+   The price is the biggest thing on the tag after the title; "From" sits small
+   and light above it. On the homepage tags the price, time and button are pushed
+   to the bottom so all three line up across the row. */
+.price-tag__price {
+  font-size: 1.9rem;
+  line-height: 1.05;
+  letter-spacing: -0.01em;
+  margin-top: 2rem;
+}
+.price-tag-wrap--wide .price-tag__price { font-size: 2.4rem; margin-top: 1.75rem; }
+.price-tag__from {
+  display: block;
+  margin-bottom: 0.35rem;
+  font-family: inherit;
+  font-size: 0.8125rem;
+  letter-spacing: 0.04em;
+  color: rgba(0, 6, 61, 0.55);
+}
+.price-tag .text-brand-gray { color: #2b2b2a; }
+@media (min-width: 1024px) {
+  .price-tag-wrap:not(.price-tag-wrap--wide) { display: flex; flex-direction: column; }
+  .price-tag-wrap:not(.price-tag-wrap--wide) .price-tag { flex: 1 1 auto; display: flex; flex-direction: column; }
+  .price-tag-wrap:not(.price-tag-wrap--wide) .price-tag > * { align-self: flex-start; }
+  .price-tag-wrap:not(.price-tag-wrap--wide) .price-tag__price { margin-top: auto; padding-top: 2rem; }
+}
