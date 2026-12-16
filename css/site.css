@@ -621,3 +621,13 @@ html:has(link[rel="canonical"][href$="/contact.html"]) .say-hello-tab {
   .price-tag-wrap:not(.price-tag-wrap--wide) .price-tag > * { align-self: flex-start; }
   .price-tag-wrap:not(.price-tag-wrap--wide) .price-tag__price { margin-top: auto; padding-top: 2rem; }
 }
+
+/* Wide tags side by side: line up the prices and the buttons, and let the
+   spare space on the shorter tag sit above its button, not below it. */
+@media (min-width: 768px) {
+  .price-tag-wrap--wide .price-tag { display: flex; flex-direction: column; }
+  .price-tag-wrap--wide .price-tag > p.font-display.text-xl { min-height: 2.75em; }
+  .price-tag-wrap--wide .price-tag > h3 + p + p { min-height: 3.25em; }
+  .price-tag-wrap--wide .price-tag > a { align-self: flex-start; margin-top: auto; }
+  .price-tag-wrap--wide .price-tag > *:has(+ a) { margin-bottom: 1.75rem; }
+}
