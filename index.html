@@ -364,41 +364,6 @@ Web Design for UK Garden & Landscape Designers | L by Lian
 
       
 
-      /* EXPERIMENT (highlighter-buttons branch): homepage buttons look like
-         words marked with a lime highlighter pen. */
-      .hl-btn {
-        position: relative;
-        isolation: isolate;
-        background: transparent !important;
-        border-color: transparent !important;
-        box-shadow: none !important;
-        color: #010101;
-        cursor: pointer;
-        padding-left: 0.7em !important;
-        padding-right: 1.5em !important;
-      }
-      .hl-btn::before {
-        content: "";
-        position: absolute;
-        z-index: -1;
-        left: -0.7em;
-        right: -0.7em;
-        top: 4%;
-        bottom: 0;
-        background: url("assets/ui/marker-stroke-lime.webp") center / 100% 100% no-repeat;
-        transform: rotate(-0.6deg);
-        transition: transform 180ms ease, left 180ms ease, right 180ms ease;
-      }
-      .hl-btn:hover::before,
-      .hl-btn:focus-visible::before {
-        left: -0.9em;
-        right: -1em;
-        transform: rotate(0deg);
-      }
-      .hl-btn:focus-visible {
-        outline: 2px solid #05e0e9;
-        outline-offset: 3px;
-      }
     </style>
 
     <!-- ==================== JSON-LD: WebSite + Person + ProfessionalService ==================== -->
