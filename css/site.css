@@ -128,11 +128,11 @@ body.stepper-mode #headerStepper { opacity: 1; transform: translateY(0); pointer
 
 .cta-gutters { width: 100%; }
 
-.hero-card { background: var(--paper); border: var(--hairline); border-radius: 3px; overflow: hidden; }
+.hero-card { background: var(--paper); border: var(--hairline); border-radius: 6px; overflow: hidden; }
 
 .hero-media img { width: 100%; height: 100%; object-fit: cover; display: block; }
 
-.gcard { background: var(--paper); border: var(--hairline); border-radius: 3px; overflow: hidden; display: flex; flex-direction: column; min-width: 0; }
+.gcard { background: var(--paper); border: var(--hairline); border-radius: 6px; overflow: hidden; display: flex; flex-direction: column; min-width: 0; }
 
 .gmedia { width: 100%; aspect-ratio: 4 / 5; overflow: hidden; background: rgba(1, 1, 1, 0.03); }
 
@@ -477,7 +477,7 @@ html:has(link[rel="canonical"][href$="/contact.html"]) .say-hello-tab {
    ============================================================ */
 .retouch-wrapper {
   position: relative;
-  border-radius: 3px;
+  border-radius: 6px;
   overflow: hidden;
   border: 1px solid rgba(0, 0, 0, 0.06);
   background: #fff;
@@ -632,5 +632,7 @@ html:has(link[rel="canonical"][href$="/contact.html"]) .say-hello-tab {
   .price-tag-wrap--wide .price-tag > *:has(+ a) { margin-bottom: 1.75rem; }
 }
 
-/* Images and image frames: small, crisp corners (Lian, 17 Dec 2026) */
-.img-corner { border-radius: 3px; }
+/* Images, videos and image frames: small 6px corners on every page (Lian, 17 Dec 2026).
+   Elements with their own rounded-* class (e.g. round avatars) keep it. */
+img, video { border-radius: 6px; }
+.img-corner { border-radius: 6px; }
