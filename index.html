@@ -363,6 +363,44 @@ Web Design for UK Garden & Landscape Designers | L by Lian
       }
 
       
+
+      /* EXPERIMENT (highlighter-buttons branch): homepage buttons look like
+         words marked with a lime highlighter pen. */
+      .hl-btn {
+        position: relative;
+        isolation: isolate;
+        background: transparent !important;
+        border-color: transparent !important;
+        box-shadow: none !important;
+        color: #010101;
+        cursor: pointer;
+        padding-left: 0.5em !important;
+        padding-right: 0.5em !important;
+      }
+      .hl-btn::before {
+        content: "";
+        position: absolute;
+        z-index: -1;
+        left: 0;
+        right: 0;
+        top: 24%;
+        bottom: 16%;
+        background: #bff47b;
+        border-radius: 0.55em 0.2em 0.5em 0.15em / 0.25em 0.6em 0.2em 0.55em;
+        transform: rotate(-1.2deg) skewX(-8deg);
+        transition: top 180ms ease, bottom 180ms ease, transform 180ms ease;
+      }
+      .hl-btn:nth-of-type(2n)::before { transform: rotate(0.8deg) skewX(-6deg); }
+      .hl-btn:hover::before,
+      .hl-btn:focus-visible::before {
+        top: 8%;
+        bottom: 6%;
+        transform: rotate(0deg) skewX(-4deg);
+      }
+      .hl-btn:focus-visible {
+        outline: 2px solid #05e0e9;
+        outline-offset: 3px;
+      }
     </style>
 
     <!-- ==================== JSON-LD: WebSite + Person + ProfessionalService ==================== -->
@@ -962,7 +1000,7 @@ Web Design for UK Garden & Landscape Designers | L by Lian
               >
                 <a
                   href="web-design-case-studies.html"
-                  class="inline-flex items-center justify-center px-4 sm:px-5 h-10 sm:h-11 r3 bg-brand-sulu text-brand-black text-sm sm:text-[15px] leading-none whitespace-nowrap font-display shadow-sm hover:bg-brand-sulu/90 active:translate-y-[1px] focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-black/40 transition"
+                  class="hl-btn inline-flex items-center justify-center px-4 sm:px-5 h-10 sm:h-11 r3 bg-brand-sulu text-brand-black text-sm sm:text-[15px] leading-none whitespace-nowrap font-display shadow-sm hover:bg-brand-sulu/90 active:translate-y-[1px] focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-black/40 transition"
                 >
                   View case studies
                 </a>
@@ -1153,7 +1191,7 @@ Web Design for UK Garden & Landscape Designers | L by Lian
                 <div class="check-box-row">
                   <label for="check-url-home" class="sr-only">Your website address</label>
                   <input id="check-url-home" name="url" type="text" inputmode="url" autocomplete="url" placeholder="yourgardens.co.uk" class="check-box-input" />
-                  <button type="submit" class="check-box-button">Take a look</button>
+                  <button type="submit" class="check-box-button hl-btn">Take a look</button>
                 </div>
                 <p class="check-box-note">Free. Takes about 30 seconds. No email needed.</p>
                 <p class="check-box-error" role="alert"></p>
@@ -1194,7 +1232,7 @@ Web Design for UK Garden & Landscape Designers | L by Lian
 
                   <a
                     href="web-design-case-studies.html"
-                    class="mt-5 inline-flex items-center justify-center px-4 sm:px-5 h-10 sm:h-11 r3 bg-brand-sulu text-brand-black text-sm sm:text-[15px] leading-none whitespace-nowrap font-display shadow-sm hover:bg-brand-sulu/90 active:translate-y-[1px] focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-black/40 transition"
+                    class="hl-btn mt-5 inline-flex items-center justify-center px-4 sm:px-5 h-10 sm:h-11 r3 bg-brand-sulu text-brand-black text-sm sm:text-[15px] leading-none whitespace-nowrap font-display shadow-sm hover:bg-brand-sulu/90 active:translate-y-[1px] focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-black/40 transition"
                   >
                     View case studies
                   </a>
@@ -1262,7 +1300,7 @@ Web Design for UK Garden & Landscape Designers | L by Lian
                 <p class="mt-7 text-black/70 text-base md:text-lg leading-[1.8] max-w-prose">
                   That&rsquo;s what I bring to your site.
                 </p>
-                <a href="contact.html" class="lime-button mt-8 font-display">Tell me about your site</a>
+                <a href="contact.html" class="hl-btn lime-button mt-8 font-display">Tell me about your site</a>
                 </div>
               </div>
             </div>
@@ -1357,7 +1395,7 @@ Web Design for UK Garden & Landscape Designers | L by Lian
                     <p class="mt-1 text-[15px] text-brand-gray">1–2 weeks</p>
                     <a
                       href="website-refresh.html"
-                      class="mt-6 inline-flex items-center justify-center h-10 px-5 r3 border-2 border-brand-accent text-sm text-brand-black font-display whitespace-nowrap hover:bg-brand-black hover:text-white focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-black/40 transition"
+                      class="hl-btn mt-6 inline-flex items-center justify-center h-10 px-5 r3 border-2 border-brand-accent text-sm text-brand-black font-display whitespace-nowrap hover:bg-brand-black hover:text-white focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-black/40 transition"
                     >
                       See what's included →
                     </a>
@@ -1389,7 +1427,7 @@ Web Design for UK Garden & Landscape Designers | L by Lian
                     <p class="mt-1 text-[15px] text-brand-gray">3–5 weeks</p>
                     <a
                       href="bespoke-websites.html"
-                      class="mt-6 inline-flex items-center justify-center h-10 px-5 r3 border-2 border-brand-accent text-sm text-brand-black font-display whitespace-nowrap hover:bg-brand-black hover:text-white focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-black/40 transition"
+                      class="hl-btn mt-6 inline-flex items-center justify-center h-10 px-5 r3 border-2 border-brand-accent text-sm text-brand-black font-display whitespace-nowrap hover:bg-brand-black hover:text-white focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-black/40 transition"
                     >
                       See what's included →
                     </a>
@@ -1418,7 +1456,7 @@ Web Design for UK Garden & Landscape Designers | L by Lian
                     <p class="mt-1 text-[15px] text-brand-gray">5–7 weeks</p>
                     <a
                       href="bespoke-websites.html#brand-bespoke"
-                      class="mt-6 inline-flex items-center justify-center h-10 px-5 r3 border-2 border-brand-accent text-sm text-brand-black font-display whitespace-nowrap hover:bg-brand-black hover:text-white focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-black/40 transition"
+                      class="hl-btn mt-6 inline-flex items-center justify-center h-10 px-5 r3 border-2 border-brand-accent text-sm text-brand-black font-display whitespace-nowrap hover:bg-brand-black hover:text-white focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-black/40 transition"
                     >
                       See what's included →
                     </a>
@@ -1564,14 +1602,14 @@ Web Design for UK Garden & Landscape Designers | L by Lian
                   >
                     <a
                       href="mailto:hello@lbylian.com"
-                      class="inline-flex items-center justify-center px-4 sm:px-5 min-h-[44px] r3 bg-brand-sulu text-brand-black text-sm sm:text-[15px] text-center leading-tight font-display shadow-sm hover:bg-brand-sulu/90"
+                      class="hl-btn inline-flex items-center justify-center px-4 sm:px-5 min-h-[44px] r3 bg-brand-sulu text-brand-black text-sm sm:text-[15px] text-center leading-tight font-display shadow-sm hover:bg-brand-sulu/90"
                     >
                       Share your work
                     </a>
 
                     <a
                       href="contact.html"
-                      class="inline-flex items-center justify-center px-4 sm:px-5 min-h-[44px] r3 ring-1 ring-brand-accent/40 text-brand-black text-sm sm:text-[15px] text-center leading-tight hover:bg-brand-accent/10"
+                      class="hl-btn inline-flex items-center justify-center px-4 sm:px-5 min-h-[44px] r3 ring-1 ring-brand-accent/40 text-brand-black text-sm sm:text-[15px] text-center leading-tight hover:bg-brand-accent/10"
                     >
                       Contact
                     </a>
