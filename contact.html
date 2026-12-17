@@ -165,6 +165,8 @@
       .contact-form-send:active { transform: translateY(1px); }
       .contact-form-send:focus-visible { outline: 2px solid #00063d; outline-offset: 3px; }
       @media (min-width: 640px) { .contact-form-send { width: 4.5rem; height: 4.5rem; } }
+      .contact-form .check-box-input::placeholder { color: #444443; opacity: 1; }
+      .contact-form-done { font-family: "Syne", system-ui, sans-serif; font-size: 1.25rem; line-height: 1.4; padding: 1.5rem 1.5rem; }
       #cf-send[disabled] { opacity: 0.6; cursor: wait; }
     </style>
 
@@ -674,12 +676,12 @@
         <main>
           <section class="edge-x">
             <div class="wrap mx-auto py-10 md:py-12">
-              <p class="text-sm font-medium text-brand-gray">Contact</p>
+              <p class="text-sm font-medium text-brand-black">Contact</p>
               <h1 class="mt-2 font-headline text-3xl md:text-4xl text-brand-black max-w-2xl">
                 Think your website could be doing more for your business?
               </h1>
 
-              <p class="mt-3 text-[15px] text-brand-gray max-w-2xl">
+              <p class="mt-3 text-[15px] text-brand-black max-w-2xl">
                 Tell me a little about your practice, what frustrates you about
                 your current website, and what you&rsquo;d love it to do instead.
                 I&rsquo;ll look at your website before we speak.
@@ -698,7 +700,7 @@
                   </div>
                 </div>
                 <div class="mt-4">
-                  <label for="cf-website" class="contact-form-label">Your website <span class="text-brand-gray font-normal">(if you have one)</span></label>
+                  <label for="cf-website" class="contact-form-label">Your website <span class="text-brand-black font-normal">(if you have one)</span></label>
                   <input id="cf-website" name="website" type="text" inputmode="url" autocomplete="url" placeholder="yourgardens.co.uk" class="check-box-input" />
                 </div>
                 <div class="mt-4">
@@ -707,26 +709,26 @@
                     <textarea id="cf-message" name="message" rows="5" required class="check-box-input contact-form-textarea"></textarea>
                     <button id="cf-send" type="submit" class="contact-form-send">Send</button>
                   </div>
-                  <p class="mt-2 text-sm text-brand-gray">I&rsquo;ll reply within 1 working day.</p>
+                  <p class="mt-2 text-sm text-brand-black">I&rsquo;ll reply within 1 working day.</p>
                 </div>
                 <input type="checkbox" name="botcheck" class="hidden" tabindex="-1" autocomplete="off" />
                 <p id="cf-error" class="check-box-error" role="alert"></p>
               </form>
               <p id="cf-done" class="contact-form-done mt-6" role="status" hidden>
-                Thank you. Your message is on its way, and I&rsquo;ll reply within 1 working day.
+                Thank you. Looking forward to discovering your work.
               </p>
 
-              <p class="mt-6 text-sm text-brand-gray max-w-xl">
+              <p class="mt-6 text-sm text-brand-black max-w-xl">
                 Prefer email? <a href="mailto:hello@lbylian.com" class="underline underline-offset-2 text-brand-black">hello@lbylian.com</a>.
               </p>
-              <p class="mt-3 text-sm text-brand-gray max-w-xl">
+              <p class="mt-3 text-sm text-brand-black max-w-xl">
                 <strong class="text-brand-black">Web design:</strong> I take on
                 new projects year-round.
                 <strong class="text-brand-black">Garden photography:</strong>
                 I take on a small number of projects each year, so do get in
                 touch early.
               </p>
-              <p class="mt-3 text-sm text-brand-gray max-w-xl">
+              <p class="mt-3 text-sm text-brand-black max-w-xl">
                 <strong class="text-brand-black">Where:</strong> based in Sheffield, working with garden and landscape designers across the UK, in person or by video call.
               </p>
             </div>

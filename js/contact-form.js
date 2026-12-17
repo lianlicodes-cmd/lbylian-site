@@ -51,7 +51,8 @@
         form.hidden = true;
         done.hidden = false;
         done.setAttribute("tabindex", "-1");
-        done.focus();
+        done.scrollIntoView({ behavior: "smooth", block: "center" });
+        done.focus({ preventScroll: true });
       })
       .catch(function () {
         send.disabled = false;
