@@ -657,6 +657,8 @@ img, video { border-radius: 3px; }
   box-shadow: none !important;
   color: #010101 !important;
   cursor: pointer;
+  width: fit-content;
+  max-width: 100%;
   padding-left: 0.7em !important;
   padding-right: 1.5em !important;
 }
