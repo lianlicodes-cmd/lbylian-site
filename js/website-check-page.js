@@ -35,7 +35,7 @@
   function stopTimer() {
     clearInterval(ticker);
     if (!progress || !button) return;
-    button.textContent = "Take a look";
+    button.textContent = "Check my website";
     show(progress, false);
   }
   var notesForm = document.getElementById("notes-form");
