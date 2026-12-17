@@ -381,21 +381,20 @@ Web Design for UK Garden & Landscape Designers | L by Lian
         content: "";
         position: absolute;
         z-index: -1;
-        left: 0;
-        right: 0;
-        top: 24%;
-        bottom: 16%;
-        background: #bff47b;
-        border-radius: 0.55em 0.2em 0.5em 0.15em / 0.25em 0.6em 0.2em 0.55em;
-        transform: rotate(-1.2deg) skewX(-8deg);
-        transition: top 180ms ease, bottom 180ms ease, transform 180ms ease;
+        left: -0.15em;
+        right: -0.35em;
+        top: 14%;
+        bottom: 8%;
+        background: url("assets/ui/highlighter-stroke.svg") center / 100% 100% no-repeat;
+        transform: rotate(-1deg);
+        transition: transform 180ms ease, left 180ms ease, right 180ms ease;
       }
-      .hl-btn:nth-of-type(2n)::before { transform: rotate(0.8deg) skewX(-6deg); }
+      .hl-btn:nth-of-type(2n)::before { transform: rotate(0.7deg) scaleY(-1); }
       .hl-btn:hover::before,
       .hl-btn:focus-visible::before {
-        top: 8%;
-        bottom: 6%;
-        transform: rotate(0deg) skewX(-4deg);
+        left: -0.35em;
+        right: -0.6em;
+        transform: rotate(0deg);
       }
       .hl-btn:focus-visible {
         outline: 2px solid #05e0e9;
