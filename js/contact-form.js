@@ -30,7 +30,7 @@
 
     errorEl.textContent = "Sending\u2026";
     send.disabled = true;
-    send.textContent = "Sending\u2026";
+    send.textContent = "\u2026"; send.setAttribute("aria-label", "Sending");
 
     fetch(FORM_ENDPOINT, {
       method: "POST",
@@ -55,7 +55,7 @@
       })
       .catch(function () {
         send.disabled = false;
-        send.textContent = label;
+        send.textContent = label; send.removeAttribute("aria-label");
         errorEl.textContent =
           "Something went wrong. You can email me at hello@lbylian.com.";
       });

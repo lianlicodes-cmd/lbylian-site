@@ -158,6 +158,13 @@
       .contact-form-label { display: block; margin-bottom: 0.4rem; font-size: 0.875rem; font-weight: 500; color: #00063d; }
       .contact-form-textarea { height: auto; min-height: 8rem; padding-top: 0.75rem; padding-bottom: 0.75rem; line-height: 1.5; resize: vertical; }
       .contact-form-done { max-width: 40rem; padding: 1rem 1.25rem; border-radius: 3px; background: rgba(191, 244, 123, 0.35); color: #00063d; font-size: 15px; }
+      .contact-form-send-row { display: flex; align-items: flex-end; gap: 0.75rem; }
+      .contact-form-send-row .contact-form-textarea { flex: 1; min-width: 0; }
+      .contact-form-send { flex: none; width: 4rem; height: 4rem; border-radius: 9999px; background: #bff47b; color: #00063d; font-family: "Syne", system-ui, sans-serif; font-size: 15px; font-weight: 500; transition: background-color 150ms ease-out, transform 150ms ease-out; }
+      .contact-form-send:hover { background: #a9e85e; }
+      .contact-form-send:active { transform: translateY(1px); }
+      .contact-form-send:focus-visible { outline: 2px solid #00063d; outline-offset: 3px; }
+      @media (min-width: 640px) { .contact-form-send { width: 4.5rem; height: 4.5rem; } }
       #cf-send[disabled] { opacity: 0.6; cursor: wait; }
     </style>
 
@@ -675,6 +682,7 @@
               <p class="mt-3 text-[15px] text-brand-gray max-w-2xl">
                 Tell me a little about your practice, what frustrates you about
                 your current website, and what you&rsquo;d love it to do instead.
+                I&rsquo;ll look at your website before we speak.
               </p>
 
               <!-- Contact form: js/contact-form.js sends it to hello@lbylian.com (Web3Forms, same key as the website check) -->
@@ -695,22 +703,21 @@
                 </div>
                 <div class="mt-4">
                   <label for="cf-message" class="contact-form-label">What&rsquo;s not working?</label>
-                  <textarea id="cf-message" name="message" rows="5" required class="check-box-input contact-form-textarea"></textarea>
+                  <div class="contact-form-send-row">
+                    <textarea id="cf-message" name="message" rows="5" required class="check-box-input contact-form-textarea"></textarea>
+                    <button id="cf-send" type="submit" class="contact-form-send">Send</button>
+                  </div>
+                  <p class="mt-2 text-sm text-brand-gray">I&rsquo;ll reply within 1 working day.</p>
                 </div>
                 <input type="checkbox" name="botcheck" class="hidden" tabindex="-1" autocomplete="off" />
-                <div class="mt-5 flex flex-col sm:flex-row sm:items-center gap-3 sm:gap-6">
-                  <button id="cf-send" type="submit" class="check-box-button hl-btn">Start the conversation</button>
-                  <p class="text-sm text-brand-gray">I&rsquo;ll look at your website before we speak.</p>
-                </div>
                 <p id="cf-error" class="check-box-error" role="alert"></p>
               </form>
               <p id="cf-done" class="contact-form-done mt-6" role="status" hidden>
-                Thank you. Your message is on its way, and I&rsquo;ll reply within one working day.
+                Thank you. Your message is on its way, and I&rsquo;ll reply within 1 working day.
               </p>
 
               <p class="mt-6 text-sm text-brand-gray max-w-xl">
                 Prefer email? <a href="mailto:hello@lbylian.com" class="underline underline-offset-2 text-brand-black">hello@lbylian.com</a>.
-                I reply within one working day.
               </p>
               <p class="mt-3 text-sm text-brand-gray max-w-xl">
                 <strong class="text-brand-black">Web design:</strong> I take on
