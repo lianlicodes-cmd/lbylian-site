@@ -128,11 +128,11 @@ body.stepper-mode #headerStepper { opacity: 1; transform: translateY(0); pointer
 
 .cta-gutters { width: 100%; }
 
-.hero-card { background: var(--paper); border: var(--hairline); border-radius: 16px; overflow: hidden; }
+.hero-card { background: var(--paper); border: var(--hairline); overflow: hidden; }
 
 .hero-media img { width: 100%; height: 100%; object-fit: cover; display: block; }
 
-.gcard { background: var(--paper); border: var(--hairline); border-radius: 16px; overflow: hidden; display: flex; flex-direction: column; min-width: 0; }
+.gcard { background: var(--paper); border: var(--hairline); overflow: hidden; display: flex; flex-direction: column; min-width: 0; }
 
 .gmedia { width: 100%; aspect-ratio: 4 / 5; overflow: hidden; background: rgba(1, 1, 1, 0.03); }
 
@@ -477,7 +477,6 @@ html:has(link[rel="canonical"][href$="/contact.html"]) .say-hello-tab {
    ============================================================ */
 .retouch-wrapper {
   position: relative;
-  border-radius: 14px;
   overflow: hidden;
   border: 1px solid rgba(0, 0, 0, 0.06);
   background: #fff;
