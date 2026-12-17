@@ -636,3 +636,9 @@ html:has(link[rel="canonical"][href$="/contact.html"]) .say-hello-tab {
    Elements with their own rounded-* class (e.g. round avatars) keep it. */
 img, video { border-radius: 6px; }
 .img-corner { border-radius: 6px; }
+
+/* Mockup cards on the Case Studies page: 3px (Lian, 17 Dec 2026) */
+.img-corner-sm, .img-corner-sm .img-corner, .img-corner-sm img { border-radius: 3px; }
+
+/* About hero video: full width, edge to edge, like the homepage hero */
+.hero-bleed, .hero-bleed video, .hero-bleed img { border-radius: 0; }
