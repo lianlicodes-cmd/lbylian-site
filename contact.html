@@ -152,14 +152,17 @@
       
     
       /* Contact form (this page only) */
-      .contact-form { max-width: 40rem; }
+      .contact-form { max-width: none; }
       .contact-form-grid { display: grid; gap: 1rem; }
       @media (min-width: 640px) { .contact-form-grid { grid-template-columns: 1fr 1fr; } }
-      .contact-form-label { display: block; margin-bottom: 0.4rem; font-size: 0.875rem; font-weight: 500; color: #00063d; }
+      .contact-form-label { display: block; margin-bottom: 0.5rem; font-size: 1rem; font-weight: 500; color: #00063d; }
       .contact-form-textarea { height: auto; min-height: 8rem; padding-top: 0.75rem; padding-bottom: 0.75rem; line-height: 1.5; resize: vertical; }
-      .contact-form-done { max-width: 40rem; padding: 1rem 1.25rem; border-radius: 3px; background: rgba(191, 244, 123, 0.35); color: #00063d; font-size: 15px; }
-      .contact-form-send-row { display: flex; align-items: flex-end; gap: 0.75rem; }
-      .contact-form-send-row .contact-form-textarea { flex: 1; min-width: 0; }
+      .contact-form-done { padding: 1rem 1.25rem; border-radius: 3px; background: rgba(191, 244, 123, 0.35); color: #00063d; font-size: 15px; }
+      .contact-form-send-row { display: flex; flex-direction: column; align-items: flex-end; gap: 0.75rem; }
+      .contact-form-send-row .contact-form-textarea { width: 100%; }
+      .contact-form-send-bar { width: 100%; display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
+      .contact-form .check-box-input { border-color: rgba(0, 6, 61, 0.55); font-size: 16px; }
+      .contact-form-note { font-size: 1rem; font-weight: 500; color: #00063d; }
       .contact-form-send { flex: none; width: 4rem; height: 4rem; border-radius: 9999px; background: #bff47b; color: #00063d; font-family: "Syne", system-ui, sans-serif; font-size: 15px; font-weight: 500; transition: background-color 150ms ease-out, transform 150ms ease-out; }
       .contact-form-send:hover { background: #a9e85e; }
       .contact-form-send:active { transform: translateY(1px); }
@@ -676,11 +679,11 @@
         <main>
           <section class="edge-x">
             <div class="wrap mx-auto py-10 md:py-12">
-              <h1 class="font-headline text-3xl md:text-4xl text-brand-black max-w-2xl">
+              <h1 class="font-headline text-3xl md:text-4xl text-brand-black">
                 Is your website growing as well as your gardens?
               </h1>
 
-              <p class="mt-3 text-[15px] text-brand-black max-w-2xl">
+              <p class="mt-3 text-base text-brand-black">
                 Tell me what needs weeding and what you&rsquo;d love to see grow.
                 I&rsquo;ll look at your site before we speak.
               </p>
@@ -698,16 +701,18 @@
                   </div>
                 </div>
                 <div class="mt-4">
-                  <label for="cf-website" class="contact-form-label">Your website <span class="text-brand-black font-normal">(if you have one)</span></label>
+                  <label for="cf-website" class="contact-form-label">Your website <span class="font-normal">(if you have one)</span></label>
                   <input id="cf-website" name="website" type="text" inputmode="url" autocomplete="url" placeholder="yourgardens.co.uk" class="check-box-input" />
                 </div>
                 <div class="mt-4">
                   <label for="cf-message" class="contact-form-label">What&rsquo;s not working?</label>
                   <div class="contact-form-send-row">
                     <textarea id="cf-message" name="message" rows="5" required class="check-box-input contact-form-textarea"></textarea>
-                    <button id="cf-send" type="submit" class="contact-form-send">Send</button>
+                    <div class="contact-form-send-bar">
+                      <p class="contact-form-note">I&rsquo;ll reply within 1 working day.</p>
+                      <button id="cf-send" type="submit" class="contact-form-send">Send</button>
+                    </div>
                   </div>
-                  <p class="mt-2 text-sm text-brand-black">I&rsquo;ll reply within 1 working day.</p>
                 </div>
                 <input type="checkbox" name="botcheck" class="hidden" tabindex="-1" autocomplete="off" />
                 <p id="cf-error" class="check-box-error" role="alert"></p>
@@ -716,17 +721,17 @@
                 Thank you. Looking forward to discovering your work.
               </p>
 
-              <p class="mt-6 text-sm text-brand-black max-w-xl">
+              <p class="mt-6 text-base text-brand-black">
                 Prefer email? <a href="mailto:hello@lbylian.com" class="underline underline-offset-2 text-brand-black">hello@lbylian.com</a>.
               </p>
-              <p class="mt-3 text-sm text-brand-black max-w-xl">
+              <p class="mt-3 text-base text-brand-black">
                 <strong class="text-brand-black">Web design:</strong> I take on
                 new projects year-round.
                 <strong class="text-brand-black">Garden photography:</strong>
                 I take on a small number of projects each year, so do get in
                 touch early.
               </p>
-              <p class="mt-3 text-sm text-brand-black max-w-xl">
+              <p class="mt-3 text-base text-brand-black">
                 <strong class="text-brand-black">Where:</strong> based in Sheffield, working with garden and landscape designers across the UK, in person or by video call.
               </p>
             </div>
