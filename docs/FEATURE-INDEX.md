@@ -104,7 +104,7 @@ Page title: About Lian · Garden & Landscape Web Designer, Sheffield
 | SECTION | `main-content` | Everything between the header and the footer |
 | SECTION | `about-hero-video` | Full-width, edge-to-edge looping studio video at the top with the View case studies button (.hero-bleed, .hero-16x9 in css/site.css) |
 | FEATURE | `about-hero-video` | Studio video of Lian. Swap the file in assets/ with a NEW file name and update src and poster |
-| FEATURE | `about-case-studies-button` | Large lime marker button ON the hero video, bottom right, View case studies. Size: h-12 text-base on phone, sm:h-14 sm:text-lg on tablet, lg:h-16 lg:text-xl on desktop. Position: absolute right-3 bottom-3 on phone (tighter than the homepage so it stays off Lian's hands), sm:right-8 sm:bottom-8, lg:right-10 lg:bottom-10. Style: .hl-btn in css/site.css |
+| FEATURE | `about-case-studies-button` | Large lime marker button ON the hero video, bottom right, View case studies. Size: 48px tall, 16px text on phone; 56px, 18px on tablet; 64px, 20px on desktop (.hl-btn-lg in css/site.css). Position: absolute right-3 bottom-3 on phone (tighter than the homepage so it stays off Lian's hands), sm:right-8 sm:bottom-8, lg:right-10 lg:bottom-10. Style: .hl-btn in css/site.css |
 | SECTION | `about-intro` | Headline Fresh. Artful. Authentic. and the intro text |
 | FEATURE | `about-h1` | Main headline (.font-headline) |
 | FEATURE | `about-credentials` | Small line of facts: 20+ years, Paris and London, Gardens Illustrated, Sheffield |
@@ -357,7 +357,7 @@ Page title: Contact · Web Designer for Garden &amp; Landscape Designers
 | FEATURE | `contact-email-field` | Email box (required). Replies go to this address |
 | FEATURE | `contact-website-field` | Website address box (optional) |
 | FEATURE | `contact-message-field` | Big message box (.contact-form-textarea) |
-| FEATURE | `contact-send-button` | Large lime marker Send button (.contact-form-send .hl-btn). The reply-time note sits beside it |
+| FEATURE | `contact-send-button` | Large lime marker Send button (.contact-form-send .hl-btn). 56px tall, 19px text on phone; 64px, 20px on desktop. The reply-time note sits beside it |
 | FEATURE | `contact-spam-trap` | Hidden tick box that only spam robots fill in. Do not remove |
 | FEATURE | `contact-form-error` | Red error message, hidden until sending fails |
 | FEATURE | `contact-thank-you` | Thank-you message. Hidden until the form is sent, then the form disappears and only this shows (js/contact-form.js) |
@@ -414,7 +414,7 @@ Page title: Web Designer for Garden & Landscape Designers | L by Lian
 | FEATURE | `hero-dot-grid` | Faint dotted background behind the hero while the image loads (.dot-grid in the page style block) |
 | FEATURE | `hero-image` | First hero picture (iMac showing Catriona site). Shows instantly, then the slideshow takes over. Swap file in assets/ with a NEW file name |
 | FEATURE | `hero-slideshow` | Empty box the hero slideshow script fills with slides. Script: Hero slideshow, near the bottom of this page |
-| FEATURE | `hero-case-studies-button` | Large lime marker button ON the hero slideshow, bottom right, View case studies. Size: h-12 text-base on phone, sm:h-14 sm:text-lg on tablet, lg:h-16 lg:text-xl on desktop. Position: absolute right-6 bottom-5 (sm:right-8 sm:bottom-8, lg:right-10 lg:bottom-10). Style: .hl-btn in css/site.css |
+| FEATURE | `hero-case-studies-button` | Large lime marker button ON the hero slideshow, bottom right, View case studies. Size: 48px tall, 16px text on phone; 56px, 18px on tablet; 64px, 20px on desktop (.hl-btn-lg in css/site.css). Position: absolute right-6 bottom-5 (sm:right-8 sm:bottom-8, lg:right-10 lg:bottom-10). Style: .hl-btn in css/site.css |
 | SECTION | `home-headline` | Big headline band: green arrow, Your work is already good, subline, three promises |
 | FEATURE | `green-arrow` | Big lime triangle pointing at the headline. Desktop and tablet only (hidden md:block). Colour text-brand-sulu (lime #bff47b). Size md:w-[160px] lg:w-[200px] xl:w-[240px] |
 | FEATURE | `home-h1` | Main headline. The hidden sr-only words are for Google and screen readers only. Font: .font-headline and .poster |
