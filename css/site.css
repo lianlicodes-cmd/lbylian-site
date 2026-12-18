@@ -684,3 +684,25 @@ img, video { border-radius: 3px; }
   outline: 2px solid #05e0e9;
   outline-offset: 3px;
 }
+
+/* ============================================================
+   CLIENT QUOTE ON OFFER CARDS (Home pricing, Refresh, Bespoke)
+   A short line from a real client, just above the card's button.
+   ============================================================ */
+.offer-quote {
+  margin: 1.5rem 0 0;
+  padding: 0.15rem 0 0.15rem 0.9rem;
+  border-left: 3px solid #bff47b;
+  max-width: 34rem;
+}
+.offer-quote blockquote {
+  margin: 0;
+  font-size: 15px;
+  line-height: 1.5;
+  color: #00063d;
+}
+.offer-quote figcaption {
+  margin-top: 0.4rem;
+  font-size: 13px;
+  color: rgba(0, 0, 0, 0.6);
+}
