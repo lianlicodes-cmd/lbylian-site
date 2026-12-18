@@ -104,6 +104,7 @@ Page title: About Lian · Garden & Landscape Web Designer, Sheffield
 | SECTION | `main-content` | Everything between the header and the footer |
 | SECTION | `about-hero-video` | Full-width, edge-to-edge looping studio video at the top (.hero-bleed, .hero-16x9 in css/site.css) |
 | FEATURE | `about-hero-video` | Studio video of Lian. Swap the file in assets/ with a NEW file name and update src and poster |
+| FEATURE | `about-case-studies-button` | Large lime marker button just under the hero video, View case studies. Same as the homepage button. Left side on phone, right side on tablet and desktop. Size: h-14 sm:h-16, text-lg sm:text-xl. Style: .hl-btn in css/site.css |
 | SECTION | `about-intro` | Headline Fresh. Artful. Authentic. and the intro text |
 | FEATURE | `about-h1` | Main headline (.font-headline) |
 | FEATURE | `about-credentials` | Small line of facts: 20+ years, Paris and London, Gardens Illustrated, Sheffield |
