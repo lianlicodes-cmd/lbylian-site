@@ -132,9 +132,9 @@ Page title: Website Aftercare: Garden &amp; Landscape Designers | L by Lian
 | SECTION | `aftercare-offers` | Tending your online garden intro and the two wide price tags |
 | FEATURE | `aftercare-intro` | Tending your online garden heading and text |
 | FEATURE | `price-tag-aftercare` | Aftercare price tag: seasonal visit metaphor, what is included, price |
-| FEATURE | `price-button-aftercare` | Marker button to contact.html |
+| FEATURE | `price-button-aftercare` | Marker button to contact.html. Big card button: 64px, 20px text on desktop; 52px, 17px on phone (.hl-btn-card in css/site.css) |
 | FEATURE | `price-tag-extra` | Extra price tag: bigger jobs, by quote |
-| FEATURE | `price-button-extra` | Marker button to contact.html |
+| FEATURE | `price-button-extra` | Marker button to contact.html. Big card button: 64px, 20px text on desktop; 52px, 17px on phone (.hl-btn-card in css/site.css) |
 | SECTION | `aftercare-website-check` | Free website check box |
 | FEATURE | `website-check-box` | Address box and button. Script js/check-box.js, style .check-box in css/site.css |
 | FEATURE | `back-to-top` | Round arrow bottom right, appears after scrolling. Script: js/back-to-top.js or the Back to top script below |
@@ -158,10 +158,10 @@ Page title: Bespoke Websites: Garden & Landscape Designers | L by Lian
 | FEATURE | `bespoke-intro-heading` | Your work is already good. I make it easier to see. plus the three promises |
 | FEATURE | `price-tag-bespoke` | Bespoke Website price tag: garden metaphor line, what is included, price, quote, button |
 | FEATURE | `offer-quote-bespoke` | Short client quote on the Bespoke tag (.offer-quote in css/site.css) |
-| FEATURE | `price-button-bespoke` | Marker button to contact.html |
+| FEATURE | `price-button-bespoke` | Marker button to contact.html. Big card button: 64px, 20px text on desktop; 52px, 17px on phone (.hl-btn-card in css/site.css) |
 | FEATURE | `price-tag-brand-bespoke` | Brand plus Bespoke price tag. Its id brand-bespoke lets links jump here (bespoke-websites.html#brand-bespoke) |
 | FEATURE | `offer-quote-brand-bespoke` | Short client quote on the Brand plus Bespoke tag |
-| FEATURE | `price-button-brand-bespoke` | Marker button to contact.html |
+| FEATURE | `price-button-brand-bespoke` | Marker button to contact.html. Big card button: 64px, 20px text on desktop; 52px, 17px on phone (.hl-btn-card in css/site.css) |
 | SECTION | `bespoke-selected-work` | Three photos: Nelly Blumenthal, Creative Cultivation, L by Lian. On phones only the middle one shows (hidden sm:block) |
 | SECTION | `bespoke-how-i-work` | How I work: six numbered steps |
 | FEATURE | `bespoke-steps` | Six step cards 01 to 06. Edit the words inside each article |
@@ -439,13 +439,13 @@ Page title: Web Designer for Garden & Landscape Designers | L by Lian
 | SECTION | `pricing` | Where to start: three hanging price tags. Styles: .price-tag, .price-tag-wrap in css/site.css |
 | FEATURE | `price-tag-refresh` | Website Refresh price tag. Price in .price-tag__price, number in .price-tag__num, string in .price-tag__string |
 | FEATURE | `offer-quote-refresh` | Short client quote on the Refresh tag (.offer-quote in css/site.css) |
-| FEATURE | `price-button-refresh` | Marker button to website-refresh.html |
+| FEATURE | `price-button-refresh` | Marker button to website-refresh.html. Big card button: 64px, 20px text on desktop; 52px, 17px on phone (.hl-btn-card in css/site.css) |
 | FEATURE | `price-tag-bespoke` | Bespoke Website price tag |
 | FEATURE | `offer-quote-bespoke` | Short client quote on the Bespoke tag |
-| FEATURE | `price-button-bespoke` | Marker button to bespoke-websites.html |
+| FEATURE | `price-button-bespoke` | Marker button to bespoke-websites.html. Big card button: 64px, 20px text on desktop; 52px, 17px on phone (.hl-btn-card in css/site.css) |
 | FEATURE | `price-tag-brand-bespoke` | Brand plus Bespoke price tag |
 | FEATURE | `offer-quote-brand-bespoke` | Short client quote on the Brand plus Bespoke tag |
-| FEATURE | `price-button-brand-bespoke` | Marker button to bespoke-websites.html#brand-bespoke |
+| FEATURE | `price-button-brand-bespoke` | Marker button to bespoke-websites.html#brand-bespoke. Big card button: 64px, 20px text on desktop; 52px, 17px on phone (.hl-btn-card in css/site.css) |
 | FEATURE | `aftercare-link` | Underlined link to aftercare.html under the price tags |
 | SECTION | `how-i-work` | How I work: video of Lian plus three numbered steps |
 | FEATURE | `lian-working-video` | Looping video of Lian at her desk. File assets/lian-working-reel.mp4. Loads only when scrolled into view (Reel loop script at the bottom) |
@@ -665,10 +665,10 @@ Page title: Garden & Landscape Designer Website Redesign | L by Lian
 | SECTION | `refresh-offers` | Not a rebuild. A Squarespace reset. and the two wide price tags (wide price tags, .price-tag-wrap plus the wide modifier class, in css/site.css) |
 | FEATURE | `price-tag-refresh` | Website Refresh price tag: garden metaphor line, what is included, price, quote, button |
 | FEATURE | `offer-quote-refresh` | Short client quote on the Refresh tag (.offer-quote) |
-| FEATURE | `price-button-refresh` | Marker button to contact.html |
+| FEATURE | `price-button-refresh` | Marker button to contact.html. Big card button: 64px, 20px text on desktop; 52px, 17px on phone (.hl-btn-card in css/site.css) |
 | FEATURE | `price-tag-refresh-restructure` | Refresh plus Restructure price tag |
 | FEATURE | `offer-quote-refresh-restructure` | Short client quote on the Refresh plus Restructure tag |
-| FEATURE | `price-button-refresh-restructure` | Marker button to contact.html |
+| FEATURE | `price-button-refresh-restructure` | Marker button to contact.html. Big card button: 64px, 20px text on desktop; 52px, 17px on phone (.hl-btn-card in css/site.css) |
 | FEATURE | `refresh-fixed-price-note` | A fixed price, in writing. Note on organised files, plus links to Bespoke and the Squarespace or bespoke article |
 | FEATURE | `refresh-to-bespoke-button` | Marker button to bespoke-websites.html |
 | SECTION | `refresh-how-i-work` | How I work: six service cards (.services-grid, .service-card in the page style block) |
