@@ -450,9 +450,9 @@ Page title: Web Designer for Garden & Landscape Designers | L by Lian
 | SECTION | `how-i-work` | How I work: video of Lian plus three numbered steps |
 | FEATURE | `lian-working-video` | Looping video of Lian at her desk. File assets/lian-working-reel.mp4. Loads only when scrolled into view (Reel loop script at the bottom) |
 | FEATURE | `how-i-work-steps` | Three steps 01, 02, 03. Edit the words inside each article |
-| SECTION | `mini-contact` | Ready to make the site work harder? box with two buttons |
-| FEATURE | `mini-contact-email-button` | Marker button that opens an email to hello@lbylian.com |
-| FEATURE | `mini-contact-page-button` | Marker button to contact.html |
+| SECTION | `mini-contact` | Ready to make the site work harder? box with one Share your website button and the email address |
+| FEATURE | `mini-contact-email-button` | Lime marker button, Share your website, the only button in this box: opens an email to hello@lbylian.com with the subject My website. Size comes from .hl-btn in css/site.css |
+| FEATURE | `mini-contact-email-address` | Email address written out under the button, for computers with no mail app |
 | SECTION | `clients-belt` | Who I have worked with: moving strip of client names (.clients-band, .client-pill in css/site.css) |
 | FEATURE | `client-pills` | One pill per client name. Copy one div to add a client |
 | FEATURE | `back-to-top` | Round arrow bottom right, appears after scrolling. Script: Back to top, at the bottom of this page |
