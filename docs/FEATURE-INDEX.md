@@ -1,0 +1,718 @@
+# Feature index
+
+Every labelled part of the English pages, page by page.
+This file is made from the notes in the code. To find a part: open the page file and search for its name (for example `green-arrow`).
+
+Kinds of label:
+- `META:` hidden page settings in the head (title, description, share card, schema)
+- `SECTION:` a band or block of the page
+- `FEATURE:` one element (a button, arrow, image, quote, form box...)
+- `SCRIPT:` a block of JavaScript, or a list you edit inside one
+
+## Shared parts (edit the partial, then run `python3 tools/sync-chrome.py`)
+
+### partials/footer-en.html
+
+| Label | Name | What it is |
+|---|---|---|
+| FEATURE | `footer-logo` | Big L by Lian logo with cyan line and Lian drawing |
+| SECTION | `footer-info-row` | Full-width row: email, location, social icons |
+| FEATURE | `footer-email` | Email link hello@lbylian.com |
+| FEATURE | `footer-location` | Sheffield location tag |
+| FEATURE | `footer-social` | Social icons |
+| FEATURE | `footer-instagram-icon` | Instagram icon link |
+| FEATURE | `footer-linkedin-icon` | LinkedIn icon link |
+| FEATURE | `footer-legal` | Copyright line (the year is filled in by script), Privacy Policy and Terms links, credit line |
+| FEATURE | `say-hello-tab` | "Say hello" side tab with Lian drawing: desktop and tablet only, hidden on the Contact page (css/site.css .say-hello-tab) |
+
+### partials/header-en-switch.html
+
+| Label | Name | What it is |
+|---|---|---|
+| FEATURE | `shared-logo` | L by Lian logo, top left, links home |
+| FEATURE | `shared-desktop-nav` | Desktop menu: Work, Services, About, Contact. Hidden under 1024px wide |
+| FEATURE | `shared-work-dropdown` | Desktop Work dropdown: case studies and galleries |
+| FEATURE | `shared-services-dropdown` | Desktop Services dropdown |
+| FEATURE | `language-toggle-desktop` | EN / FR pill. The FR link comes from FR_TWIN in tools/sync-chrome.py |
+| FEATURE | `language-toggle-and-menu-button-mobile` | EN / FR pill and burger button on phones and tablets |
+
+### partials/header-en.html
+
+| Label | Name | What it is |
+|---|---|---|
+| FEATURE | `shared-logo` | L by Lian logo, top left, links home. Drawing = inline svg, words = Tschichold font (.by-lian) |
+| FEATURE | `shared-desktop-nav` | Desktop menu: Work, Services, About, Contact. Hidden under 1024px wide |
+| FEATURE | `shared-work-dropdown` | Desktop Work dropdown: case studies and galleries |
+| FEATURE | `shared-services-dropdown` | Desktop Services dropdown: Refresh, Bespoke, Aftercare and more |
+| FEATURE | `shared-menu-button` | Round burger button that opens the mobile menu on phones and tablets |
+
+### partials/menu-en.html
+
+| Label | Name | What it is |
+|---|---|---|
+| FEATURE | `mobile-menu-top-bar` | Logo and X close button at the top of the mobile menu |
+| FEATURE | `mobile-menu-links` | List of links in the mobile menu |
+| FEATURE | `mobile-work-list` | Work list, opens and closes when tapped |
+| FEATURE | `mobile-services-list` | Services list, opens and closes when tapped |
+
+## Pages
+
+### 100-gardens.html
+
+Page title: 100 Gardens | Garden Photography Collection | L by Lian
+
+| Label | Name | What it is |
+|---|---|---|
+| SECTION | `page-shell` | Wrapper around the whole page inside the thin frame |
+| FEATURE | `menu-overlay` | Dark see-through layer behind the open mobile menu. Tap it to close the menu |
+| SECTION | `main-content` | Everything between the header and the footer |
+| SECTION | `gallery-intro` | Title and intro text of the 100 Gardens gallery |
+| FEATURE | `gallery-h1` | Main headline of the 100 Gardens gallery |
+| SECTION | `gallery` | Photo grid |
+| FEATURE | `gallery-grid` | Empty grid that the script fills with photos. EDIT THE PHOTO LIST in the script at the bottom: search for const GALLERY |
+| SECTION | `commission-enquiries` | Commission enquiries paragraph with an email link |
+| FEATURE | `commission-email-link` | Email link to hello@lbylian.com |
+| FEATURE | `gallery-lightbox` | Full-screen photo viewer, opens when a photo is clicked. Styles .lightbox, .lb-* in the page style block |
+| FEATURE | `lightbox-close` | X button of the photo viewer |
+| FEATURE | `lightbox-photo` | Where the big photo appears |
+| FEATURE | `lightbox-caption` | Caption under the big photo, taken from the GALLERY list |
+| FEATURE | `lightbox-prev-arrow` | Left arrow in the photo viewer |
+| FEATURE | `lightbox-next-arrow` | Right arrow in the photo viewer |
+| FEATURE | `back-to-top` | Round arrow bottom right, appears after scrolling. Script: js/back-to-top.js or the Back to top script below |
+| SCRIPT | `menu-gallery-lightbox` | Mobile menu, footer year, back to top, the GALLERY photo list and the lightbox. To add a photo: copy one line in const GALLERY |
+| FEATURE | `gallery-photo-list` | EDIT GALLERY PHOTOS HERE. One entry per photo, in the order shown. Files live in assets/ or assets/portfolio-images/ |
+
+### 404.html
+
+Page title: This page has overgrown · L by Lian
+
+| Label | Name | What it is |
+|---|---|---|
+| SECTION | `main-content` | Everything between the header and the footer |
+| SECTION | `not-found-page` | Page shown when an address does not exist. Cloudflare Pages uses 404.html automatically |
+| FEATURE | `not-found-logo` | Big L by Lian logo drawing, links home |
+| FEATURE | `not-found-h1` | Headline telling the visitor the page is missing |
+| FEATURE | `not-found-buttons` | Three marker buttons: Home, Case studies, Contact (.hl-btn) |
+
+### about.html
+
+Page title: About Lian · Garden & Landscape Web Designer, Sheffield
+
+| Label | Name | What it is |
+|---|---|---|
+| FEATURE | `menu-overlay` | Dark see-through layer behind the open mobile menu. Tap it to close the menu |
+| SECTION | `main-content` | Everything between the header and the footer |
+| SECTION | `about-hero-video` | Full-width, edge-to-edge looping studio video at the top (.hero-bleed, .hero-16x9 in css/site.css) |
+| FEATURE | `about-hero-video` | Studio video of Lian. Swap the file in assets/ with a NEW file name and update src and poster |
+| SECTION | `about-intro` | Headline Fresh. Artful. Authentic. and the intro text |
+| FEATURE | `about-h1` | Main headline (.font-headline) |
+| FEATURE | `about-credentials` | Small line of facts: 20+ years, Paris and London, Gardens Illustrated, Sheffield |
+| SECTION | `editorial-archive` | Editorial Archive heading and the moving photo strip |
+| FEATURE | `photo-belt` | Moving strip of magazine photos (.belt, .belt-set). The list is written TWICE so the loop has no gap: change both lists |
+| FEATURE | `photo-belt-list-1` | First copy of the photo strip images |
+| FEATURE | `photo-belt-list-2` | Second, identical copy of the photo strip (needed for the seamless loop) |
+| SECTION | `about-your-work-video` | Video of Lian talking about how a website can reflect your work |
+| FEATURE | `about-studio-video` | Tap-to-play video with sound. File assets/lian-your-work-loop-576.mp4, cover image in poster |
+| FEATURE | `back-to-top` | Round arrow bottom right, appears after scrolling. Script: js/back-to-top.js or the Back to top script below |
+| SCRIPT | `menu-and-helpers` | Footer year, mobile menu, dropdowns |
+| SCRIPT | `back-to-top-file` | js/back-to-top.js shows and hides the back-to-top arrow |
+
+### aftercare.html
+
+Page title: Website Aftercare: Garden &amp; Landscape Designers | L by Lian
+
+| Label | Name | What it is |
+|---|---|---|
+| FEATURE | `menu-overlay` | Dark see-through layer behind the open mobile menu. Tap it to close the menu |
+| SECTION | `main-content` | Everything between the header and the footer |
+| SECTION | `aftercare-hero` | Full-width photo grid with the white headline |
+| FEATURE | `aftercare-hero-image` | Hero photo. Swap the file in assets/portfolio-images/ with a NEW file name |
+| FEATURE | `aftercare-h1` | White headline: Aftercare, website maintenance for garden and landscape designers |
+| SECTION | `aftercare-offers` | Tending your online garden intro and the two wide price tags |
+| FEATURE | `aftercare-intro` | Tending your online garden heading and text |
+| FEATURE | `price-tag-aftercare` | Aftercare price tag: seasonal visit metaphor, what is included, price |
+| FEATURE | `price-button-aftercare` | Marker button to contact.html |
+| FEATURE | `price-tag-extra` | Extra price tag: bigger jobs, by quote |
+| FEATURE | `price-button-extra` | Marker button to contact.html |
+| SECTION | `aftercare-website-check` | Free website check box |
+| FEATURE | `website-check-box` | Address box and button. Script js/check-box.js, style .check-box in css/site.css |
+| FEATURE | `back-to-top` | Round arrow bottom right, appears after scrolling. Script: js/back-to-top.js or the Back to top script below |
+| SCRIPT | `menu-and-helpers` | Footer year, mobile menu, dropdowns |
+| SCRIPT | `back-to-top-file` | js/back-to-top.js shows and hides the back-to-top arrow |
+| SCRIPT | `website-check-core-file` | js/website-check-core.js: the checks themselves, shared by the box and the check page |
+| SCRIPT | `check-box-file` | js/check-box.js sends the website check box to website-check.html |
+
+### bespoke-websites.html
+
+Page title: Bespoke Websites: Garden & Landscape Designers | L by Lian
+
+| Label | Name | What it is |
+|---|---|---|
+| FEATURE | `menu-overlay` | Dark see-through layer behind the open mobile menu. Tap it to close the menu |
+| SECTION | `main-content` | Everything between the header and the footer |
+| SECTION | `bespoke-hero` | Full-width garden photo with the white headline on top |
+| FEATURE | `bespoke-hero-image` | Hero photo. Swap the file in assets/portfolio-images/ with a NEW file name |
+| FEATURE | `bespoke-h1` | White headline: Bespoke websites for garden and landscape designers |
+| SECTION | `bespoke-offers` | Your work is already good intro and the two wide price tags (wide price tags, .price-tag-wrap plus the wide modifier class, in css/site.css) |
+| FEATURE | `bespoke-intro-heading` | Your work is already good. I make it easier to see. plus the three promises |
+| FEATURE | `price-tag-bespoke` | Bespoke Website price tag: garden metaphor line, what is included, price, quote, button |
+| FEATURE | `offer-quote-bespoke` | Short client quote on the Bespoke tag (.offer-quote in css/site.css) |
+| FEATURE | `price-button-bespoke` | Marker button to contact.html |
+| FEATURE | `price-tag-brand-bespoke` | Brand plus Bespoke price tag. Its id brand-bespoke lets links jump here (bespoke-websites.html#brand-bespoke) |
+| FEATURE | `offer-quote-brand-bespoke` | Short client quote on the Brand plus Bespoke tag |
+| FEATURE | `price-button-brand-bespoke` | Marker button to contact.html |
+| SECTION | `bespoke-selected-work` | Three photos: Nelly Blumenthal, Creative Cultivation, L by Lian. On phones only the middle one shows (hidden sm:block) |
+| SECTION | `bespoke-how-i-work` | How I work: six numbered steps |
+| FEATURE | `bespoke-steps` | Six step cards 01 to 06. Edit the words inside each article |
+| SECTION | `bespoke-faq` | Frequently asked questions. Each question opens and closes when clicked (script at the bottom of this page). Keep the FAQ schema in the head in step if you change answers |
+| FEATURE | `faq-item` | One question and answer. Copy a whole article to add a question. .faq-trigger = the question button, .faq-panel = the answer |
+| SECTION | `bespoke-closing-cta` | Reveal your work. box with the website check and a contact button |
+| FEATURE | `closing-dot-grid` | Faint dotted pattern behind the closing box (.dot-grid) |
+| FEATURE | `website-check-box` | Free website check box. Script js/check-box.js, style .check-box in css/site.css |
+| FEATURE | `closing-contact-button` | Lime marker button to contact.html |
+| FEATURE | `back-to-top` | Round arrow bottom right, appears after scrolling. Script: js/back-to-top.js or the Back to top script below |
+| SCRIPT | `menu-faq-and-helpers` | Footer year, mobile menu, dropdowns and the FAQ open and close |
+| SCRIPT | `back-to-top-file` | js/back-to-top.js shows and hides the back-to-top arrow |
+| SCRIPT | `website-check-core-file` | js/website-check-core.js: the checks themselves, shared by the box and the check page |
+| SCRIPT | `check-box-file` | js/check-box.js sends the website check box to website-check.html |
+
+### case-study-l-by-lian.html
+
+Page title: L by Lian Case Study · Garden &amp; Landscape Designer Websites
+
+| Label | Name | What it is |
+|---|---|---|
+| SECTION | `case-header` | Top bar. This page has its OWN header (not the shared partial). It swaps to a step bar on scroll |
+| FEATURE | `case-logo` | L by Lian logo, top left, links home |
+| FEATURE | `case-desktop-nav` | Desktop menu (hidden under 1024px) |
+| FEATURE | `case-work-dropdown` | Desktop Work dropdown |
+| FEATURE | `case-services-dropdown` | Desktop Services dropdown |
+| FEATURE | `case-menu-button` | Burger button that opens the mobile menu |
+| FEATURE | `sticky-step-bar` | Second header that appears on scroll with steps 1 to 5. Links jump to #before, #structure, #screens, #build-qa, #results |
+| FEATURE | `step-dot` | Round numbered dot with a lime border (.step-dot). Same style in the sticky bar and the page stepper |
+| SECTION | `case-mobile-menu` | Mobile menu panel (own copy on this page) |
+| FEATURE | `case-mobile-work-list` | Work list in the mobile menu |
+| FEATURE | `case-mobile-services-list` | Services list in the mobile menu |
+| FEATURE | `menu-overlay` | Dark see-through layer behind the open mobile menu. Tap it to close the menu |
+| SECTION | `main-content` | Everything between the header and the footer |
+| SECTION | `case-hero-video` | Full-width looping video of the L by Lian homepage. Fades in when ready (HERO video script at the bottom) |
+| FEATURE | `case-hero-video` | The hero video. Swap with a NEW file name in assets/ |
+| SECTION | `case-title` | Green arrow and headline |
+| FEATURE | `green-arrow-case-study` | Big lime triangle beside the headline, same as the homepage green arrow. Desktop and tablet only |
+| FEATURE | `case-h1` | Main headline: How L by Lian rebuilt its own website |
+| SECTION | `project-summary` | Project Summary box with lime border |
+| SECTION | `page-stepper` | Big numbered steps 1 to 5. When they scroll away the sticky step bar appears in the header |
+| SECTION | `step-1-problem` | 1. The Problem: two old website screenshots |
+| FEATURE | `dot-grid-background` | Faint dotted pattern behind the section (.dot-grid) |
+| FEATURE | `old-site-desktop-image` | Old photography site screenshot |
+| FEATURE | `old-site-mobile-image` | Old mobile site screenshot |
+| SECTION | `step-2-structure` | 2. Structure: sitemap and style guide panels |
+| FEATURE | `sitemap-image` | Sitemap diagram |
+| FEATURE | `style-guide-panel` | Style guide board picture |
+| SECTION | `step-3-design` | 3. Design: logo and business card, then page screenshots |
+| FEATURE | `business-card-image` | Business card and favicon picture |
+| FEATURE | `lightbox-trigger` | Clickable screenshot that opens big in the lightbox (.lb-item, data-src = the big picture) |
+| SECTION | `mid-page-cta` | Make it obvious. Make it beautiful. box with two marker buttons |
+| FEATURE | `cta-email-button` | Lime marker button that opens an email |
+| FEATURE | `cta-contact-button` | Marker button to contact.html |
+| SECTION | `step-4-build-test` | 4. Build and test |
+| SECTION | `step-5-result` | 5. The Result |
+| FEATURE | `lightbox` | Dark full-screen picture viewer, hidden until a screenshot is clicked |
+| FEATURE | `lightbox-close` | Close button of the lightbox |
+| SECTION | `related-work` | Related Work: two cards with arrows (.explore-grid, .card-arrow) |
+| FEATURE | `related-card-case-studies` | Card back to the case studies page |
+| FEATURE | `related-card-giverny` | Card to the Giverny gallery |
+| SECTION | `footer-wrapper` | Holds the shared footer below. Edit partials/footer-en.html, not here |
+| FEATURE | `back-to-top` | Round arrow bottom right, appears after scrolling. Script: js/back-to-top.js or the Back to top script below |
+| SCRIPT | `menu-stepper-lightbox` | Footer year, mobile menu, dropdowns, sticky step bar, lightbox, back to top |
+| SCRIPT | `hero-video-fade` | Fades the hero video in once it is ready |
+
+### catriona-rowbotham-garden-design-case-study.html
+
+Page title: Catriona Rowbotham · Garden &amp; Landscape Designer Website
+
+| Label | Name | What it is |
+|---|---|---|
+| SECTION | `case-header` | Top bar. This page has its OWN header (not the shared partial). It swaps to a step bar when you scroll past the steps (Stepper script at the bottom) |
+| FEATURE | `case-logo` | L by Lian logo, top left, links home |
+| FEATURE | `case-desktop-nav` | Desktop menu: Work, Services, About, Contact (hidden under 1024px) |
+| FEATURE | `case-work-dropdown` | Desktop Work dropdown |
+| FEATURE | `case-services-dropdown` | Desktop Services dropdown |
+| FEATURE | `case-menu-button` | Burger button that opens the mobile menu |
+| FEATURE | `sticky-step-bar` | Second header that appears on scroll with numbered steps 1 to 5. Each link jumps to a section id (#problem, #immersive, #story, #proof, #result) |
+| SECTION | `case-mobile-menu` | Mobile menu panel (own copy on this page) |
+| FEATURE | `case-mobile-work-list` | Work list in the mobile menu |
+| FEATURE | `case-mobile-services-list` | Services list in the mobile menu |
+| FEATURE | `menu-overlay` | Dark see-through layer behind the open mobile menu. Tap it to close the menu |
+| SECTION | `main-content` | Everything between the header and the footer |
+| SECTION | `case-hero` | Full-width hero picture of Catriona site on an iMac |
+| FEATURE | `case-hero-image` | Hero picture. Swap with a NEW file name in assets/ |
+| SECTION | `case-title` | Headline and intro, plus the small pills |
+| FEATURE | `case-h1` | Main headline: How Catriona Rowbotham website came to feel like her gardens |
+| FEATURE | `case-pills` | Small labels under the intro (.pill in the page style block) |
+| SECTION | `project-summary` | Project Summary box with lime border (border-brand-sulu) |
+| SECTION | `page-stepper` | Numbered steps 1 to 5 under the summary. When it scrolls off screen the sticky step bar appears in the header |
+| SECTION | `step-1-problem` | 1. The Problem, with the old website screenshot |
+| FEATURE | `problem-before-image` | Old website screenshot |
+| SECTION | `step-2-immersive` | 2. Immersive pages: homepage video and before/after portfolio pages |
+| FEATURE | `immersive-homepage-video` | Video of the new homepage carousel |
+| FEATURE | `portfolio-before-image` | Old Homeowner Portfolio page |
+| FEATURE | `portfolio-after-image` | New Homeowner Portfolio page |
+| FEATURE | `immersive-screenshot` | Screenshot of the new garden page (.img-corner) |
+| SECTION | `step-3-story` | 3. Her story: old and new About page |
+| FEATURE | `about-before-image` | Old About page |
+| FEATURE | `about-after-image` | New About page |
+| SECTION | `step-4-proof` | 4. Proof: old and new Kind words section |
+| FEATURE | `kind-words-before-image` | Old Kind words section |
+| FEATURE | `kind-words-after-image` | New Kind words section |
+| SECTION | `photography-intro` | From Flat Phone Snaps to Lived-In, Textural Images |
+| SECTION | `photo-before-after-slider` | Drag slider: phone snap versus professional photo. Script js/retouch.js |
+| FEATURE | `photo-slider-after-image` | After picture (professional shoot) |
+| FEATURE | `photo-slider-before-image` | Before picture (phone snap) |
+| FEATURE | `photo-slider-handle` | Drag handle (input type range, .retouch-range) |
+| FEATURE | `photo-slider-caption` | Caption that changes as you drag |
+| SECTION | `retouch-chairs-slider` | Retouching: Distractions Removed. Second drag slider (stacked chairs removed) |
+| FEATURE | `chairs-after-image` | After retouch picture |
+| FEATURE | `chairs-before-image` | Before retouch picture |
+| FEATURE | `chairs-slider-handle` | Drag handle |
+| FEATURE | `chairs-slider-caption` | Caption that changes as you drag |
+| SECTION | `image-seo` | Image SEO and file preparation, with an alt text screenshot |
+| FEATURE | `image-seo-screenshot` | Screenshot of the alt text work |
+| SECTION | `catriona-quote` | Big centred client quote from Catriona |
+| SECTION | `step-5-result` | 5. The Result with four result boxes |
+| FEATURE | `result-boxes` | Four result boxes, big green numbers or words (text-brand-forest) |
+| SECTION | `photography-offer` | Do your photos tell your gardens story? box |
+| FEATURE | `photography-offer-button` | Marker button to collections-gardens.html |
+| SECTION | `related-work` | Related Work: two cards with arrows (.explore-grid, .card-media, .card-arrow) |
+| FEATURE | `related-card-case-studies` | Card back to the case studies page (left arrow) |
+| FEATURE | `related-card-french-riviera` | Card to the French Riviera gallery (right arrow) |
+| SECTION | `footer-wrapper` | Holds the shared footer below. Edit the footer in partials/footer-en.html, not here |
+| FEATURE | `back-to-top` | Round arrow bottom right, appears after scrolling. Script: js/back-to-top.js or the Back to top script below |
+| SCRIPT | `menu-and-helpers` | Footer year, mobile menu, dropdowns, back to top |
+| SCRIPT | `retouch-file` | js/retouch.js runs the before/after drag slider |
+| SCRIPT | `stepper` | Shows the sticky step bar when the page steps scroll away and highlights the current step |
+
+### collections-gardens.html
+
+Page title: Gardens · Photography · L by Lian
+
+| Label | Name | What it is |
+|---|---|---|
+| FEATURE | `menu-overlay` | Dark see-through layer behind the open mobile menu. Tap it to close the menu |
+| SECTION | `main-content` | Everything between the header and the footer |
+| SECTION | `collections-intro` | Gardens title and intro line |
+| FEATURE | `collections-h1` | Main headline: Gardens |
+| SECTION | `collections-cards` | Two big cards: Gardens (100 Gardens) and Plant Portraits |
+| FEATURE | `card-gardens` | Gardens card picture, links to the 100 Gardens gallery |
+| FEATURE | `card-plant-portraits` | Plant Portraits card picture, links to collections-plants.html |
+| SECTION | `featured-projects` | Four project cards: London garden, Giverny, French Riviera, Wentworth House |
+| FEATURE | `card-london-garden` | London Garden card, links to london-garden-photography.html |
+| FEATURE | `card-giverny` | Giverny card, links to giverny.html |
+| FEATURE | `card-french-riviera` | French Riviera card, links to the_french_riviera.html |
+| FEATURE | `card-wentworth` | Wentworth House card, links to wentworth_house.html |
+| FEATURE | `back-to-top` | Round arrow bottom right, appears after scrolling. Script: js/back-to-top.js or the Back to top script below |
+| SECTION | `photography-offer` | Do your photos tell your gardens story? box |
+| FEATURE | `photography-offer-button` | Lime marker button |
+| SCRIPT | `menu-and-helpers` | Footer year, mobile menu, dropdowns |
+| SCRIPT | `back-to-top-file` | js/back-to-top.js shows and hides the back-to-top arrow |
+
+### collections-plants.html
+
+Page title: Plant Portraits · Photography · L by Lian
+
+| Label | Name | What it is |
+|---|---|---|
+| SECTION | `page-shell` | Wrapper around the whole page inside the thin frame |
+| FEATURE | `menu-overlay` | Dark see-through layer behind the open mobile menu. Tap it to close the menu |
+| SECTION | `main-content` | Everything between the header and the footer |
+| SECTION | `gallery-intro` | Title and intro text of the Plant portraits gallery |
+| FEATURE | `gallery-h1` | Main headline of the Plant portraits gallery |
+| SECTION | `gallery` | Photo grid |
+| FEATURE | `gallery-grid` | Empty grid that the script fills with photos. EDIT THE PHOTO LIST in the script at the bottom: search for const GALLERY |
+| FEATURE | `gallery-lightbox` | Full-screen photo viewer, opens when a photo is clicked. Styles .lightbox, .lb-* in the page style block |
+| FEATURE | `lightbox-close` | X button of the photo viewer |
+| FEATURE | `lightbox-photo` | Where the big photo appears |
+| FEATURE | `lightbox-caption` | Caption under the big photo, taken from the GALLERY list |
+| FEATURE | `lightbox-prev-arrow` | Left arrow in the photo viewer |
+| FEATURE | `lightbox-next-arrow` | Right arrow in the photo viewer |
+| SECTION | `photography-offer` | Do your photos tell your gardens story? box with a button to the collections page |
+| FEATURE | `photography-offer-button` | Lime marker button to collections-gardens.html |
+| FEATURE | `back-to-top` | Round arrow bottom right, appears after scrolling. Script: js/back-to-top.js or the Back to top script below |
+| SCRIPT | `menu-gallery-lightbox` | Mobile menu, footer year, back to top, the GALLERY photo list and the lightbox. To add a photo: copy one line in const GALLERY |
+| FEATURE | `gallery-photo-list` | EDIT GALLERY PHOTOS HERE. One entry per photo, in the order shown. Files live in assets/ or assets/portfolio-images/ |
+
+### contact.html
+
+Page title: Contact · Web Designer for Garden &amp; Landscape Designers
+
+| Label | Name | What it is |
+|---|---|---|
+| FEATURE | `menu-overlay` | Dark see-through layer behind the open mobile menu. Tap it to close the menu |
+| SECTION | `main-content` | Everything between the header and the footer |
+| SECTION | `contact-intro-and-form` | Headline, intro and the enquiry form |
+| FEATURE | `contact-h1` | Headline: Is your website growing as well as your gardens? |
+| FEATURE | `contact-form` | Enquiry form. Sent by js/contact-form.js to Web3Forms, which emails hello@lbylian.com. Styles .contact-form in this page style block (top of the file) |
+| FEATURE | `contact-name-field` | Name box (required) |
+| FEATURE | `contact-email-field` | Email box (required). Replies go to this address |
+| FEATURE | `contact-website-field` | Website address box (optional) |
+| FEATURE | `contact-message-field` | Big message box (.contact-form-textarea) |
+| FEATURE | `contact-send-button` | Large lime marker Send button (.contact-form-send .hl-btn). The reply-time note sits beside it |
+| FEATURE | `contact-spam-trap` | Hidden tick box that only spam robots fill in. Do not remove |
+| FEATURE | `contact-form-error` | Red error message, hidden until sending fails |
+| FEATURE | `contact-thank-you` | Thank-you message. Hidden until the form is sent, then the form disappears and only this shows (js/contact-form.js) |
+| FEATURE | `contact-email-link` | Prefer email? line with a link to hello@lbylian.com |
+| FEATURE | `back-to-top` | Round arrow bottom right, appears after scrolling. Script: js/back-to-top.js or the Back to top script below |
+| SCRIPT | `menu-and-helpers` | Footer year, mobile menu, dropdowns |
+| SCRIPT | `back-to-top-file` | js/back-to-top.js shows and hides the back-to-top arrow |
+| SCRIPT | `contact-form-file` | js/contact-form.js sends the form to Web3Forms and shows the thank-you message |
+
+### giverny.html
+
+Page title: Gardens · Giverny · L by Lian
+
+| Label | Name | What it is |
+|---|---|---|
+| FEATURE | `menu-overlay` | Dark see-through layer behind the open mobile menu. Tap it to close the menu |
+| SECTION | `main-content` | Everything between the header and the footer |
+| SECTION | `gallery-intro` | Title and intro text of the Giverny (Monet garden) gallery |
+| FEATURE | `gallery-h1` | Main headline of the Giverny (Monet garden) gallery |
+| FEATURE | `gallery-hero-image` | Big featured photo above the grid (.hero-card in css/site.css, .hero-media in this page style block) |
+| SECTION | `gallery` | Photo grid |
+| FEATURE | `gallery-grid` | Empty grid that the script fills with photos. EDIT THE PHOTO LIST in the script at the bottom: search for const GALLERY |
+| FEATURE | `gallery-lightbox` | Full-screen photo viewer, opens when a photo is clicked. Styles .lightbox, .lb-* in the page style block |
+| FEATURE | `lightbox-close` | X button of the photo viewer |
+| FEATURE | `lightbox-photo` | Where the big photo appears |
+| FEATURE | `lightbox-caption` | Caption under the big photo, taken from the GALLERY list |
+| FEATURE | `lightbox-prev-arrow` | Left arrow in the photo viewer |
+| FEATURE | `lightbox-next-arrow` | Right arrow in the photo viewer |
+| FEATURE | `back-to-top` | Round arrow bottom right, appears after scrolling. Script: js/back-to-top.js or the Back to top script below |
+| SCRIPT | `menu-gallery-lightbox` | Mobile menu, footer year, back to top, the GALLERY photo list and the lightbox. To add a photo: copy one line in const GALLERY |
+| FEATURE | `gallery-photo-list` | EDIT GALLERY PHOTOS HERE. One entry per photo, in the order shown. Files live in assets/ or assets/portfolio-images/ |
+
+### index.html
+
+Page title: Web Designer for Garden & Landscape Designers | L by Lian
+
+| Label | Name | What it is |
+|---|---|---|
+| SECTION | `home-header` | Top bar that stays at the top when you scroll: logo, menu, EN/FR switch |
+| FEATURE | `home-logo` | L by Lian logo, top left, links to the homepage. The drawing is an inline svg, the words use the Tschichold font |
+| FEATURE | `home-desktop-nav` | Desktop menu: Work, Services, About, Contact. Hidden below 1024px wide (lg:flex) |
+| FEATURE | `home-work-dropdown` | Desktop Work menu that opens on hover or click: case studies and photography galleries |
+| FEATURE | `home-services-dropdown` | Desktop Services menu: Website Refresh, Bespoke Websites, Aftercare and more |
+| FEATURE | `home-language-toggle-desktop` | EN / FR pill on desktop. The lime one (bg-brand-sulu) is the current language |
+| FEATURE | `home-language-toggle-mobile` | EN / FR pill on phones and tablets |
+| FEATURE | `home-menu-button` | Round burger button that opens the mobile menu (phones and tablets). Script: menu JS at the bottom of this page |
+| SECTION | `home-mobile-menu` | Panel that slides in from the right on phones and tablets |
+| FEATURE | `home-menu-close` | X button inside the mobile menu |
+| FEATURE | `home-mobile-work-list` | Work list in the mobile menu, opens and closes when tapped (#disclosureBtn / #disclosurePanel) |
+| FEATURE | `home-mobile-services-list` | Services list in the mobile menu, opens and closes when tapped |
+| FEATURE | `menu-overlay` | Dark see-through layer behind the open mobile menu. Tap it to close the menu |
+| SECTION | `main-content` | Everything between the header and the footer |
+| SECTION | `home-hero` | Big full-width picture at the top with the View case studies button |
+| FEATURE | `hero-dot-grid` | Faint dotted background behind the hero while the image loads (.dot-grid in the page style block) |
+| FEATURE | `hero-image` | First hero picture (iMac showing Catriona site). Shows instantly, then the slideshow takes over. Swap file in assets/ with a NEW file name |
+| FEATURE | `hero-slideshow` | Empty box the hero slideshow script fills with slides. Script: Hero slideshow, near the bottom of this page |
+| FEATURE | `hero-case-studies-button` | Lime marker button bottom right of the hero, View case studies. Style: .hl-btn in css/site.css |
+| SECTION | `home-headline` | Big headline band: green arrow, Your work is already good, subline, three promises |
+| FEATURE | `green-arrow` | Big lime triangle pointing at the headline. Desktop and tablet only (hidden md:block). Colour text-brand-sulu (lime #bff47b). Size md:w-[160px] lg:w-[200px] xl:w-[240px] |
+| FEATURE | `home-h1` | Main headline. The hidden sr-only words are for Google and screen readers only. Font: .font-headline and .poster |
+| FEATURE | `home-subline` | I make it easier to see plus the short intro. Fades in on scroll (Subline fade-in script at the bottom) |
+| FEATURE | `promise-custom-built` | Cyan icon plus Custom built. Icon colour stroke #05e0e9 (brand accent) |
+| FEATURE | `promise-no-subscription` | Cyan icon plus No subscription |
+| FEATURE | `promise-you-own-it` | Cyan padlock icon plus You own it |
+| SECTION | `sound-familiar` | Sound familiar? Three real client problems. Bullets styled by .dot-list |
+| FEATURE | `selected-clients-cards` | Two clickable cards: Catriona and Creative Cultivation, link to their case studies |
+| FEATURE | `website-check-box` | Free website check: type a web address, button sends visitors to website-check.html. Script: js/check-box.js. Style: .check-box in css/site.css |
+| FEATURE | `website-check-button` | Lime marker button inside the check box (.check-box-button .hl-btn) |
+| SECTION | `featured-work` | Creative Cultivation picture and View case studies button |
+| FEATURE | `featured-work-button` | View case studies marker button |
+| SECTION | `before-after` | Drag slider comparing Catriona old and new portfolio page. Script: js/retouch.js |
+| FEATURE | `before-after-after-image` | The AFTER picture (new site) |
+| FEATURE | `before-after-before-image` | The BEFORE picture (old site), revealed by the slider |
+| FEATURE | `before-after-slider` | The drag handle (input type range, .retouch-range). Script: js/retouch.js |
+| FEATURE | `before-after-button` | Lime marker button under the before/after text, goes to contact.html |
+| SECTION | `testimonials` | Client quotes carousel with arrows. Quotes are written in the TESTIMONIALS script near the bottom of this page, not here |
+| FEATURE | `testimonial-text` | Box the quote text is put into by JS. Edit the quotes in the TESTIMONIALS script |
+| FEATURE | `testimonial-arrows` | Previous and next round arrow buttons (.arrow-btn, .quote-arrows in css/site.css) |
+| SECTION | `pricing` | Where to start: three hanging price tags. Styles: .price-tag, .price-tag-wrap in css/site.css |
+| FEATURE | `price-tag-refresh` | Website Refresh price tag. Price in .price-tag__price, number in .price-tag__num, string in .price-tag__string |
+| FEATURE | `offer-quote-refresh` | Short client quote on the Refresh tag (.offer-quote in css/site.css) |
+| FEATURE | `price-button-refresh` | Marker button to website-refresh.html |
+| FEATURE | `price-tag-bespoke` | Bespoke Website price tag |
+| FEATURE | `offer-quote-bespoke` | Short client quote on the Bespoke tag |
+| FEATURE | `price-button-bespoke` | Marker button to bespoke-websites.html |
+| FEATURE | `price-tag-brand-bespoke` | Brand plus Bespoke price tag |
+| FEATURE | `offer-quote-brand-bespoke` | Short client quote on the Brand plus Bespoke tag |
+| FEATURE | `price-button-brand-bespoke` | Marker button to bespoke-websites.html#brand-bespoke |
+| FEATURE | `aftercare-link` | Underlined link to aftercare.html under the price tags |
+| SECTION | `how-i-work` | How I work: video of Lian plus three numbered steps |
+| FEATURE | `lian-working-video` | Looping video of Lian at her desk. File assets/lian-working-reel.mp4. Loads only when scrolled into view (Reel loop script at the bottom) |
+| FEATURE | `how-i-work-steps` | Three steps 01, 02, 03. Edit the words inside each article |
+| SECTION | `mini-contact` | Ready to make the site work harder? box with two buttons |
+| FEATURE | `mini-contact-email-button` | Marker button that opens an email to hello@lbylian.com |
+| FEATURE | `mini-contact-page-button` | Marker button to contact.html |
+| SECTION | `clients-belt` | Who I have worked with: moving strip of client names (.clients-band, .client-pill in css/site.css) |
+| FEATURE | `client-pills` | One pill per client name. Copy one div to add a client |
+| FEATURE | `back-to-top` | Round arrow bottom right, appears after scrolling. Script: Back to top, at the bottom of this page |
+| SCRIPT | `menu-and-helpers` | Opens and closes the mobile menu and dropdowns, sets the footer year, image fallbacks |
+| SCRIPT | `back-to-top` | Shows the back-to-top arrow after 400px of scrolling |
+| SCRIPT | `testimonials` | EDIT CLIENT QUOTES HERE. Runs the quote carousel and its arrows |
+| FEATURE | `testimonial-list` | EDIT CLIENT QUOTES HERE. One entry per quote in the homepage carousel |
+| SCRIPT | `subline-fade` | Fades the subline in when it scrolls into view |
+| SCRIPT | `hero-slideshow` | EDIT HERO SLIDES HERE. Builds the hero slideshow inside #heroStage |
+| FEATURE | `hero-slide-list` | EDIT HERO SLIDES HERE. One entry per slide in the homepage hero slideshow |
+| SCRIPT | `shared-js-files` | js/website-check-core.js and js/check-box.js run the website check box. js/retouch.js runs the before/after slider |
+| SCRIPT | `reel-loop` | Plays the How I work video only when on screen |
+
+### london-garden-photography.html
+
+Page title: London Garden Photography · L by Lian
+
+| Label | Name | What it is |
+|---|---|---|
+| SECTION | `page-shell` | Wrapper around the whole page inside the thin frame |
+| FEATURE | `menu-overlay` | Dark see-through layer behind the open mobile menu. Tap it to close the menu |
+| SECTION | `main-content` | Everything between the header and the footer |
+| SECTION | `gallery-intro` | Title and intro text of the London garden photography gallery |
+| FEATURE | `gallery-h1` | Main headline of the London garden photography gallery |
+| FEATURE | `gallery-hero-image` | Big featured photo above the grid (.hero-card in css/site.css, .hero-media in this page style block) |
+| SECTION | `gallery` | Photo grid |
+| FEATURE | `gallery-grid` | Empty grid that the script fills with photos. EDIT THE PHOTO LIST in the script at the bottom: search for const GALLERY |
+| FEATURE | `gallery-lightbox` | Full-screen photo viewer, opens when a photo is clicked. Styles .lightbox, .lb-* in the page style block |
+| FEATURE | `lightbox-close` | X button of the photo viewer |
+| FEATURE | `lightbox-photo` | Where the big photo appears |
+| FEATURE | `lightbox-caption` | Caption under the big photo, taken from the GALLERY list |
+| FEATURE | `lightbox-prev-arrow` | Left arrow in the photo viewer |
+| FEATURE | `lightbox-next-arrow` | Right arrow in the photo viewer |
+| SECTION | `photography-offer` | Do your photos tell your gardens story? box with a button to the collections page |
+| FEATURE | `photography-offer-button` | Lime marker button to collections-gardens.html |
+| FEATURE | `back-to-top` | Round arrow bottom right, appears after scrolling. Script: js/back-to-top.js or the Back to top script below |
+| SCRIPT | `menu-gallery-lightbox` | Mobile menu, footer year, back to top, the GALLERY photo list and the lightbox. To add a photo: copy one line in const GALLERY |
+| FEATURE | `gallery-photo-list` | EDIT GALLERY PHOTOS HERE. One entry per photo, in the order shown. Files live in assets/ or assets/portfolio-images/ |
+
+### privacy-policy.html
+
+Page title: Privacy Policy · L by Lian
+
+| Label | Name | What it is |
+|---|---|---|
+| FEATURE | `menu-overlay` | Dark see-through layer behind the open mobile menu. Tap it to close the menu |
+| SECTION | `main-content` | Everything between the header and the footer |
+| FEATURE | `privacy-h1` | Page headline and last updated date |
+| FEATURE | `privacy-contents-box` | Table of contents box. Each link jumps to a section id below |
+| SECTION | `privacy-intro` | Privacy policy section: 1. Introduction. Link to it with #intro |
+| SECTION | `privacy-controller` | Privacy policy section: 2. Data Controller. Link to it with #controller |
+| SECTION | `privacy-data-we-collect` | Privacy policy section: 3. Data We Collect. Link to it with #data-we-collect |
+| SECTION | `privacy-how-we-use` | Privacy policy section: 4. How We Use Your Data. Link to it with #how-we-use |
+| SECTION | `privacy-lawful-basis` | Privacy policy section: 5. Lawful Bases (UK GDPR). Link to it with #lawful-basis |
+| SECTION | `privacy-cookies` | Privacy policy section: 6. Cookies. Link to it with #cookies |
+| SECTION | `privacy-website-check` | Privacy policy section: 7. Website Check. Link to it with #website-check |
+| SECTION | `privacy-analytics` | Privacy policy section: 8. Analytics and Marketing. Link to it with #analytics |
+| SECTION | `privacy-payments` | Privacy policy section: 9. Payments. Link to it with #payments |
+| SECTION | `privacy-retention` | Privacy policy section: 10. Data Retention. Link to it with #retention |
+| SECTION | `privacy-sharing` | Privacy policy section: 11. Sharing and International Transfers. Link to it with #sharing |
+| SECTION | `privacy-your-rights` | Privacy policy section: 12. Your Rights. Link to it with #your-rights |
+| SECTION | `privacy-children` | Privacy policy section: 13. Children’s Data. Link to it with #children |
+| SECTION | `privacy-security` | Privacy policy section: 14. Security. Link to it with #security |
+| SECTION | `privacy-links` | Privacy policy section: 15. Third-Party Links. Link to it with #links |
+| SECTION | `privacy-changes` | Privacy policy section: 16. Changes to This Policy. Link to it with #changes |
+| SECTION | `privacy-contact-us` | Privacy policy section: 17. Contact. Link to it with #contact-us |
+| FEATURE | `back-to-top` | Round arrow bottom right, appears after scrolling. Script: js/back-to-top.js or the Back to top script below |
+| SCRIPT | `menu-and-helpers` | Footer year, mobile menu, dropdowns |
+| SCRIPT | `back-to-top-file` | js/back-to-top.js shows and hides the back-to-top arrow |
+
+### squarespace-or-bespoke-website.html
+
+Page title: Squarespace or Bespoke? Garden &amp; Landscape Designers
+
+| Label | Name | What it is |
+|---|---|---|
+| FEATURE | `menu-overlay` | Dark see-through layer behind the open mobile menu. Tap it to close the menu |
+| SECTION | `main-content` | Everything between the header and the footer |
+| FEATURE | `article-h1` | Headline: Squarespace or a bespoke website? plus the intro |
+| FEATURE | `garden-metaphor-line` | Think of it like planting a garden. |
+| SECTION | `option-refresh` | Refreshing the beds: Website Refresh, with a button to website-refresh.html |
+| SECTION | `option-bespoke` | A new plot: Bespoke Website, with a button to bespoke-websites.html |
+| SECTION | `option-brand-bespoke` | The whole garden: Brand plus Bespoke, with a button to bespoke-websites.html#brand-bespoke |
+| SECTION | `side-by-side` | Comparison table of the three options, plus the Catriona iMac picture and case study link |
+| FEATURE | `comparison-table` | Side by side table. Each tr is one row, each td one cell |
+| FEATURE | `article-catriona-image` | Catriona site on an iMac |
+| SECTION | `still-not-sure` | Still not sure? with a marker button to contact.html |
+| FEATURE | `back-to-top` | Round arrow bottom right, appears after scrolling. Script: js/back-to-top.js or the Back to top script below |
+| SCRIPT | `menu-and-helpers` | Footer year, mobile menu, dropdowns |
+| SCRIPT | `back-to-top-file` | js/back-to-top.js shows and hides the back-to-top arrow |
+
+### t-and-c.html
+
+Page title: Terms &amp; Conditions · L by Lian
+
+| Label | Name | What it is |
+|---|---|---|
+| FEATURE | `menu-overlay` | Dark see-through layer behind the open mobile menu. Tap it to close the menu |
+| SECTION | `main-content` | Everything between the header and the footer |
+| FEATURE | `terms-h1` | Page headline and last updated date |
+| FEATURE | `terms-contents-box` | Table of contents box. Each link jumps to a section id below |
+| SECTION | `terms-text` | The full Terms text, one section per heading |
+| SECTION | `terms-notice` | Terms section: NOTICE. Link to it with #notice |
+| SECTION | `terms-general-provisions` | Terms section: GENERAL PROVISIONS. Link to it with #general-provisions |
+| SECTION | `terms-intellectual-property` | Terms section: INTELLECTUAL PROPERTY NOTICE. Link to it with #intellectual-property |
+| SECTION | `terms-security-risk` | Terms section: SECURITY and ASSUMPTION OF RISK. Link to it with #security-risk |
+| SECTION | `terms-communications` | Terms section: YOUR COMMUNICATIONS. Link to it with #communications |
+| SECTION | `terms-disclaimers` | Terms section: DISCLAIMERS. Link to it with #disclaimers |
+| SECTION | `terms-third-party` | Terms section: THIRD PARTY DISCLAIMER. Link to it with #third-party |
+| SECTION | `terms-warranties` | Terms section: WARRANTIES DISCLAIMER. Link to it with #warranties |
+| SECTION | `terms-affiliates` | Terms section: AFFILIATES. Link to it with #affiliates |
+| SECTION | `terms-termination` | Terms section: TERMINATION. Link to it with #termination |
+| SECTION | `terms-entire-agreement` | Terms section: ENTIRE AGREEMENT. Link to it with #entire-agreement |
+| SECTION | `terms-law` | Terms section: LAW and JURISDICTION. Link to it with #law |
+| SECTION | `terms-consent` | Terms section: CONSENT. Link to it with #consent |
+| SECTION | `terms-rights` | Terms section: ALL RIGHTS RESERVED. Link to it with #rights |
+| SECTION | `terms-severability` | Terms section: SEVERABILITY. Link to it with #severability |
+| SECTION | `terms-contact-info` | Terms section: CONTACT INFORMATION. Link to it with #contact-info |
+| FEATURE | `back-to-top` | Round arrow bottom right, appears after scrolling. Script: js/back-to-top.js or the Back to top script below |
+| SCRIPT | `menu-and-helpers` | Footer year, mobile menu, dropdowns |
+| SCRIPT | `back-to-top-file` | js/back-to-top.js shows and hides the back-to-top arrow |
+
+### the_french_riviera.html
+
+Page title: Gardens of the French Riviera · Photography · L by Lian
+
+| Label | Name | What it is |
+|---|---|---|
+| SECTION | `page-shell` | Wrapper around the whole page inside the thin frame |
+| FEATURE | `menu-overlay` | Dark see-through layer behind the open mobile menu. Tap it to close the menu |
+| SECTION | `main-content` | Everything between the header and the footer |
+| SECTION | `gallery-intro` | Title and intro text of the French Riviera gallery |
+| FEATURE | `gallery-h1` | Main headline of the French Riviera gallery |
+| FEATURE | `gallery-hero-image` | Big featured photo above the grid (.hero-card in css/site.css, .hero-media in this page style block) |
+| SECTION | `gallery` | Photo grid |
+| FEATURE | `gallery-grid` | Empty grid that the script fills with photos. EDIT THE PHOTO LIST in the script at the bottom: search for const GALLERY |
+| FEATURE | `gallery-lightbox` | Full-screen photo viewer, opens when a photo is clicked. Styles .lightbox, .lb-* in the page style block |
+| FEATURE | `lightbox-close` | X button of the photo viewer |
+| FEATURE | `lightbox-photo` | Where the big photo appears |
+| FEATURE | `lightbox-caption` | Caption under the big photo, taken from the GALLERY list |
+| FEATURE | `lightbox-prev-arrow` | Left arrow in the photo viewer |
+| FEATURE | `lightbox-next-arrow` | Right arrow in the photo viewer |
+| SECTION | `photography-offer` | Do your photos tell your gardens story? box with a button to the collections page |
+| FEATURE | `photography-offer-button` | Lime marker button to collections-gardens.html |
+| FEATURE | `back-to-top` | Round arrow bottom right, appears after scrolling. Script: js/back-to-top.js or the Back to top script below |
+| SCRIPT | `menu-gallery-lightbox` | Mobile menu, footer year, back to top, the GALLERY photo list and the lightbox. To add a photo: copy one line in const GALLERY |
+| FEATURE | `gallery-photo-list` | EDIT GALLERY PHOTOS HERE. One entry per photo, in the order shown. Files live in assets/ or assets/portfolio-images/ |
+
+### web-design-case-studies.html
+
+Page title: Case Studies: Websites for Garden &amp; Landscape Designers
+
+| Label | Name | What it is |
+|---|---|---|
+| FEATURE | `menu-overlay` | Dark see-through layer behind the open mobile menu. Tap it to close the menu |
+| SECTION | `main-content` | Everything between the header and the footer |
+| SECTION | `case-studies-intro` | Headline Web design for garden and landscape designers, subheading and intro |
+| FEATURE | `case-studies-h1` | Main headline |
+| SECTION | `case-study-cards` | Grid of four project cards (3px corners: .img-corner-sm in css/site.css) |
+| FEATURE | `card-creative-cultivation` | Creative Cultivation card: picture, title, short text, link |
+| FEATURE | `card-catriona` | Catriona Rowbotham Garden Design card, links to her case study |
+| FEATURE | `card-tag-button` | Small marker tag on the card (.hl-btn on a span) |
+| FEATURE | `card-l-by-lian` | L by Lian studio redesign card, links to case-study-l-by-lian.html |
+| FEATURE | `card-parisian-illustrator` | Parisian Illustrator concept card (Nelly) |
+| SECTION | `also-photography` | Garden and landscape photography card, links to the galleries |
+| FEATURE | `card-gardens-photography` | Gardens collections and projects card (Giverny water lily image) |
+| FEATURE | `back-to-top` | Round arrow bottom right, appears after scrolling. Script: js/back-to-top.js or the Back to top script below |
+| SCRIPT | `menu-and-helpers` | Footer year, mobile menu, dropdowns |
+| SCRIPT | `back-to-top-file` | js/back-to-top.js shows and hides the back-to-top arrow |
+
+### website-check.html
+
+Page title: Free Website Check for Garden &amp; Landscape Designers
+
+| Label | Name | What it is |
+|---|---|---|
+| FEATURE | `menu-overlay` | Dark see-through layer behind the open mobile menu. Tap it to close the menu |
+| SECTION | `main-content` | Everything between the header and the footer |
+| FEATURE | `check-h1` | Headline of the free website check page |
+| FEATURE | `check-form` | Address box and Check button. A link like website-check.html?url=SITE fills it in and runs it (js/website-check-page.js) |
+| FEATURE | `check-button` | Marker button that starts the check |
+| FEATURE | `check-progress-squares` | Little squares that light up while the check runs (.check-squares in this page style block) |
+| FEATURE | `check-status` | Status text while checking, and errors |
+| FEATURE | `check-retry-button` | Try again button, shown only if the check fails |
+| SECTION | `check-results` | Results area, hidden until the check finishes. The four scores are filled in by js/website-check-page.js |
+| FEATURE | `check-score-cards` | Four score boxes: Speed, Photos, Accessibility, Google basics (scores out of 100) |
+| FEATURE | `check-speed-offer` | Sentence under the scores with a link to contact.html |
+| FEATURE | `check-case-studies-link` | Link to the case studies page |
+| SECTION | `notes-bar` | Dark bar that slides up offering notes by email. Sent to Web3Forms by js/website-check-page.js (.notes-bar in this page style block) |
+| FEATURE | `notes-bar-close` | X button that hides the notes bar |
+| FEATURE | `notes-bar-form` | Email box and send button for the notes |
+| FEATURE | `notes-bar-spam-trap` | Hidden tick box that only spam robots fill in. Do not remove |
+| FEATURE | `back-to-top` | Round arrow bottom right, appears after scrolling. Script: js/back-to-top.js or the Back to top script below |
+| SCRIPT | `menu-and-helpers` | Footer year, mobile menu, dropdowns |
+| SCRIPT | `back-to-top-file` | js/back-to-top.js shows and hides the back-to-top arrow |
+| SCRIPT | `website-check-core-file` | js/website-check-core.js: the checks themselves, shared by the box and the check page |
+| SCRIPT | `website-check-page-file` | js/website-check-page.js runs the full website check on this page |
+
+### website-refresh.html
+
+Page title: Garden & Landscape Designer Website Redesign | L by Lian
+
+| Label | Name | What it is |
+|---|---|---|
+| FEATURE | `menu-overlay` | Dark see-through layer behind the open mobile menu. Tap it to close the menu |
+| SECTION | `main-content` | Everything between the header and the footer |
+| SECTION | `refresh-hero` | Full-width photo grid with the white headline on top |
+| FEATURE | `refresh-hero-image` | Hero photo. Swap the file in assets/portfolio-images/ with a NEW file name |
+| FEATURE | `refresh-h1` | White headline: Squarespace website refresh, plus the short intro |
+| SECTION | `refresh-offers` | Not a rebuild. A Squarespace reset. and the two wide price tags (wide price tags, .price-tag-wrap plus the wide modifier class, in css/site.css) |
+| FEATURE | `price-tag-refresh` | Website Refresh price tag: garden metaphor line, what is included, price, quote, button |
+| FEATURE | `offer-quote-refresh` | Short client quote on the Refresh tag (.offer-quote) |
+| FEATURE | `price-button-refresh` | Marker button to contact.html |
+| FEATURE | `price-tag-refresh-restructure` | Refresh plus Restructure price tag |
+| FEATURE | `offer-quote-refresh-restructure` | Short client quote on the Refresh plus Restructure tag |
+| FEATURE | `price-button-refresh-restructure` | Marker button to contact.html |
+| FEATURE | `refresh-fixed-price-note` | A fixed price, in writing. Note on organised files, plus links to Bespoke and the Squarespace or bespoke article |
+| FEATURE | `refresh-to-bespoke-button` | Marker button to bespoke-websites.html |
+| SECTION | `refresh-how-i-work` | How I work: six service cards (.services-grid, .service-card in the page style block) |
+| FEATURE | `service-card-review` | Review card |
+| FEATURE | `service-card-restructuring` | Restructuring card |
+| FEATURE | `service-card-visual-clean-up` | Visual clean-up card |
+| FEATURE | `service-card-platform-updates` | Updates on the existing platform card |
+| FEATURE | `service-card-image-handling` | Image handling card |
+| FEATURE | `service-card-targeted-improvements` | Targeted improvements card |
+| SECTION | `refresh-proof` | Recent Squarespace web refresh: link to the Catriona case study and three photos |
+| FEATURE | `refresh-case-study-link` | Read the case study link |
+| SECTION | `refresh-faq` | Frequently asked questions. Opens and closes on click (script at the bottom). Keep the FAQ schema in the head in step if you change answers |
+| FEATURE | `faq-item` | One question and answer. Copy a whole article to add one. .faq-trigger = question, .faq-panel = answer |
+| SECTION | `refresh-closing-cta` | Start with the site you already have. box with website check and contact button |
+| FEATURE | `website-check-box` | Free website check box. Script js/check-box.js, style .check-box in css/site.css |
+| FEATURE | `closing-contact-button` | Lime marker button to contact.html |
+| FEATURE | `back-to-top` | Round arrow bottom right, appears after scrolling. Script: js/back-to-top.js or the Back to top script below |
+| SCRIPT | `menu-faq-and-helpers` | Footer year, mobile menu, dropdowns and the FAQ open and close |
+| SCRIPT | `back-to-top-file` | js/back-to-top.js shows and hides the back-to-top arrow |
+| SCRIPT | `website-check-core-file` | js/website-check-core.js: the checks themselves, shared by the box and the check page |
+| SCRIPT | `check-box-file` | js/check-box.js sends the website check box to website-check.html |
+
+### wentworth_house.html
+
+Page title: Gardens of Wentworth · L by Lian
+
+| Label | Name | What it is |
+|---|---|---|
+| SECTION | `page-shell` | Wrapper around the whole page inside the thin frame |
+| FEATURE | `menu-overlay` | Dark see-through layer behind the open mobile menu. Tap it to close the menu |
+| SECTION | `main-content` | Everything between the header and the footer |
+| SECTION | `gallery-intro` | Title and intro text of the Wentworth House gallery |
+| FEATURE | `gallery-h1` | Main headline of the Wentworth House gallery |
+| FEATURE | `gallery-hero-image` | Big featured photo above the grid (.hero-card in css/site.css, .hero-media in this page style block) |
+| SECTION | `gallery` | Photo grid |
+| FEATURE | `gallery-grid` | Empty grid that the script fills with photos. EDIT THE PHOTO LIST in the script at the bottom: search for const GALLERY |
+| FEATURE | `gallery-lightbox` | Full-screen photo viewer, opens when a photo is clicked. Styles .lightbox, .lb-* in the page style block |
+| FEATURE | `lightbox-close` | X button of the photo viewer |
+| FEATURE | `lightbox-photo` | Where the big photo appears |
+| FEATURE | `lightbox-caption` | Caption under the big photo, taken from the GALLERY list |
+| FEATURE | `lightbox-prev-arrow` | Left arrow in the photo viewer |
+| FEATURE | `lightbox-next-arrow` | Right arrow in the photo viewer |
+| SECTION | `photography-offer` | Do your photos tell your gardens story? box with a button to the collections page |
+| FEATURE | `photography-offer-button` | Lime marker button to collections-gardens.html |
+| FEATURE | `back-to-top` | Round arrow bottom right, appears after scrolling. Script: js/back-to-top.js or the Back to top script below |
+| SCRIPT | `menu-gallery-lightbox` | Mobile menu, footer year, back to top, the GALLERY photo list and the lightbox. To add a photo: copy one line in const GALLERY |
+| FEATURE | `gallery-photo-list` | EDIT GALLERY PHOTOS HERE. One entry per photo, in the order shown. Files live in assets/ or assets/portfolio-images/ |
+

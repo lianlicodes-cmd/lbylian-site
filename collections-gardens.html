@@ -3,12 +3,16 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <!-- META: page-title | Browser tab title and the link text on Google. Must name garden and landscape designers -->
     <title>Gardens · Photography · L by Lian</title>
+    <!-- META: canonical-url | The one true address of this page for Google -->
     <link rel="canonical" href="https://lbylian.com/collections-gardens.html" />
+    <!-- META: meta-description | Text under the title on Google results. Aim for 150 to 160 characters -->
     <meta
       name="description"
       content="Photography by Lian Li — curated garden photography collections and featured projects, including gardens, botanicals, and urban green spaces."
     />
+    <!-- META: social-share-card | Open Graph: title, text and image shown when the link is shared on social media or WhatsApp -->
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="L by Lian" />
     <meta property="og:locale" content="en_GB" />
@@ -31,6 +35,7 @@
     />
     
 
+    <!-- META: x-share-card | Same share card for X (Twitter) -->
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:site" content="@lbylian" />
     <meta name="twitter:creator" content="@lbylian" />
@@ -46,10 +51,12 @@
     <meta name="twitter:image:alt" content="Garden photography by L by Lian featuring a sculpture arc at Ephrussi de Rothschild Gardens." />
 
     <!-- Favicon -->
+    <!-- META: favicon | Tab icon (Lian portrait on lime). Bump ?v=2 in every page when the icon changes -->
     <link rel="icon" href="/favicon.ico?v=2" sizes="48x48" />
     <link rel="icon" type="image/png" sizes="96x96" href="/assets/favicon-96.png?v=2" />
     <link rel="icon" type="image/png" sizes="192x192" href="/assets/favicon-192.png?v=2" />
     <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png?v=2" />
+    <!-- META: robots | Tells Google whether to list this page -->
     <meta name="robots" content="index, follow" />
     <meta name="theme-color" content="#f1f2ec" />
 
@@ -63,6 +70,7 @@
       type="font/woff2"
       crossorigin
     />
+    <!-- META: fonts | Syne font from Google Fonts (all text). The logo font Tschichold is in fonts/ -->
     <link
       href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&display=swap"
       rel="stylesheet"
@@ -70,6 +78,7 @@
 
     <!-- Tailwind (CDN) -->
 
+    <!-- META: shared-css | css/site.css = hand-written styles shared by all pages. The style block below is for this page only -->
     <link rel="stylesheet" href="css/site.css" />
     <style>
       :root {
@@ -147,6 +156,7 @@
       }
     </style>
 
+    <!-- META: schema-json-ld | Hidden data for Google about this page and the business. Not visible on the page -->
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
@@ -199,6 +209,7 @@
       }
     </script>
     <!-- Site styles, built once from tailwind.config.js (replaces the Tailwind CDN) -->
+    <!-- META: tailwind-css | css/styles.css is BUILT from tailwind.config.js. Never edit by hand, rebuild it (docs/SITE-GUIDE.md) -->
     <link rel="stylesheet" href="css/styles.css" />
   </head>
 
@@ -216,7 +227,7 @@
             <div
               class="wrap mx-auto flex items-center justify-between pt-1 pb-[3px]"
             >
-              <!-- Logo -->
+              <!-- FEATURE: shared-logo | L by Lian logo, top left, links home. Drawing = inline svg, words = Tschichold font (.by-lian) | Shared header: edit partials/header-en.html, then run python3 tools/sync-chrome.py -->
               <div class="m-0">
                 <a
                   href="index.html"
@@ -255,7 +266,7 @@
                 </a>
               </div>
 
-              <!-- DESKTOP NAVIGATION -->
+              <!-- FEATURE: shared-desktop-nav | Desktop menu: Work, Services, About, Contact. Hidden under 1024px wide -->
               <nav
                 aria-label="Primary"
                 class="hidden lg:flex items-center gap-6 text-[15px]"
@@ -266,7 +277,7 @@
                   >Home</a
                 >
 
-                <!-- WORK DROPDOWN (DESKTOP) -->
+                <!-- FEATURE: shared-work-dropdown | Desktop Work dropdown: case studies and galleries -->
                 <div class="relative group" id="desktopWorkGroup">
                   <button
                     id="desktopWorkButton"
@@ -319,7 +330,7 @@
                   </div>
                 </div>
 
-                <!-- SERVICES DROPDOWN (DESKTOP) -->
+                <!-- FEATURE: shared-services-dropdown | Desktop Services dropdown: Refresh, Bespoke, Aftercare and more -->
                 <div class="relative group" id="desktopServicesGroup">
                   <button
                     id="desktopServicesButton"
@@ -402,7 +413,7 @@
                 >
               </nav>
 
-              <!-- MOBILE / IPAD MENU BUTTON -->
+              <!-- FEATURE: shared-menu-button | Round burger button that opens the mobile menu on phones and tablets -->
               <div class="flex items-center gap-3 lg:hidden">
                 <button
                   id="menuBtn"
@@ -444,7 +455,7 @@
           inert
         >
           <div class="flex h-full flex-col">
-            <!-- MOBILE MENU TOP BAR -->
+            <!-- FEATURE: mobile-menu-top-bar | Logo and X close button at the top of the mobile menu | Shared menu: edit partials/menu-en.html, then run python3 tools/sync-chrome.py -->
             <div
               class="flex items-center justify-between p-4 border-b border-brand-accent/40"
             >
@@ -473,7 +484,7 @@
               </button>
             </div>
 
-            <!-- MOBILE MENU LINKS -->
+            <!-- FEATURE: mobile-menu-links | List of links in the mobile menu -->
             <ul
               class="flex-grow overflow-y-auto px-4 py-5 space-y-2.5 text-[15px] leading-6"
             >
@@ -485,7 +496,7 @@
                 >
               </li>
 
-              <!-- WORK DISCLOSURE (MOBILE) -->
+              <!-- FEATURE: mobile-work-list | Work list, opens and closes when tapped -->
               <li>
                 <button
                   id="mobileWorkButton"
@@ -535,7 +546,7 @@
                 </div>
               </li>
 
-              <!-- SERVICES DISCLOSURE (MOBILE) -->
+              <!-- FEATURE: mobile-services-list | Services list, opens and closes when tapped -->
               <li>
                 <button
                   id="mobileServicesButton"
@@ -623,6 +634,7 @@
         </nav>
 <!-- SHARED:menu-en END -->
 
+        <!-- FEATURE: menu-overlay | Dark see-through layer behind the open mobile menu. Tap it to close the menu -->
         <div
           id="menuOverlay"
           class="fixed z-40 inset-[var(--frame)] bg-brand-black/60 opacity-0 pointer-events-none transition-opacity duration-150"
@@ -630,16 +642,19 @@
         ></div>
 
         <!-- MAIN -->
+        <!-- SECTION: main-content | Everything between the header and the footer -->
         <main class="py-8 md:py-10">
           <!-- Heading section -->
           <div class="edge-x">
             <div class="wrap mx-auto">
+              <!-- SECTION: collections-intro | Gardens title and intro line -->
               <header class="mb-6 md:mb-8">
                 <p
                   class="tracking-[0.18em] uppercase text-[0.8rem] text-brand-gray"
                 >
                   Photography Collection
                 </p>
+                <!-- FEATURE: collections-h1 | Main headline: Gardens -->
                 <h1
                   class="font-display text-3xl md:text-4xl font-semibold tracking-[-0.02em] text-brand-black"
                 >
@@ -657,6 +672,7 @@
           <hr class="m-0 w-full border-0 border-t border-brand-accent" />
 
           <!-- White panel: COLLECTIONS -->
+          <!-- SECTION: collections-cards | Two big cards: Gardens (100 Gardens) and Plant Portraits -->
           <section class="bg-white" id="collections">
             <div class="edge-x py-6 md:py-8">
               <div class="wrap mx-auto">
@@ -672,6 +688,7 @@
                     <div
                       class="relative aspect-[4/3] overflow-hidden img-corner"
                     >
+                      <!-- FEATURE: card-gardens | Gardens card picture, links to the 100 Gardens gallery -->
                       <img
                         src="assets/guildford_grove_0496_1.webp"
                         alt="Gardens collection cover"
@@ -700,6 +717,7 @@
                     <div
                       class="relative aspect-[4/3] overflow-hidden img-corner"
                     >
+                      <!-- FEATURE: card-plant-portraits | Plant Portraits card picture, links to collections-plants.html -->
                       <img
                         src="assets/bougainvillea_spp.17.webp"
                         alt="Close-up plant portrait of bright pink bougainvillea bracts in strong sunlight."
@@ -729,6 +747,7 @@
           <!-- Featured Projects -->
           <div class="edge-x">
             <div class="wrap mx-auto py-8 md:py-10">
+              <!-- SECTION: featured-projects | Four project cards: London garden, Giverny, French Riviera, Wentworth House -->
               <section id="featured">
                 <h2
                   class="font-display text-xl md:text-2xl font-semibold tracking-[-0.01em] text-brand-black mb-6"
@@ -743,6 +762,7 @@
                     <div
                       class="relative aspect-[16/9] overflow-hidden img-corner"
                     >
+                      <!-- FEATURE: card-london-garden | London Garden card, links to london-garden-photography.html -->
                       <img
                         src="assets/01-london-courtyard-garden-wide.webp"
                         alt="London Garden — A Study in Light & Texture"
@@ -774,6 +794,7 @@
                     <div
                       class="relative aspect-[16/9] overflow-hidden img-corner"
                     >
+                      <!-- FEATURE: card-giverny | Giverny card, links to giverny.html -->
                       <img
                         src="assets/giverny-11-colorful-garden-panorama-11.webp"
                         alt="Le Jardin de Claude Monet"
@@ -805,6 +826,7 @@
                     <div
                       class="relative aspect-[16/9] overflow-hidden img-corner"
                     >
+                      <!-- FEATURE: card-french-riviera | French Riviera card, links to the_french_riviera.html -->
                       <img
                         src="assets/portfolio-images/view_of_french_riveria-5.webp"
                         alt="View of the French Riviera in bright coastal light."
@@ -837,6 +859,7 @@
                     <div
                       class="relative aspect-[16/9] overflow-hidden img-corner"
                     >
+                      <!-- FEATURE: card-wentworth | Wentworth House card, links to wentworth_house.html -->
                       <img
                         src="assets/portfolio-images/wentworth_house_gardens-14.webp"
                         alt="Wentworth House gardens in soft natural light."
@@ -867,6 +890,7 @@
             </div>
           </div>
         <!-- Back to top -->
+          <!-- FEATURE: back-to-top | Round arrow bottom right, appears after scrolling. Script: js/back-to-top.js or the Back to top script below -->
           <button
             id="backToTop"
             class="fixed z-50 invisible opacity-0 pointer-events-none flex items-center justify-center rounded-full bg-brand-accent text-brand-black shadow-lg ring-1 ring-black/10 right-[calc(var(--frame)+16px)] bottom-[calc(var(--frame)+16px)] w-12 h-12 md:w-14 md:h-14 hover:bg-brand-accent/90 active:translate-y-[1px] focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-black/40"
@@ -891,6 +915,7 @@
         </main>
 
         <!-- PHOTOGRAPHY (supporting craft / selected) -->
+        <!-- SECTION: photography-offer | Do your photos tell your gardens story? box -->
         <section class="mt-8 md:mt-12 py-14 md:py-20 bg-white/40">
           <div class="edge-x">
             <div class="wrap mx-auto">
@@ -922,6 +947,7 @@
                     <li>Detail studies and wider views</li>
                   </ul>
                   <div class="mt-5 flex flex-wrap items-center gap-3">
+                    <!-- FEATURE: photography-offer-button | Lime marker button -->
                     <a
                       href="collections-gardens.html"
                       class="hl-btn inline-flex items-center justify-center px-4 sm:px-5 h-10 sm:h-11 r3 bg-brand-sulu text-brand-black text-sm sm:text-[15px] leading-none whitespace-nowrap font-display shadow-sm hover:bg-brand-sulu/90 active:translate-y-[1px] focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-black/40 transition"
@@ -943,7 +969,7 @@
           <div class="edge-x">
             <div class="wrap mx-auto py-10 md:py-12">
               <div class="flex flex-col items-center gap-8">
-                <!-- Logo with drawing: L by Lian, cyan line, drawing -->
+                <!-- FEATURE: footer-logo | Big L by Lian logo with cyan line and Lian drawing | Shared footer: edit partials/footer-en.html, then run python3 tools/sync-chrome.py -->
                 <div class="flex items-center justify-center" role="img" aria-label="L by Lian">
                   <svg
                     class="block shrink-0 h-16 w-[85px] md:h-[110px] md:w-[147px] text-brand-black"
@@ -991,11 +1017,11 @@
             </div>
           </div>
 
-          <!-- Contact / Location / Social row (full-bleed) -->
+          <!-- SECTION: footer-info-row | Full-width row: email, location, social icons -->
           <div
             class="w-full flex flex-wrap items-stretch divide-y md:divide-y-0 md:divide-x divide-dotted divide-brand-accent/60 border-y border-dotted border-brand-accent/60"
           >
-            <!-- Contact -->
+            <!-- FEATURE: footer-email | Email link hello@lbylian.com -->
             <div
               class="flex-1 min-w-[220px] flex flex-col justify-center gap-1.5 py-5 px-6 text-sm text-brand-black"
             >
@@ -1008,7 +1034,7 @@
               </a>
             </div>
 
-            <!-- Location tag -->
+            <!-- FEATURE: footer-location | Sheffield location tag -->
             <div
               class="flex-1 min-w-[220px] flex items-center justify-center gap-3 py-5 px-6 text-sm text-brand-black"
             >
@@ -1018,9 +1044,9 @@
               </span>
             </div>
 
-            <!-- Social -->
+            <!-- FEATURE: footer-social | Social icons -->
             <nav aria-label="Social" class="flex items-stretch flex-nowrap">
-              <!-- Instagram -->
+              <!-- FEATURE: footer-instagram-icon | Instagram icon link -->
               <a
                 class="w-20 flex items-center justify-center text-brand-black hover:text-brand-sulu transition"
                 href="https://www.instagram.com/lbylian/"
@@ -1047,7 +1073,7 @@
                 </svg>
               </a>
 
-              <!-- LinkedIn -->
+              <!-- FEATURE: footer-linkedin-icon | LinkedIn icon link -->
               <a
                 class="w-20 flex items-center justify-center text-brand-black hover:text-brand-sulu transition border-l border-dotted border-brand-accent/60"
                 href="https://www.linkedin.com/in/lianli23/"
@@ -1078,7 +1104,7 @@
               <div class="flex flex-col items-center gap-8">
 
 
-                <!-- Legal -->
+                <!-- FEATURE: footer-legal | Copyright line (the year is filled in by script), Privacy Policy and Terms links, credit line -->
                 <div class="text-center text-xs text-brand-black space-y-1">
                   <div>© <span id="year"></span> L by Lian · Sheffield, UK</div>
 
@@ -1117,11 +1143,12 @@
             </div>
           </div>
         </footer>
-        <!-- "Say hello" side tab: desktop and tablet only, hidden on the Contact page (css/site.css .say-hello-tab) -->
+        <!-- FEATURE: say-hello-tab | "Say hello" side tab with Lian drawing: desktop and tablet only, hidden on the Contact page (css/site.css .say-hello-tab) -->
         <a href="contact.html" class="say-hello-tab"><img src="/assets/lian-drawing-96.webp" alt="" width="34" height="34" loading="lazy" decoding="async" class="say-hello-tab__img" /><span>Say hello</span></a>
         <!-- FOOTER:END -->
 
         <!-- JS (menu + disclosure + year + image fallbacks) -->
+        <!-- SCRIPT: menu-and-helpers | Footer year, mobile menu, dropdowns -->
         <script>
           /* ------------------------------------------------------------------
              YEAR
@@ -1340,6 +1367,7 @@
     </div>
 
 
+    <!-- SCRIPT: back-to-top-file | js/back-to-top.js shows and hides the back-to-top arrow -->
     <script src="js/back-to-top.js" defer></script>
   </body>
 </html>

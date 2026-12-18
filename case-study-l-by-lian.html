@@ -4,22 +4,27 @@
     <!-- ==================== META / SEO ==================== -->
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- META: favicon | Tab icon (Lian portrait on lime). Bump ?v=2 in every page when the icon changes -->
     <link rel="icon" href="/favicon.ico?v=2" sizes="48x48" />
     <link rel="icon" type="image/png" sizes="96x96" href="/assets/favicon-96.png?v=2" />
     <link rel="icon" type="image/png" sizes="192x192" href="/assets/favicon-192.png?v=2" />
     <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png?v=2" />
 
+    <!-- META: page-title | Browser tab title and the link text on Google. Must name garden and landscape designers -->
     <title>L by Lian Case Study · Garden &amp; Landscape Designer Websites</title>
 
+    <!-- META: meta-description | Text under the title on Google results. Aim for 150 to 160 characters -->
     <meta
       name="description"
       content="Two separate websites became one clear site that visitors understand straight away. Built by hand, then tested with real people."
     />
 
     <!-- ==================== CANONICAL ==================== -->
+    <!-- META: canonical-url | The one true address of this page for Google -->
     <link rel="canonical" href="https://lbylian.com/case-study-l-by-lian.html" />
 
     <!-- ==================== OPEN GRAPH ==================== -->
+    <!-- META: social-share-card | Open Graph: title, text and image shown when the link is shared on social media or WhatsApp -->
     <meta property="og:type" content="article" />
     <meta property="og:site_name" content="L by Lian" />
     <meta property="og:locale" content="en_GB" />
@@ -48,6 +53,7 @@
 
     
     <!-- ==================== TWITTER / X ==================== -->
+    <!-- META: x-share-card | Same share card for X (Twitter) -->
     <meta name="twitter:card" content="summary_large_image" />
     <meta
       name="twitter:title"
@@ -72,6 +78,7 @@
       type="font/woff2"
       crossorigin
     />
+    <!-- META: fonts | Syne font from Google Fonts (all text). The logo font Tschichold is in fonts/ -->
     <link
       href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700&display=swap"
       rel="stylesheet"
@@ -80,6 +87,7 @@
     <!-- ==================== TAILWIND (CDN) ==================== -->
 
     <!-- ==================== CUSTOM STYLES ==================== -->
+    <!-- META: shared-css | css/site.css = hand-written styles shared by all pages. The style block below is for this page only -->
     <link rel="stylesheet" href="css/site.css" />
     <style>
       :root {
@@ -281,6 +289,7 @@
           .step-sub { font-size: clamp(1.1rem, 1.8vw, 1.3rem); color: #00063d; margin-top: .5rem; }
 </style>
 
+    <!-- META: schema-json-ld | Hidden data for Google about this page and the business. Not visible on the page -->
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
@@ -324,6 +333,7 @@
       }
     </script>
     <!-- Site styles, built once from tailwind.config.js (replaces the Tailwind CDN) -->
+    <!-- META: tailwind-css | css/styles.css is BUILT from tailwind.config.js. Never edit by hand, rebuild it (docs/SITE-GUIDE.md) -->
     <link rel="stylesheet" href="css/styles.css" />
   </head>
 
@@ -333,6 +343,7 @@
         class="bg-brand-carrara min-h-[calc(100dvh-2*var(--frame))] relative"
       >
         <!-- ==================== HEADER ==================== -->
+        <!-- SECTION: case-header | Top bar. This page has its OWN header (not the shared partial). It swaps to a step bar on scroll -->
         <header
           id="siteHeader"
           class="sticky top-0 z-30 bg-gradient-to-b from-brand-carrara/95 to-white/90 backdrop-blur"
@@ -342,6 +353,7 @@
               <!-- NORMAL HEADER -->
               <div id="headerNav" class="flex items-center justify-between">
                 <div class="m-0">
+                  <!-- FEATURE: case-logo | L by Lian logo, top left, links home -->
                   <a
                     href="index.html"
                     class="inline-flex items-center gap-2 md:gap-3 whitespace-nowrap group -ml-3 md:-ml-4 lg:-ml-5"
@@ -379,6 +391,7 @@
                 </div>
 
                 <!-- DESKTOP NAV -->
+                <!-- FEATURE: case-desktop-nav | Desktop menu (hidden under 1024px) -->
                 <nav
                   aria-label="Primary"
                   class="hidden lg:flex items-center gap-6 text-[15px]"
@@ -390,6 +403,7 @@
                   >
 
                   <!-- WORK DROPDOWN (DESKTOP) -->
+                  <!-- FEATURE: case-work-dropdown | Desktop Work dropdown -->
                   <div class="relative group" id="desktopWorkGroup">
                     <button
                       id="desktopWorkButton"
@@ -443,6 +457,7 @@
                   </div>
 
                   <!-- SERVICES DROPDOWN (DESKTOP) -->
+                  <!-- FEATURE: case-services-dropdown | Desktop Services dropdown -->
                   <div class="relative group" id="desktopServicesGroup">
                     <button
                       id="desktopServicesButton"
@@ -526,6 +541,7 @@
                 </nav>
 
                 <!-- MOBILE HAMBURGER -->
+                <!-- FEATURE: case-menu-button | Burger button that opens the mobile menu -->
                 <button
                   id="menuBtn"
                   class="lg:hidden inline-flex h-10 w-10 items-center justify-center rounded-full text-brand-accent hover:bg-brand-gray/10 focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-accent/50"
@@ -553,6 +569,7 @@
               </div>
 
               <!-- STICKY STEPPER HEADER -->
+              <!-- FEATURE: sticky-step-bar | Second header that appears on scroll with steps 1 to 5. Links jump to #before, #structure, #screens, #build-qa, #results -->
               <div
                 id="headerStepper"
                 aria-hidden="true"
@@ -609,6 +626,7 @@
                         class="step-link inline-flex items-center gap-2 r3 px-2 py-1 hover:bg-black/5"
                         tabindex="-1"
                       >
+                        <!-- FEATURE: step-dot | Round numbered dot with a lime border (.step-dot). Same style in the sticky bar and the page stepper -->
                         <span
                           class="step-dot h-9 w-9 rounded-full border border-brand-sulu/60 bg-brand-carrara text-brand-black grid place-items-center font-semibold text-sm"
                           >1</span
@@ -687,6 +705,7 @@
         </header>
 
         <!-- ==================== MOBILE MENU ==================== -->
+        <!-- SECTION: case-mobile-menu | Mobile menu panel (own copy on this page) -->
         <nav
           id="siteMenu"
           class="fixed z-50 top-[var(--frame)] right-[var(--frame)] h-[calc(100dvh-2*var(--frame))] w-72 max-w-[80vw] bg-brand-carrara shadow-xl translate-x-full transition-transform duration-150"
@@ -736,6 +755,7 @@
 
               <!-- WORK ACCORDION -->
               <li>
+                <!-- FEATURE: case-mobile-work-list | Work list in the mobile menu -->
                 <button
                   id="mobileWorkBtn"
                   type="button"
@@ -785,6 +805,7 @@
 
               <!-- SERVICES ACCORDION -->
               <li>
+                <!-- FEATURE: case-mobile-services-list | Services list in the mobile menu -->
                 <button
                   id="mobileServicesBtn"
                   type="button"
@@ -864,14 +885,17 @@
           </div>
         </nav>
 
+        <!-- FEATURE: menu-overlay | Dark see-through layer behind the open mobile menu. Tap it to close the menu -->
         <div
           id="menuOverlay"
           class="fixed z-40 inset-[var(--frame)] bg-brand-black/60 opacity-0 pointer-events-none transition-opacity duration-150"
           aria-hidden="true"
         ></div>
 
+        <!-- SECTION: main-content | Everything between the header and the footer -->
         <main id="main" class="relative z-10">
           <!-- ==================== HERO ==================== -->
+          <!-- SECTION: case-hero-video | Full-width looping video of the L by Lian homepage. Fades in when ready (HERO video script at the bottom) -->
           <section class="bg-transparent">
             <div class="wrap mx-auto edge-x pt-8 md:pt-10">
               <!-- Video hero -->
@@ -885,6 +909,7 @@
                     Looping video of the L by Lian homepage, showing website mockups on a desktop screen and an iPad in garden-filled rooms.
                   </p>
 
+                  <!-- FEATURE: case-hero-video | The hero video. Swap with a NEW file name in assets/ -->
                   <video
                     id="caseHeroVideo"
                     class="absolute inset-0 block w-full h-full object-cover object-center opacity-0 transition-opacity duration-500 bg-black [transform:translateZ(0)] [backface-visibility:hidden] [outline:1px_solid_transparent] img-corner"
@@ -907,12 +932,14 @@
           </section>
 
           <!-- ==================== HEADLINE BAND (after hero video) ==================== -->
+          <!-- SECTION: case-title | Green arrow and headline -->
           <section class="edge-x mt-8 md:mt-12">
             <div class="wrap mx-auto py-10 md:py-16">
               <div
                 class="relative grid grid-cols-1 md:grid-cols-12 md:gap-12 lg:gap-16 items-start"
               >
                 <!-- Lime arrow -->
+                <!-- FEATURE: green-arrow-case-study | Big lime triangle beside the headline, same as the homepage green arrow. Desktop and tablet only -->
                 <svg
                   class="hidden md:block absolute left-0 top-10 md:w-[160px] lg:w-[200px] xl:w-[240px] h-auto text-brand-sulu pointer-events-none z-0"
                   viewBox="0 0 160 160"
@@ -926,6 +953,7 @@
                 <div
                   class="md:col-span-9 md:pl-4 lg:pl-8 space-y-5 relative z-10"
                 >
+                  <!-- FEATURE: case-h1 | Main headline: How L by Lian rebuilt its own website -->
                   <h1
                     class="font-headline text-brand-black max-w-[13ch] md:max-w-[15ch] text-[clamp(2.6rem,6vw,5.2rem)] leading-[0.96] tracking-[-0.02em] font-semibold"
                     style="max-width:20ch;font-size:clamp(2.1rem,4.6vw,3.9rem);line-height:1.02"
@@ -949,6 +977,7 @@
           
 
           <!-- ==================== CONTEXT ==================== -->
+          <!-- SECTION: project-summary | Project Summary box with lime border -->
           <section id="context" class="mt-10 md:mt-14">
             <div class="wrap mx-auto edge-x">
               <div class="grid gap-10 md:grid-cols-12 items-start">
@@ -1030,6 +1059,7 @@
           </section>
 
           <!-- ==================== ON-PAGE STEPPER ==================== -->
+          <!-- SECTION: page-stepper | Big numbered steps 1 to 5. When they scroll away the sticky step bar appears in the header -->
           <section
             id="pageStepper"
             class="mt-10 md:mt-12 mb-14 md:mb-20 lg:mb-24 opacity-0 translate-y-2"
@@ -1142,6 +1172,7 @@
           </section>
 
           <!-- ==================== BEFORE ==================== -->
+          <!-- SECTION: step-1-problem | 1. The Problem: two old website screenshots -->
           <section
             class="wrap mx-auto edge-x pb-12 md:pb-16 scroll-mt-24"
             id="before"
@@ -1149,6 +1180,7 @@
             <div
               class="relative r3 bg-white/60 text-brand-black p-7 md:p-12 ring-1 ring-brand-pink/25 overflow-hidden"
             >
+              <!-- FEATURE: dot-grid-background | Faint dotted pattern behind the section (.dot-grid) -->
               <div
                 class="pointer-events-none absolute inset-0 dot-grid opacity-[0.14]"
               ></div>
@@ -1168,6 +1200,7 @@
                   <figure
                     class="overflow-hidden border-2 border-brand-sulu/45 bg-white/70 shadow-sm img-corner"
                   >
+                    <!-- FEATURE: old-site-desktop-image | Old photography site screenshot -->
                     <img
                       src="assets/portfolio-images/adobelianli.webp"
                       alt="Screenshot of the previous photography portfolio built with Adobe Portfolio."
@@ -1187,6 +1220,7 @@
                   <figure
                     class="overflow-hidden border-2 border-brand-sulu/45 bg-white/70 shadow-sm img-corner"
                   >
+                    <!-- FEATURE: old-site-mobile-image | Old mobile site screenshot -->
                     <img
                       src="assets/portfolio-images/adobelianli2.webp"
                       alt="Screenshot of the previous mobile-first web design portfolio built with Adobe Portfolio."
@@ -1210,6 +1244,7 @@
           </section>
 
           <!-- ==================== STRUCTURE + STYLE GUIDE (SIDE-BY-SIDE) ==================== -->
+          <!-- SECTION: step-2-structure | 2. Structure: sitemap and style guide panels -->
           <section
             class="wrap mx-auto edge-x pb-12 md:pb-16 scroll-mt-24"
             id="structure"
@@ -1239,6 +1274,7 @@
                   <div
                     class="mt-2 flex-1 overflow-hidden bg-white shadow-sm border border-black/10 h-[420px] md:h-[520px] img-corner"
                   >
+                    <!-- FEATURE: sitemap-image | Sitemap diagram -->
                     <img
                       src="assets/portfolio-images/sitemaplbylian.png"
                       alt="Sitemap diagram showing the site navigation hierarchy and user paths across Home, UI/UX Web Design, Photography, Shop, About, and Contact."
@@ -1254,6 +1290,7 @@
                 </article>
               </section>
 
+              <!-- FEATURE: style-guide-panel | Style guide board picture -->
               <section
                 id="style-guide"
                 class="relative r3 bg-white/60 text-brand-black p-7 md:p-12 border-2 border-brand-sulu/45 overflow-hidden flex flex-col h-full scroll-mt-24"
@@ -1293,6 +1330,7 @@
           </section>
 
           <!-- ==================== SCREENS ==================== -->
+          <!-- SECTION: step-3-design | 3. Design: logo and business card, then page screenshots -->
           <section
             class="wrap mx-auto edge-x pb-12 md:pb-16 scroll-mt-24"
             id="screens"
@@ -1324,6 +1362,7 @@
                   </p>
                 </div>
                 <figure class="md:col-span-7 overflow-hidden border-2 border-brand-sulu/45 bg-white/70 shadow-sm img-corner">
+                  <!-- FEATURE: business-card-image | Business card and favicon picture -->
                   <img
                     src="assets/l-by-lian-card-and-favicon-1600w.webp"
                     srcset="assets/l-by-lian-card-and-favicon-800w.webp 800w, assets/l-by-lian-card-and-favicon-1600w.webp 1600w"
@@ -1345,6 +1384,7 @@
                 </div>
                 <div class="grid gap-6 items-stretch" style="margin-top:2rem">
                   <div class="h-full">
+                    <!-- FEATURE: lightbox-trigger | Clickable screenshot that opens big in the lightbox (.lb-item, data-src = the big picture) -->
                     <button
                       type="button"
                       class="lb-item w-full text-left h-full"
@@ -1378,6 +1418,7 @@
           </section>
 
           <!-- MINI CONTACT CTA (after screens) -->
+          <!-- SECTION: mid-page-cta | Make it obvious. Make it beautiful. box with two marker buttons -->
           <section class="pb-10 md:pb-12" aria-label="Call to action">
             <div class="edge-x">
               <div class="wrap mx-auto">
@@ -1403,6 +1444,7 @@
                   </div>
 
                   <div class="flex flex-wrap items-center gap-3">
+                    <!-- FEATURE: cta-email-button | Lime marker button that opens an email -->
                     <a
                       href="mailto:hello@lbylian.com?subject=Project%20enquiry%20-%20Website%20design"
                       class="hl-btn inline-flex items-center px-5 h-11 r3 bg-brand-sulu text-brand-black font-display shadow-sm hover:bg-brand-sulu/90 active:translate-y-[1px] focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-black/40 transition"
@@ -1410,6 +1452,7 @@
                       Start a project
                     </a>
 
+                    <!-- FEATURE: cta-contact-button | Marker button to contact.html -->
                     <a
                       href="contact.html"
                       class="hl-btn inline-flex items-center px-5 h-11 r3 bg-transparent text-brand-black font-display ring-1 ring-brand-accent/40 hover:bg-brand-accent/10 active:translate-y-[1px] focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-black/40 transition"
@@ -1423,6 +1466,7 @@
           </section>
 
           <!-- ==================== BUILD & QA ==================== -->
+          <!-- SECTION: step-4-build-test | 4. Build and test -->
           <section
             class="wrap mx-auto edge-x pb-12 md:pb-16 scroll-mt-24"
             id="build-qa"
@@ -1447,6 +1491,7 @@
           </section>
 
           <!-- ==================== RESULTS ==================== -->
+          <!-- SECTION: step-5-result | 5. The Result -->
           <section
             class="wrap mx-auto edge-x pb-12 md:pb-16 scroll-mt-24"
             id="results"
@@ -1473,6 +1518,7 @@
           
 
           <!-- ==================== LIGHTBOX ==================== -->
+          <!-- FEATURE: lightbox | Dark full-screen picture viewer, hidden until a screenshot is clicked -->
           <div
             id="lightbox"
             class="fixed inset-0 z-[100] hidden"
@@ -1488,6 +1534,7 @@
                     Click outside or press Esc to close
                   </p>
                 </div>
+                <!-- FEATURE: lightbox-close | Close button of the lightbox -->
                 <button
                   id="lbClose"
                   class="r3 bg-white/10 px-3 py-2 text-sm font-semibold hover:bg-white/15 focus:outline-none focus-visible:ring-2 focus-visible:ring-white/50"
@@ -1516,6 +1563,7 @@
           <hr class="border-0 border-t border-brand-accent w-full" />
 
           <!-- Explore more -->
+          <!-- SECTION: related-work | Related Work: two cards with arrows (.explore-grid, .card-arrow) -->
           <section
             class="edge-x mt-6 md:mt-10 pb-12 md:pb-16"
             aria-label="Explore more work"
@@ -1529,6 +1577,7 @@
               <div
                 class="explore-grid grid grid-cols-1 sm:grid-cols-2 gap-3 lg:gap-4"
               >
+                <!-- FEATURE: related-card-case-studies | Card back to the case studies page -->
                 <a
                   href="web-design-case-studies.html"
                   class="group block h-full focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-accent/40"
@@ -1579,6 +1628,7 @@
                   </div>
                 </a>
 
+                <!-- FEATURE: related-card-giverny | Card to the Giverny gallery -->
                 <a
                   href="giverny.html"
                   class="group block h-full focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-accent/40"
@@ -1626,6 +1676,7 @@
           </section>
 
           <!-- Spacer before footer -->
+          <!-- SECTION: footer-wrapper | Holds the shared footer below. Edit partials/footer-en.html, not here -->
           <section class="edge-x pb-16 md:pb-20" aria-hidden="true"></section>
 
           <!-- FOOTER -->
@@ -1637,7 +1688,7 @@
           <div class="edge-x">
             <div class="wrap mx-auto py-10 md:py-12">
               <div class="flex flex-col items-center gap-8">
-                <!-- Logo with drawing: L by Lian, cyan line, drawing -->
+                <!-- FEATURE: footer-logo | Big L by Lian logo with cyan line and Lian drawing | Shared footer: edit partials/footer-en.html, then run python3 tools/sync-chrome.py -->
                 <div class="flex items-center justify-center" role="img" aria-label="L by Lian">
                   <svg
                     class="block shrink-0 h-16 w-[85px] md:h-[110px] md:w-[147px] text-brand-black"
@@ -1685,11 +1736,11 @@
             </div>
           </div>
 
-          <!-- Contact / Location / Social row (full-bleed) -->
+          <!-- SECTION: footer-info-row | Full-width row: email, location, social icons -->
           <div
             class="w-full flex flex-wrap items-stretch divide-y md:divide-y-0 md:divide-x divide-dotted divide-brand-accent/60 border-y border-dotted border-brand-accent/60"
           >
-            <!-- Contact -->
+            <!-- FEATURE: footer-email | Email link hello@lbylian.com -->
             <div
               class="flex-1 min-w-[220px] flex flex-col justify-center gap-1.5 py-5 px-6 text-sm text-brand-black"
             >
@@ -1702,7 +1753,7 @@
               </a>
             </div>
 
-            <!-- Location tag -->
+            <!-- FEATURE: footer-location | Sheffield location tag -->
             <div
               class="flex-1 min-w-[220px] flex items-center justify-center gap-3 py-5 px-6 text-sm text-brand-black"
             >
@@ -1712,9 +1763,9 @@
               </span>
             </div>
 
-            <!-- Social -->
+            <!-- FEATURE: footer-social | Social icons -->
             <nav aria-label="Social" class="flex items-stretch flex-nowrap">
-              <!-- Instagram -->
+              <!-- FEATURE: footer-instagram-icon | Instagram icon link -->
               <a
                 class="w-20 flex items-center justify-center text-brand-black hover:text-brand-sulu transition"
                 href="https://www.instagram.com/lbylian/"
@@ -1741,7 +1792,7 @@
                 </svg>
               </a>
 
-              <!-- LinkedIn -->
+              <!-- FEATURE: footer-linkedin-icon | LinkedIn icon link -->
               <a
                 class="w-20 flex items-center justify-center text-brand-black hover:text-brand-sulu transition border-l border-dotted border-brand-accent/60"
                 href="https://www.linkedin.com/in/lianli23/"
@@ -1772,7 +1823,7 @@
               <div class="flex flex-col items-center gap-8">
 
 
-                <!-- Legal -->
+                <!-- FEATURE: footer-legal | Copyright line (the year is filled in by script), Privacy Policy and Terms links, credit line -->
                 <div class="text-center text-xs text-brand-black space-y-1">
                   <div>© <span id="year"></span> L by Lian · Sheffield, UK</div>
 
@@ -1811,11 +1862,12 @@
             </div>
           </div>
         </footer>
-        <!-- "Say hello" side tab: desktop and tablet only, hidden on the Contact page (css/site.css .say-hello-tab) -->
+        <!-- FEATURE: say-hello-tab | "Say hello" side tab with Lian drawing: desktop and tablet only, hidden on the Contact page (css/site.css .say-hello-tab) -->
         <a href="contact.html" class="say-hello-tab"><img src="/assets/lian-drawing-96.webp" alt="" width="34" height="34" loading="lazy" decoding="async" class="say-hello-tab__img" /><span>Say hello</span></a>
         <!-- FOOTER:END -->
 
           <!-- Back to top -->
+          <!-- FEATURE: back-to-top | Round arrow bottom right, appears after scrolling. Script: js/back-to-top.js or the Back to top script below -->
           <button
             id="backToTop"
             type="button"
@@ -1841,6 +1893,7 @@
       </div>
     </div>
 
+    <!-- SCRIPT: menu-stepper-lightbox | Footer year, mobile menu, dropdowns, sticky step bar, lightbox, back to top -->
     <script>
       (function () {
         function init() {
@@ -2325,6 +2378,7 @@
       })();
     </script>
 
+    <!-- SCRIPT: hero-video-fade | Fades the hero video in once it is ready -->
     <script>
       // HERO video: fade in once it can render a frame
       (function () {

@@ -1,5 +1,25 @@
 /* Custom styles shared by several pages.
-   Rules that differ between pages stay inside each page. */
+   Rules that differ between pages stay inside each page.
+
+   WHAT IS IN THIS FILE (search for the class name to jump to it)
+   - FONT: Tschichold, the L by Lian logo font (@font-face, fonts/tschichold.woff2)
+   - HEADLINES: .poster (big homepage headline size), .hd1, .hd2
+   - GREEN ARROW / TRIANGLE: .cta-triangle (the big arrow itself is an svg in each page)
+   - TESTIMONIAL ARROWS: .quote-arrows, .arrow-btn
+   - BUTTONS: .lime-button, .ghost-button, .hl-btn (lime marker stroke, near the end of this file)
+   - MOVING STRIPS: .belt, .belt-set, .clients-band, .client-pill
+   - GALLERY CARDS: .hero-card, .gcard, .gmedia, .gcap
+   - PRICE TAGS: .price-tag, .price-tag-wrap, .price-tag__price, .price-tag__num, .price-tag__string
+   - BACK-TO-TOP ARROW: phone position fix
+   - WEBSITE CHECK BOX: .check-box (Home, Bespoke, Refresh, Aftercare)
+   - SAY HELLO TAB: .say-hello-tab (side tab from the shared footer)
+   - BEFORE / AFTER SLIDER: .retouch-wrapper, .retouch-range
+   - CLIENT QUOTE ON OFFER CARDS: .offer-quote
+   - 3PX CORNERS: img/video rule, .img-corner, .img-corner-sm, .r3
+   - ABOUT HERO VIDEO: .hero-bleed, .hero-16x9
+   - FAQ: .faq-item, .faq-trigger, .faq-panel
+   Colours: lime #bff47b, cyan #05e0e9, text grey #2b2b2a, black #010101, paper #f1f2ec.
+   Full guide: docs/SITE-GUIDE.md */
 
 @font-face { font-family: "Tschichold"; src: url("../fonts/tschichold.woff2") format("woff2"); font-weight: normal; font-style: normal; font-display: swap; }
 

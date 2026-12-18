@@ -4,10 +4,13 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
 
+  <!-- META: page-title | Browser tab title and the link text on Google. Must name garden and landscape designers -->
   <title>Bespoke Websites: Garden & Landscape Designers | L by Lian</title>
 
+    <!-- META: canonical-url | The one true address of this page for Google -->
     <link rel="canonical" href="https://lbylian.com/bespoke-websites.html" />
 
+    <!-- META: language-links | Points Google to the English and French versions -->
     <link
       rel="alternate"
       hreflang="en"
@@ -24,12 +27,15 @@
       href="https://lbylian.com/bespoke-websites.html"
     />
 
+  <!-- META: meta-description | Text under the title on Google results. Aim for 150 to 160 characters -->
   <meta
   name="description"
   content="Bespoke websites for busy garden and landscape designers who have outgrown their first Squarespace site. Your work curated, image-led and easy to find."
 />
+    <!-- META: robots | Tells Google whether to list this page -->
     <meta name="robots" content="index, follow" />
 
+    <!-- META: social-share-card | Open Graph: title, text and image shown when the link is shared on social media or WhatsApp -->
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="L by Lian" />
     <meta property="og:locale" content="en_GB" />
@@ -55,6 +61,7 @@
     />
     
 
+    <!-- META: x-share-card | Same share card for X (Twitter) -->
     <meta name="twitter:card" content="summary_large_image" />
     <meta
       name="twitter:title"
@@ -73,6 +80,7 @@
       content="Bespoke website design by L by Lian."
     />
 
+    <!-- META: favicon | Tab icon (Lian portrait on lime). Bump ?v=2 in every page when the icon changes -->
     <link rel="icon" href="/favicon.ico?v=2" sizes="48x48" />
     <link rel="icon" type="image/png" sizes="96x96" href="/assets/favicon-96.png?v=2" />
     <link rel="icon" type="image/png" sizes="192x192" href="/assets/favicon-192.png?v=2" />
@@ -88,11 +96,13 @@
       type="font/woff2"
       crossorigin
     />
+    <!-- META: fonts | Syne font from Google Fonts (all text). The logo font Tschichold is in fonts/ -->
     <link
       href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&display=swap"
       rel="stylesheet"
     />
 
+    <!-- META: schema-json-ld | Hidden data for Google about this page and the business. Not visible on the page -->
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
@@ -249,6 +259,7 @@
       }
     </script>
 
+    <!-- META: shared-css | css/site.css = hand-written styles shared by all pages. The style block below is for this page only -->
     <link rel="stylesheet" href="css/site.css" />
     <style>
       :root {
@@ -734,6 +745,7 @@
       
     </style>
     <!-- Site styles, built once from tailwind.config.js (replaces the Tailwind CDN) -->
+    <!-- META: tailwind-css | css/styles.css is BUILT from tailwind.config.js. Never edit by hand, rebuild it (docs/SITE-GUIDE.md) -->
     <link rel="stylesheet" href="css/styles.css" />
   </head>
 
@@ -759,7 +771,7 @@
             <div
               class="wrap mx-auto flex items-center justify-between pt-1 pb-[3px]"
             >
-              <!-- Logo -->
+              <!-- FEATURE: shared-logo | L by Lian logo, top left, links home | Shared header with EN/FR pill: edit partials/header-en-switch.html, then run python3 tools/sync-chrome.py -->
               <div class="m-0">
                 <a
                   href="index.html"
@@ -797,7 +809,7 @@
                   </span>
                 </a>
               </div>
-              <!-- DESKTOP NAVIGATION -->
+              <!-- FEATURE: shared-desktop-nav | Desktop menu: Work, Services, About, Contact. Hidden under 1024px wide -->
               <nav
                 aria-label="Primary"
                 class="hidden lg:flex items-center gap-6 text-[15px]"
@@ -809,7 +821,7 @@
                   Home
                 </a>
 
-                <!-- WORK DROPDOWN (DESKTOP) -->
+                <!-- FEATURE: shared-work-dropdown | Desktop Work dropdown: case studies and galleries -->
                 <div class="relative group" id="desktopWorkGroup">
                   <button
                     id="desktopWorkButton"
@@ -862,7 +874,7 @@
                   </div>
                 </div>
 
-                <!-- SERVICES DROPDOWN (DESKTOP) -->
+                <!-- FEATURE: shared-services-dropdown | Desktop Services dropdown -->
                 <div class="relative group" id="desktopServicesGroup">
                   <button
                     id="desktopServicesButton"
@@ -946,7 +958,7 @@
                   Contact
                 </a>
 
-                <!-- DESKTOP LANGUAGE TOGGLE -->
+                <!-- FEATURE: language-toggle-desktop | EN / FR pill. The FR link comes from FR_TWIN in tools/sync-chrome.py -->
                 <div
                   class="hidden lg:flex items-center r3 border border-brand-accent/40 bg-white/70 px-1 py-1"
                   aria-label="Language selector"
@@ -971,7 +983,7 @@
                 </div>
               </nav>
 
-              <!-- MOBILE / IPAD LANGUAGE + MENU BUTTON -->
+              <!-- FEATURE: language-toggle-and-menu-button-mobile | EN / FR pill and burger button on phones and tablets -->
               <div class="flex items-center gap-3 lg:hidden">
                 <div
                   class="flex items-center r3 border border-brand-accent/40 bg-white/70 px-1 py-1"
@@ -1036,7 +1048,7 @@
           inert
         >
           <div class="flex h-full flex-col">
-            <!-- MOBILE MENU TOP BAR -->
+            <!-- FEATURE: mobile-menu-top-bar | Logo and X close button at the top of the mobile menu | Shared menu: edit partials/menu-en.html, then run python3 tools/sync-chrome.py -->
             <div
               class="flex items-center justify-between p-4 border-b border-brand-accent/40"
             >
@@ -1065,7 +1077,7 @@
               </button>
             </div>
 
-            <!-- MOBILE MENU LINKS -->
+            <!-- FEATURE: mobile-menu-links | List of links in the mobile menu -->
             <ul
               class="flex-grow overflow-y-auto px-4 py-5 space-y-2.5 text-[15px] leading-6"
             >
@@ -1077,7 +1089,7 @@
                 >
               </li>
 
-              <!-- WORK DISCLOSURE (MOBILE) -->
+              <!-- FEATURE: mobile-work-list | Work list, opens and closes when tapped -->
               <li>
                 <button
                   id="mobileWorkButton"
@@ -1127,7 +1139,7 @@
                 </div>
               </li>
 
-              <!-- SERVICES DISCLOSURE (MOBILE) -->
+              <!-- FEATURE: mobile-services-list | Services list, opens and closes when tapped -->
               <li>
                 <button
                   id="mobileServicesButton"
@@ -1216,6 +1228,7 @@
 <!-- SHARED:menu-en END -->
 
         <!-- ==================== MENU OVERLAY ==================== -->
+        <!-- FEATURE: menu-overlay | Dark see-through layer behind the open mobile menu. Tap it to close the menu -->
         <div
           id="menuOverlay"
           class="fixed z-40 inset-[var(--frame)] bg-brand-black/60 opacity-0 pointer-events-none transition-opacity duration-150"
@@ -1223,12 +1236,15 @@
         ></div>
 
         <!-- ==================== MAIN CONTENT ==================== -->
+        <!-- SECTION: main-content | Everything between the header and the footer -->
         <main id="main">
           <!-- HERO -->
+          <!-- SECTION: bespoke-hero | Full-width garden photo with the white headline on top -->
           <section class="mb-0">
             <div
               class="relative w-full h-[46svh] sm:h-[54svh] md:h-[62svh] lg:h-[68svh] overflow-hidden"
             >
+              <!-- FEATURE: bespoke-hero-image | Hero photo. Swap the file in assets/portfolio-images/ with a NEW file name -->
               <img
                 src="assets/portfolio-images/sheffield-ui-ux-web-designer-photographer-garden-urban-oasis.webp"
                 alt="A quiet, plant-filled London garden, photographed by L by Lian."
@@ -1246,6 +1262,7 @@
               <div class="absolute inset-0 flex items-end pb-6 md:pb-10">
                 <div class="edge-x w-full">
                   <div class="wrap mx-auto text-left">
+                    <!-- FEATURE: bespoke-h1 | White headline: Bespoke websites for garden and landscape designers -->
                     <h1
                       class="mr-auto max-w-4xl font-headline text-white leading-[1.05] tracking-[-0.02em] text-[clamp(1.75rem,5vw,3.75rem)]"
                     >Bespoke websites for garden &amp; landscape designers</h1>
@@ -1262,8 +1279,10 @@
           <div class="edge-x">
             <div class="wrap mx-auto pt-4 md:pt-6 pb-12 md:pb-16">
               <!-- INTRO + PRICING TAGS -->
+              <!-- SECTION: bespoke-offers | Your work is already good intro and the two wide price tags (wide price tags, .price-tag-wrap plus the wide modifier class, in css/site.css) -->
               <section class="mt-24 md:mt-36" aria-labelledby="bespoke-intro-title">
                 <div class="text-center max-w-2xl mx-auto">
+                  <!-- FEATURE: bespoke-intro-heading | Your work is already good. I make it easier to see. plus the three promises -->
                   <h2
                     id="bespoke-intro-title"
                     class="font-display text-3xl md:text-5xl font-semibold tracking-[-0.02em] leading-[1.1] text-balance text-brand-black"
@@ -1277,6 +1296,7 @@
                 </div>
 
                 <div class="mt-10 md:mt-14 grid grid-cols-1 md:grid-cols-2 gap-14 md:gap-20 max-w-5xl mx-auto">
+                  <!-- FEATURE: price-tag-bespoke | Bespoke Website price tag: garden metaphor line, what is included, price, quote, button -->
                   <div class="price-tag-wrap price-tag-wrap--wide">
                     <div class="price-tag">
                       <span class="price-tag__slot" aria-hidden="true"></span>
@@ -1341,10 +1361,12 @@
                         </li>
                       </ul>
                       <p class="mt-6 text-sm leading-relaxed text-brand-gray">Up to five pages and six case studies, with one round of revisions. Additional case studies are £75 to £150 each. Extra pages, copywriting, photography and complex functionality are quoted separately. Written content must be supplied and approved before we begin. Light editing is included; research, storytelling, writing and original logo design are part of Brand + Bespoke.</p>
+                      <!-- FEATURE: offer-quote-bespoke | Short client quote on the Bespoke tag (.offer-quote in css/site.css) -->
                       <figure class="offer-quote">
                         <blockquote>&ldquo;Moving from Squarespace to a bespoke site that feels completely my own, with a simple CMS I can update myself, has been a real benefit.&rdquo;</blockquote>
                         <figcaption>Will Tomson, Creative Cultivation</figcaption>
                       </figure>
+                      <!-- FEATURE: price-button-bespoke | Marker button to contact.html -->
                       <a
                         href="contact.html"
                         class="hl-btn mt-7 inline-flex items-center justify-center h-10 px-5 r3 border-2 border-brand-accent text-sm text-brand-black font-display whitespace-nowrap hover:bg-brand-black hover:text-white focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-black/40 transition"
@@ -1358,6 +1380,7 @@
                       <path d="M6 0 L6 95" stroke="#e6ddcc" stroke-width="3.8" stroke-linecap="round" />
                     </svg>
                   </div>
+                  <!-- FEATURE: price-tag-brand-bespoke | Brand plus Bespoke price tag. Its id brand-bespoke lets links jump here (bespoke-websites.html#brand-bespoke) -->
                   <div class="price-tag-wrap price-tag-wrap--wide" id="brand-bespoke" style="scroll-margin-top:6rem">
                     <div class="price-tag">
                       <span class="price-tag__slot" aria-hidden="true"></span>
@@ -1400,10 +1423,12 @@
                           <span><strong class="font-semibold text-brand-black">A shot list to tell the story of your gardens</strong><span class="block mt-1 text-[15px] leading-snug text-brand-gray">I look at what&rsquo;s missing and show you how to photograph your gardens so they tell their full story.</span></span>
                         </li>
                       </ul>
+                      <!-- FEATURE: offer-quote-brand-bespoke | Short client quote on the Brand plus Bespoke tag -->
                       <figure class="offer-quote">
                         <blockquote>&ldquo;I was bowled over by the hand-printed leaf logo she created; a unique, bespoke piece that gave my branding real identity.&rdquo;</blockquote>
                         <figcaption>Will Tomson, Creative Cultivation</figcaption>
                       </figure>
+                      <!-- FEATURE: price-button-brand-bespoke | Marker button to contact.html -->
                       <a
                         href="contact.html"
                         class="hl-btn mt-7 inline-flex items-center justify-center h-10 px-5 r3 border-2 border-brand-accent text-sm text-brand-black font-display whitespace-nowrap hover:bg-brand-black hover:text-white focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-black/40 transition"
@@ -1423,6 +1448,7 @@
               </section>
 
               <!-- VISUAL PROOF -->
+              <!-- SECTION: bespoke-selected-work | Three photos: Nelly Blumenthal, Creative Cultivation, L by Lian. On phones only the middle one shows (hidden sm:block) -->
               <section class="mt-16 md:mt-24" aria-label="Selected work">
                 <div class="grid grid-cols-1 sm:grid-cols-3 gap-6 md:gap-8 items-start">
                       <figure class="m-0 self-start hidden sm:block">
@@ -1482,6 +1508,7 @@
                 <div class="h-[2px] w-full bg-brand-accent"></div>
               </div>
 
+              <!-- SECTION: bespoke-how-i-work | How I work: six numbered steps -->
               <section class="pt-6 pb-16">
                 <div class="edge-x">
                   <div class="wrap mx-auto">
@@ -1498,6 +1525,7 @@
                     </div>
 
                     <div class="grid md:grid-cols-2 gap-x-10 gap-y-12">
+                      <!-- FEATURE: bespoke-steps | Six step cards 01 to 06. Edit the words inside each article -->
                       <article>
                         <div class="rule-squares pb-3 corner text-brand-black">
                           01
@@ -1585,6 +1613,7 @@
                   </div>
                 </div>
               </section>
+              <!-- SECTION: bespoke-faq | Frequently asked questions. Each question opens and closes when clicked (script at the bottom of this page). Keep the FAQ schema in the head in step if you change answers -->
               <section
                 class="section-line mt-14 pt-12 md:mt-20 md:pt-14"
                 aria-labelledby="faq-title"
@@ -1606,6 +1635,7 @@
                     <!-- RIGHT -->
                     <div class="border-t border-brand-accent/40">
                       <!-- new -->
+                      <!-- FEATURE: faq-item | One question and answer. Copy a whole article to add a question. .faq-trigger = the question button, .faq-panel = the answer -->
                       <article class="faq-item border-b border-brand-accent/40">
                         <button
                           type="button"
@@ -2120,9 +2150,11 @@
                 </div>
               </section>
 
+              <!-- SECTION: bespoke-closing-cta | Reveal your work. box with the website check and a contact button -->
               <section class="section-line mt-14 pt-12 md:mt-20 md:pt-14">
                 <div class="soft-panel">
                   <div class="relative px-6 py-8 md:px-8 md:py-10 lg:px-10">
+                    <!-- FEATURE: closing-dot-grid | Faint dotted pattern behind the closing box (.dot-grid) -->
                     <div class="dot-grid absolute inset-0 opacity-[0.16]"></div>
 
                     <div
@@ -2141,6 +2173,7 @@
                           what’s not working and how it can be improved.
                         </p>
 
+                        <!-- FEATURE: website-check-box | Free website check box. Script js/check-box.js, style .check-box in css/site.css -->
                         <form class="check-box mt-8" novalidate>
                           <h3 class="check-box-title">How&rsquo;s your website doing?</h3>
                           <div class="check-box-row">
@@ -2154,6 +2187,7 @@
                       </div>
 
                       <div class="flex flex-wrap gap-3">
+                        <!-- FEATURE: closing-contact-button | Lime marker button to contact.html -->
                         <a href="contact.html" class="hl-btn lime-button">
                           Send your site
                         </a>
@@ -2166,6 +2200,7 @@
             </div>
           </div>
         <!-- Back to top -->
+          <!-- FEATURE: back-to-top | Round arrow bottom right, appears after scrolling. Script: js/back-to-top.js or the Back to top script below -->
           <button
             id="backToTop"
             class="fixed z-50 invisible opacity-0 pointer-events-none flex items-center justify-center rounded-full bg-brand-accent text-brand-black shadow-lg ring-1 ring-black/10 right-[calc(var(--frame)+16px)] bottom-[calc(var(--frame)+16px)] w-12 h-12 md:w-14 md:h-14 hover:bg-brand-accent/90 active:translate-y-[1px] focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-black/40"
@@ -2197,7 +2232,7 @@
           <div class="edge-x">
             <div class="wrap mx-auto py-10 md:py-12">
               <div class="flex flex-col items-center gap-8">
-                <!-- Logo with drawing: L by Lian, cyan line, drawing -->
+                <!-- FEATURE: footer-logo | Big L by Lian logo with cyan line and Lian drawing | Shared footer: edit partials/footer-en.html, then run python3 tools/sync-chrome.py -->
                 <div class="flex items-center justify-center" role="img" aria-label="L by Lian">
                   <svg
                     class="block shrink-0 h-16 w-[85px] md:h-[110px] md:w-[147px] text-brand-black"
@@ -2245,11 +2280,11 @@
             </div>
           </div>
 
-          <!-- Contact / Location / Social row (full-bleed) -->
+          <!-- SECTION: footer-info-row | Full-width row: email, location, social icons -->
           <div
             class="w-full flex flex-wrap items-stretch divide-y md:divide-y-0 md:divide-x divide-dotted divide-brand-accent/60 border-y border-dotted border-brand-accent/60"
           >
-            <!-- Contact -->
+            <!-- FEATURE: footer-email | Email link hello@lbylian.com -->
             <div
               class="flex-1 min-w-[220px] flex flex-col justify-center gap-1.5 py-5 px-6 text-sm text-brand-black"
             >
@@ -2262,7 +2297,7 @@
               </a>
             </div>
 
-            <!-- Location tag -->
+            <!-- FEATURE: footer-location | Sheffield location tag -->
             <div
               class="flex-1 min-w-[220px] flex items-center justify-center gap-3 py-5 px-6 text-sm text-brand-black"
             >
@@ -2272,9 +2307,9 @@
               </span>
             </div>
 
-            <!-- Social -->
+            <!-- FEATURE: footer-social | Social icons -->
             <nav aria-label="Social" class="flex items-stretch flex-nowrap">
-              <!-- Instagram -->
+              <!-- FEATURE: footer-instagram-icon | Instagram icon link -->
               <a
                 class="w-20 flex items-center justify-center text-brand-black hover:text-brand-sulu transition"
                 href="https://www.instagram.com/lbylian/"
@@ -2301,7 +2336,7 @@
                 </svg>
               </a>
 
-              <!-- LinkedIn -->
+              <!-- FEATURE: footer-linkedin-icon | LinkedIn icon link -->
               <a
                 class="w-20 flex items-center justify-center text-brand-black hover:text-brand-sulu transition border-l border-dotted border-brand-accent/60"
                 href="https://www.linkedin.com/in/lianli23/"
@@ -2332,7 +2367,7 @@
               <div class="flex flex-col items-center gap-8">
 
 
-                <!-- Legal -->
+                <!-- FEATURE: footer-legal | Copyright line (the year is filled in by script), Privacy Policy and Terms links, credit line -->
                 <div class="text-center text-xs text-brand-black space-y-1">
                   <div>© <span id="year"></span> L by Lian · Sheffield, UK</div>
 
@@ -2371,11 +2406,12 @@
             </div>
           </div>
         </footer>
-        <!-- "Say hello" side tab: desktop and tablet only, hidden on the Contact page (css/site.css .say-hello-tab) -->
+        <!-- FEATURE: say-hello-tab | "Say hello" side tab with Lian drawing: desktop and tablet only, hidden on the Contact page (css/site.css .say-hello-tab) -->
         <a href="contact.html" class="say-hello-tab"><img src="/assets/lian-drawing-96.webp" alt="" width="34" height="34" loading="lazy" decoding="async" class="say-hello-tab__img" /><span>Say hello</span></a>
         <!-- FOOTER:END -->
       </div>
     </div>
+    <!-- SCRIPT: menu-faq-and-helpers | Footer year, mobile menu, dropdowns and the FAQ open and close -->
     <script>
       // ==================== JS  ====================
       document.addEventListener("DOMContentLoaded", () => {
@@ -2552,8 +2588,11 @@
     </script>
 
 
+    <!-- SCRIPT: back-to-top-file | js/back-to-top.js shows and hides the back-to-top arrow -->
     <script src="js/back-to-top.js" defer></script>
+    <!-- SCRIPT: website-check-core-file | js/website-check-core.js: the checks themselves, shared by the box and the check page -->
     <script src="js/website-check-core.js" defer></script>
+    <!-- SCRIPT: check-box-file | js/check-box.js sends the website check box to website-check.html -->
     <script src="js/check-box.js" defer></script>
   </body>
 </html>

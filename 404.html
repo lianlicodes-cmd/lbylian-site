@@ -3,9 +3,12 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <!-- META: page-title | Browser tab title and the link text on Google. Must name garden and landscape designers -->
     <title>This page has overgrown · L by Lian</title>
+    <!-- META: robots | Tells Google whether to list this page -->
     <meta name="robots" content="noindex" />
     <meta name="theme-color" content="#f1f2ec" />
+    <!-- META: favicon | Tab icon (Lian portrait on lime). Bump ?v=2 in every page when the icon changes -->
     <link rel="icon" href="/favicon.ico?v=2" sizes="48x48" />
     <link rel="icon" type="image/png" sizes="96x96" href="/assets/favicon-96.png?v=2" />
     <link rel="icon" type="image/png" sizes="192x192" href="/assets/favicon-192.png?v=2" />
@@ -13,6 +16,7 @@
 
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <!-- META: fonts | Syne font from Google Fonts (all text). The logo font Tschichold is in fonts/ -->
     <link
       href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700&display=swap"
       rel="stylesheet"
@@ -42,10 +46,13 @@
 
   <body class="font-sans antialiased text-[17px] leading-[1.65] text-brand-gray">
     <div class="min-h-[100dvh] bg-brand-sulu p-[var(--frame)]">
+      <!-- SECTION: main-content | Everything between the header and the footer -->
+      <!-- SECTION: not-found-page | Page shown when an address does not exist. Cloudflare Pages uses 404.html automatically -->
       <main
         class="bg-brand-carrara min-h-[calc(100dvh-2*var(--frame))] flex flex-col items-center justify-center px-6 py-16 text-center"
       >
         <!-- Logo -->
+        <!-- FEATURE: not-found-logo | Big L by Lian logo drawing, links home -->
         <a
           href="/index.html"
           class="inline-flex items-center gap-3 whitespace-nowrap"
@@ -63,6 +70,7 @@
           <span class="by-lian text-brand-gray text-[26px] md:text-[30px] leading-none">by&nbsp;lian</span>
         </a>
 
+        <!-- FEATURE: not-found-h1 | Headline telling the visitor the page is missing -->
         <h1
           class="mt-12 md:mt-16 font-display font-semibold text-brand-black text-4xl md:text-6xl tracking-[-0.02em] leading-[1.05]"
         >
@@ -72,6 +80,7 @@
           Cette page a été envahie par la végétation.
         </p>
 
+        <!-- FEATURE: not-found-buttons | Three marker buttons: Home, Case studies, Contact (.hl-btn) -->
         <nav aria-label="Where to go next" class="mt-10 md:mt-12">
           <ul class="flex flex-wrap items-center justify-center gap-3">
             <li>

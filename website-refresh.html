@@ -4,8 +4,11 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
 
+    <!-- META: page-title | Browser tab title and the link text on Google. Must name garden and landscape designers -->
     <title>Garden & Landscape Designer Website Redesign | L by Lian</title>
+    <!-- META: canonical-url | The one true address of this page for Google -->
     <link rel="canonical" href="https://lbylian.com/website-refresh.html" />
+    <!-- META: language-links | Points Google to the English and French versions -->
     <link
       rel="alternate"
       hreflang="en"
@@ -22,12 +25,15 @@
       href="https://lbylian.com/website-refresh.html"
     />
 
+    <!-- META: meta-description | Text under the title on Google results. Aim for 150 to 160 characters -->
     <meta
       name="description"
       content="Website redesign for garden and landscape designers: your best gardens brought forward, with images sized, ordered and described to shine. From £750."
     />
+    <!-- META: robots | Tells Google whether to list this page -->
     <meta name="robots" content="index, follow" />
 
+    <!-- META: social-share-card | Open Graph: title, text and image shown when the link is shared on social media or WhatsApp -->
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="L by Lian" />
     <meta property="og:locale" content="en_GB" />
@@ -50,6 +56,7 @@
     />
 
 
+    <!-- META: x-share-card | Same share card for X (Twitter) -->
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="Garden &amp; Landscape Designer Website Redesign | L by Lian" />
     <meta
@@ -66,6 +73,7 @@
       content="Website refresh service by L by Lian."
     />
 
+    <!-- META: favicon | Tab icon (Lian portrait on lime). Bump ?v=2 in every page when the icon changes -->
     <link rel="icon" href="/favicon.ico?v=2" sizes="48x48" />
     <link rel="icon" type="image/png" sizes="96x96" href="/assets/favicon-96.png?v=2" />
     <link rel="icon" type="image/png" sizes="192x192" href="/assets/favicon-192.png?v=2" />
@@ -81,11 +89,13 @@
       type="font/woff2"
       crossorigin
     />
+    <!-- META: fonts | Syne font from Google Fonts (all text). The logo font Tschichold is in fonts/ -->
     <link
       href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&display=swap"
       rel="stylesheet"
     />
 
+    <!-- META: schema-json-ld | Hidden data for Google about this page and the business. Not visible on the page -->
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
@@ -169,6 +179,7 @@
   ]
 }
     </script>
+    <!-- META: shared-css | css/site.css = hand-written styles shared by all pages. The style block below is for this page only -->
     <link rel="stylesheet" href="css/site.css" />
     <style>
       :root {
@@ -776,6 +787,7 @@
 .services-layout--full{grid-template-columns:1fr !important}
     </style>
     <!-- Site styles, built once from tailwind.config.js (replaces the Tailwind CDN) -->
+    <!-- META: tailwind-css | css/styles.css is BUILT from tailwind.config.js. Never edit by hand, rebuild it (docs/SITE-GUIDE.md) -->
     <link rel="stylesheet" href="css/styles.css" />
   </head>
 
@@ -801,7 +813,7 @@
             <div
               class="wrap mx-auto flex items-center justify-between pt-1 pb-[3px]"
             >
-              <!-- Logo -->
+              <!-- FEATURE: shared-logo | L by Lian logo, top left, links home | Shared header with EN/FR pill: edit partials/header-en-switch.html, then run python3 tools/sync-chrome.py -->
               <div class="m-0">
                 <a
                   href="index.html"
@@ -839,7 +851,7 @@
                   </span>
                 </a>
               </div>
-              <!-- DESKTOP NAVIGATION -->
+              <!-- FEATURE: shared-desktop-nav | Desktop menu: Work, Services, About, Contact. Hidden under 1024px wide -->
               <nav
                 aria-label="Primary"
                 class="hidden lg:flex items-center gap-6 text-[15px]"
@@ -851,7 +863,7 @@
                   Home
                 </a>
 
-                <!-- WORK DROPDOWN (DESKTOP) -->
+                <!-- FEATURE: shared-work-dropdown | Desktop Work dropdown: case studies and galleries -->
                 <div class="relative group" id="desktopWorkGroup">
                   <button
                     id="desktopWorkButton"
@@ -904,7 +916,7 @@
                   </div>
                 </div>
 
-                <!-- SERVICES DROPDOWN (DESKTOP) -->
+                <!-- FEATURE: shared-services-dropdown | Desktop Services dropdown -->
                 <div class="relative group" id="desktopServicesGroup">
                   <button
                     id="desktopServicesButton"
@@ -988,7 +1000,7 @@
                   Contact
                 </a>
 
-                <!-- DESKTOP LANGUAGE TOGGLE -->
+                <!-- FEATURE: language-toggle-desktop | EN / FR pill. The FR link comes from FR_TWIN in tools/sync-chrome.py -->
                 <div
                   class="hidden lg:flex items-center r3 border border-brand-accent/40 bg-white/70 px-1 py-1"
                   aria-label="Language selector"
@@ -1013,7 +1025,7 @@
                 </div>
               </nav>
 
-              <!-- MOBILE / IPAD LANGUAGE + MENU BUTTON -->
+              <!-- FEATURE: language-toggle-and-menu-button-mobile | EN / FR pill and burger button on phones and tablets -->
               <div class="flex items-center gap-3 lg:hidden">
                 <div
                   class="flex items-center r3 border border-brand-accent/40 bg-white/70 px-1 py-1"
@@ -1078,7 +1090,7 @@
           inert
         >
           <div class="flex h-full flex-col">
-            <!-- MOBILE MENU TOP BAR -->
+            <!-- FEATURE: mobile-menu-top-bar | Logo and X close button at the top of the mobile menu | Shared menu: edit partials/menu-en.html, then run python3 tools/sync-chrome.py -->
             <div
               class="flex items-center justify-between p-4 border-b border-brand-accent/40"
             >
@@ -1107,7 +1119,7 @@
               </button>
             </div>
 
-            <!-- MOBILE MENU LINKS -->
+            <!-- FEATURE: mobile-menu-links | List of links in the mobile menu -->
             <ul
               class="flex-grow overflow-y-auto px-4 py-5 space-y-2.5 text-[15px] leading-6"
             >
@@ -1119,7 +1131,7 @@
                 >
               </li>
 
-              <!-- WORK DISCLOSURE (MOBILE) -->
+              <!-- FEATURE: mobile-work-list | Work list, opens and closes when tapped -->
               <li>
                 <button
                   id="mobileWorkButton"
@@ -1169,7 +1181,7 @@
                 </div>
               </li>
 
-              <!-- SERVICES DISCLOSURE (MOBILE) -->
+              <!-- FEATURE: mobile-services-list | Services list, opens and closes when tapped -->
               <li>
                 <button
                   id="mobileServicesButton"
@@ -1258,21 +1270,26 @@
 <!-- SHARED:menu-en END -->
 
         <!-- ==================== MENU OVERLAY ==================== -->
+        <!-- FEATURE: menu-overlay | Dark see-through layer behind the open mobile menu. Tap it to close the menu -->
         <div
           id="menuOverlay"
           class="fixed z-40 inset-[var(--frame)] bg-brand-black/60 opacity-0 pointer-events-none transition-opacity duration-150"
           aria-hidden="true"
         ></div>
         <!-- ==================== MAIN CONTENT ==================== -->
+        <!-- SECTION: main-content | Everything between the header and the footer -->
         <main id="main">
           <!-- HERO -->
+          <!-- SECTION: refresh-hero | Full-width photo grid with the white headline on top -->
           <section class="mb-0">
             <div class="relative w-full h-[46svh] sm:h-[54svh] md:h-[62svh] lg:h-[68svh] overflow-hidden">
+              <!-- FEATURE: refresh-hero-image | Hero photo. Swap the file in assets/portfolio-images/ with a NEW file name -->
               <img src="assets/portfolio-images/catriona-portfolio-grid.webp" alt="A grid of garden photography, photographed by L by Lian." width="1503" height="426" class="absolute inset-0 w-full h-full object-cover" loading="eager" decoding="async" fetchpriority="high" />
               <div class="absolute inset-0 bg-brand-black/40" aria-hidden="true"></div>
               <div class="absolute inset-0 flex items-end pb-6 md:pb-10">
                 <div class="edge-x w-full">
                   <div class="wrap mx-auto text-left">
+                    <!-- FEATURE: refresh-h1 | White headline: Squarespace website refresh, plus the short intro -->
                     <h1 class="mr-auto max-w-4xl font-display font-normal text-white leading-[1.05] tracking-[-0.02em] text-[clamp(1.75rem,5vw,3.75rem)]">Squarespace website refresh</h1>
                     <p class="mt-3 md:mt-4 mr-auto max-w-[44ch] text-white/85 text-base md:text-lg">I specialise in refreshing Squarespace websites that feel dated, confusing or visually inconsistent, without needing a full rebuild.</p>
                   </div>
@@ -1285,12 +1302,14 @@
             <div class="wrap mx-auto pt-4 md:pt-6 pb-12 md:pb-16">
 
               <!-- INTRO + PRICING TAGS -->
+              <!-- SECTION: refresh-offers | Not a rebuild. A Squarespace reset. and the two wide price tags (wide price tags, .price-tag-wrap plus the wide modifier class, in css/site.css) -->
               <section class="mt-24 md:mt-36 mb-16 md:mb-24" aria-labelledby="refresh-intro-title">
                 <div class="text-center max-w-2xl mx-auto">
                   <h2 id="refresh-intro-title" class="font-display text-3xl md:text-5xl font-semibold tracking-[-0.02em] leading-[1.1] text-brand-black">Not a rebuild. A Squarespace reset.</h2>
                   <p class="mt-5 text-base md:text-lg leading-relaxed text-brand-gray">Choose where to start. Every project gets its own scope and estimate.</p>
                 </div>
                 <div class="mt-10 md:mt-14 grid grid-cols-1 md:grid-cols-2 gap-14 md:gap-20 max-w-5xl mx-auto">
+                  <!-- FEATURE: price-tag-refresh | Website Refresh price tag: garden metaphor line, what is included, price, quote, button -->
                   <div class="price-tag-wrap price-tag-wrap--wide">
                     <div class="price-tag">
                       <span class="price-tag__slot" aria-hidden="true"></span>
@@ -1325,10 +1344,12 @@
                         </li>
                       </ul>
                       <p class="mt-6 text-sm leading-relaxed text-brand-gray">One round of revisions. It stays on Squarespace, with nothing new to learn.</p>
+                      <!-- FEATURE: offer-quote-refresh | Short client quote on the Refresh tag (.offer-quote) -->
                       <figure class="offer-quote">
                         <blockquote>&ldquo;I had little to do except let her get on with the updates she proposed, and I never had to chase for progress.&rdquo;</blockquote>
                         <figcaption>Catriona Rowbotham, garden designer</figcaption>
                       </figure>
+                      <!-- FEATURE: price-button-refresh | Marker button to contact.html -->
                       <a href="contact.html" class="hl-btn mt-7 inline-flex items-center justify-center h-10 px-5 r3 border-2 border-brand-accent text-sm text-brand-black font-display whitespace-nowrap hover:bg-brand-black hover:text-white focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-black/40 transition">Ask for a review</a>
                       <span class="price-tag__num" aria-hidden="true">01</span>
                     </div>
@@ -1337,6 +1358,7 @@
                       <path d="M6 0 L6 95" stroke="#e6ddcc" stroke-width="3.8" stroke-linecap="round" />
                     </svg>
                   </div>
+                  <!-- FEATURE: price-tag-refresh-restructure | Refresh plus Restructure price tag -->
                   <div class="price-tag-wrap price-tag-wrap--wide">
                     <div class="price-tag">
                       <span class="price-tag__slot" aria-hidden="true"></span>
@@ -1365,10 +1387,12 @@
                           <span><strong class="font-semibold text-brand-black">A full platform review</strong><span class="block mt-1 text-[15px] leading-snug text-brand-gray">What Squarespace can and can&rsquo;t do for you, before you decide.</span></span>
                         </li>
                       </ul>
+                      <!-- FEATURE: offer-quote-refresh-restructure | Short client quote on the Refresh plus Restructure tag -->
                       <figure class="offer-quote">
                         <blockquote>&ldquo;She brought clarity to the structure and presentation, handled images and performance, and photographed nine of my projects.&rdquo;</blockquote>
                         <figcaption>Catriona Rowbotham, garden designer</figcaption>
                       </figure>
+                      <!-- FEATURE: price-button-refresh-restructure | Marker button to contact.html -->
                       <a href="contact.html" class="hl-btn mt-7 inline-flex items-center justify-center h-10 px-5 r3 border-2 border-brand-accent text-sm text-brand-black font-display whitespace-nowrap hover:bg-brand-black hover:text-white focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-black/40 transition">Get in touch</a>
                       <span class="price-tag__num" aria-hidden="true">01+</span>
                     </div>
@@ -1381,13 +1405,16 @@
                 <p class="mt-12 md:mt-16 mx-auto max-w-2xl text-center font-display text-lg md:text-xl text-brand-black"><span class="bg-brand-accent px-1.5 py-0.5">A fixed price, in writing. No surprises.</span></p>
                 <p class="mt-4 mx-auto max-w-2xl text-center text-sm md:text-[15px] leading-relaxed text-brand-gray">Prices assume files and images arrive named and organised. Sorting unsorted material is from £150.</p>
                 <div class="mt-16 md:mt-24 max-w-2xl mx-auto text-center">
+                  <!-- FEATURE: refresh-fixed-price-note | A fixed price, in writing. Note on organised files, plus links to Bespoke and the Squarespace or bespoke article -->
                   <h3 class="mt-3 font-display text-2xl font-semibold leading-snug text-brand-black">Outgrowing what a template can hold?</h3>
                   <p class="mt-4 text-base md:text-lg leading-relaxed text-brand-gray">A Refresh works on the Squarespace site you already have. If you need a full visual system, built from scratch around your own work, that&rsquo;s a Bespoke Website, from £2,500.</p>
+                  <!-- FEATURE: refresh-to-bespoke-button | Marker button to bespoke-websites.html -->
                   <a href="bespoke-websites.html" class="hl-btn mt-7 inline-flex items-center justify-center h-10 px-5 r3 border-2 border-brand-accent text-sm text-brand-black font-display whitespace-nowrap hover:bg-brand-black hover:text-white focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-black/40 transition">See Bespoke Website &rarr;</a>
                   <p class="mt-5 text-sm text-brand-gray">Not sure which you need? <a href="squarespace-or-bespoke-website.html" class="underline decoration-brand-accent underline-offset-4">Squarespace or bespoke: how to choose</a>.</p>
                 </div>
               </section>
 
+              <!-- SECTION: refresh-how-i-work | How I work: six service cards (.services-grid, .service-card in the page style block) -->
               <section class="mt-0" aria-labelledby="services-title">
                 <div class="max-w-2xl mb-10">
                   <h2 id="services-title" class="font-display text-3xl md:text-4xl font-semibold tracking-[-0.02em] text-brand-black">How I work</h2>
@@ -1395,6 +1422,7 @@
                 <div class="services-shell">
                   <div class="services-layout services-layout--full">
                     <div class="services-grid">
+                      <!-- FEATURE: service-card-review | Review card -->
                       <article class="service-card">
                         <div class="service-icon" aria-hidden="true">
                           <svg
@@ -1430,6 +1458,7 @@
                         </p>
                       </article>
 
+                      <!-- FEATURE: service-card-restructuring | Restructuring card -->
                       <article class="service-card">
                         <div class="service-icon" aria-hidden="true">
                           <svg
@@ -1475,6 +1504,7 @@
                         </p>
                       </article>
 
+                      <!-- FEATURE: service-card-visual-clean-up | Visual clean-up card -->
                       <article class="service-card">
                         <div class="service-icon" aria-hidden="true">
                           <svg
@@ -1526,6 +1556,7 @@
                         </p>
                       </article>
 
+                      <!-- FEATURE: service-card-platform-updates | Updates on the existing platform card -->
                       <article class="service-card">
                         <div class="service-icon" aria-hidden="true">
                           <svg
@@ -1571,6 +1602,7 @@
                         </p>
                       </article>
 
+                      <!-- FEATURE: service-card-image-handling | Image handling card -->
                       <article class="service-card">
                         <div class="service-icon" aria-hidden="true">
                           <svg
@@ -1606,6 +1638,7 @@
                         </p>
                       </article>
 
+                      <!-- FEATURE: service-card-targeted-improvements | Targeted improvements card -->
                       <article class="service-card">
                         <div class="service-icon" aria-hidden="true">
                           <svg
@@ -1651,6 +1684,7 @@
                 </div>
               </section>
 
+              <!-- SECTION: refresh-proof | Recent Squarespace web refresh: link to the Catriona case study and three photos -->
               <section class="mt-14 md:mt-20" aria-labelledby="proof-title">
                 <div class="services-shell pt-10 md:pt-14">
                   <div class="max-w-2xl mb-8">
@@ -1660,6 +1694,7 @@
                     >
                       Recent Squarespace web refresh
                     </h2>
+                    <!-- FEATURE: refresh-case-study-link | Read the case study link -->
                     <a
                       href="https://lbylian.com/catriona-rowbotham-garden-design-case-study.html"
                       class="mt-3 inline-block text-[13px] uppercase tracking-[0.14em] text-brand-gray underline underline-offset-4 hover:text-brand-black"
@@ -1730,6 +1765,7 @@
                 <div class="h-[2px] w-full bg-brand-accent"></div>
               </div>
 
+              <!-- SECTION: refresh-faq | Frequently asked questions. Opens and closes on click (script at the bottom). Keep the FAQ schema in the head in step if you change answers -->
               <section
                 class="section-line mt-14 pt-12 md:mt-20 md:pt-14"
                 aria-labelledby="faq-title"
@@ -1748,6 +1784,7 @@
                     </div>
 
                     <div class="border-t border-brand-accent/40">
+                      <!-- FEATURE: faq-item | One question and answer. Copy a whole article to add one. .faq-trigger = question, .faq-panel = answer -->
                       <article class="faq-item border-b border-brand-accent/40">
                         <button
                           type="button"
@@ -1920,6 +1957,7 @@
                 </div>
               </section>
 
+              <!-- SECTION: refresh-closing-cta | Start with the site you already have. box with website check and contact button -->
               <section class="section-line mt-14 pt-12 md:mt-20 md:pt-14">
                 <div class="soft-panel">
                   <div class="relative px-6 py-8 md:px-8 md:py-10 lg:px-10">
@@ -1942,6 +1980,7 @@
                           would be the wiser step.
                         </p>
 
+                        <!-- FEATURE: website-check-box | Free website check box. Script js/check-box.js, style .check-box in css/site.css -->
                         <form class="check-box mt-8" novalidate>
                           <h3 class="check-box-title">How&rsquo;s your website doing?</h3>
                           <div class="check-box-row">
@@ -1955,6 +1994,7 @@
                       </div>
 
                       <div class="flex flex-wrap gap-3">
+                        <!-- FEATURE: closing-contact-button | Lime marker button to contact.html -->
                         <a href="contact.html" class="hl-btn lime-button">
                           Ask for a review
                         </a>
@@ -1967,6 +2007,7 @@
             </div>
           </div>
         <!-- Back to top -->
+          <!-- FEATURE: back-to-top | Round arrow bottom right, appears after scrolling. Script: js/back-to-top.js or the Back to top script below -->
           <button
             id="backToTop"
             class="fixed z-50 invisible opacity-0 pointer-events-none flex items-center justify-center rounded-full bg-brand-accent text-brand-black shadow-lg ring-1 ring-black/10 right-[calc(var(--frame)+16px)] bottom-[calc(var(--frame)+16px)] w-12 h-12 md:w-14 md:h-14 hover:bg-brand-accent/90 active:translate-y-[1px] focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-black/40"
@@ -1998,7 +2039,7 @@
           <div class="edge-x">
             <div class="wrap mx-auto py-10 md:py-12">
               <div class="flex flex-col items-center gap-8">
-                <!-- Logo with drawing: L by Lian, cyan line, drawing -->
+                <!-- FEATURE: footer-logo | Big L by Lian logo with cyan line and Lian drawing | Shared footer: edit partials/footer-en.html, then run python3 tools/sync-chrome.py -->
                 <div class="flex items-center justify-center" role="img" aria-label="L by Lian">
                   <svg
                     class="block shrink-0 h-16 w-[85px] md:h-[110px] md:w-[147px] text-brand-black"
@@ -2046,11 +2087,11 @@
             </div>
           </div>
 
-          <!-- Contact / Location / Social row (full-bleed) -->
+          <!-- SECTION: footer-info-row | Full-width row: email, location, social icons -->
           <div
             class="w-full flex flex-wrap items-stretch divide-y md:divide-y-0 md:divide-x divide-dotted divide-brand-accent/60 border-y border-dotted border-brand-accent/60"
           >
-            <!-- Contact -->
+            <!-- FEATURE: footer-email | Email link hello@lbylian.com -->
             <div
               class="flex-1 min-w-[220px] flex flex-col justify-center gap-1.5 py-5 px-6 text-sm text-brand-black"
             >
@@ -2063,7 +2104,7 @@
               </a>
             </div>
 
-            <!-- Location tag -->
+            <!-- FEATURE: footer-location | Sheffield location tag -->
             <div
               class="flex-1 min-w-[220px] flex items-center justify-center gap-3 py-5 px-6 text-sm text-brand-black"
             >
@@ -2073,9 +2114,9 @@
               </span>
             </div>
 
-            <!-- Social -->
+            <!-- FEATURE: footer-social | Social icons -->
             <nav aria-label="Social" class="flex items-stretch flex-nowrap">
-              <!-- Instagram -->
+              <!-- FEATURE: footer-instagram-icon | Instagram icon link -->
               <a
                 class="w-20 flex items-center justify-center text-brand-black hover:text-brand-sulu transition"
                 href="https://www.instagram.com/lbylian/"
@@ -2102,7 +2143,7 @@
                 </svg>
               </a>
 
-              <!-- LinkedIn -->
+              <!-- FEATURE: footer-linkedin-icon | LinkedIn icon link -->
               <a
                 class="w-20 flex items-center justify-center text-brand-black hover:text-brand-sulu transition border-l border-dotted border-brand-accent/60"
                 href="https://www.linkedin.com/in/lianli23/"
@@ -2133,7 +2174,7 @@
               <div class="flex flex-col items-center gap-8">
 
 
-                <!-- Legal -->
+                <!-- FEATURE: footer-legal | Copyright line (the year is filled in by script), Privacy Policy and Terms links, credit line -->
                 <div class="text-center text-xs text-brand-black space-y-1">
                   <div>© <span id="year"></span> L by Lian · Sheffield, UK</div>
 
@@ -2172,7 +2213,7 @@
             </div>
           </div>
         </footer>
-        <!-- "Say hello" side tab: desktop and tablet only, hidden on the Contact page (css/site.css .say-hello-tab) -->
+        <!-- FEATURE: say-hello-tab | "Say hello" side tab with Lian drawing: desktop and tablet only, hidden on the Contact page (css/site.css .say-hello-tab) -->
         <a href="contact.html" class="say-hello-tab"><img src="/assets/lian-drawing-96.webp" alt="" width="34" height="34" loading="lazy" decoding="async" class="say-hello-tab__img" /><span>Say hello</span></a>
         <!-- FOOTER:END -->
       </div>
@@ -2180,6 +2221,7 @@
 
     <!-- JS (menu + disclosure + year + image fallbacks) -->
 
+    <!-- SCRIPT: menu-faq-and-helpers | Footer year, mobile menu, dropdowns and the FAQ open and close -->
     <script>
       document.addEventListener("DOMContentLoaded", () => {
         const yearEl = document.getElementById("year");
@@ -2346,8 +2388,11 @@
         });
       });
     </script>
+    <!-- SCRIPT: back-to-top-file | js/back-to-top.js shows and hides the back-to-top arrow -->
     <script src="js/back-to-top.js" defer></script>
+    <!-- SCRIPT: website-check-core-file | js/website-check-core.js: the checks themselves, shared by the box and the check page -->
     <script src="js/website-check-core.js" defer></script>
+    <!-- SCRIPT: check-box-file | js/check-box.js sends the website check box to website-check.html -->
     <script src="js/check-box.js" defer></script>
   </body>
 </html>

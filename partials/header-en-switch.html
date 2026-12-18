@@ -5,7 +5,7 @@
             <div
               class="wrap mx-auto flex items-center justify-between pt-1 pb-[3px]"
             >
-              <!-- Logo -->
+              <!-- FEATURE: shared-logo | L by Lian logo, top left, links home | Shared header with EN/FR pill: edit partials/header-en-switch.html, then run python3 tools/sync-chrome.py -->
               <div class="m-0">
                 <a
                   href="index.html"
@@ -43,7 +43,7 @@
                   </span>
                 </a>
               </div>
-              <!-- DESKTOP NAVIGATION -->
+              <!-- FEATURE: shared-desktop-nav | Desktop menu: Work, Services, About, Contact. Hidden under 1024px wide -->
               <nav
                 aria-label="Primary"
                 class="hidden lg:flex items-center gap-6 text-[15px]"
@@ -55,7 +55,7 @@
                   Home
                 </a>
 
-                <!-- WORK DROPDOWN (DESKTOP) -->
+                <!-- FEATURE: shared-work-dropdown | Desktop Work dropdown: case studies and galleries -->
                 <div class="relative group" id="desktopWorkGroup">
                   <button
                     id="desktopWorkButton"
@@ -108,7 +108,7 @@
                   </div>
                 </div>
 
-                <!-- SERVICES DROPDOWN (DESKTOP) -->
+                <!-- FEATURE: shared-services-dropdown | Desktop Services dropdown -->
                 <div class="relative group" id="desktopServicesGroup">
                   <button
                     id="desktopServicesButton"
@@ -192,7 +192,7 @@
                   Contact
                 </a>
 
-                <!-- DESKTOP LANGUAGE TOGGLE -->
+                <!-- FEATURE: language-toggle-desktop | EN / FR pill. The FR link comes from FR_TWIN in tools/sync-chrome.py -->
                 <div
                   class="hidden lg:flex items-center r3 border border-brand-accent/40 bg-white/70 px-1 py-1"
                   aria-label="Language selector"
@@ -217,7 +217,7 @@
                 </div>
               </nav>
 
-              <!-- MOBILE / IPAD LANGUAGE + MENU BUTTON -->
+              <!-- FEATURE: language-toggle-and-menu-button-mobile | EN / FR pill and burger button on phones and tablets -->
               <div class="flex items-center gap-3 lg:hidden">
                 <div
                   class="flex items-center r3 border border-brand-accent/40 bg-white/70 px-1 py-1"
