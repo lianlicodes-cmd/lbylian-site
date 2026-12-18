@@ -1428,18 +1428,17 @@
                   <div class="wrap mx-auto flex justify-center">
                     <video
                       id="aboutStudioVideo"
-                      class="block w-full max-w-[360px] h-auto"
-                      width="464"
-                      height="832"
-                      muted
-                      loop
+                      class="block w-full max-w-[360px] h-auto bg-brand-black"
+                      width="576"
+                      height="1024"
+                      controls
                       playsinline
                       preload="none"
-                      poster="assets/lian-studio-coffee-poster-464.webp"
-                      aria-label="Short looping video of Lian in her studio with a cup of coffee"
+                      poster="assets/lian-your-work-poster-576.webp"
+                      aria-label="Video: Lian on how a website can reflect the quality of your work, with captions"
                     >
                       <source
-                        src="assets/lian-studio-coffee-464.mp4"
+                        src="assets/lian-your-work-576.mp4"
                         type="video/mp4"
                       />
                     </video>
@@ -1472,22 +1471,6 @@
           </button>
         </main>
 
-        <script>
-          // Studio video: load and play only when it scrolls into view
-          (function () {
-            var v = document.getElementById("aboutStudioVideo");
-            if (!v) return;
-            var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-            if (reduce) { v.setAttribute("controls", ""); return; }
-            if (!("IntersectionObserver" in window)) { v.play().catch(function () {}); return; }
-            new IntersectionObserver(function (entries) {
-              entries.forEach(function (e) {
-                if (e.isIntersecting) { v.play().catch(function () {}); }
-                else { v.pause(); }
-              });
-            }, { rootMargin: "200px 0px" }).observe(v);
-          })();
-        </script>
 
         <!-- FOOTER -->
         <!-- FOOTER:START (shared: edit partials/footer-en.html or footer-fr.html, then run python3 tools/sync-chrome.py) -->
