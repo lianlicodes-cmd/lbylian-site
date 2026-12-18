@@ -154,6 +154,7 @@ Page title: Bespoke Websites: Garden & Landscape Designers | L by Lian
 | SECTION | `bespoke-hero` | Full-width garden photo with the white headline on top |
 | FEATURE | `bespoke-hero-image` | Hero photo. Swap the file in assets/portfolio-images/ with a NEW file name |
 | FEATURE | `bespoke-h1` | White headline: Bespoke websites for garden and landscape designers |
+| FEATURE | `bespoke-hero-button` | Lime marker button under the hero intro, Get in touch, goes to contact.html |
 | SECTION | `bespoke-offers` | Your work is already good intro and the two wide price tags (wide price tags, .price-tag-wrap plus the wide modifier class, in css/site.css) |
 | FEATURE | `bespoke-intro-heading` | Your work is already good. I make it easier to see. plus the three promises |
 | FEATURE | `price-tag-bespoke` | Bespoke Website price tag: garden metaphor line, what is included, price, quote, button |
@@ -662,6 +663,7 @@ Page title: Garden & Landscape Designer Website Redesign | L by Lian
 | SECTION | `refresh-hero` | Full-width photo grid with the white headline on top |
 | FEATURE | `refresh-hero-image` | Hero photo. Swap the file in assets/portfolio-images/ with a NEW file name |
 | FEATURE | `refresh-h1` | White headline: Squarespace website refresh, plus the short intro |
+| FEATURE | `refresh-hero-button` | Lime marker button under the hero intro, Get in touch, goes to contact.html |
 | SECTION | `refresh-offers` | Not a rebuild. A Squarespace reset. and the two wide price tags (wide price tags, .price-tag-wrap plus the wide modifier class, in css/site.css) |
 | FEATURE | `price-tag-refresh` | Website Refresh price tag: garden metaphor line, what is included, price, quote, button |
 | FEATURE | `offer-quote-refresh` | Short client quote on the Refresh tag (.offer-quote) |
