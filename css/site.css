@@ -128,6 +128,10 @@
 
 .faq-item.is-open .faq-panel { grid-template-rows: 1fr; opacity: 1; }
 
+/* FAQ answers: lines capped at about 65 characters (12 to 15 words) so they are easy to read
+   (Lian, 18 Dec 2026). English pages only. Change 65ch to make lines longer or shorter. */
+html[lang^="en"] .faq-panel > div > div { max-width: 65ch; }
+
 .faq-icon { transition: transform 180ms ease; }
 
 .faq-item.is-open .faq-icon { transform: rotate(45deg); }
@@ -693,6 +697,9 @@ img, video { border-radius: 3px; }
   background: url("../assets/ui/marker-stroke-lime.webp") center / 100% 100% no-repeat;
   transform: rotate(-0.6deg);
   transition: transform 180ms ease, left 180ms ease, right 180ms ease;
+  /* Soft shadow under the marker stroke so buttons lift off the pale page (Lian, 18 Dec 2026).
+     Blurred and light on purpose: no hard dark outline. Delete this line to remove it. */
+  filter: drop-shadow(0 1px 1px rgba(1, 1, 1, 0.10)) drop-shadow(0 3px 6px rgba(1, 1, 1, 0.14));
 }
 .hl-btn:hover::before,
 .hl-btn:focus-visible::before {
@@ -744,7 +751,7 @@ html[lang^="en"] .hl-btn.hl-btn-card { min-height: 52px; font-size: 17px; }
 }
 .offer-quote blockquote {
   margin: 0;
-  font-size: 15px;
+  font-size: 16px; /* 16px on every screen (Lian, 18 Dec 2026: no 15px card text on phone) */
   line-height: 1.5;
   color: #00063d;
 }

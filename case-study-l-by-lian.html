@@ -895,39 +895,32 @@
         <!-- SECTION: main-content | Everything between the header and the footer -->
         <main id="main" class="relative z-10">
           <!-- ==================== HERO ==================== -->
-          <!-- SECTION: case-hero-video | Full-width looping video of the L by Lian homepage. Fades in when ready (HERO video script at the bottom) -->
-          <section class="bg-transparent">
-            <div class="wrap mx-auto edge-x pt-8 md:pt-10">
-              <!-- Video hero -->
-              <div
-                class="border-2 border-brand-sulu p-[2px] bg-transparent img-corner"
-              >
-                <div
-                  class="relative bg-black overflow-hidden clip-fix h-[42vh] min-h-[320px] sm:h-[48vh] sm:min-h-[420px] lg:h-[68vh] lg:min-h-[560px] img-corner"
-                >
-                  <p class="sr-only" id="caseHeroDesc">
-                    Looping video of the L by Lian homepage, showing website mockups on a desktop screen and an iPad in garden-filled rooms.
-                  </p>
+          <!-- SECTION: case-hero-video | Full-width, edge-to-edge looping video of the L by Lian homepage, same size and square corners as the homepage hero (Height: h-[60svh] to lg:h-[88svh], .hero-bleed in css/site.css). Fades in when ready (HERO video script at the bottom) -->
+          <section class="mb-0">
+            <div
+              class="hero-bleed relative w-full h-[60svh] sm:h-[70svh] md:h-[80svh] lg:h-[88svh] overflow-hidden bg-black"
+            >
+              <p class="sr-only" id="caseHeroDesc">
+                Looping video of the L by Lian homepage, showing website mockups on a desktop screen and an iPad in garden-filled rooms.
+              </p>
 
-                  <!-- FEATURE: case-hero-video | The hero video. Swap with a NEW file name in assets/ -->
-                  <video
-                    id="caseHeroVideo"
-                    class="absolute inset-0 block w-full h-full object-cover object-center opacity-0 transition-opacity duration-500 bg-black [transform:translateZ(0)] [backface-visibility:hidden] [outline:1px_solid_transparent] img-corner"
-                    autoplay
-                    muted
-                    loop
-                    playsinline
-                    preload="metadata"
-                    poster="assets/l-by-lian-website-homepage-mockups-poster.webp"
-                    aria-describedby="caseHeroDesc"
-                  >
-                    <source
-                      src="assets/l-by-lian-website-homepage-mockups-loop.mp4"
-                      type="video/mp4"
-                    />
-                  </video>
-                </div>
-              </div>
+              <!-- FEATURE: case-hero-video | The hero video. Swap with a NEW file name in assets/ -->
+              <video
+                id="caseHeroVideo"
+                class="absolute inset-0 block w-full h-full object-cover object-center opacity-0 transition-opacity duration-500 bg-black [transform:translateZ(0)] [backface-visibility:hidden]"
+                autoplay
+                muted
+                loop
+                playsinline
+                preload="metadata"
+                poster="assets/l-by-lian-website-homepage-mockups-poster.webp"
+                aria-describedby="caseHeroDesc"
+              >
+                <source
+                  src="assets/l-by-lian-website-homepage-mockups-loop.mp4"
+                  type="video/mp4"
+                />
+              </video>
             </div>
           </section>
 
