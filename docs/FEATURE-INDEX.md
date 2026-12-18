@@ -167,10 +167,9 @@ Page title: Bespoke Websites: Garden & Landscape Designers | L by Lian
 | FEATURE | `bespoke-steps` | Six step cards 01 to 06. Edit the words inside each article |
 | SECTION | `bespoke-faq` | Frequently asked questions. Each question opens and closes when clicked (script at the bottom of this page). Keep the FAQ schema in the head in step if you change answers |
 | FEATURE | `faq-item` | One question and answer. Copy a whole article to add a question. .faq-trigger = the question button, .faq-panel = the answer |
-| SECTION | `bespoke-closing-cta` | Reveal your work. box with the website check and a contact button |
+| SECTION | `bespoke-closing-cta` | Closing box with only the free website check (How's your website doing?) |
 | FEATURE | `closing-dot-grid` | Faint dotted pattern behind the closing box (.dot-grid) |
-| FEATURE | `website-check-box` | Free website check box. Script js/check-box.js, style .check-box in css/site.css |
-| FEATURE | `closing-contact-button` | Lime marker button to contact.html |
+| FEATURE | `website-check-box` | Free website check box, the only thing in this closing box. Heading "How's your website doing?" is the section heading (h2, text-2xl md:text-3xl). Script js/check-box.js, style .check-box in css/site.css |
 | FEATURE | `back-to-top` | Round arrow bottom right, appears after scrolling. Script: js/back-to-top.js or the Back to top script below |
 | SCRIPT | `menu-faq-and-helpers` | Footer year, mobile menu, dropdowns and the FAQ open and close |
 | SCRIPT | `back-to-top-file` | js/back-to-top.js shows and hides the back-to-top arrow |
