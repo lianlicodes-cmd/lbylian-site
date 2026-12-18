@@ -948,7 +948,7 @@
         <!-- SECTION: main-content | Everything between the header and the footer -->
         <main id="main">
           <!-- HERO -->
-          <!-- SECTION: home-hero | Big full-width picture at the top with the View case studies button | Height: h-[60svh] to lg:h-[88svh] -->
+          <!-- SECTION: home-hero | Big full-width picture slideshow at the top | Height: h-[60svh] to lg:h-[88svh] -->
           <section class="mb-0">
             <div
               class="relative w-full h-[60svh] sm:h-[70svh] md:h-[80svh] lg:h-[88svh] overflow-hidden"
@@ -987,19 +987,20 @@
                 />
               </noscript>
 
-              <div
-                class="absolute right-4 bottom-4 sm:right-6 sm:bottom-6 z-30 flex items-center gap-3"
-              >
-                <!-- FEATURE: hero-case-studies-button | Lime marker button bottom right of the hero, View case studies. Style: .hl-btn in css/site.css -->
-                <a
-                  href="web-design-case-studies.html"
-                  class="hl-btn inline-flex items-center justify-center px-4 sm:px-5 h-10 sm:h-11 r3 bg-brand-sulu text-brand-black text-sm sm:text-[15px] leading-none whitespace-nowrap font-display shadow-sm hover:bg-brand-sulu/90 active:translate-y-[1px] focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-black/40 transition"
-                >
-                  View case studies
-                </a>
-              </div>
             </div>
           </section>
+
+          <!-- FEATURE: hero-case-studies-button | Large lime marker button just under the hero slideshow, View case studies. Left side on phone, right side on tablet and desktop. Size: h-14 sm:h-16, text-lg sm:text-xl. Style: .hl-btn in css/site.css -->
+          <div class="edge-x">
+            <div class="wrap mx-auto pt-5 sm:pt-6 flex sm:justify-end">
+              <a
+                href="web-design-case-studies.html"
+                class="hl-btn inline-flex items-center justify-center px-8 h-14 sm:h-16 r3 text-brand-black text-lg sm:text-xl leading-none whitespace-nowrap font-display active:translate-y-[1px] focus:outline-none transition"
+              >
+                View case studies
+              </a>
+            </div>
+          </div>
 
           <!-- HEADLINE BAND -->
           <div class="edge-x">

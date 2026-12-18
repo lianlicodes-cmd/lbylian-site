@@ -409,11 +409,11 @@ Page title: Web Designer for Garden & Landscape Designers | L by Lian
 | FEATURE | `home-mobile-services-list` | Services list in the mobile menu, opens and closes when tapped |
 | FEATURE | `menu-overlay` | Dark see-through layer behind the open mobile menu. Tap it to close the menu |
 | SECTION | `main-content` | Everything between the header and the footer |
-| SECTION | `home-hero` | Big full-width picture at the top with the View case studies button |
+| SECTION | `home-hero` | Big full-width picture slideshow at the top |
 | FEATURE | `hero-dot-grid` | Faint dotted background behind the hero while the image loads (.dot-grid in the page style block) |
 | FEATURE | `hero-image` | First hero picture (iMac showing Catriona site). Shows instantly, then the slideshow takes over. Swap file in assets/ with a NEW file name |
 | FEATURE | `hero-slideshow` | Empty box the hero slideshow script fills with slides. Script: Hero slideshow, near the bottom of this page |
-| FEATURE | `hero-case-studies-button` | Lime marker button bottom right of the hero, View case studies. Style: .hl-btn in css/site.css |
+| FEATURE | `hero-case-studies-button` | Large lime marker button just under the hero slideshow, View case studies. Left side on phone, right side on tablet and desktop. Size: h-14 sm:h-16, text-lg sm:text-xl. Style: .hl-btn in css/site.css |
 | SECTION | `home-headline` | Big headline band: green arrow, Your work is already good, subline, three promises |
 | FEATURE | `green-arrow` | Big lime triangle pointing at the headline. Desktop and tablet only (hidden md:block). Colour text-brand-sulu (lime #bff47b). Size md:w-[160px] lg:w-[200px] xl:w-[240px] |
 | FEATURE | `home-h1` | Main headline. The hidden sr-only words are for Google and screen readers only. Font: .font-headline and .poster |
