@@ -154,6 +154,7 @@ Page title: Bespoke Websites: Garden & Landscape Designers | L by Lian
 | SECTION | `bespoke-hero` | Full-width garden photo with the white headline on top |
 | FEATURE | `bespoke-hero-image` | Hero photo. Swap the file in assets/portfolio-images/ with a NEW file name |
 | FEATURE | `bespoke-h1` | White headline: Bespoke websites for garden and landscape designers |
+| FEATURE | `bespoke-hero-button` | Lime marker button under the hero intro, so there is a button on the first screen. Links to contact.html. Size: .hl-btn-lg (48px/16px phone, 56px/18px tablet, 64px/20px desktop) in css/site.css |
 | SECTION | `bespoke-offers` | Your work is already good intro and the two wide price tags (wide price tags, .price-tag-wrap plus the wide modifier class, in css/site.css) |
 | FEATURE | `bespoke-intro-heading` | Your work is already good. I make it easier to see. plus the three promises |
 | FEATURE | `price-tag-bespoke` | Bespoke Website price tag: garden metaphor line, what is included, price, quote, button |
@@ -195,7 +196,7 @@ Page title: L by Lian Case Study · Garden &amp; Landscape Designer Websites
 | FEATURE | `case-mobile-services-list` | Services list in the mobile menu |
 | FEATURE | `menu-overlay` | Dark see-through layer behind the open mobile menu. Tap it to close the menu |
 | SECTION | `main-content` | Everything between the header and the footer |
-| SECTION | `case-hero-video` | Full-width looping video of the L by Lian homepage. Fades in when ready (HERO video script at the bottom) |
+| SECTION | `case-hero-video` | Full-width, edge-to-edge looping video of the L by Lian homepage, same size and square corners as the homepage hero (Height: h-[60svh] to lg:h-[88svh], .hero-bleed in css/site.css). Fades in when ready (HERO video script at the bottom) |
 | FEATURE | `case-hero-video` | The hero video. Swap with a NEW file name in assets/ |
 | SECTION | `case-title` | Green arrow and headline |
 | FEATURE | `green-arrow-case-study` | Big lime triangle beside the headline, same as the homepage green arrow. Desktop and tablet only |
@@ -351,6 +352,7 @@ Page title: Contact · Web Designer for Garden &amp; Landscape Designers
 | SECTION | `main-content` | Everything between the header and the footer |
 | SECTION | `contact-intro-and-form` | Headline, intro and the enquiry form |
 | FEATURE | `contact-h1` | Headline: Is your website growing as well as your gardens? |
+| FEATURE | `contact-intro` | Short intro under the headline. Line length capped at about 60 characters (max-w-[60ch]) so it is easy to read |
 | FEATURE | `contact-form` | Enquiry form. Sent by js/contact-form.js to Web3Forms, which emails hello@lbylian.com. Styles .contact-form in this page style block (top of the file) |
 | FEATURE | `contact-name-field` | Name box (required) |
 | FEATURE | `contact-email-field` | Email box (required). Replies go to this address |
@@ -661,6 +663,7 @@ Page title: Garden & Landscape Designer Website Redesign | L by Lian
 | SECTION | `refresh-hero` | Full-width photo grid with the white headline on top |
 | FEATURE | `refresh-hero-image` | Hero photo. Swap the file in assets/portfolio-images/ with a NEW file name |
 | FEATURE | `refresh-h1` | White headline: Squarespace website refresh, plus the short intro |
+| FEATURE | `refresh-hero-button` | Lime marker button under the hero intro, so there is a button on the first screen. Links to contact.html. Size: .hl-btn-lg (48px/16px phone, 56px/18px tablet, 64px/20px desktop) in css/site.css |
 | SECTION | `refresh-offers` | Not a rebuild. A Squarespace reset. and the two wide price tags (wide price tags, .price-tag-wrap plus the wide modifier class, in css/site.css) |
 | FEATURE | `price-tag-refresh` | Website Refresh price tag: garden metaphor line, what is included, price, quote, button |
 | FEATURE | `offer-quote-refresh` | Short client quote on the Refresh tag (.offer-quote) |
