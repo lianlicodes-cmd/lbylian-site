@@ -92,8 +92,9 @@ All pages sit in the main folder. French pages (`index-fr.html`, `about-fr.html`
 | `fonts/` | Tschichold logo font. |
 | `sitemap.xml` | List of pages for Google. |
 | `robots.txt` | Tells search engines what they may visit, and where the sitemap is. |
-| `_redirects` | Old addresses that forward to new ones (Cloudflare). It also hides behind-the-scenes folders such as `docs/`, `partials/` and `templates/` from visitors. |
-| `_headers` | How long browsers keep files (Cloudflare). |
+| `_config.yml` | Tells GitHub Pages which behind-the-scenes files and folders to leave off the live site (`docs/`, `partials/`, `templates/`, `tools/`, `CLAUDE.md` and more). Add any new private folder here. |
+| `_redirects` | Old addresses that forward to new ones. Only works on Cloudflare previews; GitHub Pages (the live site) ignores it. |
+| `_headers` | How long browsers keep files. Only works on Cloudflare previews; GitHub Pages ignores it. |
 
 The homepage, the two case studies and the French pages have their **own** header and menu. Edit those inside the page itself.
 
@@ -193,20 +194,18 @@ Open `sitemap.xml` and add one line, in alphabetical order, with the full addres
   <url><loc>https://lbylian.com/case-study-will.html</loc></url>
 ```
 
-When you delete or rename a page, remove or change its line, and add a line to `_redirects` so the old address still works:
-
-```
-/old-page.html /new-page.html 301
-```
+When you delete or rename a page, remove or change its line. `_redirects` does not work on the live site (GitHub Pages), so an old address will show the 404 page.
 
 ---
 
 ## 9. How to publish (deploy)
 
 - The code lives on **GitHub** in `lianlicodes-cmd/lbylian-site`.
-- **Cloudflare Pages** watches it. Whatever is on the `main` branch is the live site, a minute or two after each change.
-- **Safe way to work:** make a new branch, change things there, and push it. Cloudflare makes a free preview at `https://BRANCH-NAME.lbylian-site.pages.dev`. Check it on desktop and phone. When happy, merge the branch into `main` to go live.
-- No build step runs on Cloudflare: the files are served exactly as they are in the repo. That is why `css/styles.css` must be rebuilt and committed by you.
+- **The live site, lbylian.com, is served by GitHub Pages** from the `main` branch (the `CNAME` file holds the address). It updates a minute or two after each change to `main`.
+- **Previews:** Cloudflare Pages also watches the repo and makes a free preview of every branch at `https://BRANCH-NAME.lbylian-site.pages.dev`.
+- **Safe way to work:** make a new branch, change things there, and push it. Check the preview on desktop and phone. When happy, merge the branch into `main` to go live.
+- GitHub Pages leaves out the files listed in `_config.yml`, and any file or folder whose name starts with `_`. Anything else in the repo can be opened by anyone who guesses its address, so never put private things in the repo.
+- No Tailwind build runs on either service. That is why `css/styles.css` must be rebuilt and committed by you.
 
 ---
 
