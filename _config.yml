@@ -1,0 +1,15 @@
+# GitHub Pages (which serves lbylian.com) reads this file.
+# Folders and files below are behind-the-scenes tools and notes:
+# they are left out of the live website so visitors cannot open them.
+exclude:
+  - CLAUDE.md
+  - README.md
+  - docs
+  - partials
+  - templates
+  - tools
+  - src
+  - scripts
+  - tests
+  - package.json
+  - tailwind.config.js
