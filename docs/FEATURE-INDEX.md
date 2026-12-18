@@ -681,9 +681,8 @@ Page title: Garden & Landscape Designer Website Redesign | L by Lian
 | FEATURE | `refresh-case-study-link` | Read the case study link |
 | SECTION | `refresh-faq` | Frequently asked questions. Opens and closes on click (script at the bottom). Keep the FAQ schema in the head in step if you change answers |
 | FEATURE | `faq-item` | One question and answer. Copy a whole article to add one. .faq-trigger = question, .faq-panel = answer |
-| SECTION | `refresh-closing-cta` | Start with the site you already have. box with website check and contact button |
-| FEATURE | `website-check-box` | Free website check box. Script js/check-box.js, style .check-box in css/site.css |
-| FEATURE | `closing-contact-button` | Lime marker button to contact.html |
+| SECTION | `refresh-closing-cta` | Closing box with only the free website check (How's your website doing?) |
+| FEATURE | `website-check-box` | Free website check box, the only thing in this closing box. Heading "How's your website doing?" is the section heading (h2, text-2xl md:text-3xl). Script js/check-box.js, style .check-box in css/site.css |
 | FEATURE | `back-to-top` | Round arrow bottom right, appears after scrolling. Script: js/back-to-top.js or the Back to top script below |
 | SCRIPT | `menu-faq-and-helpers` | Footer year, mobile menu, dropdowns and the FAQ open and close |
 | SCRIPT | `back-to-top-file` | js/back-to-top.js shows and hides the back-to-top arrow |
