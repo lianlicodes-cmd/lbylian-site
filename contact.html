@@ -163,13 +163,8 @@
       .contact-form-send-bar { width: 100%; display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
       .contact-form .check-box-input { border-color: rgba(0, 6, 61, 0.55); font-size: 16px; }
       .contact-form-note { font-size: 1rem; font-weight: 500; color: #00063d; }
-      .contact-form-send { flex: none; width: 4rem; height: 4rem; border-radius: 9999px; background: #bff47b; color: #00063d; font-family: "Syne", system-ui, sans-serif; font-size: 15px; font-weight: 500; transition: background-color 150ms ease-out, transform 150ms ease-out; }
-      .contact-form-send:hover { background: #a9e85e; }
-      .contact-form-send:active { transform: translateY(1px); }
-      .contact-form-send:focus-visible { outline: 2px solid #00063d; outline-offset: 3px; }
-      @media (min-width: 640px) { .contact-form-send { width: 4.5rem; height: 4.5rem; } }
-      .contact-form .check-box-input::placeholder { color: #444443; opacity: 1; }
-      .contact-form-done { font-family: "Syne", system-ui, sans-serif; font-size: 1.25rem; line-height: 1.4; padding: 1.5rem 1.5rem; }
+      .contact-form-send { flex: none; display: inline-flex; align-items: center; justify-content: center; min-width: 8.5rem; height: 3.5rem; margin-right: 1.1em; font-family: "Syne", system-ui, sans-serif; font-size: 19px; font-weight: 600; letter-spacing: 0.01em; }
+      .contact-form-send.hl-btn::before { top: -6%; bottom: -6%; }
       #cf-send[disabled] { opacity: 0.6; cursor: wait; }
     </style>
 
@@ -710,7 +705,7 @@
                     <textarea id="cf-message" name="message" rows="5" required class="check-box-input contact-form-textarea"></textarea>
                     <div class="contact-form-send-bar">
                       <p class="contact-form-note">I&rsquo;ll reply within 1 working day.</p>
-                      <button id="cf-send" type="submit" class="contact-form-send">Send</button>
+                      <button id="cf-send" type="submit" class="contact-form-send hl-btn">Send</button>
                     </div>
                   </div>
                 </div>
