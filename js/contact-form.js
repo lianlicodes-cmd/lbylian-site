@@ -48,10 +48,13 @@
     })
       .then(function (res) {
         if (!res.ok) throw new Error("form " + res.status);
-        form.hidden = true;
+        /* Show only the thank-you line: hide the heading, intro, form and notes around it */
+        Array.prototype.forEach.call(done.parentNode.children, function (el) {
+          if (el !== done) el.hidden = true;
+        });
         done.hidden = false;
         done.setAttribute("tabindex", "-1");
-        done.scrollIntoView({ behavior: "smooth", block: "center" });
+        window.scrollTo({ top: 0, behavior: "smooth" });
         done.focus({ preventScroll: true });
       })
       .catch(function () {
