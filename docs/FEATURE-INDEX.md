@@ -481,8 +481,8 @@ Page title: Web Designer for Garden & Landscape Designers | L by Lian
 | SECTION | `mini-contact` | Ready to make the site work harder? box with one Share your website button and the email address |
 | FEATURE | `mini-contact-email-button` | Lime marker button, Share your website, the only button in this box: opens an email to hello@lbylian.com with the subject My website. Size comes from .hl-btn in css/site.css |
 | FEATURE | `mini-contact-email-address` | Email address written out under the button, for computers with no mail app |
-| SECTION | `clients-belt` | Who I have worked with: still, plain list of client names (.clients-band, .clients-list in css/site.css) |
-| FEATURE | `clients-list` | One line per client name. Copy one li to add a client |
+| SECTION | `clients-belt` | Who I have worked with: moving strip of client names (.clients-band, .clients-belt, .client-pill in css/site.css). |
+| FEATURE | `client-pills` | One pill per client name. The list is written TWICE so the loop has no gap: change both lists |
 | FEATURE | `back-to-top` | Round arrow bottom right, appears after scrolling. Script: Back to top, at the bottom of this page |
 | SCRIPT | `menu-and-helpers` | Opens and closes the mobile menu and dropdowns, sets the footer year, image fallbacks |
 | SCRIPT | `back-to-top` | Shows the back-to-top arrow after 400px of scrolling |
