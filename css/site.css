@@ -712,9 +712,9 @@ html[lang^="en"] .hl-btn.hl-btn-card { min-height: 52px; font-size: 17px; }
 
 /* CLIENT NAMES BELT (English pages). Lian asked for the moving strip back, 22 Dec 2026.
    Speed: a bigger number of seconds is slower. Phones get 16px names and a slower strip, so they can be read. */
-html[lang^="en"] .clients-belt .marquee-track { width: max-content; animation: marquee 12s linear infinite; }
+html[lang^="en"] .clients-belt .marquee-track { width: max-content; animation: marquee 50s linear infinite; }
 @media (max-width: 767px) {
-  html[lang^="en"] .clients-belt .marquee-track { animation-duration: 40s; }
+  html[lang^="en"] .clients-belt .marquee-track { animation-duration: 80s; }
   html[lang^="en"] .client-pill { font-size: 16px; letter-spacing: 0.06em; padding: 0.5rem 0.9rem; }
 }
 /* Visitors who switch off motion see every name, standing still and wrapped onto lines. */
