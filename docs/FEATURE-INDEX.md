@@ -110,8 +110,10 @@ Page title: About Lian · Garden & Landscape Web Designer, Sheffield
 | FEATURE | `about-credentials` | Small line of facts: 20+ years, Paris and London, Gardens Illustrated, Sheffield |
 | SECTION | `editorial-archive` | Editorial Archive heading and the moving photo strip |
 | FEATURE | `photo-belt` | Moving strip of magazine photos (.belt, .belt-set). The list is written TWICE so the loop has no gap: change both lists |
+| FEATURE | `photo-belt-link` | The whole moving strip is one link to editorial-archive.html (.belt-link) |
 | FEATURE | `photo-belt-list-1` | First copy of the photo strip images |
 | FEATURE | `photo-belt-list-2` | Second, identical copy of the photo strip (needed for the seamless loop) |
+| FEATURE | `editorial-archive-link` | Underlined text link to editorial-archive.html, under the strip |
 | SECTION | `about-your-work-video` | Video of Lian talking about how a website can reflect your work |
 | FEATURE | `about-studio-video` | Tap-to-play video with sound. File assets/lian-your-work-loop-576.mp4, cover image in poster |
 | FEATURE | `back-to-top` | Round arrow bottom right, appears after scrolling. Script: js/back-to-top.js or the Back to top script below |
@@ -367,6 +369,33 @@ Page title: Contact · Web Designer for Garden &amp; Landscape Designers
 | SCRIPT | `menu-and-helpers` | Footer year, mobile menu, dropdowns |
 | SCRIPT | `back-to-top-file` | js/back-to-top.js shows and hides the back-to-top arrow |
 | SCRIPT | `contact-form-file` | js/contact-form.js sends the form to Web3Forms and shows the thank-you message |
+
+### editorial-archive.html
+
+Page title: Editorial Archive | Websites for Garden &amp; Landscape Designers
+
+| Label | Name | What it is |
+|---|---|---|
+| FEATURE | `menu-overlay` | Dark see-through layer behind the open mobile menu. Tap it to close the menu |
+| SECTION | `main-content` | Everything between the header and the footer |
+| SECTION | `archive-intro` | Page headline and the short text under it |
+| FEATURE | `archive-h1` | Main headline |
+| FEATURE | `archive-garden-line` | The one line that ties the old work to garden and landscape clients |
+| SECTION | `archive-large-photos` | The two full-size photos |
+| FEATURE | `archive-photo-clementine` | Clementine with the birdcage |
+| FEATURE | `archive-photo-peugeot` | Peugeot 206 advert with the baby |
+| SECTION | `archive-small-photos` | Six small photos, placeholders until larger files arrive. Shown near their real size so they stay sharp |
+| FEATURE | `archive-photo-martin-parr` | PLACEHOLDER, small copy (235 x 320px): Martin Parr in a garden |
+| FEATURE | `archive-photo-irina-volkonskii` | PLACEHOLDER, small copy (241 x 320px): Irina Volkonskii, red shoes |
+| FEATURE | `archive-photo-lolita-lempicka` | PLACEHOLDER, small copy (320 x 320px): Lolita Lempicka group on the sofas |
+| FEATURE | `archive-photo-julia` | PLACEHOLDER, small copy (320 x 318px): Julia, Nova magazine |
+| FEATURE | `archive-photo-nova-cover` | PLACEHOLDER, small copy (241 x 320px): Nova cover, blue dress |
+| FEATURE | `archive-photo-ines-fifi` | PLACEHOLDER, small copy (320 x 226px): Ines de la Fressange and Fifi Chachnil, magazine spread |
+| SECTION | `archive-next-step` | One button to the current work |
+| FEATURE | `archive-case-studies-button` | Lime marker button to web-design-case-studies.html. Style: .hl-btn in css/site.css |
+| FEATURE | `back-to-top` | Round arrow bottom right, appears after scrolling. Script: js/back-to-top.js or the Back to top script below |
+| SCRIPT | `menu-and-helpers` | Footer year, mobile menu, dropdowns |
+| SCRIPT | `back-to-top-file` | js/back-to-top.js shows and hides the back-to-top arrow |
 
 ### garden-case-study.html
 

@@ -277,6 +277,16 @@
 
       
 
+      .belt-link {
+        display: block;
+        width: max-content;
+        height: 100%;
+      }
+      .belt-link:focus-visible {
+        outline: 3px solid #05e0e9;
+        outline-offset: -3px;
+      }
+
       .belt-item img {
         height: 140px;
         width: auto;
@@ -1023,6 +1033,8 @@
                   class="mt-12 md:mt-16 belt"
                   aria-label="A continuous strip of editorial and advertising work"
                 >
+                  <!-- FEATURE: photo-belt-link | The whole moving strip is one link to editorial-archive.html (.belt-link) -->
+                  <a class="belt-link" href="editorial-archive.html" aria-label="See the editorial archive">
                   <div class="belt-track">
                     <!-- FEATURE: photo-belt-list-1 | First copy of the photo strip images -->
                     <ul class="belt-set" aria-hidden="false">
@@ -1470,7 +1482,13 @@
                       </li>
                     </ul>
                   </div>
+                  </a>
                 </section>
+
+                <!-- FEATURE: editorial-archive-link | Underlined text link to editorial-archive.html, under the strip -->
+                <p class="mt-6 text-center text-base md:text-lg">
+                  <a href="editorial-archive.html" class="inline-block py-2 text-brand-black underline decoration-brand-accent decoration-2 underline-offset-4">See the editorial archive</a>
+                </p>
 
                 <!-- SECTION: about-your-work-video | Video of Lian talking about how a website can reflect your work -->
                 <section class="mt-20 md:mt-28 edge-x">

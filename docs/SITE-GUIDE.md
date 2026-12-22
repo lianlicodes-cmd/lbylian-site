@@ -55,6 +55,7 @@ All pages sit in the main folder. French pages (`index-fr.html`, `about-fr.html`
 | `website-refresh.html` | Squarespace Website Refresh offer, price tags, services, FAQ |
 | `bespoke-websites.html` | Bespoke Website and Brand + Bespoke offers, steps, FAQ |
 | `aftercare.html` | Aftercare (maintenance) offer |
+| `editorial-archive.html` | Editorial Archive: 8 older editorial and advertising photos. Linked from About only, not in the menu |
 | `garden-case-study.html` | Garden Case Study offer: £195 a page, bundle prices |
 | `squarespace-or-bespoke-website.html` | Article: which option is right, with a comparison table |
 | `contact.html` | Enquiry form (Web3Forms) and thank-you message |
