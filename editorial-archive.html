@@ -171,17 +171,6 @@
         padding-left: max(1.5rem, calc((100% - 72rem) / 2));
         padding-right: max(1.5rem, calc((100% - 72rem) / 2));
       }
-
-      /* Moving strip of client names. Change 12s to make it slower or faster */
-      .marquee-track { width: max-content; animation: marquee 12s linear infinite; }
-      @media (max-width: 767px) {
-        .client-pill { font-size: 1rem; letter-spacing: 0.08em; }
-      }
-      /* Visitors who turn off motion get a still strip they can scroll */
-      @media (prefers-reduced-motion: reduce) {
-        .marquee-track { animation: none; }
-        .clients-belt { overflow-x: auto; }
-      }
     </style>
     <!-- META: schema-json-ld | Hidden data for Google: this page and who took the photos. Not visible on the page -->
     <script type="application/ld+json">
@@ -719,7 +708,7 @@
             </div>
           </div>
 
-          <!-- SECTION: clients-belt | Who I have worked with: moving strip of client names, same as the homepage (.clients-band, .client-pill in css/site.css) -->
+          <!-- SECTION: clients-belt | Who I have worked with: moving strip of client names, same as the homepage (.clients-band, .clients-belt, .client-pill in css/site.css) -->
           <section
             aria-label="Clients"
             class="clients-band bg-white/40"

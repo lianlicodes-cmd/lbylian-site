@@ -7,7 +7,7 @@
    - GREEN ARROW / TRIANGLE: .cta-triangle (the big arrow itself is an svg in each page)
    - TESTIMONIAL ARROWS: .quote-arrows, .arrow-btn
    - BUTTONS: .lime-button, .ghost-button, .hl-btn, .hl-btn-lg (lime marker stroke and button sizes, near the end of this file)
-   - MOVING STRIPS: .belt, .belt-set, .clients-band, .client-pill (moving pills: French homepage only), .clients-list (still list on the English homepage)
+   - MOVING STRIPS: .belt, .belt-set, .clients-band, .clients-belt, .client-pill (moving client names)
    - GALLERY CARDS: .hero-card, .gcard, .gmedia, .gcap
    - PRICE TAGS: .price-tag, .price-tag-wrap, .price-tag__price, .price-tag__string
    - BACK-TO-TOP ARROW: phone position fix
@@ -710,20 +710,18 @@ html[lang^="en"] .hl-btn.hl-btn-card { min-height: 52px; font-size: 17px; }
   color: #2b2b2a;
 }
 
-/* CLIENT NAMES, still plain list (English homepage, Lian, 22 Dec 2026). */
-.clients-list {
-  list-style: none;
-  margin: 1.5rem 0 0;
-  padding: 0;
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 0.6rem 1.25rem;
-  font-size: 1rem;
-  line-height: 1.4;
-  color: #010101;
+/* CLIENT NAMES BELT (English pages). Lian asked for the moving strip back, 22 Dec 2026.
+   Speed: a bigger number of seconds is slower. Phones get 16px names and a slower strip, so they can be read. */
+html[lang^="en"] .clients-belt .marquee-track { width: max-content; animation: marquee 12s linear infinite; }
+@media (max-width: 767px) {
+  html[lang^="en"] .clients-belt .marquee-track { animation-duration: 40s; }
+  html[lang^="en"] .client-pill { font-size: 16px; letter-spacing: 0.06em; padding: 0.5rem 0.9rem; }
 }
-@media (min-width: 768px) {
-  .clients-list { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0.75rem 2rem; }
+/* Visitors who switch off motion see every name, standing still and wrapped onto lines. */
+@media (prefers-reduced-motion: reduce) {
+  html[lang^="en"] .clients-belt .marquee-track { animation: none; width: auto; }
+  html[lang^="en"] .clients-belt .marquee-track > div { flex-wrap: wrap; flex-shrink: 1; gap: 0.75rem; padding-right: 0; }
+  html[lang^="en"] .clients-belt .marquee-track > div[aria-hidden="true"] { display: none; }
 }
 
 /* SMALL TEXT ON PHONES: 16px (Lian, 22 Dec 2026). Laptop sizes are unchanged. */
