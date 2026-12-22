@@ -171,6 +171,17 @@
         padding-left: max(1.5rem, calc((100% - 72rem) / 2));
         padding-right: max(1.5rem, calc((100% - 72rem) / 2));
       }
+
+      /* Moving strip of client names. Change 12s to make it slower or faster */
+      .marquee-track { width: max-content; animation: marquee 12s linear infinite; }
+      @media (max-width: 767px) {
+        .client-pill { font-size: 1rem; letter-spacing: 0.08em; }
+      }
+      /* Visitors who turn off motion get a still strip they can scroll */
+      @media (prefers-reduced-motion: reduce) {
+        .marquee-track { animation: none; }
+        .clients-belt { overflow-x: auto; }
+      }
     </style>
     <!-- META: schema-json-ld | Hidden data for Google: this page and who took the photos. Not visible on the page -->
     <script type="application/ld+json">
@@ -708,7 +719,7 @@
             </div>
           </div>
 
-          <!-- SECTION: clients-belt | Who I have worked with: same still list as the homepage (.clients-band, .clients-list in css/site.css). Change the names in BOTH places: here and index.html -->
+          <!-- SECTION: clients-belt | Who I have worked with: moving strip of client names, same as the homepage (.clients-band, .client-pill in css/site.css) -->
           <section
             aria-label="Clients"
             class="clients-band bg-white/40"
@@ -733,23 +744,81 @@
                   </p>
                 </div>
 
-                <!-- FEATURE: clients-list | One line per client name. Copy one li to add a client -->
-                <ul class="clients-list">
-                  <li>BETC, Paris</li>
-                  <li>Young &amp; Rubicam, Paris</li>
-                  <li>DDB, Paris</li>
-                  <li>Saatchi &amp; Saatchi, FR</li>
-                  <li>Elle, FR</li>
-                  <li>Madame Figaro, FR</li>
-                  <li>Libération, FR</li>
-                  <li>Cosmopolitan, UK&nbsp;/&nbsp;FR</li>
-                  <li>Vanity Fair, UK</li>
-                  <li>Eurostar Magazine</li>
-                  <li>Catriona Rowbotham</li>
-                </ul>
-                <p class="mt-6 text-base md:text-sm text-brand-gray">
-                  Editorial, advertising &amp; digital commissions
-                </p>
+                <div class="clients-belt mt-6">
+                  <div
+                    class="marquee-track flex whitespace-nowrap"
+                  >
+                    <div class="flex gap-4 md:gap-6 shrink-0 pr-6">
+                      <!-- FEATURE: client-pills | One pill per client name. Copy one div to add a client. The list is written TWICE so the loop has no gap: change both lists, and the homepage -->
+                      <div class="client-pill"><span>BETC · Paris</span></div>
+                      <div class="client-pill">
+                        <span>Young &amp; Rubicam · Paris</span>
+                      </div>
+                      <div class="client-pill"><span>DDB · Paris</span></div>
+                      <div class="client-pill">
+                        <span>Eurostar Magazine</span>
+                      </div>
+                      <div class="client-pill"><span>Elle · FR</span></div>
+                      <div class="client-pill">
+                        <span>Cosmopolitan · UK / FR</span>
+                      </div>
+                      <div class="client-pill">
+                        <span>Libération · FR</span>
+                      </div>
+                      <div class="client-pill">
+                        <span>Madame Figaro · FR</span>
+                      </div>
+                      <div class="client-pill">
+                        <span>Saatchi &amp; Saatchi · FR</span>
+                      </div>
+                      <div class="client-pill">
+                        <span>Catriona Rowbotham</span>
+                      </div>
+                      <div class="client-pill">
+                        <span>Vanity Fair · UK</span>
+                      </div>
+                    </div>
+
+                    <div
+                      class="flex gap-4 md:gap-6 shrink-0 pr-6"
+                      aria-hidden="true"
+                    >
+                      <div class="client-pill"><span>BETC · Paris</span></div>
+                      <div class="client-pill">
+                        <span>Young &amp; Rubicam · Paris</span>
+                      </div>
+                      <div class="client-pill"><span>DDB · Paris</span></div>
+                      <div class="client-pill">
+                        <span>Eurostar Magazine</span>
+                      </div>
+                      <div class="client-pill"><span>Elle · FR</span></div>
+                      <div class="client-pill">
+                        <span>Cosmopolitan · UK / FR</span>
+                      </div>
+                      <div class="client-pill">
+                        <span>Libération · FR</span>
+                      </div>
+                      <div class="client-pill">
+                        <span>Madame Figaro · FR</span>
+                      </div>
+                      <div class="client-pill">
+                        <span>Saatchi &amp; Saatchi · FR</span>
+                      </div>
+                      <div class="client-pill">
+                        <span>Catriona Rowbotham</span>
+                      </div>
+                      <div class="client-pill">
+                        <span>Vanity Fair · UK</span>
+                      </div>
+                    </div>
+                  </div>
+
+                  <p
+                    class="mt-5 text-base md:text-[12px] text-brand-gray md:tracking-[0.16em] md:uppercase"
+                  >
+                    Editorial, advertising &amp; digital commissions
+                  </p>
+                </div>
               </div>
             </div>
           </section>
