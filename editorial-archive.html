@@ -139,6 +139,38 @@
         .archive-small { max-width: none; }
         .archive-small img { height: 180px; }
       }
+
+      /* Client list band, same as the homepage */
+      .clients-band .belt-frame::before,
+      .clients-band .belt-frame::after {
+        content: "";
+        position: absolute;
+        left: 0;
+        right: 0;
+        height: 2px;
+        background-color: #bff47b;
+        border: none;
+        border-radius: 0;
+        pointer-events: none;
+        z-index: 5;
+      }
+      .clients-band .belt-frame::before {
+        top: 0;
+      }
+      .clients-band .belt-frame::after {
+        bottom: 0;
+      }
+
+      .clients-band .edge-x {
+        padding-left: 0;
+        padding-right: 0;
+      }
+      .clients-band .wrap {
+        max-width: none;
+        /* lines the names up with the photos above */
+        padding-left: max(1.5rem, calc((100% - 72rem) / 2));
+        padding-right: max(1.5rem, calc((100% - 72rem) / 2));
+      }
     </style>
     <!-- META: schema-json-ld | Hidden data for Google: this page and who took the photos. Not visible on the page -->
     <script type="application/ld+json">
@@ -618,7 +650,7 @@
         <!-- SECTION: main-content | Everything between the header and the footer -->
         <main id="main">
           <div class="edge-x">
-            <div class="wrap mx-auto pt-12 md:pt-20 pb-16 md:pb-24">
+            <div class="wrap mx-auto pt-12 md:pt-20 pb-14 md:pb-20">
               <!-- SECTION: archive-intro | Page headline and the short text under it -->
               <section class="max-w-2xl mx-auto text-center">
                 <!-- FEATURE: archive-h1 | Main headline -->
@@ -672,13 +704,62 @@
                 </ul>
               </section>
 
+
+            </div>
+          </div>
+
+          <!-- SECTION: clients-belt | Who I have worked with: same still list as the homepage (.clients-band, .clients-list in css/site.css). Change the names in BOTH places: here and index.html -->
+          <section
+            aria-label="Clients"
+            class="clients-band bg-white/40"
+          >
+            <div class="edge-x">
+              <div
+                class="wrap mx-auto py-12 md:py-16 belt-frame clients-band-inner"
+              >
+                <div class="flex flex-col gap-2 mb-3">
+                  <h2
+                    class="font-display text-lg md:text-xl tracking-[-0.02em] text-brand-black"
+                  >
+                    Who I've worked with
+                  </h2>
+                  <p
+                    class="max-w-2xl text-base text-brand-gray leading-relaxed"
+                  >
+                    Paris → London → Sheffield. First through photography in
+                    Elle, Cosmopolitan, Libération, Madame Figaro, Vanity Fair.
+                    Campaigns for creative agencies. Now digital design for
+                    studios who make real work.
+                  </p>
+                </div>
+
+                <!-- FEATURE: clients-list | One line per client name. Copy one li to add a client -->
+                <ul class="clients-list">
+                  <li>BETC, Paris</li>
+                  <li>Young &amp; Rubicam, Paris</li>
+                  <li>DDB, Paris</li>
+                  <li>Saatchi &amp; Saatchi, FR</li>
+                  <li>Elle, FR</li>
+                  <li>Madame Figaro, FR</li>
+                  <li>Libération, FR</li>
+                  <li>Cosmopolitan, UK&nbsp;/&nbsp;FR</li>
+                  <li>Vanity Fair, UK</li>
+                  <li>Eurostar Magazine</li>
+                  <li>Catriona Rowbotham</li>
+                </ul>
+                <p class="mt-6 text-base md:text-sm text-brand-gray">
+                  Editorial, advertising &amp; digital commissions
+                </p>
+              </div>
+            </div>
+          </section>
+
               <!-- SECTION: archive-next-step | One button to the current work -->
-              <section class="mt-14 md:mt-20 text-center">
+              <section class="edge-x py-14 md:py-20 text-center">
                 <!-- FEATURE: archive-case-studies-button | Lime marker button to web-design-case-studies.html. Style: .hl-btn in css/site.css -->
                 <a href="web-design-case-studies.html" class="hl-btn inline-flex items-center justify-center h-10 px-5 r3 border-2 border-brand-accent text-sm text-brand-black font-display whitespace-nowrap focus:outline-none transition">View case studies</a>
               </section>
-            </div>
-          </div>
+
         <!-- Back to top -->
           <!-- FEATURE: back-to-top | Round arrow bottom right, appears after scrolling. Script: js/back-to-top.js or the Back to top script below -->
           <button

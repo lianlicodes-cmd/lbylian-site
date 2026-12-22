@@ -391,6 +391,8 @@ Page title: Editorial Archive | Websites for Garden &amp; Landscape Designers
 | FEATURE | `archive-photo-julia` | PLACEHOLDER, small copy (320 x 318px): Julia, Nova magazine |
 | FEATURE | `archive-photo-nova-cover` | PLACEHOLDER, small copy (241 x 320px): Nova cover, blue dress |
 | FEATURE | `archive-photo-ines-fifi` | PLACEHOLDER, small copy (320 x 226px): Ines de la Fressange and Fifi Chachnil, magazine spread |
+| SECTION | `clients-belt` | Who I have worked with: same still list as the homepage (.clients-band, .clients-list in css/site.css). Change the names in BOTH places: here and index.html |
+| FEATURE | `clients-list` | One line per client name. Copy one li to add a client |
 | SECTION | `archive-next-step` | One button to the current work |
 | FEATURE | `archive-case-studies-button` | Lime marker button to web-design-case-studies.html. Style: .hl-btn in css/site.css |
 | FEATURE | `back-to-top` | Round arrow bottom right, appears after scrolling. Script: js/back-to-top.js or the Back to top script below |
