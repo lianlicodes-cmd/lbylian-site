@@ -656,7 +656,17 @@ html:has(link[rel="canonical"][href$="/contact.html"]) .say-hello-tab {
   .price-tag-wrap--wide .price-tag > *:has(+ a) { margin-bottom: 1.75rem; }
 }
 
-/* Four tags in one row (homepage, wide laptops and up): slimmer back card, so there is clear space between tags. */
+/* Four tags in one row (homepage, every laptop, from 1024px wide): slimmer back card, so there is clear
+   space between tags. Under 1400px the padding, title and button are a little smaller, so all four fit. */
+@media (min-width: 1024px) {
+  .price-tags-four .price-tag-wrap::before { left: -0.5rem; right: -0.5rem; }
+}
+@media (min-width: 1024px) and (max-width: 1399px) {
+  .price-tags-four .price-tag { padding-left: 1rem; padding-right: 1rem; }
+  .price-tags-four .price-tag h3 { font-size: 1.0625rem; white-space: nowrap; }
+  .price-tags-four .price-tag__num { left: 0.75rem; }
+  html[lang^="en"] .price-tags-four .hl-btn.hl-btn-card { min-height: 56px; font-size: 16px; padding-left: 0.6rem; padding-right: 0.6rem; }
+}
 @media (min-width: 1400px) {
   .price-tags-four .price-tag-wrap::before { left: -0.75rem; right: -0.75rem; }
 }
