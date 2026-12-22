@@ -656,6 +656,11 @@ html:has(link[rel="canonical"][href$="/contact.html"]) .say-hello-tab {
   .price-tag-wrap--wide .price-tag > *:has(+ a) { margin-bottom: 1.75rem; }
 }
 
+/* Four tags in one row (homepage, wide laptops and up): slimmer back card, so there is clear space between tags. */
+@media (min-width: 1400px) {
+  .price-tags-four .price-tag-wrap::before { left: -0.75rem; right: -0.75rem; }
+}
+
 /* Images, videos and image frames: small 3px corners on every page (Lian, 17 Dec 2026).
    Elements with their own rounded-* class (e.g. round avatars) keep it. */
 img, video { border-radius: 3px; }

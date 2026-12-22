@@ -461,7 +461,7 @@ Page title: Web Designer for Garden & Landscape Designers | L by Lian
 | SECTION | `testimonials` | Client quotes carousel with arrows. Quotes are written in the TESTIMONIALS script near the bottom of this page, not here |
 | FEATURE | `testimonial-text` | Box the quote text is put into by JS. Edit the quotes in the TESTIMONIALS script |
 | FEATURE | `testimonial-arrows` | Previous and next round arrow buttons (.arrow-btn, .quote-arrows in css/site.css) |
-| SECTION | `pricing` | Where to start: three hanging price tags. Styles: .price-tag, .price-tag-wrap in css/site.css |
+| SECTION | `pricing` | Four ways to work together: four hanging price tags. One row on wide laptops, two by two on small laptops and tablets, one column on phones. Styles: .price-tag, .price-tag-wrap in css/site.css |
 | FEATURE | `price-tag-refresh` | Website Refresh price tag. Price in .price-tag__price, number in .price-tag__num, string in .price-tag__string |
 | FEATURE | `offer-quote-refresh` | Short client quote on the Refresh tag (.offer-quote in css/site.css) |
 | FEATURE | `price-button-refresh` | Marker button to website-refresh.html. Big card button: 64px, 20px text on desktop; 52px, 17px on phone (.hl-btn-card in css/site.css) |
@@ -471,7 +471,9 @@ Page title: Web Designer for Garden & Landscape Designers | L by Lian
 | FEATURE | `price-tag-brand-bespoke` | Brand plus Bespoke price tag |
 | FEATURE | `offer-quote-brand-bespoke` | Short client quote on the Brand plus Bespoke tag |
 | FEATURE | `price-button-brand-bespoke` | Marker button to bespoke-websites.html#brand-bespoke. Big card button: 64px, 20px text on desktop; 52px, 17px on phone (.hl-btn-card in css/site.css) |
-| FEATURE | `garden-case-study-link` | Underlined link to garden-case-study.html under the price tags |
+| FEATURE | `price-tag-garden-case-study` | Garden Case Study price tag: one new project page on the site they already have |
+| FEATURE | `offer-quote-garden-case-study` | Short client quote on the Garden Case Study tag |
+| FEATURE | `price-button-garden-case-study` | Marker button to garden-case-study.html. Big card button: 64px, 20px text on desktop; 52px, 17px on phone (.hl-btn-card in css/site.css) |
 | FEATURE | `aftercare-link` | Underlined link to aftercare.html under the price tags |
 | SECTION | `how-i-work` | How I work: video of Lian plus three numbered steps |
 | FEATURE | `lian-working-video` | Looping video of Lian at her desk. File assets/lian-working-reel.mp4. Loads only when scrolled into view (Reel loop script at the bottom) |
