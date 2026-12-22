@@ -461,7 +461,7 @@ Page title: Web Designer for Garden & Landscape Designers | L by Lian
 | SECTION | `testimonials` | Client quotes carousel with arrows. Quotes are written in the TESTIMONIALS script near the bottom of this page, not here |
 | FEATURE | `testimonial-text` | Box the quote text is put into by JS. Edit the quotes in the TESTIMONIALS script |
 | FEATURE | `testimonial-arrows` | Previous and next round arrow buttons (.arrow-btn, .quote-arrows in css/site.css) |
-| SECTION | `pricing` | Four ways to work together: four hanging price tags. One row on laptops, two by two on tablets, one column on phones. Styles: .price-tag, .price-tag-wrap in css/site.css |
+| SECTION | `pricing` | Four ways to work together: four hanging price tags. One row on laptops, two by two on tablets and phones (phones hide the grey line and the quote to keep text at 16px). Styles: .price-tag, .price-tag-wrap in css/site.css |
 | FEATURE | `price-tag-refresh` | Website Refresh price tag. Price in .price-tag__price, number in .price-tag__num, string in .price-tag__string |
 | FEATURE | `offer-quote-refresh` | Short client quote on the Refresh tag (.offer-quote in css/site.css) |
 | FEATURE | `price-button-refresh` | Marker button to website-refresh.html. Big card button: 64px, 20px text on desktop; 52px, 17px on phone (.hl-btn-card in css/site.css) |

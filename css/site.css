@@ -671,6 +671,23 @@ html:has(link[rel="canonical"][href$="/contact.html"]) .say-hello-tab {
   .price-tags-four .price-tag-wrap::before { left: -0.75rem; right: -0.75rem; }
 }
 
+/* Four tags on phones: two across, two down (from 350px wide; tiny phones keep one column).
+   Text stays 16px. To make room, the grey what-is-included line and the client quote are hidden here:
+   both are still on tablet and laptop, and on each offer page. */
+@media (min-width: 350px) and (max-width: 767px) {
+  .grid.price-tags-four { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 0.75rem; row-gap: 1.25rem; }
+  .price-tags-four .price-tag-wrap { display: flex; flex-direction: column; padding-bottom: 1rem; }
+  .price-tags-four .price-tag-wrap::before { left: -0.2rem; right: -0.2rem; }
+  .price-tags-four .price-tag { flex: 1 1 auto; display: flex; flex-direction: column; padding: 3.25rem 0.75rem 4.75rem; }
+  .price-tags-four .price-tag h3 { font-size: 1.125rem; line-height: 1.25; min-height: 2.5em; }
+  .price-tags-four .price-tag h3 + p { line-height: 1.45; }
+  .price-tags-four .price-tag h3 + p + p,
+  .price-tags-four .offer-quote { display: none; }
+  .price-tags-four .price-tag__price { margin-top: auto; padding-top: 1.25rem; }
+  .price-tags-four .price-tag__num { left: 0.65rem; bottom: 0.75rem; font-size: 3.75rem; }
+  html[lang^="en"] .price-tags-four .hl-btn.hl-btn-card { align-self: flex-start; margin-top: 1rem; padding-left: 0.75rem; padding-right: 0.75rem; }
+}
+
 /* Images, videos and image frames: small 3px corners on every page (Lian, 17 Dec 2026).
    Elements with their own rounded-* class (e.g. round avatars) keep it. */
 img, video { border-radius: 3px; }
