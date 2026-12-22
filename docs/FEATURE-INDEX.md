@@ -381,22 +381,25 @@ Page title: Editorial Archive | Websites for Garden &amp; Landscape Designers
 | SECTION | `archive-intro` | Page headline and the short text under it |
 | FEATURE | `archive-h1` | Main headline |
 | FEATURE | `archive-garden-line` | The one line that ties the old work to garden and landscape clients |
-| SECTION | `archive-large-photos` | The two full-size photos |
+| SECTION | `archive-book` | Book with 3D page turns holding the 8 photos. Styles: Archive book in the style block above. Script: js/archive-book.js |
+| FEATURE | `archive-book-pages` | One li per sheet of paper: front = right-hand page, back = left-hand page after it turns. To reorder photos, swap the img tags |
+| FEATURE | `archive-book-cover` | Navy front cover. Change the words here |
 | FEATURE | `archive-photo-clementine` | Clementine with the birdcage |
-| FEATURE | `archive-photo-peugeot` | Peugeot 206 advert with the baby |
-| SECTION | `archive-small-photos` | Six small photos, placeholders until larger files arrive. Shown near their real size so they stay sharp |
 | FEATURE | `archive-photo-martin-parr` | PLACEHOLDER, small copy (235 x 320px): Martin Parr in a garden |
-| FEATURE | `archive-photo-irina-volkonskii` | PLACEHOLDER, small copy (241 x 320px): Irina Volkonskii, red shoes |
 | FEATURE | `archive-photo-lolita-lempicka` | PLACEHOLDER, small copy (320 x 320px): Lolita Lempicka group on the sofas |
-| FEATURE | `archive-photo-julia` | PLACEHOLDER, small copy (320 x 318px): Julia, Nova magazine |
+| FEATURE | `archive-photo-irina-volkonskii` | PLACEHOLDER, small copy (241 x 320px): Irina Volkonskii, red shoes |
+| FEATURE | `archive-photo-peugeot` | Peugeot 206 advert with the baby |
 | FEATURE | `archive-photo-nova-cover` | PLACEHOLDER, small copy (241 x 320px): Nova cover, blue dress |
+| FEATURE | `archive-photo-julia` | PLACEHOLDER, small copy (320 x 318px): Julia, Nova magazine |
 | FEATURE | `archive-photo-ines-fifi` | PLACEHOLDER, small copy (320 x 226px): Ines de la Fressange and Fifi Chachnil, magazine spread |
-| SECTION | `clients-belt` | Who I have worked with: moving strip of client names, same as the homepage (.clients-band, .client-pill in css/site.css) |
+| FEATURE | `archive-book-controls` | Arrows and page number under the book. Hidden until js/archive-book.js runs |
+| SECTION | `clients-belt` | Who I have worked with: moving strip of client names, same as the homepage (.clients-band, .clients-belt, .client-pill in css/site.css) |
 | FEATURE | `client-pills` | One pill per client name. Copy one div to add a client. The list is written TWICE so the loop has no gap: change both lists, and the homepage |
 | SECTION | `archive-next-step` | One button to the current work |
 | FEATURE | `archive-case-studies-button` | Lime marker button to web-design-case-studies.html. Style: .hl-btn in css/site.css |
 | FEATURE | `back-to-top` | Round arrow bottom right, appears after scrolling. Script: js/back-to-top.js or the Back to top script below |
 | SCRIPT | `menu-and-helpers` | Footer year, mobile menu, dropdowns |
+| SCRIPT | `archive-book-file` | js/archive-book.js turns the pages: arrows, clicks, swipes and arrow keys |
 | SCRIPT | `back-to-top-file` | js/back-to-top.js shows and hides the back-to-top arrow |
 
 ### garden-case-study.html

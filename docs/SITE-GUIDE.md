@@ -55,7 +55,7 @@ All pages sit in the main folder. French pages (`index-fr.html`, `about-fr.html`
 | `website-refresh.html` | Squarespace Website Refresh offer, price tags, services, FAQ |
 | `bespoke-websites.html` | Bespoke Website and Brand + Bespoke offers, steps, FAQ |
 | `aftercare.html` | Aftercare (maintenance) offer |
-| `editorial-archive.html` | Editorial Archive: 8 older editorial and advertising photos. Linked from About only, not in the menu |
+| `editorial-archive.html` | Editorial Archive: 8 older editorial and advertising photos in a page-turning book (js/archive-book.js). Linked from About only, not in the menu |
 | `garden-case-study.html` | Garden Case Study offer: £195 a page, bundle prices |
 | `squarespace-or-bespoke-website.html` | Article: which option is right, with a comparison table |
 | `contact.html` | Enquiry form (Web3Forms) and thank-you message |
@@ -85,6 +85,7 @@ All pages sit in the main folder. French pages (`index-fr.html`, `about-fr.html`
 | `tools/sync-chrome.py` | Copies the partials into every page. |
 | `templates/starter-page.html` | Starting point for a new page. |
 | `js/back-to-top.js` | Back-to-top arrow. |
+| `js/archive-book.js` | Turns the pages of the book on the Editorial Archive page. |
 | `js/check-box.js` | Small "How's your website doing?" boxes. Sends visitors to website-check.html. |
 | `js/website-check-core.js` | The website check itself. |
 | `js/website-check-page.js` | The website check page and the email notes bar. |
