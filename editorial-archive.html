@@ -117,22 +117,21 @@
 
       /* Styles for this page only go below. Shared styles go in css/site.css. */
 
-      /* ==== Archive book: page-turn effect (js/archive-book.js) ====
-         --page is the width of ONE page. Without the script the photos show as a plain grid. */
+      /* ==== Archive book: square photo book with bending pages (js/archive-book.js) ====
+         --page is the width of ONE page. Pages are square.
+         Without the script the photos show as a plain grid. */
       .book-stage { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1.5rem; }
       .book-sheet { display: contents; }
       .book-photo { display: block; max-width: 100%; height: auto; }
-      .book:not(.is-ready) .book-cover, .book:not(.is-ready) .book-face:empty { display: none; }
+      .book:not(.is-ready) .book-cover { display: none; }
 
       .book.is-ready {
-        --page: min(43vw, 470px, calc((100svh - 230px) * 0.8));
-        --turn: 800ms;
+        --page: min(calc((100vw - 7rem) / 2), 640px, calc(100svh - 185px));
         position: relative;
         width: calc(var(--page) * 2);
-        max-width: 100%;
         margin-inline: auto;
         touch-action: pan-y;
-        cursor: pointer;
+        cursor: grab;
         user-select: none;
         -webkit-user-select: none;
       }
@@ -140,63 +139,61 @@
         position: relative;
         display: block;
         width: calc(var(--page) * 2);
-        aspect-ratio: 8 / 5;
-        perspective: 2400px;
-        transform: translateX(var(--shift, calc(var(--page) * -0.5)));
-        transition: transform var(--turn) ease;
+        height: var(--page);
+        transform: translateX(-25%); /* closed book in the middle; the script moves it */
       }
-      .is-ready .book-sheet {
-        display: block;
+      .is-ready .book-face {
         position: absolute;
         top: 0;
         left: 50%;
         width: 50%;
         height: 100%;
-        transform-origin: left center;
-        transform-style: preserve-3d;
-        transition: transform var(--turn) ease-in-out;
-      }
-      .is-ready .book-sheet.is-turned { transform: rotateY(-180deg); }
-      .is-ready .book-face {
-        position: absolute;
-        inset: 0;
         display: flex;
         align-items: center;
         justify-content: center;
-        padding: 9%;
+        padding: calc(var(--page) * 0.045);
         background: #fefefc;
-        border: 1px solid #dcd8cd;
-        backface-visibility: hidden;
-        -webkit-backface-visibility: hidden;
+        overflow: hidden;
+        opacity: 0;
       }
-      .is-ready .book-front { border-radius: 0 3px 3px 0; }
-      .is-ready .book-back { border-radius: 3px 0 0 3px; transform: rotateY(180deg); }
-      /* soft shade where the pages meet the spine */
-      .is-ready .book-face::after { content: ""; position: absolute; inset: 0; pointer-events: none; }
-      .is-ready .book-front::after { background: linear-gradient(to right, rgba(1, 1, 1, 0.2), rgba(1, 1, 1, 0) 9%); }
-      .is-ready .book-back::after { background: linear-gradient(to left, rgba(1, 1, 1, 0.2), rgba(1, 1, 1, 0) 9%); }
-      .is-ready .book-photo { width: 100%; max-height: 100%; object-fit: contain; pointer-events: none; }
-      /* small copies are never shown wider than their real size */
-      .is-ready .book-photo-small { width: auto; }
-      .is-ready .book-cover { flex-direction: column; gap: 1.1rem; background: #00063d; border-color: #00063d; color: #fff; text-align: center; }
-      .book-cover-title { font-size: clamp(1.6rem, 3vw, 2.4rem); font-weight: 600; line-height: 1.15; letter-spacing: -0.02em; }
-      .book-cover-line { width: 3.5rem; height: 3px; background: #bff47b; }
-      .book-cover-place { font-size: 1rem; }
+      .is-ready .book-back { left: 0; }
+      .is-ready .book-face.is-shown { opacity: 1; }
+      /* faint fold where the pages meet the spine */
+      .is-ready .book-face::after { content: ""; position: absolute; inset: 0; pointer-events: none; background: linear-gradient(to right, rgba(1, 1, 1, 0.09), rgba(1, 1, 1, 0) 5%); }
+      .is-ready .book-back::after { background: linear-gradient(to left, rgba(1, 1, 1, 0.09), rgba(1, 1, 1, 0) 5%); }
 
-      .book-bar { display: flex; align-items: center; justify-content: center; gap: 1.25rem; margin-top: 1.5rem; }
+      /* Photo sizes on the page */
+      .is-ready .book-photo { width: 100%; pointer-events: none; }
+      .is-ready .book-face:has(.book-photo-full) { padding: 0; }
+      .is-ready .book-photo-full { height: 100%; object-fit: cover; border-radius: 0; }
+      .is-ready .book-photo-small { width: auto; height: 74%; }
+      .is-ready .book-photo-small.book-photo-wide { width: 78%; height: auto; }
+
+      .is-ready .book-cover { flex-direction: column; gap: 1.1rem; background: #00063d; color: #fff; text-align: center; }
+      .book-cover-title { font-size: clamp(1.7rem, 3.4vw, 3rem); font-weight: 600; line-height: 1.15; letter-spacing: -0.02em; }
+      .book-cover-line { width: 3.5rem; height: 3px; background: #bff47b; }
+      .book-cover-place { font-size: 1.05rem; }
+
+      /* The page while it turns: made by the script, cut into strips so it can bend */
+      .book-leaf { position: absolute; top: 0; left: 50%; width: 50%; height: 100%; perspective: 2800px; perspective-origin: 0 50%; pointer-events: none; }
+      .book-strip-side { position: absolute; top: 0; left: 0; height: 100%; overflow: hidden; transform-origin: left center; backface-visibility: hidden; -webkit-backface-visibility: hidden; will-change: transform; }
+      .book-shade { position: absolute; inset: 0; }
+      .book-cast { position: absolute; top: 0; left: 50%; width: 56%; height: 100%; transform-origin: left center; background: linear-gradient(to right, rgba(1, 1, 1, 0.9) 60%, rgba(1, 1, 1, 0)); opacity: 0; pointer-events: none; }
+
+      .book-bar { display: flex; align-items: center; justify-content: center; gap: 1.25rem; margin-top: 1.25rem; }
       .book-bar[hidden] { visibility: hidden; }
       .book:not(.is-ready) + .book-bar { display: none; }
       .book-count { min-width: 8.5em; margin: 0; text-align: center; font-size: 1rem; color: #2b2b2a; }
       .book-arrow { width: 48px; height: 48px; color: #010101; }
       .book-arrow[aria-disabled="true"] { opacity: 0.35; cursor: default; transform: none; }
 
-      /* Phones: one page at a time. The book slides sideways between the left and right page */
+      /* Phones: one page at a time, as wide as the screen allows. Turned pages leave on the left */
       @media (max-width: 767px) {
-        .book.is-ready { --page: min(calc(100vw - 2rem - 2 * var(--frame)), calc((100svh - 200px) * 0.8)); width: var(--page); overflow: hidden; }
-        .is-ready .book-stage { transform: translateX(var(--shift, calc(var(--page) * -1))); }
-      }
-      @media (prefers-reduced-motion: reduce) {
-        .is-ready .book-stage, .is-ready .book-sheet { transition: none; }
+        .book.is-ready { --page: min(calc(100vw - 1.5rem - 2 * var(--frame)), calc(100svh - 185px)); width: var(--page); margin-inline: calc(50% - var(--page) / 2); overflow: hidden; }
+        @supports (overflow: clip) { .book.is-ready { overflow-x: clip; overflow-y: visible; } }
+        .is-ready .book-stage { transform: translateX(-50%); }
+        .is-ready .book-face { left: 50%; }
+        .is-ready .book-back::after { background: linear-gradient(to right, rgba(1, 1, 1, 0.09), rgba(1, 1, 1, 0) 5%); }
       }
 
       /* Client list band, same as the homepage */
@@ -719,22 +716,22 @@
                 <p class="mt-3 text-base md:text-lg leading-relaxed text-brand-gray">Today the same eye chooses, crops and orders the photos on websites for garden and landscape designers.</p>
               </section>
 
-              <!-- SECTION: archive-book | Book with 3D page turns holding the 8 photos. Styles: Archive book in the style block above. Script: js/archive-book.js -->
+              <!-- SECTION: archive-book | Square photo book with bending page turns, holding the 8 photos. Styles: Archive book in the style block above. Script: js/archive-book.js -->
               <section class="mt-10 md:mt-14" aria-label="Book of selected photographs">
-                <!-- FEATURE: archive-book-pages | One li per sheet of paper: front = right-hand page, back = left-hand page after it turns. To reorder photos, swap the img tags -->
+                <!-- FEATURE: archive-book-pages | One li per sheet of paper: front = right-hand page, back = left-hand page after it turns. To reorder photos, swap the img tags. A square photo can fill its page: add the class book-photo-full -->
                 <div id="archiveBook" class="book">
                 <script>/* shows the closed book straight away, before js/archive-book.js loads */ document.getElementById("archiveBook").classList.add("is-ready");</script>
                 <ol class="book-stage list-none p-0 m-0">
                   <li class="book-sheet">
                     <!-- FEATURE: archive-book-cover | Navy front cover. Change the words here -->
-                    <div class="book-face book-front book-cover" aria-hidden="true">
+                    <div class="book-face book-front book-cover is-shown" aria-hidden="true">
                       <span class="book-cover-title">Editorial Archive</span>
                       <span class="book-cover-line"></span>
                       <span class="book-cover-place">Paris and London</span>
                     </div>
                     <!-- FEATURE: archive-photo-clementine | Clementine with the birdcage | Swap: use a NEW file name in assets/portfolio-images/, 3 sizes (640, 1024, 1600px wide), then update src, srcset, width and height -->
                     <div class="book-face book-back">
-                      <img class="book-photo" loading="eager" src="assets/portfolio-images/clementine-birdcage-editorial-archive-1024w.webp" srcset="assets/portfolio-images/clementine-birdcage-editorial-archive-640w.webp 640w, assets/portfolio-images/clementine-birdcage-editorial-archive-1024w.webp 1024w, assets/portfolio-images/clementine-birdcage-editorial-archive-1600w.webp 1600w" sizes="(max-width: 767px) 78vw, 380px" alt="Clementine Dupontavice in a red headscarf, crouched on a chair beside a white birdcage in an overgrown courtyard" width="1600" height="1618" decoding="async" />
+                      <img class="book-photo book-photo-full" loading="eager" src="assets/portfolio-images/clementine-birdcage-editorial-archive-1024w.webp" srcset="assets/portfolio-images/clementine-birdcage-editorial-archive-640w.webp 640w, assets/portfolio-images/clementine-birdcage-editorial-archive-1024w.webp 1024w, assets/portfolio-images/clementine-birdcage-editorial-archive-1600w.webp 1600w" sizes="(max-width: 767px) 95vw, (max-width: 1400px) 47vw, 640px" alt="Clementine Dupontavice in a red headscarf, crouched on a chair beside a white birdcage in an overgrown courtyard" width="1600" height="1618" decoding="async" />
                     </div>
                   </li>
                   <li class="book-sheet">
@@ -754,7 +751,7 @@
                     </div>
                     <!-- FEATURE: archive-photo-peugeot | Peugeot 206 advert with the baby | Swap: use a NEW file name in assets/portfolio-images/, 3 sizes (640, 1024, 1600px wide), then update src, srcset, width and height -->
                     <div class="book-face book-back">
-                      <img class="book-photo" loading="lazy" src="assets/portfolio-images/peugeot-206-baby-advertising-archive-1024w.webp" srcset="assets/portfolio-images/peugeot-206-baby-advertising-archive-640w.webp 640w, assets/portfolio-images/peugeot-206-baby-advertising-archive-1024w.webp 1024w, assets/portfolio-images/peugeot-206-baby-advertising-archive-1600w.webp 1600w" sizes="(max-width: 767px) 78vw, 380px" alt="Peugeot 206 advert: a smiling baby held up against a blue sky, with the car showing faintly through" width="1600" height="1045" decoding="async" />
+                      <img class="book-photo" loading="lazy" src="assets/portfolio-images/peugeot-206-baby-advertising-archive-1024w.webp" srcset="assets/portfolio-images/peugeot-206-baby-advertising-archive-640w.webp 640w, assets/portfolio-images/peugeot-206-baby-advertising-archive-1024w.webp 1024w, assets/portfolio-images/peugeot-206-baby-advertising-archive-1600w.webp 1600w" sizes="(max-width: 767px) 87vw, (max-width: 1400px) 43vw, 585px" alt="Peugeot 206 advert: a smiling baby held up against a blue sky, with the car showing faintly through" width="1600" height="1045" decoding="async" />
                     </div>
                   </li>
                   <li class="book-sheet">
@@ -770,9 +767,8 @@
                   <li class="book-sheet">
                     <!-- FEATURE: archive-photo-ines-fifi | PLACEHOLDER, small copy (320 x 226px): Ines de la Fressange and Fifi Chachnil, magazine spread | To swap: replace ines-de-la-fressange-fifi-chachnil-editorial-madame-figaro-03-24-belt.webp with a version at least 1600px on its long side, under a NEW file name, and update src, width and height, and change book-photo-small to book-photo -->
                     <div class="book-face book-front">
-                      <img class="book-photo book-photo-small" loading="lazy" src="assets/portfolio-images/ines-de-la-fressange-fifi-chachnil-editorial-madame-figaro-03-24-belt.webp" alt="Madame Figaro magazine spread with Ines de la Fressange and Fifi Chachnil" width="320" height="226" decoding="async" />
+                      <img class="book-photo book-photo-small book-photo-wide" loading="lazy" src="assets/portfolio-images/ines-de-la-fressange-fifi-chachnil-editorial-madame-figaro-03-24-belt.webp" alt="Madame Figaro magazine spread with Ines de la Fressange and Fifi Chachnil" width="320" height="226" decoding="async" />
                     </div>
-                    <div class="book-face book-back" aria-hidden="true"></div>
                   </li>
                 </ol>
                 </div>
@@ -1308,7 +1304,7 @@
         }
       });
     </script>
-    <!-- SCRIPT: archive-book-file | js/archive-book.js turns the pages: arrows, clicks, swipes and arrow keys -->
+    <!-- SCRIPT: archive-book-file | js/archive-book.js turns the pages: arrows, clicks, dragging and arrow keys. Speed, bend and shade are set at the top of that file -->
     <script src="js/archive-book.js" defer></script>
     <!-- SCRIPT: back-to-top-file | js/back-to-top.js shows and hides the back-to-top arrow -->
     <script src="js/back-to-top.js" defer></script>

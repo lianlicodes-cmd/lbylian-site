@@ -381,8 +381,8 @@ Page title: Editorial Archive | Websites for Garden &amp; Landscape Designers
 | SECTION | `archive-intro` | Page headline and the short text under it |
 | FEATURE | `archive-h1` | Main headline |
 | FEATURE | `archive-garden-line` | The one line that ties the old work to garden and landscape clients |
-| SECTION | `archive-book` | Book with 3D page turns holding the 8 photos. Styles: Archive book in the style block above. Script: js/archive-book.js |
-| FEATURE | `archive-book-pages` | One li per sheet of paper: front = right-hand page, back = left-hand page after it turns. To reorder photos, swap the img tags |
+| SECTION | `archive-book` | Square photo book with bending page turns, holding the 8 photos. Styles: Archive book in the style block above. Script: js/archive-book.js |
+| FEATURE | `archive-book-pages` | One li per sheet of paper: front = right-hand page, back = left-hand page after it turns. To reorder photos, swap the img tags. A square photo can fill its page: add the class book-photo-full |
 | FEATURE | `archive-book-cover` | Navy front cover. Change the words here |
 | FEATURE | `archive-photo-clementine` | Clementine with the birdcage |
 | FEATURE | `archive-photo-martin-parr` | PLACEHOLDER, small copy (235 x 320px): Martin Parr in a garden |
@@ -399,7 +399,7 @@ Page title: Editorial Archive | Websites for Garden &amp; Landscape Designers
 | FEATURE | `archive-case-studies-button` | Lime marker button to web-design-case-studies.html. Style: .hl-btn in css/site.css |
 | FEATURE | `back-to-top` | Round arrow bottom right, appears after scrolling. Script: js/back-to-top.js or the Back to top script below |
 | SCRIPT | `menu-and-helpers` | Footer year, mobile menu, dropdowns |
-| SCRIPT | `archive-book-file` | js/archive-book.js turns the pages: arrows, clicks, swipes and arrow keys |
+| SCRIPT | `archive-book-file` | js/archive-book.js turns the pages: arrows, clicks, dragging and arrow keys. Speed, bend and shade are set at the top of that file |
 | SCRIPT | `back-to-top-file` | js/back-to-top.js shows and hides the back-to-top arrow |
 
 ### garden-case-study.html
