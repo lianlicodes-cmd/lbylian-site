@@ -368,6 +368,30 @@ Page title: Contact · Web Designer for Garden &amp; Landscape Designers
 | SCRIPT | `back-to-top-file` | js/back-to-top.js shows and hides the back-to-top arrow |
 | SCRIPT | `contact-form-file` | js/contact-form.js sends the form to Web3Forms and shows the thank-you message |
 
+### garden-case-study.html
+
+Page title: Garden Case Study Pages: Garden &amp; Landscape Designers | L by Lian
+
+| Label | Name | What it is |
+|---|---|---|
+| FEATURE | `menu-overlay` | Dark see-through layer behind the open mobile menu. Tap it to close the menu |
+| SECTION | `main-content` | Everything between the header and the footer |
+| SECTION | `case-study-offer-hero` | Full-width garden photo with the white headline |
+| FEATURE | `case-study-offer-hero-image` | Hero photo. Swap the file in assets/portfolio-images/ with a NEW file name |
+| FEATURE | `case-study-offer-h1` | White headline: Garden Case Study, new project pages for garden and landscape designers |
+| SECTION | `case-study-offers` | Send me the photos intro, the two wide price tags and the extras line |
+| FEATURE | `case-study-offer-intro` | Send me the photos. I will handle the rest. Heading and text |
+| FEATURE | `price-tag-one-garden` | One garden price tag: garden metaphor line, what is included, price |
+| FEATURE | `price-button-one-garden` | Marker button to contact.html. Big card button: 64px, 20px text on desktop; 52px, 17px on phone (.hl-btn-card in css/site.css) |
+| FEATURE | `price-tag-several-gardens` | Several gardens price tag: bundle prices (3 for £495, 5 for £775) |
+| FEATURE | `price-button-several-gardens` | Marker button to contact.html. Big card button: 64px, 20px text on desktop; 52px, 17px on phone (.hl-btn-card in css/site.css) |
+| FEATURE | `case-study-offer-extras` | Line under the price tags: photography and writing, by quote |
+| SECTION | `case-study-offer-website-check` | Free website check box |
+| FEATURE | `website-check-box` | Address box and button. Script js/check-box.js, style .check-box in css/site.css |
+| FEATURE | `back-to-top` | Round arrow bottom right, appears after scrolling. Script: js/back-to-top.js or the Back to top script below |
+| SCRIPT | `menu-and-helpers` | Footer year, mobile menu, dropdowns |
+| SCRIPT | `back-to-top-file` | js/back-to-top.js shows and hides the back-to-top arrow |
+
 ### giverny.html
 
 Page title: Gardens · Giverny · L by Lian
@@ -447,6 +471,7 @@ Page title: Web Designer for Garden & Landscape Designers | L by Lian
 | FEATURE | `price-tag-brand-bespoke` | Brand plus Bespoke price tag |
 | FEATURE | `offer-quote-brand-bespoke` | Short client quote on the Brand plus Bespoke tag |
 | FEATURE | `price-button-brand-bespoke` | Marker button to bespoke-websites.html#brand-bespoke. Big card button: 64px, 20px text on desktop; 52px, 17px on phone (.hl-btn-card in css/site.css) |
+| FEATURE | `garden-case-study-link` | Underlined link to garden-case-study.html under the price tags |
 | FEATURE | `aftercare-link` | Underlined link to aftercare.html under the price tags |
 | SECTION | `how-i-work` | How I work: video of Lian plus three numbered steps |
 | FEATURE | `lian-working-video` | Looping video of Lian at her desk. File assets/lian-working-reel.mp4. Loads only when scrolled into view (Reel loop script at the bottom) |
