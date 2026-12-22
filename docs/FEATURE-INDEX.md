@@ -449,10 +449,9 @@ Page title: Web Designer for Garden & Landscape Designers | L by Lian
 | FEATURE | `promise-you-own-it` | Cyan padlock icon plus You own it |
 | SECTION | `sound-familiar` | Sound familiar? Three real client problems. Bullets styled by .dot-list |
 | FEATURE | `selected-clients-cards` | Two clickable cards: Catriona and Creative Cultivation, link to their case studies |
+| FEATURE | `will-card-line` | One line under Will's picture saying what was made for him |
 | FEATURE | `website-check-box` | Free website check: type a web address, button sends visitors to website-check.html. Script: js/check-box.js. Style: .check-box in css/site.css |
 | FEATURE | `website-check-button` | Lime marker button inside the check box (.check-box-button .hl-btn) |
-| SECTION | `featured-work` | Creative Cultivation picture and View case studies button |
-| FEATURE | `featured-work-button` | View case studies marker button |
 | SECTION | `before-after` | Drag slider comparing Catriona old and new portfolio page. Script: js/retouch.js |
 | FEATURE | `before-after-after-image` | The AFTER picture (new site) |
 | FEATURE | `before-after-before-image` | The BEFORE picture (old site), revealed by the slider |
