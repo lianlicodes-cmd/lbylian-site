@@ -449,6 +449,7 @@ Page title: Web Designer for Garden & Landscape Designers | L by Lian
 | FEATURE | `promise-you-own-it` | Cyan padlock icon plus You own it |
 | SECTION | `sound-familiar` | Sound familiar? Three real client problems. Bullets styled by .dot-list |
 | FEATURE | `selected-clients-cards` | Two clickable cards: Catriona and Creative Cultivation, link to their case studies |
+| FEATURE | `catriona-card-line` | One line under Catriona's picture saying what was done for her site |
 | FEATURE | `will-card-line` | One line under Will's picture saying what was made for him |
 | FEATURE | `website-check-box` | Free website check: type a web address, button sends visitors to website-check.html. Script: js/check-box.js. Style: .check-box in css/site.css |
 | FEATURE | `website-check-button` | Lime marker button inside the check box (.check-box-button .hl-btn) |
@@ -461,7 +462,7 @@ Page title: Web Designer for Garden & Landscape Designers | L by Lian
 | FEATURE | `testimonial-text` | Box the quote text is put into by JS. Edit the quotes in the TESTIMONIALS script |
 | FEATURE | `testimonial-arrows` | Previous and next round arrow buttons (.arrow-btn, .quote-arrows in css/site.css) |
 | SECTION | `pricing` | Four ways to work together: four hanging price tags. One row on laptops, two by two on tablets and phones (phones hide the grey line and the quote to keep text at 16px). Styles: .price-tag, .price-tag-wrap in css/site.css |
-| FEATURE | `price-tag-refresh` | Website Refresh price tag. Price in .price-tag__price, number in .price-tag__num, string in .price-tag__string |
+| FEATURE | `price-tag-refresh` | Website Refresh price tag. Price in .price-tag__price, string in .price-tag__string |
 | FEATURE | `offer-quote-refresh` | Short client quote on the Refresh tag (.offer-quote in css/site.css) |
 | FEATURE | `price-button-refresh` | Marker button to website-refresh.html. Big card button: 64px, 20px text on desktop; 52px, 17px on phone (.hl-btn-card in css/site.css) |
 | FEATURE | `price-tag-bespoke` | Bespoke Website price tag |
@@ -480,8 +481,8 @@ Page title: Web Designer for Garden & Landscape Designers | L by Lian
 | SECTION | `mini-contact` | Ready to make the site work harder? box with one Share your website button and the email address |
 | FEATURE | `mini-contact-email-button` | Lime marker button, Share your website, the only button in this box: opens an email to hello@lbylian.com with the subject My website. Size comes from .hl-btn in css/site.css |
 | FEATURE | `mini-contact-email-address` | Email address written out under the button, for computers with no mail app |
-| SECTION | `clients-belt` | Who I have worked with: moving strip of client names (.clients-band, .client-pill in css/site.css) |
-| FEATURE | `client-pills` | One pill per client name. Copy one div to add a client |
+| SECTION | `clients-belt` | Who I have worked with: still, plain list of client names (.clients-band, .clients-list in css/site.css) |
+| FEATURE | `clients-list` | One line per client name. Copy one li to add a client |
 | FEATURE | `back-to-top` | Round arrow bottom right, appears after scrolling. Script: Back to top, at the bottom of this page |
 | SCRIPT | `menu-and-helpers` | Opens and closes the mobile menu and dropdowns, sets the footer year, image fallbacks |
 | SCRIPT | `back-to-top` | Shows the back-to-top arrow after 400px of scrolling |

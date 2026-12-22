@@ -7,9 +7,9 @@
    - GREEN ARROW / TRIANGLE: .cta-triangle (the big arrow itself is an svg in each page)
    - TESTIMONIAL ARROWS: .quote-arrows, .arrow-btn
    - BUTTONS: .lime-button, .ghost-button, .hl-btn, .hl-btn-lg (lime marker stroke and button sizes, near the end of this file)
-   - MOVING STRIPS: .belt, .belt-set, .clients-band, .client-pill
+   - MOVING STRIPS: .belt, .belt-set, .clients-band, .client-pill (moving pills: French homepage only), .clients-list (still list on the English homepage)
    - GALLERY CARDS: .hero-card, .gcard, .gmedia, .gcap
-   - PRICE TAGS: .price-tag, .price-tag-wrap, .price-tag__price, .price-tag__num, .price-tag__string
+   - PRICE TAGS: .price-tag, .price-tag-wrap, .price-tag__price, .price-tag__string
    - BACK-TO-TOP ARROW: phone position fix
    - WEBSITE CHECK BOX: .check-box (Home, Bespoke, Refresh, Aftercare)
    - SAY HELLO TAB: .say-hello-tab (side tab from the shared footer)
@@ -69,7 +69,7 @@
 
 .band-carrara { background: #f1f2ec; position: relative; }
 
-.band-carrara::before { content: ""; position: absolute; inset: 0; z-index: 0; background: radial-gradient(rgba(68, 68, 67, 0.18) 1px, transparent 1px) 0 0/14px 14px, linear-gradient( 135deg, transparent 0 70%, rgba(5, 224, 233, 0.1) 70% 72%, transparent 72% ), linear-gradient( -135deg, transparent 0 80%, rgba(191, 244, 123, 0.1) 80% 82%, transparent 82% ); pointer-events: none; }
+.band-carrara::before { content: ""; position: absolute; inset: 0; z-index: 0; background: radial-gradient(rgba(68, 68, 67, 0.18) 1px, transparent 1px) 0 0/14px 14px; pointer-events: none; }
 
 .band-carrara .quote-arrows { position: relative; z-index: 10; }
 
@@ -79,7 +79,7 @@
 
 .clients-band { position: relative; background: #f1f2ec; }
 
-.clients-band::before { content: ""; position: absolute; inset: 0; z-index: 0; pointer-events: none; background: radial-gradient( rgba(5, 224, 233, 0.16) 1px, transparent 1px ) 0 0/14px 14px, linear-gradient( 120deg, transparent 0 42%, rgba(191, 244, 123, 0.18) 42% 44%, transparent 44% 100% ), linear-gradient( -120deg, transparent 0 68%, rgba(5, 224, 233, 0.18) 68% 70%, transparent 70% 100% ); }
+.clients-band::before { content: ""; position: absolute; inset: 0; z-index: 0; pointer-events: none; background: radial-gradient( rgba(5, 224, 233, 0.16) 1px, transparent 1px ) 0 0/14px 14px; }
 
 .clients-band-inner { position: relative; z-index: 10; }
 
@@ -219,38 +219,12 @@ html { background-color: #f1f2ec; }
         max-width: 20rem;
         margin-inline: auto;
         padding-top: 4.5rem;
-        padding-bottom: 2.75rem;
+        padding-bottom: 0;
       }
 
 .price-tag {
         transform-origin: 50% 1.4rem;
         transition: transform 400ms cubic-bezier(0.2, 0.8, 0.2, 1);
-      }
-
-.price-tag-wrap::before {
-        content: "";
-        position: absolute;
-        top: 4.5rem;
-        left: -0.9rem;
-        right: -0.9rem;
-        bottom: 0;
-      }
-
-@media (min-width: 768px) {
-        .price-tag-wrap::before {
-          left: -1.5rem;
-          right: -1.5rem;
-        }
-      }
-
-.price-tag-wrap::before {
-        z-index: 0;
-        border-radius: 3px;
-        background-color: #fefefc;
-        box-shadow: 0 0 0 0.5px #e6e3db, 0 2px 0 #eeebe4,
-          0 4px 10px -4px rgba(60, 52, 38, 0.12),
-          0 18px 40px -14px rgba(60, 52, 38, 0.3);
-        transition: box-shadow 400ms cubic-bezier(0.2, 0.8, 0.2, 1);
       }
 
 .price-tag {
@@ -259,45 +233,17 @@ html { background-color: #f1f2ec; }
         z-index: 1;
         overflow: hidden;
         border-radius: 3px;
-        padding: 5.75rem 1.75rem 7rem;
+        padding: 5.75rem 1.75rem 2.25rem;
         font-variant-numeric: lining-nums;
         background-color: #fefefc;
         background-image: var(--paper-grain);
-        /* front card casts a light shadow onto the card beneath */
-        box-shadow: 0 0 0 0.5px #e6e3db, 0 3px 8px -3px rgba(60, 52, 38, 0.16);
-      }
-
-.price-tag-wrap::before {
-        background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.45 0 0 0 0 0.42 0 0 0 0 0.36 0 0 0 0.03 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+        /* flat card: one thin line, no shadow (Lian, 22 Dec 2026) */
+        border: 1px solid #dcd8cd;
       }
 
 @media (min-width: 768px) {
         .price-tag {
-          min-height: 32rem;
-          padding-bottom: 9rem;
-        }
-      }
-
-.price-tag__num {
-        position: absolute;
-        bottom: 1.25rem;
-        left: 1.5rem;
-        font-family: "Syne", system-ui, sans-serif;
-        font-weight: 700;
-        font-size: 5rem;
-        line-height: 1;
-        letter-spacing: -0.04em;
-        font-variant-numeric: lining-nums;
-        color: transparent;
-        text-shadow: 1px 1px 0 #ffffff, -1px -1px 0 rgba(60, 52, 38, 0.09);
-        pointer-events: none;
-        user-select: none;
-      }
-
-@media (min-width: 768px) {
-        .price-tag__num {
-          font-size: 7rem;
-          bottom: 1.5rem;
+          padding-bottom: 2.5rem;
         }
       }
 
@@ -307,11 +253,6 @@ html { background-color: #f1f2ec; }
         }
         .price-tag-wrap:nth-child(even):hover .price-tag {
           transform: translateY(-4px) rotate(1.2deg);
-        }
-        .price-tag-wrap:hover::before {
-          box-shadow: 0 0 0 0.5px #e6e3db, 0 2px 0 #eeebe4,
-            0 8px 16px -6px rgba(60, 52, 38, 0.14),
-            0 28px 56px -18px rgba(60, 52, 38, 0.34);
         }
       }
 
@@ -334,10 +275,6 @@ html { background-color: #f1f2ec; }
    .price-tag-wrap rule, or its 20rem max-width wins and the tag stays narrow. */
 .price-tag-wrap--wide { max-width: 28rem; display: flex; flex-direction: column; }
 
-@media (min-width: 768px) {
-  .price-tag-wrap--wide::before { left: -1rem; right: -1rem; }
-}
-
 .price-tag-wrap--wide .price-tag {
         flex: 1 1 auto;
         padding-left: 2.25rem;
@@ -346,15 +283,6 @@ html { background-color: #f1f2ec; }
 
 .price-tag-wrap--wide .price-tag__label {
         left: 2.25rem;
-      }
-
-@media (min-width: 768px) {
-        .price-tag-wrap--wide .price-tag {
-          min-height: 46rem;
-        }
-        .price-tag-wrap--wide .price-tag__num {
-          left: 2rem;
-        }
       }
 
 /* Back-to-top arrow: on phones, lift it above Safari's floating toolbar,
@@ -656,19 +584,12 @@ html:has(link[rel="canonical"][href$="/contact.html"]) .say-hello-tab {
   .price-tag-wrap--wide .price-tag > *:has(+ a) { margin-bottom: 1.75rem; }
 }
 
-/* Four tags in one row (homepage, every laptop, from 1024px wide): slimmer back card, so there is clear
-   space between tags. Under 1400px the padding, title and button are a little smaller, so all four fit. */
-@media (min-width: 1024px) {
-  .price-tags-four .price-tag-wrap::before { left: -0.5rem; right: -0.5rem; }
-}
+/* Four tags in one row (homepage, every laptop, from 1024px wide). Under 1400px the padding,
+   title and button are a little smaller, so all four fit. */
 @media (min-width: 1024px) and (max-width: 1399px) {
   .price-tags-four .price-tag { padding-left: 1rem; padding-right: 1rem; }
   .price-tags-four .price-tag h3 { font-size: 1.0625rem; white-space: nowrap; }
-  .price-tags-four .price-tag__num { left: 0.75rem; }
   html[lang^="en"] .price-tags-four .hl-btn.hl-btn-card { min-height: 56px; font-size: 16px; padding-left: 0.6rem; padding-right: 0.6rem; }
-}
-@media (min-width: 1400px) {
-  .price-tags-four .price-tag-wrap::before { left: -0.75rem; right: -0.75rem; }
 }
 
 /* Four tags on phones: two across, two down (from 350px wide; tiny phones keep one column).
@@ -676,15 +597,13 @@ html:has(link[rel="canonical"][href$="/contact.html"]) .say-hello-tab {
    both are still on tablet and laptop, and on each offer page. */
 @media (min-width: 350px) and (max-width: 767px) {
   .grid.price-tags-four { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 0.75rem; row-gap: 1.25rem; }
-  .price-tags-four .price-tag-wrap { display: flex; flex-direction: column; padding-bottom: 1rem; }
-  .price-tags-four .price-tag-wrap::before { left: -0.2rem; right: -0.2rem; }
-  .price-tags-four .price-tag { flex: 1 1 auto; display: flex; flex-direction: column; padding: 3.25rem 0.75rem 4.75rem; }
+  .price-tags-four .price-tag-wrap { display: flex; flex-direction: column; }
+  .price-tags-four .price-tag { flex: 1 1 auto; display: flex; flex-direction: column; padding: 3.25rem 0.75rem 1.25rem; }
   .price-tags-four .price-tag h3 { font-size: 1.125rem; line-height: 1.25; min-height: 2.5em; }
   .price-tags-four .price-tag h3 + p { line-height: 1.45; }
   .price-tags-four .price-tag h3 + p + p,
   .price-tags-four .offer-quote { display: none; }
   .price-tags-four .price-tag__price { margin-top: auto; padding-top: 1.25rem; }
-  .price-tags-four .price-tag__num { left: 0.65rem; bottom: 0.75rem; font-size: 3.75rem; }
   html[lang^="en"] .price-tags-four .hl-btn.hl-btn-card { align-self: flex-start; margin-top: 1rem; padding-left: 0.75rem; padding-right: 0.75rem; }
 }
 
@@ -729,9 +648,7 @@ img, video { border-radius: 3px; }
   background: url("../assets/ui/marker-stroke-lime.webp") center / 100% 100% no-repeat;
   transform: rotate(-0.6deg);
   transition: transform 180ms ease, left 180ms ease, right 180ms ease;
-  /* Soft shadow under the marker stroke so buttons lift off the pale page (Lian, 18 Dec 2026).
-     Blurred and light on purpose: no hard dark outline. Delete this line to remove it. */
-  filter: drop-shadow(0 1px 1px rgba(1, 1, 1, 0.10)) drop-shadow(0 3px 6px rgba(1, 1, 1, 0.14));
+  /* Flat finish, no shadow (Lian, 22 Dec 2026). */
 }
 .hl-btn:hover::before,
 .hl-btn:focus-visible::before {
@@ -791,4 +708,25 @@ html[lang^="en"] .hl-btn.hl-btn-card { min-height: 52px; font-size: 17px; }
   margin-top: 0.4rem;
   font-size: 13px;
   color: #2b2b2a;
+}
+
+/* CLIENT NAMES, still plain list (English homepage, Lian, 22 Dec 2026). */
+.clients-list {
+  list-style: none;
+  margin: 1.5rem 0 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.6rem 1.25rem;
+  font-size: 1rem;
+  line-height: 1.4;
+  color: #010101;
+}
+@media (min-width: 768px) {
+  .clients-list { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0.75rem 2rem; }
+}
+
+/* SMALL TEXT ON PHONES: 16px (Lian, 22 Dec 2026). Laptop sizes are unchanged. */
+@media (max-width: 767px) {
+  .price-tag__from, .offer-quote figcaption, .retouch-label, .check-box-note { font-size: 16px; }
 }
