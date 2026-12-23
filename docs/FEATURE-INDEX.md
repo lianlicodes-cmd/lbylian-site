@@ -249,7 +249,7 @@ Page title: Catriona Rowbotham · Garden &amp; Landscape Designer Website
 | FEATURE | `menu-overlay` | Dark see-through layer behind the open mobile menu. Tap it to close the menu |
 | SECTION | `main-content` | Everything between the header and the footer |
 | SECTION | `case-hero` | Full-width hero picture of Catriona site on an iMac |
-| FEATURE | `case-hero-image` | Hero picture. Swap with a NEW file name in assets/ |
+| FEATURE | `case-hero-image` | Hero picture, same iMac mockup as the first Home hero slide. object-position keeps the iMac in view on phones. Swap with a NEW file name in assets/ |
 | SECTION | `case-title` | Headline and intro, plus the small pills |
 | FEATURE | `case-h1` | Main headline: How Catriona Rowbotham website came to feel like her gardens |
 | FEATURE | `case-pills` | Small labels under the intro (.pill in the page style block) |
