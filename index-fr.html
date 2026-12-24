@@ -2191,7 +2191,7 @@
         </script>
 
           <script>      
-/* JS: Hero slideshow. Each photo fades in over the last one */
+/* JS: Hero slideshow. Each photo opens over the last one like a shutter */
 
 (() => {
   const stage = document.getElementById("heroStage");
@@ -2201,9 +2201,22 @@
     "(prefers-reduced-motion: reduce)"
   ).matches;
 
-  // Timing in milliseconds: how long each photo stays, and how long the change takes
+  // FEATURE: hero-shutter | How the next photo opens over the last one. Change this one word: "middle", "down" or "across"
+            const shutter = "middle";
+
+            // Timing in milliseconds: how long each photo stays, and how long the shutter takes
             const holdDuration = 4800;
-            const fadeDuration = 1000;
+            const shutterDuration = 1200;
+
+            // Where each shutter starts: inset(top right bottom left). It always ends fully open
+            const shutterStart = {
+              middle: "inset(0 50% 0 50%)", // opens from the centre out to both sides
+              down: "inset(0 0 100% 0)", // slides down from the top
+              across: "inset(0 100% 0 0)", // slides across from the left
+            };
+            // To compare them, add ?shutter=down or ?shutter=across to the end of the page address
+            const asked = new URLSearchParams(location.search).get("shutter");
+            const startClip = shutterStart[asked] || shutterStart[shutter];
 
   const slides = [
               {
@@ -2261,35 +2274,39 @@
               return null;
             }
 
-            // The new photo fades in ON TOP of the old one. The old one stays solid underneath
-            // until the fade ends, so no background colour can show between photos.
-            async function showFrame(frame, slide, fade) {
+            // The new photo opens ON TOP of the old one, like a shutter. The old one stays solid
+            // underneath until the shutter is fully open, so no background colour can show.
+            async function showFrame(frame, slide, moving) {
               const old = [...stage.children];
-              const fading = fade && !prefersReduced;
-              if (fading) frame.style.opacity = "0";
-              stage.appendChild(frame);
+              const useShutter = moving && !prefersReduced;
 
-              // The words under the hero change with the slide
-              const capName = document.getElementById("heroCaptionName");
-              const capLine = document.getElementById("heroCaptionLine");
-              if (capName && capLine && slide.name) {
-                capName.textContent = slide.name;
-                capLine.textContent = slide.line;
-              }
+              // The words under the hero change with the slide, halfway through the shutter
+              const changeWords = () => {
+                const capName = document.getElementById("heroCaptionName");
+                const capLine = document.getElementById("heroCaptionLine");
+                if (capName && capLine && slide.name) {
+                  capName.textContent = slide.name;
+                  capLine.textContent = slide.line;
+                }
+              };
 
-              if (fading) {
-                const anim = frame.animate([{ opacity: 0 }, { opacity: 1 }], {
-                  duration: fadeDuration,
-                  easing: "ease-in-out",
-                });
-                frame.style.opacity = "1";
+              if (useShutter) {
+                const anim = frame.animate(
+                  [{ clipPath: startClip }, { clipPath: "inset(0 0 0 0)" }],
+                  { duration: shutterDuration, easing: "cubic-bezier(.76,0,.24,1)" }
+                );
+                stage.appendChild(frame);
+                setTimeout(changeWords, shutterDuration / 2);
                 await anim.finished.catch(() => {});
+              } else {
+                stage.appendChild(frame);
+                changeWords();
               }
               old.forEach((el) => el.remove());
             }
 
             (async () => {
-              // First slide: same photo as the one already on the page, so it goes in without a fade
+              // First slide: same photo as the one already on the page, so it goes in without the shutter
               const first = await loadFrame(slides[0]);
               if (first) await showFrame(first, slides[0], false);
 
