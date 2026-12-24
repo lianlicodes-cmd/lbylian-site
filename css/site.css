@@ -408,6 +408,23 @@ html:has(link[rel="canonical"][href$="/contact.html"]) .say-hello-tab {
 .hero-site-will { object-position: 36% 0; }
 @media (max-width: 639px) { .hero-site-catriona, .hero-site-will { object-position: 50% 0; } }
 
+/* Home hero on laptops and desktops: the photo covers the lime frame left and right, and fills the
+   screen under the menu bar. Client name and line sit just below it. */
+@media (min-width: 1024px) {
+  .home-hero .home-hero-photo { width: auto; margin-left: calc(-1 * var(--frame)); margin-right: calc(-1 * var(--frame)); }
+  html:has(.home-hero) .say-hello-tab { right: 0; }
+}
+@media (min-width: 1024px) and (orientation: landscape) {
+  .home-hero .home-hero-photo { height: calc(100svh - 5rem - var(--frame)); min-height: 30rem; }
+}
+
+/* White space between Home sections (EN + FR). Change --home-gap once to open up or tighten the whole page. */
+:root { --home-gap: clamp(7rem, 12.5vw, 12rem); }
+.home-gap-both { padding-top: var(--home-gap); padding-bottom: var(--home-gap); }
+.home-gap-top { padding-top: var(--home-gap); }
+.home-gap-half { padding-top: calc(var(--home-gap) * 0.45); }
+.home-gap-margin { margin-top: var(--home-gap) !important; }
+
 /* Big pale box around a section: Catriona case study, and the before/after slider on Home (EN + FR) */
 .case-box {
   padding: 1.75rem;
