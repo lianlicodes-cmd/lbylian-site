@@ -6,7 +6,7 @@
    - HEADLINES: .poster (big homepage headline size), .hd1, .hd2
    - GREEN ARROW / TRIANGLE: .cta-triangle (the big arrow itself is an svg in each page)
    - TESTIMONIAL ARROWS: .quote-arrows, .arrow-btn
-   - BUTTONS: .lime-button, .ghost-button, .hl-btn, .hl-btn-lg (lime marker stroke and button sizes, near the end of this file)
+   - BUTTONS: .lime-button, .ghost-button, .hl-btn, .hl-btn-lg (plain dark blue buttons and button sizes, near the end of this file)
    - MOVING STRIPS: .belt, .belt-set, .clients-band, .clients-belt, .client-pill (moving client names)
    - GALLERY CARDS: .hero-card, .gcard, .gmedia, .gcap
    - PRICE TAGS: .price-tag, .price-tag-wrap, .price-tag__price, .price-tag__string
@@ -18,7 +18,7 @@
    - 3PX CORNERS: img/video rule, .img-corner, .img-corner-sm, .r3
    - ABOUT HERO VIDEO: .hero-bleed, .hero-16x9
    - FAQ: .faq-item, .faq-trigger, .faq-panel
-   Colours: lime #bff47b, cyan #05e0e9, text grey #2b2b2a, black #010101, paper #f1f2ec.
+   Colours: lime #bff47b, dark blue #00063d (all text and buttons), paper #f1f2ec. No cyan, no black (Lian, 24 Dec 2026).
    Full guide: docs/SITE-GUIDE.md */
 
 @font-face { font-family: "Tschichold"; src: url("../fonts/tschichold.woff2") format("woff2"); font-weight: normal; font-style: normal; font-display: swap; }
@@ -27,7 +27,7 @@
 
 .cta-triangle { margin-left: 1.1rem; display: inline-block; width: clamp(2.8rem, 7vw, 3.6rem); height: clamp(2.8rem, 7vw, 3.6rem); }
 
-.phone { border-radius: 3px; box-shadow: 0 30px 60px rgba(0, 0, 0, 0.35), 0 8px 20px rgba(0, 0, 0, 0.22), inset 0 0 0 2px rgba(255, 255, 255, 0.06); background: #111; overflow: hidden; }
+.phone { border-radius: 3px; box-shadow: 0 30px 60px rgba(0, 0, 0, 0.35), 0 8px 20px rgba(0, 0, 0, 0.22), inset 0 0 0 2px rgba(255, 255, 255, 0.06); background: #00063d; overflow: hidden; }
 
 @media (prefers-reduced-motion: reduce) { .hero-animates * { animation: none !important; transition: none !important; } }
 
@@ -57,17 +57,17 @@
 
 .quote-arrows > * { pointer-events: auto; display: flex; gap: 0.75rem; align-items: center; }
 
-.arrow-btn { width: 44px; height: 44px; border-radius: 999px; display: inline-flex; align-items: center; justify-content: center; background: rgba(191, 244, 123, 0.22); border: 1.5px solid #bff47b; color: #05e0e9; transition: transform 120ms ease-out, background-color 120ms ease-out; }
+.arrow-btn { width: 44px; height: 44px; border-radius: 3px; display: inline-flex; align-items: center; justify-content: center; background: #00063d; border: 2px solid #bff47b; color: #fff; transition: transform 120ms ease-out, background-color 120ms ease-out; }
 
-.arrow-btn:hover { background: rgba(191, 244, 123, 0.32); transform: translateY(-1px); }
+.arrow-btn:hover { background: #050b55; transform: translateY(-1px); }
 
 .arrow-btn:active { transform: translateY(0); }
 
-.arrow-btn:focus-visible { outline: 3px solid #05e0e9; outline-offset: 3px; }
+.arrow-btn:focus-visible { outline: 3px solid #00063d; outline-offset: 3px; }
 
 .band-carrara { background: #f1f2ec; position: relative; }
 
-.band-carrara::before { content: ""; position: absolute; inset: 0; z-index: 0; background: radial-gradient(rgba(68, 68, 67, 0.18) 1px, transparent 1px) 0 0/14px 14px; pointer-events: none; }
+.band-carrara::before { content: ""; position: absolute; inset: 0; z-index: 0; background: radial-gradient(rgba(0, 6, 61, 0.18) 1px, transparent 1px) 0 0/14px 14px; pointer-events: none; }
 
 .band-carrara .quote-arrows { position: relative; z-index: 10; }
 
@@ -77,7 +77,7 @@
 
 .clients-band { position: relative; background: #f1f2ec; }
 
-.clients-band::before { content: ""; position: absolute; inset: 0; z-index: 0; pointer-events: none; background: radial-gradient( rgba(5, 224, 233, 0.16) 1px, transparent 1px ) 0 0/14px 14px; }
+.clients-band::before { content: ""; position: absolute; inset: 0; z-index: 0; pointer-events: none; background: radial-gradient( rgba(191, 244, 123, 0.16) 1px, transparent 1px ) 0 0/14px 14px; }
 
 .clients-band-inner { position: relative; z-index: 10; }
 
@@ -91,36 +91,36 @@
 
 .client-pill:hover { background: #050b55; transform: translateY(-1px); }
 
-.client-pill:focus-visible { outline: 2px solid #05e0e9; outline-offset: 2px; }
+.client-pill:focus-visible { outline: 2px solid #00063d; outline-offset: 2px; }
 
 @media (min-width: 1024px) { #quotes blockquote { max-width: 78ch; text-wrap: balance; } }
 
-.section-line { border-top: 1px solid rgba(5, 224, 233, 0.45); }
+.section-line { border-top: 1px solid #bff47b; }
 
-.eyebrow { font-size: 12px; letter-spacing: 0.22em; text-transform: uppercase; color: #2b2b2a; }
+.eyebrow { font-size: 12px; letter-spacing: 0.22em; text-transform: uppercase; color: #00063d; }
 
-.lime-button { display: inline-flex; align-items: center; justify-content: center; border-radius: 3px; background: #bff47b; color: #010101; padding: 0.9rem 1.35rem; font-size: 0.95rem; transition: transform 160ms ease, background 160ms ease; }
+.lime-button { display: inline-flex; align-items: center; justify-content: center; border-radius: 3px; background: #bff47b; color: #00063d; padding: 0.9rem 1.35rem; font-size: 0.95rem; transition: transform 160ms ease, background 160ms ease; }
 
 .lime-button:hover { background: #b6ee70; transform: translateY(-1px); }
 
-.ghost-button { display: inline-flex; align-items: center; justify-content: center; border-radius: 3px; border: 1px solid rgba(5, 224, 233, 0.5); color: #010101; padding: 0.9rem 1.35rem; font-size: 0.95rem; transition: background 160ms ease, color 160ms ease; }
+.ghost-button { display: inline-flex; align-items: center; justify-content: center; border-radius: 3px; border: 1px solid #bff47b; color: #00063d; padding: 0.9rem 1.35rem; font-size: 0.95rem; transition: background 160ms ease, color 160ms ease; }
 
-.ghost-button:hover { background: rgba(5, 224, 233, 0.08); }
+.ghost-button:hover { background: rgba(191, 244, 123, 0.08); }
 
-.soft-panel { position: relative; border: 1px solid rgba(5, 224, 233, 0.42); border-radius: 3px; background: rgba(255, 255, 255, 0.42); overflow: hidden; }
+.soft-panel { position: relative; border: 1px solid #bff47b; border-radius: 3px; background: rgba(255, 255, 255, 0.42); overflow: hidden; }
 
 
-.services-shell { border-top: 1px solid rgba(5, 224, 233, 0.45); }
+.services-shell { border-top: 1px solid #bff47b; }
 
 .service-icon svg { width: 100%; height: 100%; display: block; }
 
-.service-card h3 { margin-top: 1.25rem; font-size: 1.5rem; line-height: 1.08; color: #010101; text-decoration: underline; text-underline-offset: 0.14em; text-decoration-thickness: 1.5px; }
+.service-card h3 { margin-top: 1.25rem; font-size: 1.5rem; line-height: 1.08; color: #00063d; text-decoration: underline; text-underline-offset: 0.14em; text-decoration-thickness: 1.5px; }
 
 .faq-trigger { transition: color 160ms ease; }
 
-.faq-trigger:hover { color: #010101; }
+.faq-trigger:hover { color: #00063d; }
 
-.faq-trigger:focus-visible { outline: 2px solid rgba(5, 224, 233, 0.55); outline-offset: 4px; border-radius: 3px; }
+.faq-trigger:focus-visible { outline: 2px solid #00063d; outline-offset: 4px; border-radius: 3px; }
 
 .faq-panel { opacity: 0; }
 
@@ -140,9 +140,9 @@ body.lb-open, body.menu-open { overflow: hidden; }
 
 .hd2 { font-size: clamp(1.6rem, 2.3vw, 2.1rem); line-height: 1.25; font-weight: 600; letter-spacing: -0.01em; }
 
-.lede { font-size: clamp(1.05rem, 0.6vw + 1rem, 1.25rem); line-height: 1.7; color: #2b2b2a; }
+.lede { font-size: clamp(1.05rem, 0.6vw + 1rem, 1.25rem); line-height: 1.7; color: #00063d; }
 
-.pill:hover, .pill:focus-visible { background: #05e0e9; border-color: #05e0e9; color: #000; transform: translateY(-1px); }
+.pill:hover, .pill:focus-visible { background: #bff47b; border-color: #bff47b; color: #00063d; transform: translateY(-1px); }
 
 body.stepper-mode #headerNav { opacity: 0; transform: translateY(-6px); pointer-events: none; }
 
@@ -162,9 +162,9 @@ body.stepper-mode #headerStepper { opacity: 1; transform: translateY(0); pointer
 
 .gcard:hover .gmedia img, .gcard:focus-within .gmedia img { transform: scale(1.01); }
 
-.gcap { padding: 12px 14px 14px; font-size: 0.95rem; color: #2b2b2a; line-height: 1.55; text-wrap: pretty; }
+.gcap { padding: 12px 14px 14px; font-size: 0.95rem; color: #00063d; line-height: 1.55; text-wrap: pretty; }
 
-.lb-stage { position: relative; width: 100%; height: 100%; color: #010101; }
+.lb-stage { position: relative; width: 100%; height: 100%; color: #00063d; }
 
 .lb-top { position: absolute; top: 0; left: 0; right: 0; padding: 10px 14px; z-index: 30; display: flex; align-items: center; }
 
@@ -335,7 +335,7 @@ html { background-color: #f1f2ec; }
   height: 3rem;
   padding: 0 1.5rem;
   border-radius: 3px;
-  background: #05e0e9;
+  background: #bff47b;
   color: #00063d;
   font-family: "Syne", system-ui, sans-serif;
   font-size: 15px;
@@ -343,7 +343,7 @@ html { background-color: #f1f2ec; }
   transition: background-color 150ms ease-out;
 }
 .check-box-button:hover {
-  background: rgba(5, 224, 233, 0.85);
+  background: rgba(191, 244, 123, 0.85);
 }
 .check-box-button:focus-visible {
   outline: 2px solid #00063d;
@@ -352,7 +352,7 @@ html { background-color: #f1f2ec; }
 .check-box-note {
   margin-top: 0.6rem;
   font-size: 0.875rem;
-  color: #2b2b2a;
+  color: #00063d;
 }
 .check-box-error {
   margin-top: 0.5rem;
@@ -415,7 +415,7 @@ html { background-color: #f1f2ec; }
   padding-right: 0.8rem;
 }
 .say-hello-tab:focus-visible {
-  outline: 3px solid #05e0e9;
+  outline: 3px solid #00063d;
   outline-offset: 2px;
 }
 html:has(link[rel="canonical"][href$="/contact.html"]) .say-hello-tab {
@@ -429,7 +429,7 @@ html:has(link[rel="canonical"][href$="/contact.html"]) .say-hello-tab {
   position: relative;
   border-radius: 3px;
   overflow: hidden;
-  border: 1px solid rgba(0, 0, 0, 0.06);
+  border: 1px solid rgba(0, 6, 61, 0.06);
   background: #fff;
   line-height: 0;
 }
@@ -562,9 +562,9 @@ html:has(link[rel="canonical"][href$="/contact.html"]) .say-hello-tab {
   font-family: inherit;
   font-size: 0.8125rem;
   letter-spacing: 0.04em;
-  color: #2b2b2a;
+  color: #00063d;
 }
-.price-tag .text-brand-gray { color: #2b2b2a; }
+.price-tag .text-brand-gray { color: #00063d; }
 @media (min-width: 1024px) {
   .price-tag-wrap:not(.price-tag-wrap--wide) { display: flex; flex-direction: column; }
   .price-tag-wrap:not(.price-tag-wrap--wide) .price-tag { flex: 1 1 auto; display: flex; flex-direction: column; }
@@ -620,47 +620,33 @@ img, video { border-radius: 3px; }
 /* Buttons, pills, text boxes and panels: 3px corners (Lian, 17 Dec 2026). True circles stay round. */
 .r3 { border-radius: 3px; }
 
-/* Buttons: lime marker stroke behind the words, on every button site-wide
-   (Lian, 17 Dec 2026). Not used on menus, EN/FR switch, arrows or tags. */
+/* Buttons: plain dark blue with a lime edge, on every button site-wide
+   (Lian, 24 Dec 2026; replaces the lime marker stroke). Not used on menus, EN/FR switch, arrows or tags. */
 .hl-btn {
-  position: relative;
-  isolation: isolate;
-  background: transparent !important;
-  border-color: transparent !important;
+  /* Dark blue with a lime edge, the same as the Say hello tab */
+  background: #00063d !important;
+  border: 2px solid #bff47b !important;
+  border-radius: 3px;
   box-shadow: none !important;
-  color: #010101 !important;
+  color: #fff !important;
   cursor: pointer;
   width: fit-content;
   max-width: 100%;
-  padding-left: 0.7em !important;
-  padding-right: 1.5em !important;
+  padding-left: 1.2em !important;
+  padding-right: 1.2em !important;
+  transition: background-color 150ms ease;
 }
-.hl-btn::before {
-  content: "";
-  position: absolute;
-  z-index: -1;
-  left: -0.7em;
-  right: -0.7em;
-  top: 4%;
-  bottom: 0;
-  background: url("../assets/ui/marker-stroke-lime.webp") center / 100% 100% no-repeat;
-  transform: rotate(-0.6deg);
-  transition: transform 180ms ease, left 180ms ease, right 180ms ease;
-  /* Flat finish, no shadow (Lian, 22 Dec 2026). */
-}
-.hl-btn:hover::before,
-.hl-btn:focus-visible::before {
-  left: -0.9em;
-  right: -1em;
-  transform: rotate(0deg);
+.hl-btn:hover,
+.hl-btn:focus-visible {
+  background: #050b55 !important;
 }
 .hl-btn:focus-visible {
-  outline: 2px solid #05e0e9;
+  outline: 2px solid #00063d;
   outline-offset: 3px;
 }
 
 /* Button size on English pages (Lian, 18 Dec 2026: "all buttons should be bigger").
-   Every marker button: 48px tall, 16px text on phone; 56px tall, 18px text from 640px wide.
+   Every button: 48px tall, 16px text on phone; 56px tall, 18px text from 640px wide.
    .hl-btn-lg (hero buttons: View case studies on Home and About, Get in touch on Refresh, Book a chat on Bespoke): 48/16 phone, 56/18 tablet, 64/20 desktop.
    .hl-btn-card (service and price card buttons): 52/17 phone, 64/20 from tablet.
    html[lang^="en"] makes these win over the Tailwind h-* and text-* classes on each button.
@@ -705,7 +691,7 @@ html[lang^="en"] .hl-btn.hl-btn-card { min-height: 52px; font-size: 17px; }
 .offer-quote figcaption {
   margin-top: 0.4rem;
   font-size: 13px;
-  color: #2b2b2a;
+  color: #00063d;
 }
 
 /* CLIENT NAMES BELT (English pages). Lian asked for the moving strip back, 22 Dec 2026.
@@ -739,7 +725,7 @@ html[lang^="en"] .clients-belt .marquee-track { width: max-content; animation: m
   border-radius: 3px;
   font-size: 16px;
   font-weight: 500;
-  color: #010101;
+  color: #00063d;
 }
 .menu-word:hover { text-decoration: underline; text-underline-offset: 4px; }
 .menu-word:focus-visible { outline: 2px solid #00063d; outline-offset: 2px; }
@@ -760,8 +746,7 @@ button.word-btn {
   font-weight: 500;
   line-height: 1.2;
 }
-button.arrow-btn.word-btn { color: #010101; }
 /* Photo viewer: pale background so the word reads on top of any photo */
-button.lb-btn.word-btn, button.lb-close.word-btn { background: rgba(255, 255, 255, 0.92); color: #010101; box-shadow: none; }
+button.lb-btn.word-btn, button.lb-close.word-btn { background: rgba(255, 255, 255, 0.92); color: #00063d; box-shadow: none; }
 .top-word { font-size: 16px; font-weight: 500; }
 .social-word { padding: 1rem 1.25rem; font-size: 16px; }
