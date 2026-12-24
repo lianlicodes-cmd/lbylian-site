@@ -497,15 +497,9 @@
 
       /* Airy, readable steps + tap targets (Dec 2026) */
       .spread > * { min-width: 0; }
-      /* Big pale box around each section, same look as the L by Lian case study */
-      .case-box {
-        margin: 0 auto 3rem;
-        padding: 1.75rem;
-        background: rgba(255, 255, 255, 0.6);
-        border: 2px solid rgba(191, 244, 123, 0.45);
-        border-radius: 3px;
-      }
-      @media (min-width: 768px) { .case-box { margin-bottom: 4rem; padding: 3rem; } }
+      /* Space between the pale section boxes (the box itself is .case-box in css/site.css) */
+      .case-box { margin: 0 auto 3rem; }
+      @media (min-width: 768px) { .case-box { margin-bottom: 4rem; } }
       #problem .spread > div > p, #problem .spread > div > ul,
       #immersive .spread > div > p, #story .spread > div > p,
       #proof .spread > div > p, #result .spread > div > p { max-width: 65ch; }

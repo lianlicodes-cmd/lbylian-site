@@ -402,6 +402,17 @@ html:has(link[rel="canonical"][href$="/contact.html"]) .say-hello-tab {
   display: none;
 }
 
+/* Big pale box around a section: Catriona case study, and the before/after slider on Home (EN + FR) */
+.case-box {
+  padding: 1.75rem;
+  background: rgba(255, 255, 255, 0.6);
+  border: 2px solid rgba(191, 244, 123, 0.45);
+  border-radius: 3px;
+}
+@media (min-width: 768px) {
+  .case-box { padding: 3rem; }
+}
+
 /* ============================================================
    BEFORE / AFTER SLIDER (homepage and Catriona case study)
    ============================================================ */
