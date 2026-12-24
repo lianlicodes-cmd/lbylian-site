@@ -85,7 +85,8 @@
       type="font/woff2"
       crossorigin
     />
-    <link rel="preload" as="image" href="assets/home-hero-catriona-website-as-is.webp" media="(min-width: 640px)" />
+    <link rel="preload" as="image" href="assets/home-hero-catriona-website-1920w.webp" media="(min-width: 1024px) and (min-aspect-ratio: 17/10)" />
+    <link rel="preload" as="image" href="assets/home-hero-catriona-website-as-is.webp" media="(min-width: 640px) and (max-width: 1023px), (min-width: 1024px) and (max-aspect-ratio: 1699/1000)" />
     <link rel="preload" as="image" href="assets/home-hero-catriona-website-phone.webp" media="(max-width: 639px)" />
     <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700&display=swap" onload="this.onload=null;this.rel='stylesheet'" />
     <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700&display=swap" /></noscript>
@@ -895,6 +896,7 @@
               <!-- Static hero fallback (SEO + LCP) -->
 
               <picture>
+                <source media="(min-width: 1024px) and (min-aspect-ratio: 17/10)" srcset="assets/home-hero-catriona-website-1920w.webp" />
                 <source media="(max-width: 639px)" srcset="assets/home-hero-catriona-website-phone.webp" />
          <img
   src="assets/home-hero-catriona-website-as-is.webp"
@@ -2227,6 +2229,7 @@
                 src: "assets/home-hero-catriona-website-as-is.webp",
                 alt: "Le site de Catriona Rowbotham Garden Design : son nom en blanc sur l'un de ses jardins.",
                 phoneSrc: "assets/home-hero-catriona-website-phone.webp", // her phone site, shown on phones
+                wide: { src: "assets/home-hero-catriona-website-1920w.webp", when: "(min-width: 1024px) and (min-aspect-ratio: 17/10)", top: "#1a2320" }, // sharper picture for wide desktop screens
                 cls: "hero-site-catriona",
                 top: "#10170e", // colour behind the menu on desktop, taken from the top of the picture
                 name: "Catriona Rowbotham, conceptrice de jardins",
@@ -2238,6 +2241,7 @@
                 src: "assets/home-hero-creative-cultivation-website-as-is.webp",
                 alt: "Le site de Creative Cultivation, du concepteur de jardins Will Tomson : un bassin naturel entouré de fleurs sauvages, vu du ciel.",
                 phoneSrc: "assets/home-hero-creative-cultivation-website-phone.webp", // his phone site, shown on phones
+                wide: { src: "assets/home-hero-creative-cultivation-website-1621w.webp", when: "(min-width: 1024px) and (min-aspect-ratio: 19/10)" },
                 cls: "hero-site-will",
                 top: "#2b3419",
                 name: "Will Tomson, Creative Cultivation",
@@ -2275,7 +2279,8 @@
       img.sizes = "100vw";
     }
     const onPhone = window.matchMedia("(max-width: 639px)").matches;
-              img.src = (onPhone && source.phoneSrc) || source.src;
+              const onWide = source.wide && window.matchMedia(source.wide.when).matches;
+              img.src = (onPhone && source.phoneSrc) || (onWide && source.wide.src) || source.src;
     img.alt = source.alt || "";
     img.loading = "eager";
     img.decoding = "async";
@@ -2307,7 +2312,9 @@
     const totalSlideDuration = slideDuration * speedFactor;
     const motionMs = motionDuration * speedFactor;
 
-    if (source.top) stage.parentElement.style.setProperty("--hero-top", source.top);
+    const useWide = source.wide && window.matchMedia(source.wide.when).matches;
+    const top = (useWide && source.wide.top) || source.top;
+    if (top) stage.parentElement.style.setProperty("--hero-top", top);
     const { wrap, img } = makeFrame(source);
     stage.innerHTML = "";
     stage.appendChild(wrap);

@@ -700,11 +700,9 @@ img, video { border-radius: 3px; }
   pointer-events: none;
   background: radial-gradient(ellipse closest-side, rgba(1, 1, 1, 0.5) 0%, rgba(1, 1, 1, 0.42) 50%, rgba(1, 1, 1, 0) 100%);
 }
-/* Home on phones: Catriona's slide has pale paving behind the link, so the patch is a little stronger on that slide only */
-@media (max-width: 639px) {
-  #heroStage:has(.hero-site-catriona) ~ .photo-link-shade--home::before {
-    background: radial-gradient(ellipse closest-side, rgba(1, 1, 1, 0.62) 0%, rgba(1, 1, 1, 0.56) 55%, rgba(1, 1, 1, 0) 100%);
-  }
+/* Home: Catriona's slide has pale paving and flowers behind the link, so the patch is a little stronger on that slide only */
+#heroStage:has(.hero-site-catriona) ~ .photo-link-shade--home::before {
+  background: radial-gradient(ellipse closest-side, rgba(1, 1, 1, 0.66) 0%, rgba(1, 1, 1, 0.6) 60%, rgba(1, 1, 1, 0) 100%);
 }
 
 /* One link size everywhere (Lian, 24 Dec 2026): every text link matches "View case studies" on the
