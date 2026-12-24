@@ -1234,7 +1234,7 @@
           <!-- SECTION: bespoke-hero | Full-width garden photo with the white headline on top -->
           <section class="mb-0">
             <div
-              class="relative w-full h-[46svh] sm:h-[54svh] md:h-[62svh] lg:h-[68svh] overflow-hidden"
+              class="relative w-full h-[60svh] md:h-[62svh] lg:h-[68svh] overflow-hidden"
             >
               <!-- FEATURE: bespoke-hero-image | Hero photo. Swap the file in assets/portfolio-images/ with a NEW file name -->
               <img
@@ -1251,21 +1251,23 @@
                 class="absolute inset-0 bg-[#010101]/40"
                 aria-hidden="true"
               ></div>
-              <div class="absolute inset-0 flex items-end pb-6 md:pb-10">
+              <div class="hero-text-shade absolute inset-0 flex items-start pt-6 md:pt-10">
                 <div class="edge-x w-full">
                   <div class="wrap mx-auto text-left">
                     <!-- FEATURE: bespoke-h1 | White headline: Bespoke websites for garden and landscape designers -->
                     <h1
-                      class="mr-auto max-w-4xl font-headline text-white leading-[1.05] tracking-[-0.02em] text-[clamp(1.75rem,5vw,3.75rem)]"
+                      class="mr-auto max-w-[20ch] font-headline text-white leading-[1.12] tracking-[-0.02em] text-[clamp(1.5rem,3vw,2.5rem)]"
                     >Bespoke websites for garden &amp; landscape designers</h1>
-                    <p class="mt-3 md:mt-4 mr-auto max-w-[34ch] text-white/85 text-base md:text-lg">
+                    <p class="mt-3 mr-auto max-w-[36ch] text-white text-base">
                       For garden and landscape designers, and studios with a
                       strong visual sensibility.
                     </p>
-                    <!-- FEATURE: bespoke-hero-button | Underlined text link under the hero intro, so there is a button on the first screen. Links to contact.html. Size: .hl-btn-lg (48px/16px phone, 56px/18px tablet, 64px/20px desktop) in css/site.css -->
-                    <a href="contact.html" class="hl-btn hl-btn-lg mt-5 md:mt-6 inline-flex items-center justify-center px-8 r3 text-brand-black leading-none whitespace-nowrap font-display active:translate-y-[1px] focus:outline-none transition">Book a chat</a>
                   </div>
                 </div>
+              </div>
+              <!-- FEATURE: bespoke-hero-button | Underlined text link ON the hero photo, bottom right. Same place and size (16px) as View case studies on the homepage (.photo-link-shade in css/site.css). Links to contact.html -->
+              <div class="photo-link-shade absolute right-6 bottom-5 sm:right-8 sm:bottom-8 lg:right-10 lg:bottom-10 z-30">
+                <a href="contact.html" class="hl-btn hl-btn-lg inline-flex items-center justify-center px-8 r3 text-brand-black leading-none whitespace-nowrap font-display active:translate-y-[1px] focus:outline-none transition">Book a chat</a>
               </div>
             </div>
           </section>
@@ -1293,7 +1295,6 @@
                   <!-- FEATURE: price-tag-bespoke | Bespoke Website price tag: garden metaphor line, what is included, price, quote, button -->
                   <div class="price-tag-wrap price-tag-wrap--wide">
                     <div class="price-tag">
-                      <span class="price-tag__slot" aria-hidden="true"></span>
                       <h3 class="font-display text-2xl font-semibold text-brand-black">
                         Bespoke Website
                       </h3>
@@ -1368,15 +1369,10 @@
                         Book a chat
                       </a>
                     </div>
-                    <svg class="price-tag__string" viewBox="0 0 12 95" preserveAspectRatio="none" aria-hidden="true" focusable="false">
-                      <path d="M6 0 L6 95" stroke="#cfc4af" stroke-width="5" stroke-linecap="round" />
-                      <path d="M6 0 L6 95" stroke="#e6ddcc" stroke-width="3.8" stroke-linecap="round" />
-                    </svg>
                   </div>
                   <!-- FEATURE: price-tag-brand-bespoke | Brand plus Bespoke price tag. Its id brand-bespoke lets links jump here (bespoke-websites.html#brand-bespoke) -->
                   <div class="price-tag-wrap price-tag-wrap--wide" id="brand-bespoke" style="scroll-margin-top:6rem">
                     <div class="price-tag">
-                      <span class="price-tag__slot" aria-hidden="true"></span>
                       <h3 class="font-display text-2xl font-semibold text-brand-black">
                         Brand + Bespoke
                       </h3>
@@ -1429,10 +1425,6 @@
                         Get in touch
                       </a>
                     </div>
-                    <svg class="price-tag__string" viewBox="0 0 12 95" preserveAspectRatio="none" aria-hidden="true" focusable="false">
-                      <path d="M6 0 L6 95" stroke="#cfc4af" stroke-width="5" stroke-linecap="round" />
-                      <path d="M6 0 L6 95" stroke="#e6ddcc" stroke-width="3.8" stroke-linecap="round" />
-                    </svg>
                   </div>
                 </div>
                 <p class="mt-12 md:mt-16 mx-auto max-w-2xl text-center font-display text-lg md:text-xl text-brand-black"><span class="bg-brand-accent px-1.5 py-0.5">A fixed price, in writing. No surprises.</span></p>

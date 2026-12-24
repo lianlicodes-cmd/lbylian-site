@@ -9,7 +9,7 @@
    - BUTTONS: .lime-button, .ghost-button, .hl-btn, .hl-btn-lg (words with a line underneath, no box, and sizes, near the end of this file)
    - MOVING STRIPS: .belt, .belt-set, .clients-band, .clients-belt, .client-pill (moving client names)
    - GALLERY CARDS: .hero-card, .gcard, .gmedia, .gcap
-   - PRICE TAGS: .price-tag, .price-tag-wrap, .price-tag__price, .price-tag__string
+   - PRICE TAGS: .price-tag, .price-tag-wrap, .price-tag__price
    - BACK-TO-TOP ARROW: phone position fix
    - WEBSITE CHECK BOX: .check-box (Home, Bespoke, Refresh, Aftercare)
    - SAY HELLO TAB: .say-hello-tab (side tab from the shared footer)
@@ -34,10 +34,6 @@
 @keyframes marquee { 0% { transform: translateX(0); } 100% { transform: translateX(-50%); } }
 
 .quote-mark { font-size: clamp(80px, 14vw, 180px); line-height: 0.6; opacity: 0.18; }
-
-.price-tag__slot { position: absolute; top: 1.15rem; left: 50%; width: 1.5rem; height: 0.55rem; margin-left: -0.75rem; border-radius: 999px; background: #ebe7dd; box-shadow: inset 0 1px 1.5px rgba(60, 52, 38, 0.35); }
-
-.price-tag__string { position: absolute; top: 0; left: 50%; width: 12px; height: 5.95rem; margin-left: -6px; overflow: visible; pointer-events: none; z-index: 2; -webkit-mask-image: linear-gradient(to bottom, transparent, #000 55%); mask-image: linear-gradient(to bottom, transparent, #000 55%); }
 
 .price-tag-wrap:nth-child(even):active .price-tag, .price-tag-wrap:nth-child(even):focus-within .price-tag { transform: translateY(-4px) rotate(1.2deg); }
 
@@ -208,8 +204,6 @@ html { background-color: #f1f2ec; }
         width: 100%;
         max-width: 20rem;
         margin-inline: auto;
-        padding-top: 4.5rem;
-        padding-bottom: 0;
       }
 
 .price-tag {
@@ -223,7 +217,7 @@ html { background-color: #f1f2ec; }
         z-index: 1;
         overflow: hidden;
         border-radius: 3px;
-        padding: 5.75rem 1.75rem 2.25rem;
+        padding: 2.25rem 1.75rem 2.25rem;
         font-variant-numeric: lining-nums;
         background-color: #fefefc;
         background-image: var(--paper-grain);
@@ -776,3 +770,17 @@ button.arrow-btn.word-btn, button.lb-btn.word-btn, button.lb-close.word-btn { co
 .lb-center .lb-shell { height: 100%; }
 .lb-nav { top: auto; bottom: 4px; justify-content: center; gap: 2rem; }
 .lb-nav .lb-btn { margin: 0; }
+
+/* Soft dark top-left corner behind the white heading on photo heroes
+   (Refresh, Bespoke, Aftercare, Garden Case Study), so it reads on any photo */
+.hero-text-shade {
+  background: radial-gradient(ellipse farthest-side at 0% 0%, rgba(1, 1, 1, 0.6) 0%, rgba(1, 1, 1, 0.45) 45%, rgba(1, 1, 1, 0) 100%);
+}
+/* Phones: the text fills the width, so shade the whole top of the photo */
+@media (max-width: 767px) {
+  .hero-text-shade { background: linear-gradient(to bottom, rgba(1, 1, 1, 0.6) 0%, rgba(1, 1, 1, 0.55) 50%, rgba(1, 1, 1, 0) 85%); }
+}
+/* Very small phones: keep the intro clear of the Say hello tab */
+@media (max-width: 359px) {
+  .hero-text-shade p { padding-right: 2.5rem; }
+}

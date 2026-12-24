@@ -156,7 +156,7 @@ Page title: Bespoke Websites: Garden & Landscape Designers | L by Lian
 | SECTION | `bespoke-hero` | Full-width garden photo with the white headline on top |
 | FEATURE | `bespoke-hero-image` | Hero photo. Swap the file in assets/portfolio-images/ with a NEW file name |
 | FEATURE | `bespoke-h1` | White headline: Bespoke websites for garden and landscape designers |
-| FEATURE | `bespoke-hero-button` | Underlined text link under the hero intro, so there is a button on the first screen. Links to contact.html. Size: .hl-btn-lg (48px/16px phone, 56px/18px tablet, 64px/20px desktop) in css/site.css |
+| FEATURE | `bespoke-hero-button` | Underlined text link ON the hero photo, bottom right. Same place and size (16px) as View case studies on the homepage (.photo-link-shade in css/site.css). Links to contact.html |
 | SECTION | `bespoke-offers` | Your work is already good intro and the two wide price tags (wide price tags, .price-tag-wrap plus the wide modifier class, in css/site.css) |
 | FEATURE | `bespoke-intro-heading` | Your work is already good. I make it easier to see. plus the three promises |
 | FEATURE | `price-tag-bespoke` | Bespoke Website price tag: garden metaphor line, what is included, price, quote, button |
@@ -496,7 +496,7 @@ Page title: Web Designer for Garden & Landscape Designers | L by Lian
 | FEATURE | `testimonial-text` | Box the quote text is put into by JS. Edit the quotes in the TESTIMONIALS script |
 | FEATURE | `testimonial-arrows` | The words Previous and Next (.arrow-btn, .word-btn, .quote-arrows in css/site.css) |
 | SECTION | `pricing` | Four ways to work together: four hanging price tags. One row on laptops, two by two on tablets and phones (phones hide the grey line and the quote to keep text at 16px). Styles: .price-tag, .price-tag-wrap in css/site.css |
-| FEATURE | `price-tag-refresh` | Website Refresh price tag. Price in .price-tag__price, string in .price-tag__string |
+| FEATURE | `price-tag-refresh` | Website Refresh price tag. Price in .price-tag__price |
 | FEATURE | `offer-quote-refresh` | Short client quote on the Refresh tag (.offer-quote in css/site.css) |
 | FEATURE | `price-button-refresh` | Underlined text link to website-refresh.html. Big card button: 64px, 20px text on desktop; 52px, 17px on phone (.hl-btn-card in css/site.css) |
 | FEATURE | `price-tag-bespoke` | Bespoke Website price tag |
@@ -724,7 +724,7 @@ Page title: Garden & Landscape Designer Website Redesign | L by Lian
 | SECTION | `refresh-hero` | Full-width photo grid with the white headline on top |
 | FEATURE | `refresh-hero-image` | Hero photo. Swap the file in assets/portfolio-images/ with a NEW file name |
 | FEATURE | `refresh-h1` | White headline: Squarespace website refresh, plus the short intro |
-| FEATURE | `refresh-hero-button` | Underlined text link under the hero intro, so there is a button on the first screen. Links to contact.html. Size: .hl-btn-lg (48px/16px phone, 56px/18px tablet, 64px/20px desktop) in css/site.css |
+| FEATURE | `refresh-hero-button` | Underlined text link ON the hero photo, bottom right. Same place and size (16px) as View case studies on the homepage (.photo-link-shade in css/site.css). Links to contact.html |
 | SECTION | `refresh-offers` | Not a rebuild. A Squarespace reset. and the two wide price tags (wide price tags, .price-tag-wrap plus the wide modifier class, in css/site.css) |
 | FEATURE | `price-tag-refresh` | Website Refresh price tag: garden metaphor line, what is included, price, quote, button |
 | FEATURE | `offer-quote-refresh` | Short client quote on the Refresh tag (.offer-quote) |
