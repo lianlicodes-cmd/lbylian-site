@@ -252,10 +252,9 @@ Page title: Catriona Rowbotham · Garden &amp; Landscape Designer Website
 | SECTION | `case-hero` | Full-width hero picture of Catriona site on an iMac |
 | FEATURE | `case-hero-image` | Hero picture. Swap with a NEW file name in assets/ |
 | FEATURE | `case-hero-button` | Underlined text link ON the hero photo, bottom right. Same place and size (16px) as View case studies on the homepage (.photo-link-shade in css/site.css). Links to contact.html |
-| SECTION | `case-title` | Headline and intro, plus the small pills |
+| SECTION | `case-title` | Headline and intro |
 | FEATURE | `case-h1` | Main headline: How Catriona Rowbotham website came to feel like her gardens |
-| FEATURE | `case-pills` | Small labels under the intro (.pill in the page style block) |
-| SECTION | `project-summary` | Project Summary box with lime border (border-brand-sulu) |
+| SECTION | `project-summary` | Project Summary box, same style as the L by Lian case study |
 | SECTION | `page-stepper` | Numbered steps 1 to 5 under the summary. When it scrolls off screen the sticky step bar appears in the header |
 | SECTION | `step-1-problem` | 1. The Problem, with the old website screenshot |
 | FEATURE | `problem-before-image` | Old website screenshot |

@@ -130,8 +130,6 @@ body.lb-open, body.menu-open { overflow: hidden; }
 
 .lede { font-size: clamp(1.05rem, 0.6vw + 1rem, 1.25rem); line-height: 1.7; color: #00063d; }
 
-.pill:hover, .pill:focus-visible { background: #bff47b; border-color: #bff47b; color: #00063d; transform: translateY(-1px); }
-
 body.stepper-mode #headerNav { opacity: 0; transform: translateY(-6px); pointer-events: none; }
 
 body.stepper-mode #headerStepper { opacity: 1; transform: translateY(0); pointer-events: auto; }
