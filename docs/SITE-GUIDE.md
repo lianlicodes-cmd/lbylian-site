@@ -113,7 +113,6 @@ The homepage, the two case studies and the French pages have their **own** heade
 
 - **Corners:** 3px on all images, videos, buttons, boxes and panels (`.r3`, `.img-corner`). Only true circles stay round (icons, dots, arrows).
 - **Buttons:** no boxes. Every button is dark blue words with a line underneath (on photos: white words, lime line). Add the class `hl-btn` to any new button. Not on menus, EN/FR, arrows or tags. **Button size** is set once in `css/site.css` for all English pages: 48px tall, 16px text on phone; 56px, 18px from tablet up. Add `hl-btn-lg` for the biggest buttons (hero View case studies on Home and About): 64px, 20px on desktop. The Contact Send button sets its own size in contact.html.
-- **Text grid (Home):** headings start on the left edge, text starts on the same second line as the big headline. Use `text-grid` around a heading and its text (`on-b` on the text), or `on-b-only` for a line with no heading. The styles are in the Home page style block.
 - **Colours** (set in `tailwind.config.js`):
 
 | Name | Colour | Used for | Tailwind class |
