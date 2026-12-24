@@ -656,31 +656,17 @@
                 >
               </nav>
 
-              <!-- FEATURE: shared-menu-button | Round burger button that opens the mobile menu on phones and tablets -->
+              <!-- FEATURE: shared-menu-button | The word Menu, opens the mobile menu on phones and tablets -->
               <div class="flex items-center gap-3 lg:hidden">
                 <button
                   id="menuBtn"
-                  class="inline-flex h-10 w-10 items-center justify-center rounded-full text-brand-accent hover:bg-brand-gray/10 focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-accent/50"
+                  class="menu-word"
                   aria-label="Open menu"
                   aria-controls="siteMenu"
                   aria-expanded="false"
                   type="button"
                 >
-                  <svg
-                    xmlns="http://www.w3.org/2000/svg"
-                    class="h-5 w-5"
-                    fill="none"
-                    viewBox="0 0 24 24"
-                    stroke="currentColor"
-                    stroke-width="2"
-                    aria-hidden="true"
-                  >
-                    <path
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                      d="M4 7h16M4 12h16M4 17h16"
-                    />
-                  </svg>
+                  Menu
                 </button>
               </div>
             </div>
@@ -698,7 +684,7 @@
           inert
         >
           <div class="flex h-full flex-col">
-            <!-- FEATURE: mobile-menu-top-bar | Logo and X close button at the top of the mobile menu | Shared menu: edit partials/menu-en.html, then run python3 tools/sync-chrome.py -->
+            <!-- FEATURE: mobile-menu-top-bar | The words Menu and Close at the top of the mobile menu | Shared menu: edit partials/menu-en.html, then run python3 tools/sync-chrome.py -->
             <div
               class="flex items-center justify-between p-4 border-b border-brand-accent/40"
             >
@@ -706,24 +692,10 @@
               <button
                 id="menuClose"
                 type="button"
-                class="p-2 rounded-full text-brand-accent hover:bg-brand-gray/10 focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-accent/40"
+                class="menu-word"
                 aria-label="Close menu"
               >
-                <svg
-                  xmlns="http://www.w3.org/2000/svg"
-                  class="h-6 w-6"
-                  fill="none"
-                  viewBox="0 0 24 24"
-                  stroke="currentColor"
-                  stroke-width="2"
-                  aria-hidden="true"
-                >
-                  <path
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                    d="M6 18L18 6M6 6l12 12"
-                  />
-                </svg>
+                Close
               </button>
             </div>
 

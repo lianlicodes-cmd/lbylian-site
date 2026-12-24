@@ -34,7 +34,7 @@ Kinds of label:
 | FEATURE | `shared-work-dropdown` | Desktop Work dropdown: case studies and galleries |
 | FEATURE | `shared-services-dropdown` | Desktop Services dropdown |
 | FEATURE | `language-toggle-desktop` | EN / FR pill. The FR link comes from FR_TWIN in tools/sync-chrome.py |
-| FEATURE | `language-toggle-and-menu-button-mobile` | EN / FR pill and burger button on phones and tablets |
+| FEATURE | `language-toggle-and-menu-button-mobile` | EN / FR pill and the word Menu on phones and tablets |
 
 ### partials/header-en.html
 
@@ -44,13 +44,13 @@ Kinds of label:
 | FEATURE | `shared-desktop-nav` | Desktop menu: Work, Services, About, Contact. Hidden under 1024px wide |
 | FEATURE | `shared-work-dropdown` | Desktop Work dropdown: case studies and galleries |
 | FEATURE | `shared-services-dropdown` | Desktop Services dropdown: Refresh, Bespoke, Aftercare and more |
-| FEATURE | `shared-menu-button` | Round burger button that opens the mobile menu on phones and tablets |
+| FEATURE | `shared-menu-button` | The word Menu, opens the mobile menu on phones and tablets |
 
 ### partials/menu-en.html
 
 | Label | Name | What it is |
 |---|---|---|
-| FEATURE | `mobile-menu-top-bar` | Logo and X close button at the top of the mobile menu |
+| FEATURE | `mobile-menu-top-bar` | The words Menu and Close at the top of the mobile menu |
 | FEATURE | `mobile-menu-links` | List of links in the mobile menu |
 | FEATURE | `mobile-work-list` | Work list, opens and closes when tapped |
 | FEATURE | `mobile-services-list` | Services list, opens and closes when tapped |
@@ -190,7 +190,7 @@ Page title: L by Lian Case Study · Garden &amp; Landscape Designer Websites
 | FEATURE | `case-desktop-nav` | Desktop menu (hidden under 1024px) |
 | FEATURE | `case-work-dropdown` | Desktop Work dropdown |
 | FEATURE | `case-services-dropdown` | Desktop Services dropdown |
-| FEATURE | `case-menu-button` | Burger button that opens the mobile menu |
+| FEATURE | `case-menu-button` | The word Menu, opens the mobile menu |
 | FEATURE | `sticky-step-bar` | Second header that appears on scroll with steps 1 to 5. Links jump to #before, #structure, #screens, #build-qa, #results |
 | FEATURE | `step-dot` | Round numbered dot with a lime border (.step-dot). Same style in the sticky bar and the page stepper |
 | SECTION | `case-mobile-menu` | Mobile menu panel (own copy on this page) |
@@ -241,7 +241,7 @@ Page title: Catriona Rowbotham · Garden &amp; Landscape Designer Website
 | FEATURE | `case-desktop-nav` | Desktop menu: Work, Services, About, Contact (hidden under 1024px) |
 | FEATURE | `case-work-dropdown` | Desktop Work dropdown |
 | FEATURE | `case-services-dropdown` | Desktop Services dropdown |
-| FEATURE | `case-menu-button` | Burger button that opens the mobile menu |
+| FEATURE | `case-menu-button` | The word Menu, opens the mobile menu |
 | FEATURE | `sticky-step-bar` | Second header that appears on scroll with numbered steps 1 to 5. Each link jumps to a section id (#problem, #immersive, #story, #proof, #result) |
 | SECTION | `case-mobile-menu` | Mobile menu panel (own copy on this page) |
 | FEATURE | `case-mobile-work-list` | Work list in the mobile menu |
@@ -462,9 +462,9 @@ Page title: Web Designer for Garden & Landscape Designers | L by Lian
 | FEATURE | `home-services-dropdown` | Desktop Services menu: Website Refresh, Bespoke Websites, Aftercare and more |
 | FEATURE | `home-language-toggle-desktop` | EN / FR pill on desktop. The lime one (bg-brand-sulu) is the current language |
 | FEATURE | `home-language-toggle-mobile` | EN / FR pill on phones and tablets |
-| FEATURE | `home-menu-button` | Round burger button that opens the mobile menu (phones and tablets). Script: menu JS at the bottom of this page |
+| FEATURE | `home-menu-button` | The word Menu, opens the mobile menu (phones and tablets). Script: menu JS at the bottom of this page |
 | SECTION | `home-mobile-menu` | Panel that slides in from the right on phones and tablets |
-| FEATURE | `home-menu-close` | X button inside the mobile menu |
+| FEATURE | `home-menu-close` | The word Close inside the mobile menu |
 | FEATURE | `home-mobile-work-list` | Work list in the mobile menu, opens and closes when tapped (#disclosureBtn / #disclosurePanel) |
 | FEATURE | `home-mobile-services-list` | Services list in the mobile menu, opens and closes when tapped |
 | FEATURE | `menu-overlay` | Dark see-through layer behind the open mobile menu. Tap it to close the menu |

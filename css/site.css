@@ -728,3 +728,20 @@ html[lang^="en"] .clients-belt .marquee-track { width: max-content; animation: m
 @media (max-width: 767px) {
   .price-tag__from, .offer-quote figcaption, .retouch-label, .check-box-note { font-size: 16px; }
 }
+
+/* MENU AND CLOSE WORDS (phones and tablets). Words instead of the three-line and X icons.
+   44px tall, so they are easy to tap. */
+.menu-word {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 0 0.5rem;
+  margin-right: -0.5rem;
+  border-radius: 3px;
+  font-size: 16px;
+  font-weight: 500;
+  color: #010101;
+}
+.menu-word:hover { text-decoration: underline; text-underline-offset: 4px; }
+.menu-word:focus-visible { outline: 2px solid #00063d; outline-offset: 2px; }
