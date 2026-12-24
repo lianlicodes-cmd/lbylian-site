@@ -249,9 +249,10 @@ Page title: Catriona Rowbotham · Garden &amp; Landscape Designer Website
 | FEATURE | `case-mobile-services-list` | Services list in the mobile menu |
 | FEATURE | `menu-overlay` | Dark see-through layer behind the open mobile menu. Tap it to close the menu |
 | SECTION | `main-content` | Everything between the header and the footer |
-| SECTION | `case-hero` | Full-width hero picture of Catriona site on an iMac |
-| FEATURE | `case-hero-image` | Hero picture. Swap with a NEW file name in assets/ |
+| SECTION | `case-hero` | Catriona's real website, full width, same pictures and size as her slide on the homepage (.home-hero-photo in css/site.css) |
+| FEATURE | `case-hero-image` | Hero picture: wide desktop, phone, then all other screens. Swap with NEW file names in assets/ |
 | FEATURE | `case-hero-button` | Underlined text link ON the hero photo, bottom right. Same place and size (16px) as View case studies on the homepage (.photo-link-shade in css/site.css). Links to contact.html |
+| FEATURE | `case-hero-credit` | Photo credit under the hero |
 | SECTION | `case-title` | Headline and intro |
 | FEATURE | `case-h1` | Main headline: How Catriona Rowbotham website came to feel like her gardens |
 | SECTION | `project-summary` | Project Summary box, same style as the L by Lian case study |
@@ -673,7 +674,9 @@ Page title: Case Studies: Websites for Garden &amp; Landscape Designers
 | FEATURE | `case-studies-h1` | Main headline |
 | SECTION | `case-study-cards` | Grid of four project cards (3px corners: .img-corner-sm in css/site.css) |
 | FEATURE | `card-creative-cultivation` | Creative Cultivation card: picture, title, short text, link |
+| FEATURE | `card-photo-credit` | Who took the photo on the card |
 | FEATURE | `card-catriona` | Catriona Rowbotham Garden Design card, links to her case study |
+| FEATURE | `card-photo-credit` | Who took the photo on the card |
 | FEATURE | `card-tag-button` | Small underlined label on the card (.hl-btn on a span) |
 | FEATURE | `card-l-by-lian` | L by Lian studio redesign card, links to case-study-l-by-lian.html |
 | FEATURE | `card-parisian-illustrator` | Parisian Illustrator concept card (Nelly) |

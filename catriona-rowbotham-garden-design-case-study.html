@@ -1044,25 +1044,33 @@
 
         <!-- SECTION: main-content | Everything between the header and the footer -->
         <main id="main">
-          <!-- SECTION: case-hero | Full-width hero picture of Catriona site on an iMac -->
-          <section class="relative overflow-hidden">
-            <figure class="relative w-full h-[60svh] sm:h-[70svh] md:h-[80svh] lg:h-[88svh] overflow-hidden">
-              <!-- FEATURE: case-hero-image | Hero picture. Swap with a NEW file name in assets/ -->
-              <img
-                id="gg-image"
-                src="assets/catriona-imac-hero-soft-v3-1090.webp" srcset="assets/catriona-imac-hero-soft-v3-400.webp 400w, assets/catriona-imac-hero-soft-v3-800.webp 800w, assets/catriona-imac-hero-soft-v3-1090.webp 1090w" sizes="100vw"
-                alt="Catriona Rowbotham’s new website on an iMac, opening on one of her gardens"
-                width="1090" height="771"
-                class="absolute inset-0 w-full h-full object-cover" style="object-position:62% 45%"
-                fetchpriority="high"
-                loading="eager"
-                decoding="async"
-              />
+          <!-- SECTION: case-hero | Catriona's real website, full width, same pictures and size as her slide on the homepage (.home-hero-photo in css/site.css) -->
+          <section class="home-hero hero-bleed">
+            <figure class="relative isolate w-full aspect-[527/770] max-h-[85svh] sm:aspect-auto sm:max-h-none sm:h-[70svh] md:h-[76svh] lg:h-[78svh] home-hero-photo overflow-hidden">
+              <!-- FEATURE: case-hero-image | Hero picture: wide desktop, phone, then all other screens. Swap with NEW file names in assets/ -->
+              <picture>
+                <source media="(min-width: 1024px) and (min-aspect-ratio: 17/10)" srcset="assets/home-hero-catriona-website-1920w.webp" />
+                <source media="(max-width: 639px)" srcset="assets/home-hero-catriona-website-phone.webp" />
+                <img
+                  id="gg-image"
+                  src="assets/home-hero-catriona-website-as-is.webp"
+                  alt="Catriona Rowbotham Garden Design's website: her name in white over one of her gardens."
+                  width="1392" height="858"
+                  class="hero-site-catriona absolute inset-0 w-full h-full object-cover"
+                  fetchpriority="high"
+                  loading="eager"
+                  decoding="async"
+                />
+              </picture>
               <!-- FEATURE: case-hero-button | Underlined text link ON the hero photo, bottom right. Same place and size (16px) as View case studies on the homepage (.photo-link-shade in css/site.css). Links to contact.html -->
-              <div class="photo-link-shade absolute right-6 bottom-5 sm:right-8 sm:bottom-8 lg:right-10 lg:bottom-10 z-10">
+              <div class="photo-link-shade photo-link-shade--strong absolute right-6 bottom-5 sm:right-8 sm:bottom-8 lg:right-10 lg:bottom-10 z-10">
                 <a href="contact.html" class="hl-btn hl-btn-lg inline-flex items-center justify-center px-8 r3 text-brand-black leading-none whitespace-nowrap font-display active:translate-y-[1px] focus:outline-none transition">Ask about your website</a>
               </div>
             </figure>
+            <!-- FEATURE: case-hero-credit | Photo credit under the hero -->
+            <div class="edge-x">
+              <p class="wrap mx-auto pt-4 text-base leading-snug text-brand-black">Her Squarespace website, refreshed. Photo: Lian Li.</p>
+            </div>
           </section>
 
           <!-- SECTION: case-title | Headline and intro -->

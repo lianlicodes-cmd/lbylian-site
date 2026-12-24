@@ -668,7 +668,8 @@ img, video { border-radius: 3px; }
   pointer-events: none;
   background: radial-gradient(ellipse closest-side, rgba(1, 1, 1, 0.5) 0%, rgba(1, 1, 1, 0.42) 50%, rgba(1, 1, 1, 0) 100%);
 }
-/* Home: Catriona's slide has pale paving and flowers behind the link, so the patch is a little stronger on that slide only */
+/* Home: Catriona's slide has pale paving and flowers behind the link, so the patch is a little stronger there. Her case study hero uses --strong */
+.photo-link-shade--strong::before,
 #heroStage:has(.hero-site-catriona) ~ .photo-link-shade--home::before {
   background: radial-gradient(ellipse closest-side, rgba(1, 1, 1, 0.66) 0%, rgba(1, 1, 1, 0.6) 60%, rgba(1, 1, 1, 0) 100%);
 }
