@@ -283,8 +283,8 @@ Page title: Catriona Rowbotham · Garden &amp; Landscape Designer Website
 | SECTION | `image-seo` | Image SEO and file preparation, with an alt text screenshot |
 | FEATURE | `image-seo-screenshot` | Screenshot of the alt text work |
 | SECTION | `catriona-quote` | Big centred client quote from Catriona |
-| SECTION | `step-5-result` | 5. The Result with four result boxes |
-| FEATURE | `result-boxes` | Four result boxes, big green numbers or words (text-brand-forest) |
+| SECTION | `step-5-result` | 5. The Result with four results |
+| FEATURE | `result-boxes` | Four results in plain text, big dark blue numbers or words |
 | SECTION | `photography-offer` | Do your photos tell your gardens story? box |
 | FEATURE | `photography-offer-button` | Underlined text link to collections-gardens.html |
 | SECTION | `related-work` | Related Work: two cards with arrows (.explore-grid, .card-media, .card-arrow) |

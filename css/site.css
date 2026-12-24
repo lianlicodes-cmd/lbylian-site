@@ -448,48 +448,42 @@ html:has(link[rel="canonical"][href$="/contact.html"]) .say-hello-tab {
   width: 26px;
   height: 26px;
   border-radius: 999px;
-  background: #55701c;
-  border: 3px solid #fff;
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25),
-    0 0 0 6px rgba(85, 112, 28, 0.18);
+  background: #bff47b;
+  border: 2px solid #00063d; /* dark blue edge, so the lime dot shows on any photo */
+  box-shadow: 0 2px 8px rgba(0, 6, 61, 0.3);
   cursor: ew-resize;
   transition: transform 0.15s ease, box-shadow 0.15s ease;
 }
 .retouch-range::-webkit-slider-thumb:hover {
   transform: scale(1.08);
-  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.35),
-    0 0 0 8px rgba(243, 112, 34, 0.35);
+  box-shadow: 0 2px 10px rgba(0, 6, 61, 0.45);
 }
 .retouch-range::-moz-range-thumb {
   width: 26px;
   height: 26px;
   border-radius: 999px;
-  background: #55701c;
-  border: 3px solid #fff;
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25),
-    0 0 0 6px rgba(85, 112, 28, 0.18);
+  background: #bff47b;
+  border: 2px solid #00063d; /* dark blue edge, so the lime dot shows on any photo */
+  box-shadow: 0 2px 8px rgba(0, 6, 61, 0.3);
   cursor: ew-resize;
 }
 .retouch-label {
   position: absolute;
   top: 14px;
-  padding: 0.45rem 0.75rem;
+  padding: 0.3rem 0.7rem;
   border-radius: 3px;
   font-size: 0.85rem;
   font-weight: 600;
   letter-spacing: 0.03em;
+  line-height: 1.2; /* the wrapper sets 0, which squashed the label */
   color: #fff;
-  backdrop-filter: blur(4px);
-  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.25);
-  border: 1px solid rgba(255, 255, 255, 0.35);
+  background: #00063d;
 }
 .retouch-label.before {
   left: 14px;
-  background: #b4490b;
 }
 .retouch-label.after {
   right: 14px;
-  background: #55701c;
 }
 .retouch-hint {
   position: absolute;

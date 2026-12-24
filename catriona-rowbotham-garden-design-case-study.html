@@ -252,35 +252,24 @@
         width: 100%;
         box-sizing: border-box;
         margin: 0;
-        margin-top: 0.5rem;
-        padding: 0.75rem 1rem;
-        background: #ffffff;
-        border-radius: 0 0 3px 3px;
-        display: flex;
-        align-items: center;
-        gap: 0.6rem;
+        margin-top: 0.75rem; /* plain text under the picture, no box */
+        line-height: 1.5;
       }
 
       .retouch-caption {
         width: 100%;
         box-sizing: border-box;
         margin: 0;
-        margin-top: 0.5rem;
-        padding: 0.75rem 1rem;
-        background: #ffffff;
-        border-top: 1px solid rgba(0, 6, 61, 0.08);
-        border-radius: 0 0 3px 3px;
+        margin-top: 0.75rem; /* plain text under the slider, no box */
         font-family: "Syne", system-ui, sans-serif;
         font-size: 0.95rem;
         color: #00063d;
       }
 
       .cap {
-        font-variant-caps: all-small-caps;
-        letter-spacing: 0.08em;
         color: #00063d;
-        font-size: 0.85rem;
-        flex-shrink: 0;
+        font-weight: 700;
+        margin-right: 0.35rem;
       }
 
       
@@ -1283,7 +1272,7 @@
               <div>
                 <p>Her portfolio gallery was re-ordered too, so the order, cropping and rhythm of the images show her range at a glance.</p>
                 <figure
-                  class="mt-5 border border-black/10 bg-white overflow-hidden img-corner"
+                  class="mt-5"
                 >
                   <!-- FEATURE: immersive-screenshot | Screenshot of the new garden page (.img-corner) -->
                   <img
@@ -1389,8 +1378,8 @@
                     />
                   </div>
 
-                  <span class="retouch-label before">Before: Phone</span>
-                  <span class="retouch-label after">After: Pro Shoot</span>
+                  <span class="retouch-label before">Before</span>
+                  <span class="retouch-label after">After</span>
 
                   <!-- FEATURE: photo-slider-handle | Drag handle (input type range, .retouch-range) -->
                   <input
@@ -1445,7 +1434,7 @@
                   the glass doors, keeping attention on the garden.
                 </p>
 
-                <div class="retouch-wrapper retouch-lg" data-retouch>
+                <div class="retouch-wrapper retouch-lg mt-6" data-retouch>
                   <!-- FEATURE: chairs-after-image | After retouch picture -->
                   <img
                     src="assets/05-modern-garden-facade-1600w.webp" srcset="assets/05-modern-garden-facade-800w.webp 800w, assets/05-modern-garden-facade-1600w.webp 1600w" sizes="(max-width: 900px) 100vw, 90vw"
@@ -1464,8 +1453,8 @@
                     />
                   </div>
 
-                  <span class="retouch-label before">Before: Original</span>
-                  <span class="retouch-label after">After: Retouched</span>
+                  <span class="retouch-label before">Before</span>
+                  <span class="retouch-label after">After</span>
 
                   <!-- FEATURE: chairs-slider-handle | Drag handle -->
                   <input
@@ -1525,9 +1514,9 @@
                   it relates to the page.
                 </p>
 
-                <div class="mt-4">
+                <div class="mt-8">
                   <div
-                    class="r3 border border-black/10 bg-white p-4"
+                    class="max-w-prose"
                   >
                     <p class="m-0 font-headline text-brand-black">
                       What we changed on this site
@@ -1567,7 +1556,7 @@
 
                 <!-- FEATURE: image-seo-screenshot | Screenshot of the alt text work -->
                 <figure
-                  class="mt-10 md:mt-14 border border-brand-accent bg-white p-3 img-corner"
+                  class="mt-10 md:mt-14"
                 >
                   <img
                     src="assets/image-seo-alt-text-implementation-catriona-rowbotham-1600w.webp" srcset="assets/image-seo-alt-text-implementation-catriona-rowbotham-800w.webp 800w, assets/image-seo-alt-text-implementation-catriona-rowbotham-1600w.webp 1600w" sizes="(max-width: 900px) 100vw, 90vw"
@@ -1611,7 +1600,7 @@
 
           <hr class="my-10 md:my-16 border-0 border-t border-brand-accent" />
 
-          <!-- SECTION: step-5-result | 5. The Result with four result boxes -->
+          <!-- SECTION: step-5-result | 5. The Result with four results -->
           <section class="edge-x scroll-mt-24" id="result">
             <div class="wrap mx-auto spread">
               <div>
@@ -1622,15 +1611,15 @@
                   Catriona's gardens, met her, and heard from her clients.
                 </p>
                 <p class="mt-6 text-brand-gray">In search, working alongside Catriona's SEO specialist, 99 Social:</p>
-                <!-- FEATURE: result-boxes | Four result boxes, big green numbers or words (text-brand-forest) -->
+                <!-- FEATURE: result-boxes | Four results in plain text, big dark blue numbers or words -->
                 <div
                   class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 mt-4"
                 >
                   <div
-                    class="r3 border border-black/10 bg-white p-4"
+                    class="py-2"
                   >
                     <p
-                      class="text-brand-forest text-[1.4rem] leading-[1.1] m-0 font-headline"
+                      class="text-brand-black text-[1.75rem] leading-[1.1] m-0 font-headline"
                     >
                       #1
                     </p>
@@ -1638,10 +1627,10 @@
                   </div>
 
                   <div
-                    class="r3 border border-black/10 bg-white p-4"
+                    class="py-2"
                   >
                     <p
-                      class="text-brand-forest text-[1.4rem] leading-[1.1] m-0 font-headline"
+                      class="text-brand-black text-[1.75rem] leading-[1.1] m-0 font-headline"
                     >
                       15+
                     </p>
@@ -1649,10 +1638,10 @@
                   </div>
 
                   <div
-                    class="r3 border border-black/10 bg-white p-4"
+                    class="py-2"
                   >
                     <p
-                      class="text-brand-forest text-[1.4rem] leading-[1.1] m-0 font-headline"
+                      class="text-brand-black text-[1.75rem] leading-[1.1] m-0 font-headline"
                     >
                       25+
                     </p>
@@ -1660,10 +1649,10 @@
                   </div>
 
                   <div
-                    class="r3 border border-black/10 bg-white p-4"
+                    class="py-2"
                   >
                     <p
-                      class="text-brand-forest text-[1.4rem] leading-[1.1] m-0 font-headline"
+                      class="text-brand-black text-[1.75rem] leading-[1.1] m-0 font-headline"
                     >
                       100%
                     </p>
@@ -1745,10 +1734,10 @@
                   aria-label="Browse case studies"
                 >
                   <div
-                    class="flex flex-col h-full ring-1 ring-black/10 overflow-hidden bg-white img-corner"
+                    class="flex flex-col h-full"
                   >
                     <div
-                      class="card-media-wrap relative aspect-[4/3] overflow-hidden"
+                      class="card-media-wrap relative aspect-[4/3] overflow-hidden img-corner"
                     >
                       <img
                         src="assets/will-tomson-garden-design-mockup.webp"
@@ -1775,7 +1764,7 @@
                       </span>
                     </div>
 
-                    <div class="p-3 flex flex-col flex-1">
+                    <div class="pt-3 flex flex-col flex-1">
                       <h3
                         class="text-brand-black text-[15px] font-light tracking-wide"
                       >
@@ -1796,10 +1785,10 @@
                   aria-label="Open French Riviera garden photography gallery"
                 >
                   <div
-                    class="flex flex-col h-full ring-1 ring-black/10 overflow-hidden bg-white img-corner"
+                    class="flex flex-col h-full"
                   >
                     <div
-                      class="card-media-wrap relative aspect-[4/3] overflow-hidden"
+                      class="card-media-wrap relative aspect-[4/3] overflow-hidden img-corner"
                     >
                       <img
                         src="assets/portfolio-images/ephrussi_de_rothchild_gardens_1112-1600w.webp" srcset="assets/portfolio-images/ephrussi_de_rothchild_gardens_1112-800w.webp 800w, assets/portfolio-images/ephrussi_de_rothchild_gardens_1112-1600w.webp 1600w" sizes="(max-width: 900px) 100vw, 50vw"
@@ -1819,7 +1808,7 @@
                       </span>
                     </div>
 
-                    <div class="p-3 flex flex-col flex-1">
+                    <div class="pt-3 flex flex-col flex-1">
                       <h3
                         class="text-brand-black text-[15px] font-light tracking-wide"
                       >
