@@ -681,6 +681,7 @@ Page title: Case Studies: Websites for Garden &amp; Landscape Designers
 | FEATURE | `card-l-by-lian` | L by Lian studio redesign card, links to case-study-l-by-lian.html |
 | FEATURE | `card-photo-credit` | Who took the photo on the card |
 | FEATURE | `card-parisian-illustrator` | Parisian Illustrator concept card (Nelly) |
+| FEATURE | `card-coming-soon` | Plain words, not a link: there is no page for this project yet |
 | SECTION | `also-photography` | Garden and landscape photography card, links to the galleries |
 | FEATURE | `card-gardens-photography` | Gardens collections and projects card (Giverny water lily image) |
 | FEATURE | `back-to-top` | The word Top in a lime circle bottom right, appears after scrolling. Script: js/back-to-top.js or the Back to top script below |
