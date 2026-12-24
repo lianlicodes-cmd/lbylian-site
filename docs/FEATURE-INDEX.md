@@ -128,7 +128,7 @@ Page title: Website Aftercare: Garden &amp; Landscape Designers | L by Lian
 |---|---|---|
 | FEATURE | `menu-overlay` | Dark see-through layer behind the open mobile menu. Tap it to close the menu |
 | SECTION | `main-content` | Everything between the header and the footer |
-| SECTION | `aftercare-hero` | Full-width photo grid with the white headline |
+| SECTION | `aftercare-hero` | Full-width garden photo with the white headline |
 | FEATURE | `aftercare-hero-image` | Hero photo. Swap the file in assets/portfolio-images/ with a NEW file name |
 | FEATURE | `aftercare-h1` | White headline: Aftercare, website maintenance for garden and landscape designers |
 | FEATURE | `aftercare-hero-button` | Underlined text link ON the hero photo, bottom right. Same place and size (16px) as View case studies on the homepage (.photo-link-shade in css/site.css). Links to contact.html |
@@ -724,7 +724,7 @@ Page title: Garden & Landscape Designer Website Redesign | L by Lian
 |---|---|---|
 | FEATURE | `menu-overlay` | Dark see-through layer behind the open mobile menu. Tap it to close the menu |
 | SECTION | `main-content` | Everything between the header and the footer |
-| SECTION | `refresh-hero` | Full-width photo grid with the white headline on top |
+| SECTION | `refresh-hero` | Full-width garden photo with the white headline on top |
 | FEATURE | `refresh-hero-image` | Hero photo. Swap the file in assets/portfolio-images/ with a NEW file name |
 | FEATURE | `refresh-h1` | White headline: Squarespace website refresh, plus the short intro |
 | FEATURE | `refresh-hero-button` | Underlined text link ON the hero photo, bottom right. Same place and size (16px) as View case studies on the homepage (.photo-link-shade in css/site.css). Links to contact.html |
