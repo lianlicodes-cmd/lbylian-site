@@ -199,8 +199,9 @@ Page title: L by Lian Case Study · Garden &amp; Landscape Designer Websites
 | FEATURE | `case-mobile-services-list` | Services list in the mobile menu |
 | FEATURE | `menu-overlay` | Dark see-through layer behind the open mobile menu. Tap it to close the menu |
 | SECTION | `main-content` | Everything between the header and the footer |
-| SECTION | `case-hero-video` | Full-width, edge-to-edge looping video of the L by Lian homepage, same size and square corners as the homepage hero (Height: h-[60svh] to lg:h-[88svh], .hero-bleed in css/site.css). Fades in when ready (HERO video script at the bottom) |
-| FEATURE | `case-hero-video` | The hero video. Swap with a NEW file name in assets/ |
+| SECTION | `case-hero` | The L by Lian website, full width, same size as the homepage hero (.home-hero-photo in css/site.css). The real menu sits right above, so the pictures leave the menu out |
+| FEATURE | `case-hero-image` | Hero picture: phone, tablet, wide desktop, then laptop. Swap with NEW file names in assets/ |
+| FEATURE | `case-hero-credit` | Photo credit under the hero |
 | SECTION | `case-title` | Green arrow and headline |
 | FEATURE | `green-arrow-case-study` | Big lime triangle beside the headline, same as the homepage green arrow. Desktop and tablet only |
 | FEATURE | `case-h1` | Main headline: How L by Lian rebuilt its own website |
@@ -229,7 +230,6 @@ Page title: L by Lian Case Study · Garden &amp; Landscape Designer Websites
 | SECTION | `footer-wrapper` | Holds the shared footer below. Edit partials/footer-en.html, not here |
 | FEATURE | `back-to-top` | The word Top in a lime circle bottom right, appears after scrolling. Script: js/back-to-top.js or the Back to top script below |
 | SCRIPT | `menu-stepper-lightbox` | Footer year, mobile menu, dropdowns, sticky step bar, lightbox, back to top |
-| SCRIPT | `hero-video-fade` | Fades the hero video in once it is ready |
 
 ### catriona-rowbotham-garden-design-case-study.html
 
@@ -679,6 +679,7 @@ Page title: Case Studies: Websites for Garden &amp; Landscape Designers
 | FEATURE | `card-photo-credit` | Who took the photo on the card |
 | FEATURE | `card-tag-button` | Small underlined label on the card (.hl-btn on a span) |
 | FEATURE | `card-l-by-lian` | L by Lian studio redesign card, links to case-study-l-by-lian.html |
+| FEATURE | `card-photo-credit` | Who took the photo on the card |
 | FEATURE | `card-parisian-illustrator` | Parisian Illustrator concept card (Nelly) |
 | SECTION | `also-photography` | Garden and landscape photography card, links to the galleries |
 | FEATURE | `card-gardens-photography` | Gardens collections and projects card (Giverny water lily image) |

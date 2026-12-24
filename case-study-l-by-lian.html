@@ -872,32 +872,28 @@
         <!-- SECTION: main-content | Everything between the header and the footer -->
         <main id="main" class="relative z-10">
           <!-- ==================== HERO ==================== -->
-          <!-- SECTION: case-hero-video | Full-width, edge-to-edge looping video of the L by Lian homepage, same size and square corners as the homepage hero (Height: h-[60svh] to lg:h-[88svh], .hero-bleed in css/site.css). Fades in when ready (HERO video script at the bottom) -->
-          <section class="mb-0">
-            <div
-              class="hero-bleed relative w-full h-[60svh] sm:h-[70svh] md:h-[80svh] lg:h-[88svh] overflow-hidden bg-black"
-            >
-              <p class="sr-only" id="caseHeroDesc">
-                Looping video of the L by Lian homepage, showing website mockups on a desktop screen and an iPad in garden-filled rooms.
-              </p>
-
-              <!-- FEATURE: case-hero-video | The hero video. Swap with a NEW file name in assets/ -->
-              <video
-                id="caseHeroVideo"
-                class="absolute inset-0 block w-full h-full object-cover object-center opacity-0 transition-opacity duration-500 bg-black [transform:translateZ(0)] [backface-visibility:hidden]"
-                autoplay
-                muted
-                loop
-                playsinline
-                preload="metadata"
-                poster="assets/l-by-lian-website-homepage-mockups-poster.webp"
-                aria-describedby="caseHeroDesc"
-              >
-                <source
-                  src="assets/l-by-lian-website-homepage-mockups-loop.mp4"
-                  type="video/mp4"
+          <!-- SECTION: case-hero | The L by Lian website, full width, same size as the homepage hero (.home-hero-photo in css/site.css). The real menu sits right above, so the pictures leave the menu out -->
+          <section class="home-hero hero-bleed">
+            <figure class="relative isolate w-full aspect-[527/770] max-h-[85svh] sm:aspect-auto sm:max-h-none sm:h-[70svh] md:h-[76svh] lg:h-[78svh] home-hero-photo overflow-hidden">
+              <!-- FEATURE: case-hero-image | Hero picture: phone, tablet, wide desktop, then laptop. Swap with NEW file names in assets/ -->
+              <picture>
+                <source media="(max-width: 639px)" srcset="assets/l-by-lian-website-hero-780w.webp" />
+                <source media="(max-width: 1023px)" srcset="assets/l-by-lian-website-hero-1230w.webp" />
+                <source media="(min-aspect-ratio: 17/10)" srcset="assets/l-by-lian-website-hero-2400w.webp" />
+                <img
+                  src="assets/l-by-lian-website-hero-1800w.webp"
+                  alt="The Squarespace website refresh page on the L by Lian website: white words over ferns and pink flowers in a London garden."
+                  width="1800" height="1110"
+                  class="absolute inset-0 w-full h-full object-cover object-left-top"
+                  fetchpriority="high"
+                  loading="eager"
+                  decoding="async"
                 />
-              </video>
+              </picture>
+            </figure>
+            <!-- FEATURE: case-hero-credit | Photo credit under the hero -->
+            <div class="edge-x">
+              <p class="wrap mx-auto pt-4 text-base leading-snug text-brand-black">The L by Lian website. Photo: Lian Li.</p>
             </div>
           </section>
 
@@ -2306,32 +2302,6 @@
       })();
     </script>
 
-    <!-- SCRIPT: hero-video-fade | Fades the hero video in once it is ready -->
-    <script>
-      // HERO video: fade in once it can render a frame
-      (function () {
-        const v = document.getElementById("caseHeroVideo");
-        if (!v) return;
-
-        const show = () => v.classList.add("opacity-100");
-
-        v.addEventListener("loadeddata", show, { once: true });
-        v.addEventListener("canplay", show, { once: true });
-
-        if (v.readyState >= 2) show();
-
-        const reduceMotion = window.matchMedia(
-          "(prefers-reduced-motion: reduce)"
-        ).matches;
-
-        if (reduceMotion) {
-          v.pause();
-          v.removeAttribute("autoplay");
-          v.controls = true;
-          show();
-        }
-      })();
-    </script>
 
 
     
