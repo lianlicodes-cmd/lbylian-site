@@ -102,7 +102,7 @@
    ============================================================ */
 
       :root {
-        --frame: 2mm;
+        --frame: 1mm;
       }
 
       body.overflow-hidden {
@@ -930,7 +930,7 @@
         <!-- SECTION: main-content | Everything between the header and the footer -->
         <main id="main">
           <!-- HERO -->
-          <!-- SECTION: home-hero | Big slideshow at the top with the View case studies link | Laptops and desktops: fills the screen inside the lime line, with a brand dark blue strip behind the menu (.home-hero-photo in css/site.css). Phone: same shape as a phone screenshot. Tablet: sm:h-[70svh] md:h-[76svh] -->
+          <!-- SECTION: home-hero | Big slideshow at the top with the View case studies link | Laptops and desktops: fills the screen inside the lime line (.home-hero-photo in css/site.css). Phone: same shape as a phone screenshot. Tablet: sm:h-[70svh] md:h-[76svh] -->
           <section class="home-hero mb-0">
             <div
               class="relative isolate w-full aspect-[527/770] max-h-[85svh] sm:aspect-auto sm:max-h-none sm:h-[70svh] md:h-[76svh] lg:h-[78svh] home-hero-photo overflow-hidden"
@@ -2019,16 +2019,6 @@
         </script>
 
         <!-- BACK TO TOP -->
-        <!-- SCRIPT: menu-over-photo | Desktop only: at the very top of the page the menu has white words on a dark blue strip. Once you scroll it goes back to normal. Look: .menu-over-photo in css/site.css -->
-        <script>
-          (function () {
-            const root = document.documentElement;
-            const set = () => root.classList.toggle("menu-over-photo", window.scrollY < 8);
-            set();
-            window.addEventListener("scroll", set, { passive: true });
-          })();
-        </script>
-
         <!-- SCRIPT: back-to-top | Shows the back-to-top arrow after 400px of scrolling -->
         <script>
           (function () {

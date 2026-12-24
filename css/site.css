@@ -413,32 +413,10 @@ html:has(link[rel="canonical"][href$="/contact.html"]) .say-hello-tab {
 .hero-site-will { object-position: 36% 0; }
 @media (max-width: 639px) { .hero-site-catriona, .hero-site-will { object-position: 50% 0; } }
 
-/* Home hero on laptops and desktops: fills the screen inside the lime line (top and left stay visible).
+/* Home hero on laptops and desktops: fills the screen under the menu bar, inside the lime line.
    Client name and line sit just below it. */
 @media (min-width: 1024px) and (orientation: landscape) {
-  /* The photo area starts just under the top lime line, behind the menu, and fills the whole screen.
-     The client website itself starts under the menu, so the two menus never sit on top of each other. */
-  .home-hero .home-hero-photo {
-    --bar: 5rem;
-    height: calc(100svh - var(--frame));
-    min-height: 34rem;
-    margin-top: calc(-1 * var(--bar));
-    background: #00063d; /* the strip behind the menu: brand dark blue on every slide */
-  }
-  .home-hero-photo .dot-grid { display: none; }
-  .home-hero-photo > #heroStage,
-  .home-hero-photo > picture > img { top: var(--bar); height: calc(100% - var(--bar)); }
-  /* Solid once you scroll, so the strip and photo never tint the menu */
-  html:has(.home-hero):not(.menu-over-photo) header.sticky { background: #f7f8f4; -webkit-backdrop-filter: none; backdrop-filter: none; }
-  /* Menu at the top of the page: see-through, white words. Drop-down lists keep their white box and dark words. */
-  .menu-over-photo header { background: transparent; -webkit-backdrop-filter: none; backdrop-filter: none; }
-  .menu-over-photo header a[aria-label="L by Lian"] > :is(svg, span),
-  .menu-over-photo header nav > a,
-  .menu-over-photo header nav > .group > button,
-  .menu-over-photo header nav > .group > button svg { color: #fff; }
-  .menu-over-photo header nav > a:hover,
-  .menu-over-photo header nav > .group > button:hover { color: #bff47b; }
-  .menu-over-photo header nav > div[class*="border-brand-accent"] { background: #fff; }
+  .home-hero .home-hero-photo { height: calc(100svh - 5rem - var(--frame)); min-height: 30rem; }
 }
 
 /* White space between Home sections (EN + FR). Change --home-gap once to open up or tighten the whole page. */
