@@ -104,7 +104,7 @@ Page title: About Lian · Garden & Landscape Web Designer, Sheffield
 | SECTION | `main-content` | Everything between the header and the footer |
 | SECTION | `about-hero-video` | Full-width, edge-to-edge looping studio video at the top with the View case studies button (.hero-bleed, .hero-16x9 in css/site.css) |
 | FEATURE | `about-hero-video` | Studio video of Lian. Swap the file in assets/ with a NEW file name and update src and poster |
-| FEATURE | `about-case-studies-button` | Underlined text link ON the hero video, bottom right, View case studies. Size: 48px tall, 16px text on phone; 56px, 18px on tablet; 64px, 20px on desktop (.hl-btn-lg in css/site.css). Position: absolute right-3 bottom-3 on phone (tighter than the homepage so it stays off Lian's hands), sm:right-8 sm:bottom-8, lg:right-10 lg:bottom-10. Style: .hl-btn in css/site.css |
+| FEATURE | `about-case-studies-button` | Underlined text link ON the hero video, bottom right, View case studies. Size: 16px text on every screen (.photo-link-shade in css/site.css). Position: absolute right-3 bottom-3 on phone (tighter than the homepage so it stays off Lian's hands), sm:right-8 sm:bottom-8, lg:right-10 lg:bottom-10. Style: .hl-btn in css/site.css |
 | SECTION | `about-intro` | Headline Fresh. Artful. Authentic. and the intro text |
 | FEATURE | `about-h1` | Main headline (.font-headline) |
 | FEATURE | `about-credentials` | Small line of facts: 20+ years, Paris and London, Gardens Illustrated, Sheffield |
@@ -473,7 +473,7 @@ Page title: Web Designer for Garden & Landscape Designers | L by Lian
 | FEATURE | `hero-dot-grid` | Faint dotted background behind the hero while the image loads (.dot-grid in the page style block) |
 | FEATURE | `hero-image` | First hero picture (iMac showing Catriona site). Shows instantly, then the slideshow takes over. Swap file in assets/ with a NEW file name |
 | FEATURE | `hero-slideshow` | Empty box the hero slideshow script fills with slides. Script: Hero slideshow, near the bottom of this page |
-| FEATURE | `hero-case-studies-button` | Underlined text link ON the hero slideshow, bottom right, View case studies. Size: 48px tall, 16px text on phone; 56px, 18px on tablet; 64px, 20px on desktop (.hl-btn-lg in css/site.css). Position: absolute right-6 bottom-5 (sm:right-8 sm:bottom-8, lg:right-10 lg:bottom-10). Style: .hl-btn in css/site.css |
+| FEATURE | `hero-case-studies-button` | Underlined text link ON the hero slideshow, bottom right, View case studies. Size: 16px text on every screen (.photo-link-shade in css/site.css). Position: absolute right-6 bottom-5 (sm:right-8 sm:bottom-8, lg:right-10 lg:bottom-10). Style: .hl-btn in css/site.css |
 | SECTION | `home-headline` | Big headline band: green arrow, Your work is already good, subline, three promises |
 | FEATURE | `green-arrow` | Big lime triangle pointing at the headline. Desktop and tablet only (hidden md:block). Colour text-brand-sulu (lime #bff47b). Size md:w-[160px] lg:w-[200px] xl:w-[240px] |
 | FEATURE | `home-h1` | Main headline. The hidden sr-only words are for Google and screen readers only. Font: .font-headline and .poster |

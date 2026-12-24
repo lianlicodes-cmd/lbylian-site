@@ -645,6 +645,8 @@ img, video { border-radius: 3px; }
   color: #fff !important;
   text-decoration-color: #bff47b !important;
 }
+/* View case studies on the Home and About heroes: 16px on every screen (Lian, 24 Dec 2026: "too big") */
+html[lang^="en"] .photo-link-shade .hl-btn.hl-btn-lg { font-size: 16px; font-weight: 500; min-height: 44px; }
 /* Soft dark corner behind the words, so they read on any slide (Home and About heroes) */
 .photo-link-shade::before {
   content: "";
