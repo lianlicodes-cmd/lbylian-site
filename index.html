@@ -2295,9 +2295,10 @@
             // FEATURE: hero-shutter | How each new photo opens over the last one. The slideshow takes turns through this list. Words you can use: "middle", "down", "across"
             const shutters = ["middle", "down"];
 
-            // Timing in milliseconds: how long each photo stays, and how long the shutter takes
-            const holdDuration = 4800;
-            const shutterDuration = 500;
+            // Timing in milliseconds (1000 = 1 second)
+            const firstHold = 2000; // how long the very first photo stays
+            const holdDuration = 3500; // how long every other photo stays
+            const shutterDuration = 350; // how long the shutter takes
 
             // Where each shutter starts: inset(top right bottom left). It always ends fully open
             const shutterStart = {
@@ -2384,7 +2385,7 @@
                 const startClip = shutterStart[shutters[turn++ % shutters.length]];
                 const anim = frame.animate(
                   [{ clipPath: startClip }, { clipPath: "inset(0 0 0 0)" }],
-                  { duration: shutterDuration, easing: "cubic-bezier(.76,0,.24,1)" }
+                  { duration: shutterDuration, easing: "cubic-bezier(.2,.7,.3,1)" }
                 );
                 stage.appendChild(frame);
                 setTimeout(changeWords, shutterDuration / 2);
@@ -2397,6 +2398,7 @@
             }
 
             (async () => {
+              const started = wait(firstHold); // the clock starts now, not after the photos load
               // First slide: same photo as the one already on the page, so it goes in without the shutter
               const first = await loadFrame(slides[0]);
               if (first) await showFrame(first, slides[0], false);
@@ -2404,7 +2406,7 @@
               for (let i = 1; ; i++) {
                 const slide = slides[i % slides.length];
                 // Load the next photo while the current one is on screen
-                const [frame] = await Promise.all([loadFrame(slide), wait(holdDuration)]);
+                const [frame] = await Promise.all([loadFrame(slide), i === 1 ? started : wait(holdDuration)]);
                 while (document.visibilityState === "hidden") await wait(1000);
                 if (frame) await showFrame(frame, slide, true);
               }
