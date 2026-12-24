@@ -112,15 +112,15 @@ The homepage, the two case studies and the French pages have their **own** heade
 ## 4. Design rules
 
 - **Corners:** 3px on all images, videos, buttons, boxes and panels (`.r3`, `.img-corner`). Only true circles stay round (icons, dots, arrows).
-- **Buttons:** every button is plain dark blue with white words and a thin lime edge, like the Say hello tab. Add the class `hl-btn` to any new button. Not on menus, EN/FR, arrows or tags. **Button size** is set once in `css/site.css` for all English pages: 48px tall, 16px text on phone; 56px, 18px from tablet up. Add `hl-btn-lg` for the biggest buttons (hero View case studies on Home and About): 64px, 20px on desktop. The Contact Send button sets its own size in contact.html.
+- **Buttons:** no boxes. Every button is dark blue words with a line underneath (on photos: white words, lime line). Add the class `hl-btn` to any new button. Not on menus, EN/FR, arrows or tags. **Button size** is set once in `css/site.css` for all English pages: 48px tall, 16px text on phone; 56px, 18px from tablet up. Add `hl-btn-lg` for the biggest buttons (hero View case studies on Home and About): 64px, 20px on desktop. The Contact Send button sets its own size in contact.html.
 - **Colours** (set in `tailwind.config.js`):
 
 | Name | Colour | Used for | Tailwind class |
 |---|---|---|---|
-| Lime (sulu) | `#bff47b` | Green arrow, thin lines, button edges, highlights | `bg-brand-sulu`, `text-brand-sulu` |
+| Lime (sulu) | `#bff47b` | Green arrow, thin lines, highlights | `bg-brand-sulu`, `text-brand-sulu` |
 | Accent (same lime) | `#bff47b` | Thin lines, footer line | `text-brand-accent`, `border-brand-accent` |
 | Secondary text (same dark blue) | `#00063d` | All secondary text. **No lighter grey anywhere.** | `text-brand-gray` |
-| Dark blue | `#00063d` | Main text, logo, buttons | `text-brand-black` |
+| Dark blue | `#00063d` | Main text, logo, buttons and their lines | `text-brand-black` |
 | Carrara (paper) | `#f1f2ec` | Page background | `bg-brand-carrara` |
 | Forest | `#55701c` | Result numbers on the Catriona case study | `text-brand-forest` |
 | Navy | `#00063d` | Contact form labels and thank-you text | written as `#00063d` in the contact.html style block |

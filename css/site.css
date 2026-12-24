@@ -6,7 +6,7 @@
    - HEADLINES: .poster (big homepage headline size), .hd1, .hd2
    - GREEN ARROW / TRIANGLE: .cta-triangle (the big arrow itself is an svg in each page)
    - TESTIMONIAL ARROWS: .quote-arrows, .arrow-btn
-   - BUTTONS: .lime-button, .ghost-button, .hl-btn, .hl-btn-lg (plain dark blue buttons and button sizes, near the end of this file)
+   - BUTTONS: .lime-button, .ghost-button, .hl-btn, .hl-btn-lg (words with a line underneath, no box, and sizes, near the end of this file)
    - MOVING STRIPS: .belt, .belt-set, .clients-band, .clients-belt, .client-pill (moving client names)
    - GALLERY CARDS: .hero-card, .gcard, .gmedia, .gcap
    - PRICE TAGS: .price-tag, .price-tag-wrap, .price-tag__price, .price-tag__string
@@ -56,12 +56,6 @@
 #quotes figure { padding-bottom: clamp(3.5rem, 6vw, 4.5rem); }
 
 .quote-arrows > * { pointer-events: auto; display: flex; gap: 0.75rem; align-items: center; }
-
-.arrow-btn { width: 44px; height: 44px; border-radius: 3px; display: inline-flex; align-items: center; justify-content: center; background: #00063d; border: 2px solid #bff47b; color: #fff; transition: transform 120ms ease-out, background-color 120ms ease-out; }
-
-.arrow-btn:hover { background: #050b55; transform: translateY(-1px); }
-
-.arrow-btn:active { transform: translateY(0); }
 
 .arrow-btn:focus-visible { outline: 3px solid #00063d; outline-offset: 3px; }
 
@@ -620,29 +614,49 @@ img, video { border-radius: 3px; }
 /* Buttons, pills, text boxes and panels: 3px corners (Lian, 17 Dec 2026). True circles stay round. */
 .r3 { border-radius: 3px; }
 
-/* Buttons: plain dark blue with a lime edge, on every button site-wide
-   (Lian, 24 Dec 2026; replaces the lime marker stroke). Not used on menus, EN/FR switch, arrows or tags. */
+/* Buttons: no box. Words with a line underneath, on every button site-wide
+   (Lian, 24 Dec 2026). The class is still called .hl-btn. */
 .hl-btn {
-  /* Dark blue with a lime edge, the same as the Say hello tab */
-  background: #00063d !important;
-  border: 2px solid #bff47b !important;
-  border-radius: 3px;
+  background: transparent !important;
+  border: 0 !important;
+  border-radius: 0 !important;
   box-shadow: none !important;
-  color: #fff !important;
+  color: #00063d !important;
   cursor: pointer;
   width: fit-content;
   max-width: 100%;
-  padding-left: 1.2em !important;
-  padding-right: 1.2em !important;
-  transition: background-color 150ms ease;
+  min-height: 44px; /* easy to tap */
+  min-width: 0 !important;
+  padding-left: 0 !important;
+  padding-right: 0 !important;
+  font-weight: 600;
+  text-decoration: underline !important;
+  text-decoration-color: #00063d !important; /* lime is too pale to see on the paper background (1.1:1) */
+  text-decoration-thickness: 2px !important;
+  text-underline-offset: 0.35em !important;
 }
-.hl-btn:hover,
+.hl-btn:hover { text-decoration-thickness: 4px !important; }
 .hl-btn:focus-visible {
-  background: #050b55 !important;
-}
-.hl-btn:focus-visible {
-  outline: 2px solid #00063d;
+  outline: 2px solid currentColor;
   outline-offset: 3px;
+}
+/* On top of photos: white words, lime line */
+.hl-btn.hl-btn-lg {
+  color: #fff !important;
+  text-decoration-color: #bff47b !important;
+}
+/* Soft dark corner behind the words, so they read on any slide (Home and About heroes) */
+.photo-link-shade::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  right: -3rem;
+  bottom: -3rem;
+  width: 30rem;
+  max-width: 100vw;
+  height: 13rem;
+  pointer-events: none;
+  background: radial-gradient(ellipse farthest-side at 62% 62%, rgba(1, 1, 1, 0.78) 0%, rgba(1, 1, 1, 0.7) 45%, rgba(1, 1, 1, 0) 100%);
 }
 
 /* Button size on English pages (Lian, 18 Dec 2026: "all buttons should be bigger").
@@ -746,7 +760,23 @@ button.word-btn {
   font-weight: 500;
   line-height: 1.2;
 }
-/* Photo viewer: pale background so the word reads on top of any photo */
-button.lb-btn.word-btn, button.lb-close.word-btn { background: rgba(255, 255, 255, 0.92); color: #00063d; box-shadow: none; }
+button.word-btn {
+  background: transparent;
+  border: 0;
+  box-shadow: none;
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 0.35em;
+}
+button.word-btn:hover { background: transparent; text-decoration-thickness: 4px; }
+button.arrow-btn.word-btn, button.lb-btn.word-btn, button.lb-close.word-btn { color: #00063d; }
 .top-word { font-size: 16px; font-weight: 500; }
 .social-word { padding: 1rem 1.25rem; font-size: 16px; }
+
+/* Photo viewer: Close sits above the photo, Previous and Next below it, so no words cover the picture */
+.lb-center { padding-top: 64px; padding-bottom: 60px; grid-template-rows: 100%; }
+.lb-center .lb-shell { height: 100%; }
+.lb-nav { top: auto; bottom: 4px; justify-content: center; gap: 2rem; }
+.lb-nav .lb-btn { margin: 0; }

@@ -87,14 +87,17 @@
       .notes-bar-close:focus-visible { outline: 2px solid #bff47b; outline-offset: 2px; }
       .notes-bar-send {
         height: 2.75rem;
-        padding: 0 1.5rem;
-        border-radius: 3px;
-        background: #bff47b;
-        color: #00063d;
+        padding: 0 0.5rem;
+        color: #fff;
         font-family: "Syne", system-ui, sans-serif;
-        font-size: 15px;
+        font-size: 16px;
+        font-weight: 600;
+        text-decoration: underline;
+        text-decoration-color: #bff47b;
+        text-decoration-thickness: 2px;
+        text-underline-offset: 0.35em;
       }
-      .notes-bar-send:hover { background: rgba(191, 244, 123, 0.85); }
+      .notes-bar-send:hover { text-decoration-thickness: 4px; }
       .notes-bar-send:focus-visible { outline: 2px solid #bff47b; outline-offset: 3px; }
 
       /* "Your results" heading once the check is done */
@@ -720,7 +723,7 @@
                   placeholder="yourgardens.co.uk"
                   class="w-full sm:flex-1 h-12 r3 bg-white px-5 text-[15px] text-brand-black ring-1 ring-brand-black/20 focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-black/50"
                 />
-                <!-- FEATURE: check-button | Dark blue button that starts the check -->
+                <!-- FEATURE: check-button | Underlined text link that starts the check -->
                 <button
                   id="check-button"
                   type="submit"

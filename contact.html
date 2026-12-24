@@ -174,8 +174,7 @@
       .contact-form-send-bar { width: 100%; display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
       .contact-form .check-box-input { border-color: rgba(0, 6, 61, 0.55); font-size: 16px; }
       .contact-form-note { font-size: 1rem; font-weight: 500; color: #00063d; }
-      .contact-form-send { flex: none; display: inline-flex; align-items: center; justify-content: center; min-width: 8.5rem; height: 3.5rem; margin-right: 1.1em; font-family: "Syne", system-ui, sans-serif; font-size: 19px; font-weight: 600; letter-spacing: 0.01em; }
-      .contact-form-send.hl-btn::before { top: -6%; bottom: -6%; }
+      .contact-form-send { flex: none; display: inline-flex; align-items: center; justify-content: center; height: 3.5rem; font-family: "Syne", system-ui, sans-serif; font-size: 19px; font-weight: 600; letter-spacing: 0.01em; }
       /* Send keeps 56px and 19px text on phone, 64px and 20px on desktop (the shared button size in css/site.css is smaller) */
       html[lang^="en"] .contact-form-send.hl-btn { min-height: 3.5rem; font-size: 19px; }
       @media (min-width: 1024px) { html[lang^="en"] .contact-form-send.hl-btn { min-height: 4rem; font-size: 20px; } }
@@ -720,7 +719,7 @@
                     <textarea id="cf-message" name="message" rows="5" required class="check-box-input contact-form-textarea"></textarea>
                     <div class="contact-form-send-bar">
                       <p class="contact-form-note">I&rsquo;ll reply within 1 working day.</p>
-                      <!-- FEATURE: contact-send-button | Large dark blue Send button (.contact-form-send .hl-btn). 56px tall, 19px text on phone; 64px, 20px on desktop. The reply-time note sits beside it -->
+                      <!-- FEATURE: contact-send-button | Large underlined Send button (.contact-form-send .hl-btn). 56px tall, 19px text on phone; 64px, 20px on desktop. The reply-time note sits beside it -->
                       <button id="cf-send" type="submit" class="contact-form-send hl-btn">Send</button>
                     </div>
                   </div>
