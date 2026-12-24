@@ -364,6 +364,42 @@
 
       
 
+      /* ============================================================
+         TEXT GRID (Home only): every heading starts on the left edge, every
+         block of text starts on the same second line as the big headline.
+         --b is where that second line sits.
+         ============================================================ */
+      main { --b: 0px; }
+      @media (min-width: 768px) {
+        main { --b: calc(25% + 28px); --b-nudge: 28px; --edge: 1.5rem; --wrap: 90rem; }
+        .text-grid { display: grid; grid-template-columns: var(--b) minmax(0, 1fr); align-items: start; }
+        .text-grid > :first-child { padding-right: 1.5rem; }
+        .text-grid > .on-b { margin-top: 0.15rem !important; }
+        .on-b-only { padding-left: var(--b); }
+        /* Closing box: its words, not its edge, sit on the second line */
+        .closing-box { margin-left: calc(var(--b) - 2rem); }
+        /* Bullets hang just left of the line, so the words sit on it */
+        .text-grid .dot-list { margin-left: -1.2rem; }
+        /* Client quote: words on the second line, inside the lime frame */
+        #quotes figure { padding-left: calc(25% + var(--b-nudge) - 1.3rem); position: relative; }
+        #quotes .qmark { position: absolute; left: 0; top: 0; }
+        #quotes + .quote-arrows { justify-content: flex-start; left: 0; right: 0; padding-left: calc(25% + var(--b-nudge) - 1.3rem); }
+        #quotes + .quote-arrows > nav { margin-left: -1rem; }
+        /* The names strip lines up with the rest of the page */
+        .clients-band .belt-frame { padding-left: max(var(--edge), calc((100% - var(--wrap)) / 2)); padding-right: max(var(--edge), calc((100% - var(--wrap)) / 2)); }
+        /* How I work on tablets: video under the heading */
+        .how-grid { grid-template-rows: auto auto 1fr; row-gap: 3rem; }
+        .how-grid > .how-video { grid-column: 1; grid-row: 2 / span 2; padding-right: 1.5rem; }
+        .how-grid > .how-steps { grid-column: 2; grid-row: 2; }
+      }
+      @media (min-width: 1024px) {
+        main { --b: calc(25% + 48px); --b-nudge: 48px; --edge: 1cm; }
+        .how-grid { grid-template-columns: var(--b) minmax(0, 1fr) minmax(0, 26%); grid-template-rows: auto 1fr; }
+        .how-grid > .how-video { grid-column: 3; grid-row: 1 / span 2; padding-left: 2rem; padding-right: 0; }
+      }
+      @media (min-width: 1280px) { main { --wrap: 100rem; } }
+      @media (min-width: 1536px) { main { --wrap: 112rem; } }
+
     </style>
 
     <!-- ==================== JSON-LD: WebSite + Person + ProfessionalService ==================== -->
@@ -1044,17 +1080,17 @@
           </div>
 
           <!-- SOUND FAMILIAR (the problem, straight after the headline) -->
-          <!-- SECTION: sound-familiar | Sound familiar? Three real client problems. Bullets styled by .dot-list -->
+          <!-- SECTION: sound-familiar | Sound familiar? Three real client problems. Laid out with .text-grid (page style block): heading left, text on the second line. Bullets styled by .dot-list -->
           <section class="pb-4 md:pb-8" style="padding-top:clamp(3.5rem,8vw,6rem)" aria-labelledby="sound-familiar-title">
             <div class="edge-x">
-              <div class="wrap mx-auto">
+              <div class="wrap mx-auto text-grid">
                 <h2
                   id="sound-familiar-title"
                   class="font-display text-2xl md:text-3xl font-semibold tracking-[-0.02em] text-brand-black max-w-2xl"
                 >
                   Sound familiar?
                 </h2>
-                <ul class="mt-6 space-y-7 text-brand-gray text-base md:text-lg leading-[1.8] max-w-prose dot-list">
+                <ul class="on-b mt-6 space-y-7 text-brand-gray text-base md:text-lg leading-[1.8] max-w-prose dot-list">
                   <li><strong class="font-semibold text-brand-black">You keep meaning to sort your website.</strong> Garden designs, admin and life keep getting in the way.</li>
                   <li><strong class="font-semibold text-brand-black">Someone&rsquo;s been recommended to you.</strong> They look you up, and your best projects aren&rsquo;t there yet.</li>
                   <li><strong class="font-semibold text-brand-black">Your gardens look like nobody else&rsquo;s.</strong> Your website looks like everyone&rsquo;s.</li>
@@ -1271,15 +1307,17 @@
             <div class="edge-x">
               <div class="wrap mx-auto">
 
+                <div class="text-grid">
                 <h2
                   class="font-display text-2xl md:text-3xl font-semibold tracking-[-0.02em] text-brand-black"
                 >
                   Four ways to work together
                 </h2>
 
-                <p class="mt-3 text-brand-gray text-base max-w-prose">
+                <p class="on-b mt-3 text-brand-gray text-base md:text-lg max-w-prose">
                   Like planting a garden: refresh the beds, or design the plot from scratch.
                 </p>
+                </div>
 
                 <div class="price-tags-four mt-10 mx-auto grid gap-14 md:grid-cols-2 md:max-w-4xl lg:grid-cols-4 lg:max-w-none lg:gap-6 min-[1400px]:gap-8">
                   <!-- Website Refresh -->
@@ -1422,12 +1460,12 @@
                     </svg>
                   </div>
                 </div>
-                <p class="mt-12 md:mt-14 text-center text-base text-brand-gray">
+                <p class="on-b-only mt-12 md:mt-14 text-base text-brand-gray">
                   Already have a site from L by Lian?
                   <!-- FEATURE: aftercare-link | Underlined link to aftercare.html under the price tags -->
                   <a href="aftercare.html" class="font-display text-brand-black underline decoration-2 underline-offset-4 decoration-brand-accent hover:bg-brand-accent focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-black/40">Aftercare is optional: &pound;380 a year, 4 visits &rarr;</a>
                 </p>
-                <p class="mt-8 md:mt-10 mx-auto max-w-2xl text-center font-display text-lg md:text-xl text-brand-black"><span class="bg-brand-accent px-1.5 py-0.5">A fixed price, in writing. No surprises.</span></p>
+                <p class="on-b-only mt-8 font-display text-lg md:text-xl text-brand-black"><span class="bg-brand-accent px-1.5 py-0.5 -ml-1.5">A fixed price, in writing. No surprises.</span></p>
               </div>
             </div>
           </section>
@@ -1437,22 +1475,20 @@
           <section class="pt-20 pb-12 md:pb-16">
             <div class="edge-x">
               <div class="wrap mx-auto">
-                <div class="grid md:grid-cols-12 md:grid-rows-[auto_1fr] gap-x-10 gap-y-12 md:items-start">
-                <div class="md:col-span-7 max-w-2xl">
-                  <h2
+                <div class="text-grid how-grid">
+                <h2
                     class="font-display text-3xl md:text-4xl font-semibold tracking-[-0.02em] text-brand-black"
                   >
                     How I work
                   </h2>
 
-                  <p class="mt-7 text-brand-gray text-base md:text-lg leading-[1.8]">
+                  <p class="on-b mt-7 max-w-2xl text-brand-gray text-base md:text-lg leading-[1.8]">
                     Most websites are judged in seconds. What matters is what
                     people see first, what they understand quickly, and what
                     makes them keep reading. I help you get that right.
                   </p>
-                </div>
-                <div class="md:col-span-5 md:row-span-2">
-                  <div class="mx-auto w-full max-w-[300px] md:max-w-[360px] aspect-[9/16] overflow-hidden bg-black/5 img-corner">
+                <div class="how-video mt-12 md:mt-0">
+                  <div class="mx-auto md:mx-0 lg:ml-auto w-full max-w-[300px] md:max-w-[360px] aspect-[9/16] overflow-hidden bg-black/5 img-corner">
                     <!-- FEATURE: lian-working-video | Looping video of Lian at her desk. File assets/lian-working-reel.mp4. Loads only when scrolled into view (Reel loop script at the bottom) -->
                     <video
                       class="reel-loop h-full w-full object-cover"
@@ -1467,7 +1503,7 @@
                   </div>
                 </div>
 
-                <div class="md:col-span-7 grid gap-y-10 max-w-2xl">
+                <div class="how-steps mt-12 md:mt-0 grid gap-y-10 max-w-2xl">
                   <!-- FEATURE: how-i-work-steps | Three steps 01, 02, 03. Edit the words inside each article -->
                   <article>
                     <div class="text-brand-black text-base md:text-sm">01</div>
@@ -1520,7 +1556,7 @@
                 </div>
                 </div>
 
-                <p class="mt-16 md:mt-16 text-base md:text-sm text-brand-gray">
+                <p class="on-b-only mt-16 text-base md:text-sm text-brand-gray">
                   You can read more about my background and process on the
                   <a
                     href="about.html"
@@ -1539,9 +1575,9 @@
             <div class="edge-x">
               <div class="wrap mx-auto">
                 <div
-                  class="r3 bg-white/60 ring-1 ring-brand-accent p-6 md:p-8 flex flex-col md:flex-row md:items-center md:justify-between gap-5 md:gap-8"
+                  class="closing-box r3 bg-white/60 ring-1 ring-brand-accent p-6 md:p-8 flex flex-col gap-5"
                 >
-                  <div class="max-w-xl">
+                  <div class="max-w-2xl">
 
                     <h2
                       class="font-display text-2xl md:text-3xl font-semibold tracking-[-0.02em] text-brand-black"
@@ -1549,7 +1585,7 @@
                       Ready to make the site work harder?
                     </h2>
                     <p
-                      class="mt-2 text-brand-gray text-base lg:whitespace-nowrap"
+                      class="mt-2 text-brand-gray text-base"
                     >
                       Send what you have. I’ll show you what’s working, what’s
                       not, and how to improve it.
@@ -1557,7 +1593,7 @@
                   </div>
 
                   <div
-                    class="flex flex-col items-start md:items-end gap-3 w-full md:w-auto md:shrink-0"
+                    class="flex flex-col items-start gap-3 w-full"
                   >
                     <!-- FEATURE: mini-contact-email-button | Underlined text link, Share your website, the only button in this box: opens an email to hello@lbylian.com with the subject My website. Size comes from .hl-btn in css/site.css -->
                     <a
@@ -1568,7 +1604,7 @@
                     </a>
 
                     <!-- FEATURE: mini-contact-email-address | Email address written out under the button, for computers with no mail app -->
-                    <p class="text-base md:text-sm text-brand-gray md:text-right">
+                    <p class="text-base md:text-sm text-brand-gray">
                       <a href="mailto:hello@lbylian.com" class="text-brand-black underline underline-offset-4">hello@lbylian.com</a><br />
                       I reply within one working day.
                     </p>
@@ -1588,14 +1624,14 @@
               <div
                 class="wrap mx-auto py-12 md:py-16 belt-frame clients-band-inner"
               >
-                <div class="flex flex-col gap-2 mb-3">
+                <div class="text-grid mb-3 md:mb-6">
                   <h3
                     class="font-display text-lg md:text-xl tracking-[-0.02em] text-brand-black"
                   >
                     Who I've worked with
                   </h3>
                   <p
-                    class="max-w-2xl text-base text-brand-gray leading-relaxed"
+                    class="on-b mt-2 max-w-2xl text-base text-brand-gray leading-relaxed"
                   >
                     Paris → London → Sheffield. First through photography in
                     Elle, Cosmopolitan, Libération, Madame Figaro, Vanity Fair.
@@ -1775,7 +1811,7 @@
               class="flex-1 min-w-[220px] flex items-center justify-center gap-3 py-5 px-6 text-sm text-brand-black"
             >
               <span class="text-brand-navy" aria-hidden="true">&rarr;</span>
-              <span class="sm:whitespace-nowrap">
+              <span class="lg:whitespace-nowrap">
                 Web &amp; Brand Design &mdash; Sheffield &amp; Nationwide
               </span>
             </div>
