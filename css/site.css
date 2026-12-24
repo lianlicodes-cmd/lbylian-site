@@ -191,6 +191,11 @@ html { background-color: #f1f2ec; }
   .bg-brand-sulu.p-\[var\(--frame\)\] header.sticky { border-top: var(--frame) solid #bff47b; }
 }
 
+/* Lime line: top, bottom and left only, on every page and screen (Lian, 24 Dec 2026). No line on the
+   right, so things that sat against it (mobile menu, dark layer, Say hello tab) go to the screen edge. */
+.bg-brand-sulu.p-\[var\(--frame\)\] { padding-right: 0; }
+#siteMenu, #menuOverlay { right: 0; }
+
 /* Mobile menu: when closed it slid only as far as its own width, so a
    sliver of it (plus its shadow) still showed along the right edge on top
    of the lime frame. Push it fully off screen, shadow included. */
@@ -350,7 +355,7 @@ html { background-color: #f1f2ec; }
 .say-hello-tab {
   position: fixed;
   z-index: 45;
-  right: var(--frame, 2mm);
+  right: 0;
   top: 50%;
   transform: translateY(-50%);
   writing-mode: vertical-rl;
@@ -408,38 +413,23 @@ html:has(link[rel="canonical"][href$="/contact.html"]) .say-hello-tab {
 .hero-site-will { object-position: 36% 0; }
 @media (max-width: 639px) { .hero-site-catriona, .hero-site-will { object-position: 50% 0; } }
 
-/* Home hero on laptops and desktops: the photo covers the lime frame left and right, and fills the
-   screen under the menu bar. Client name and line sit just below it. */
-@media (min-width: 1024px) {
-  .home-hero .home-hero-photo { width: auto; margin-left: calc(-1 * var(--frame)); margin-right: calc(-1 * var(--frame)); }
-  html:has(.home-hero) .say-hello-tab { right: 0; }
-}
+/* Home hero on laptops and desktops: fills the screen inside the lime line (top and left stay visible).
+   Client name and line sit just below it. */
 @media (min-width: 1024px) and (orientation: landscape) {
-  /* The photo area starts at the very top of the screen, behind the menu, and fills the whole screen.
+  /* The photo area starts just under the top lime line, behind the menu, and fills the whole screen.
      The client website itself starts under the menu, so the two menus never sit on top of each other. */
   .home-hero .home-hero-photo {
-    --bar: calc(5rem + var(--frame));
-    height: 100svh;
+    --bar: 5rem;
+    height: calc(100svh - var(--frame));
     min-height: 34rem;
     margin-top: calc(-1 * var(--bar));
-    background: var(--hero-top, #10170e);
-    transition: background-color 700ms ease-out;
+    background: #00063d; /* the strip behind the menu: brand dark blue on every slide */
   }
   .home-hero-photo .dot-grid { display: none; }
   .home-hero-photo > #heroStage,
   .home-hero-photo > picture > img { top: var(--bar); height: calc(100% - var(--bar)); }
-  /* Softens the join between the menu strip and the picture */
-  .home-hero-photo::after {
-    content: "";
-    position: absolute;
-    z-index: 25;
-    left: 0;
-    right: 0;
-    top: calc(var(--bar) - 1px);
-    height: 1.25rem;
-    pointer-events: none;
-    background: linear-gradient(var(--hero-top, #10170e), transparent);
-  }
+  /* Solid once you scroll, so the strip and photo never tint the menu */
+  html:has(.home-hero):not(.menu-over-photo) header.sticky { background: #f7f8f4; -webkit-backdrop-filter: none; backdrop-filter: none; }
   /* Menu at the top of the page: see-through, white words. Drop-down lists keep their white box and dark words. */
   .menu-over-photo header { background: transparent; -webkit-backdrop-filter: none; backdrop-filter: none; }
   .menu-over-photo header a[aria-label="L by Lian"] > :is(svg, span),
