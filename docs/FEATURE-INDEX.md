@@ -19,9 +19,9 @@ Kinds of label:
 | SECTION | `footer-info-row` | Full-width row: email, location, social icons |
 | FEATURE | `footer-email` | Email link hello@lbylian.com |
 | FEATURE | `footer-location` | Sheffield location tag |
-| FEATURE | `footer-social` | Social icons |
-| FEATURE | `footer-instagram-icon` | Instagram icon link |
-| FEATURE | `footer-linkedin-icon` | LinkedIn icon link |
+| FEATURE | `footer-social` | Instagram and LinkedIn links |
+| FEATURE | `footer-instagram-icon` | Instagram link, in words |
+| FEATURE | `footer-linkedin-icon` | LinkedIn link, in words |
 | FEATURE | `footer-legal` | Copyright line (the year is filled in by script), Privacy Policy and Terms links, credit line |
 | FEATURE | `say-hello-tab` | "Say hello" side tab with Lian drawing: desktop and tablet only, hidden on the Contact page (css/site.css .say-hello-tab) |
 
@@ -73,12 +73,12 @@ Page title: 100 Gardens | Garden Photography Collection | L by Lian
 | SECTION | `commission-enquiries` | Commission enquiries paragraph with an email link |
 | FEATURE | `commission-email-link` | Email link to hello@lbylian.com |
 | FEATURE | `gallery-lightbox` | Full-screen photo viewer, opens when a photo is clicked. Styles .lightbox, .lb-* in the page style block |
-| FEATURE | `lightbox-close` | X button of the photo viewer |
+| FEATURE | `lightbox-close` | The word Close in the photo viewer |
 | FEATURE | `lightbox-photo` | Where the big photo appears |
 | FEATURE | `lightbox-caption` | Caption under the big photo, taken from the GALLERY list |
-| FEATURE | `lightbox-prev-arrow` | Left arrow in the photo viewer |
-| FEATURE | `lightbox-next-arrow` | Right arrow in the photo viewer |
-| FEATURE | `back-to-top` | Round arrow bottom right, appears after scrolling. Script: js/back-to-top.js or the Back to top script below |
+| FEATURE | `lightbox-prev-arrow` | The word Previous in the photo viewer |
+| FEATURE | `lightbox-next-arrow` | The word Next in the photo viewer |
+| FEATURE | `back-to-top` | The word Top in a round button bottom right, appears after scrolling. Script: js/back-to-top.js or the Back to top script below |
 | SCRIPT | `menu-gallery-lightbox` | Mobile menu, footer year, back to top, the GALLERY photo list and the lightbox. To add a photo: copy one line in const GALLERY |
 | FEATURE | `gallery-photo-list` | EDIT GALLERY PHOTOS HERE. One entry per photo, in the order shown. Files live in assets/ or assets/portfolio-images/ |
 
@@ -116,7 +116,7 @@ Page title: About Lian · Garden & Landscape Web Designer, Sheffield
 | FEATURE | `editorial-archive-link` | Underlined text link to editorial-archive.html, under the strip |
 | SECTION | `about-your-work-video` | Video of Lian talking about how a website can reflect your work |
 | FEATURE | `about-studio-video` | Tap-to-play video with sound. File assets/lian-your-work-loop-576.mp4, cover image in poster |
-| FEATURE | `back-to-top` | Round arrow bottom right, appears after scrolling. Script: js/back-to-top.js or the Back to top script below |
+| FEATURE | `back-to-top` | The word Top in a round button bottom right, appears after scrolling. Script: js/back-to-top.js or the Back to top script below |
 | SCRIPT | `menu-and-helpers` | Footer year, mobile menu, dropdowns |
 | SCRIPT | `back-to-top-file` | js/back-to-top.js shows and hides the back-to-top arrow |
 
@@ -139,7 +139,7 @@ Page title: Website Aftercare: Garden &amp; Landscape Designers | L by Lian
 | FEATURE | `price-button-extra` | Marker button to contact.html. Big card button: 64px, 20px text on desktop; 52px, 17px on phone (.hl-btn-card in css/site.css) |
 | SECTION | `aftercare-website-check` | Free website check box |
 | FEATURE | `website-check-box` | Address box and button. Script js/check-box.js, style .check-box in css/site.css |
-| FEATURE | `back-to-top` | Round arrow bottom right, appears after scrolling. Script: js/back-to-top.js or the Back to top script below |
+| FEATURE | `back-to-top` | The word Top in a round button bottom right, appears after scrolling. Script: js/back-to-top.js or the Back to top script below |
 | SCRIPT | `menu-and-helpers` | Footer year, mobile menu, dropdowns |
 | SCRIPT | `back-to-top-file` | js/back-to-top.js shows and hides the back-to-top arrow |
 | SCRIPT | `website-check-core-file` | js/website-check-core.js: the checks themselves, shared by the box and the check page |
@@ -173,7 +173,7 @@ Page title: Bespoke Websites: Garden & Landscape Designers | L by Lian
 | SECTION | `bespoke-closing-cta` | Closing box with only the free website check (How's your website doing?) |
 | FEATURE | `closing-dot-grid` | Faint dotted pattern behind the closing box (.dot-grid) |
 | FEATURE | `website-check-box` | Free website check box, the only thing in this closing box. Heading "How's your website doing?" is the section heading (h2, text-2xl md:text-3xl). Script js/check-box.js, style .check-box in css/site.css |
-| FEATURE | `back-to-top` | Round arrow bottom right, appears after scrolling. Script: js/back-to-top.js or the Back to top script below |
+| FEATURE | `back-to-top` | The word Top in a round button bottom right, appears after scrolling. Script: js/back-to-top.js or the Back to top script below |
 | SCRIPT | `menu-faq-and-helpers` | Footer year, mobile menu, dropdowns and the FAQ open and close |
 | SCRIPT | `back-to-top-file` | js/back-to-top.js shows and hides the back-to-top arrow |
 | SCRIPT | `website-check-core-file` | js/website-check-core.js: the checks themselves, shared by the box and the check page |
@@ -226,7 +226,7 @@ Page title: L by Lian Case Study · Garden &amp; Landscape Designer Websites
 | FEATURE | `related-card-case-studies` | Card back to the case studies page |
 | FEATURE | `related-card-giverny` | Card to the Giverny gallery |
 | SECTION | `footer-wrapper` | Holds the shared footer below. Edit partials/footer-en.html, not here |
-| FEATURE | `back-to-top` | Round arrow bottom right, appears after scrolling. Script: js/back-to-top.js or the Back to top script below |
+| FEATURE | `back-to-top` | The word Top in a round button bottom right, appears after scrolling. Script: js/back-to-top.js or the Back to top script below |
 | SCRIPT | `menu-stepper-lightbox` | Footer year, mobile menu, dropdowns, sticky step bar, lightbox, back to top |
 | SCRIPT | `hero-video-fade` | Fades the hero video in once it is ready |
 
@@ -290,7 +290,7 @@ Page title: Catriona Rowbotham · Garden &amp; Landscape Designer Website
 | FEATURE | `related-card-case-studies` | Card back to the case studies page (left arrow) |
 | FEATURE | `related-card-french-riviera` | Card to the French Riviera gallery (right arrow) |
 | SECTION | `footer-wrapper` | Holds the shared footer below. Edit the footer in partials/footer-en.html, not here |
-| FEATURE | `back-to-top` | Round arrow bottom right, appears after scrolling. Script: js/back-to-top.js or the Back to top script below |
+| FEATURE | `back-to-top` | The word Top in a round button bottom right, appears after scrolling. Script: js/back-to-top.js or the Back to top script below |
 | SCRIPT | `menu-and-helpers` | Footer year, mobile menu, dropdowns, back to top |
 | SCRIPT | `retouch-file` | js/retouch.js runs the before/after drag slider |
 | SCRIPT | `stepper` | Shows the sticky step bar when the page steps scroll away and highlights the current step |
@@ -313,7 +313,7 @@ Page title: Gardens · Photography · L by Lian
 | FEATURE | `card-giverny` | Giverny card, links to giverny.html |
 | FEATURE | `card-french-riviera` | French Riviera card, links to the_french_riviera.html |
 | FEATURE | `card-wentworth` | Wentworth House card, links to wentworth_house.html |
-| FEATURE | `back-to-top` | Round arrow bottom right, appears after scrolling. Script: js/back-to-top.js or the Back to top script below |
+| FEATURE | `back-to-top` | The word Top in a round button bottom right, appears after scrolling. Script: js/back-to-top.js or the Back to top script below |
 | SECTION | `photography-offer` | Do your photos tell your gardens story? box |
 | FEATURE | `photography-offer-button` | Lime marker button |
 | SCRIPT | `menu-and-helpers` | Footer year, mobile menu, dropdowns |
@@ -333,14 +333,14 @@ Page title: Plant Portraits · Photography · L by Lian
 | SECTION | `gallery` | Photo grid |
 | FEATURE | `gallery-grid` | Empty grid that the script fills with photos. EDIT THE PHOTO LIST in the script at the bottom: search for const GALLERY |
 | FEATURE | `gallery-lightbox` | Full-screen photo viewer, opens when a photo is clicked. Styles .lightbox, .lb-* in the page style block |
-| FEATURE | `lightbox-close` | X button of the photo viewer |
+| FEATURE | `lightbox-close` | The word Close in the photo viewer |
 | FEATURE | `lightbox-photo` | Where the big photo appears |
 | FEATURE | `lightbox-caption` | Caption under the big photo, taken from the GALLERY list |
-| FEATURE | `lightbox-prev-arrow` | Left arrow in the photo viewer |
-| FEATURE | `lightbox-next-arrow` | Right arrow in the photo viewer |
+| FEATURE | `lightbox-prev-arrow` | The word Previous in the photo viewer |
+| FEATURE | `lightbox-next-arrow` | The word Next in the photo viewer |
 | SECTION | `photography-offer` | Do your photos tell your gardens story? box with a button to the collections page |
 | FEATURE | `photography-offer-button` | Lime marker button to collections-gardens.html |
-| FEATURE | `back-to-top` | Round arrow bottom right, appears after scrolling. Script: js/back-to-top.js or the Back to top script below |
+| FEATURE | `back-to-top` | The word Top in a round button bottom right, appears after scrolling. Script: js/back-to-top.js or the Back to top script below |
 | SCRIPT | `menu-gallery-lightbox` | Mobile menu, footer year, back to top, the GALLERY photo list and the lightbox. To add a photo: copy one line in const GALLERY |
 | FEATURE | `gallery-photo-list` | EDIT GALLERY PHOTOS HERE. One entry per photo, in the order shown. Files live in assets/ or assets/portfolio-images/ |
 
@@ -365,7 +365,7 @@ Page title: Contact · Web Designer for Garden &amp; Landscape Designers
 | FEATURE | `contact-form-error` | Red error message, hidden until sending fails |
 | FEATURE | `contact-thank-you` | Thank-you message. Hidden until the form is sent, then the form disappears and only this shows (js/contact-form.js) |
 | FEATURE | `contact-email-link` | Prefer email? line with a link to hello@lbylian.com |
-| FEATURE | `back-to-top` | Round arrow bottom right, appears after scrolling. Script: js/back-to-top.js or the Back to top script below |
+| FEATURE | `back-to-top` | The word Top in a round button bottom right, appears after scrolling. Script: js/back-to-top.js or the Back to top script below |
 | SCRIPT | `menu-and-helpers` | Footer year, mobile menu, dropdowns |
 | SCRIPT | `back-to-top-file` | js/back-to-top.js shows and hides the back-to-top arrow |
 | SCRIPT | `contact-form-file` | js/contact-form.js sends the form to Web3Forms and shows the thank-you message |
@@ -392,12 +392,12 @@ Page title: Editorial Archive | Websites for Garden &amp; Landscape Designers
 | FEATURE | `archive-photo-nova-cover` | PLACEHOLDER, small copy (241 x 320px): Nova cover, blue dress |
 | FEATURE | `archive-photo-julia` | PLACEHOLDER, small copy (320 x 318px): Julia, Nova magazine |
 | FEATURE | `archive-photo-ines-fifi` | PLACEHOLDER, small copy (320 x 226px): Ines de la Fressange and Fifi Chachnil, magazine spread |
-| FEATURE | `archive-book-controls` | Arrows and page number under the book. Hidden until js/archive-book.js runs |
+| FEATURE | `archive-book-controls` | Previous, Next and the page number under the book. Hidden until js/archive-book.js runs |
 | SECTION | `clients-belt` | Who I have worked with: moving strip of client names, same as the homepage (.clients-band, .clients-belt, .client-pill in css/site.css) |
 | FEATURE | `client-pills` | One pill per client name. Copy one div to add a client. The list is written TWICE so the loop has no gap: change both lists, and the homepage |
 | SECTION | `archive-next-step` | One button to the current work |
 | FEATURE | `archive-case-studies-button` | Lime marker button to web-design-case-studies.html. Style: .hl-btn in css/site.css |
-| FEATURE | `back-to-top` | Round arrow bottom right, appears after scrolling. Script: js/back-to-top.js or the Back to top script below |
+| FEATURE | `back-to-top` | The word Top in a round button bottom right, appears after scrolling. Script: js/back-to-top.js or the Back to top script below |
 | SCRIPT | `menu-and-helpers` | Footer year, mobile menu, dropdowns |
 | SCRIPT | `archive-book-file` | js/archive-book.js turns the pages: arrows, clicks, dragging and arrow keys. Speed, bend and shade are set at the top of that file |
 | SCRIPT | `back-to-top-file` | js/back-to-top.js shows and hides the back-to-top arrow |
@@ -422,7 +422,7 @@ Page title: Garden Case Study Pages: Garden &amp; Landscape Designers | L by Lia
 | FEATURE | `case-study-offer-extras` | Line under the price tags: photography and writing, by quote |
 | SECTION | `case-study-offer-website-check` | Free website check box |
 | FEATURE | `website-check-box` | Address box and button. Script js/check-box.js, style .check-box in css/site.css |
-| FEATURE | `back-to-top` | Round arrow bottom right, appears after scrolling. Script: js/back-to-top.js or the Back to top script below |
+| FEATURE | `back-to-top` | The word Top in a round button bottom right, appears after scrolling. Script: js/back-to-top.js or the Back to top script below |
 | SCRIPT | `menu-and-helpers` | Footer year, mobile menu, dropdowns |
 | SCRIPT | `back-to-top-file` | js/back-to-top.js shows and hides the back-to-top arrow |
 
@@ -440,12 +440,12 @@ Page title: Gardens · Giverny · L by Lian
 | SECTION | `gallery` | Photo grid |
 | FEATURE | `gallery-grid` | Empty grid that the script fills with photos. EDIT THE PHOTO LIST in the script at the bottom: search for const GALLERY |
 | FEATURE | `gallery-lightbox` | Full-screen photo viewer, opens when a photo is clicked. Styles .lightbox, .lb-* in the page style block |
-| FEATURE | `lightbox-close` | X button of the photo viewer |
+| FEATURE | `lightbox-close` | The word Close in the photo viewer |
 | FEATURE | `lightbox-photo` | Where the big photo appears |
 | FEATURE | `lightbox-caption` | Caption under the big photo, taken from the GALLERY list |
-| FEATURE | `lightbox-prev-arrow` | Left arrow in the photo viewer |
-| FEATURE | `lightbox-next-arrow` | Right arrow in the photo viewer |
-| FEATURE | `back-to-top` | Round arrow bottom right, appears after scrolling. Script: js/back-to-top.js or the Back to top script below |
+| FEATURE | `lightbox-prev-arrow` | The word Previous in the photo viewer |
+| FEATURE | `lightbox-next-arrow` | The word Next in the photo viewer |
+| FEATURE | `back-to-top` | The word Top in a round button bottom right, appears after scrolling. Script: js/back-to-top.js or the Back to top script below |
 | SCRIPT | `menu-gallery-lightbox` | Mobile menu, footer year, back to top, the GALLERY photo list and the lightbox. To add a photo: copy one line in const GALLERY |
 | FEATURE | `gallery-photo-list` | EDIT GALLERY PHOTOS HERE. One entry per photo, in the order shown. Files live in assets/ or assets/portfolio-images/ |
 
@@ -478,9 +478,9 @@ Page title: Web Designer for Garden & Landscape Designers | L by Lian
 | FEATURE | `green-arrow` | Big lime triangle pointing at the headline. Desktop and tablet only (hidden md:block). Colour text-brand-sulu (lime #bff47b). Size md:w-[160px] lg:w-[200px] xl:w-[240px] |
 | FEATURE | `home-h1` | Main headline. The hidden sr-only words are for Google and screen readers only. Font: .font-headline and .poster |
 | FEATURE | `home-subline` | I make it easier to see plus the short intro. Fades in on scroll (Subline fade-in script at the bottom) |
-| FEATURE | `promise-custom-built` | Cyan icon plus Custom built. Icon colour stroke #05e0e9 (brand accent) |
-| FEATURE | `promise-no-subscription` | Cyan icon plus No subscription |
-| FEATURE | `promise-you-own-it` | Cyan padlock icon plus You own it |
+| FEATURE | `promise-custom-built` | The words Custom built |
+| FEATURE | `promise-no-subscription` | The words No subscription |
+| FEATURE | `promise-you-own-it` | The words You own it |
 | SECTION | `sound-familiar` | Sound familiar? Three real client problems. Bullets styled by .dot-list |
 | FEATURE | `selected-clients-cards` | Two clickable cards: Catriona and Creative Cultivation, link to their case studies |
 | FEATURE | `catriona-card-line` | One line under Catriona's picture saying what was done for her site |
@@ -494,7 +494,7 @@ Page title: Web Designer for Garden & Landscape Designers | L by Lian
 | FEATURE | `before-after-button` | Lime marker button under the before/after text, goes to contact.html |
 | SECTION | `testimonials` | Client quotes carousel with arrows. Quotes are written in the TESTIMONIALS script near the bottom of this page, not here |
 | FEATURE | `testimonial-text` | Box the quote text is put into by JS. Edit the quotes in the TESTIMONIALS script |
-| FEATURE | `testimonial-arrows` | Previous and next round arrow buttons (.arrow-btn, .quote-arrows in css/site.css) |
+| FEATURE | `testimonial-arrows` | The words Previous and Next (.arrow-btn, .word-btn, .quote-arrows in css/site.css) |
 | SECTION | `pricing` | Four ways to work together: four hanging price tags. One row on laptops, two by two on tablets and phones (phones hide the grey line and the quote to keep text at 16px). Styles: .price-tag, .price-tag-wrap in css/site.css |
 | FEATURE | `price-tag-refresh` | Website Refresh price tag. Price in .price-tag__price, string in .price-tag__string |
 | FEATURE | `offer-quote-refresh` | Short client quote on the Refresh tag (.offer-quote in css/site.css) |
@@ -517,7 +517,7 @@ Page title: Web Designer for Garden & Landscape Designers | L by Lian
 | FEATURE | `mini-contact-email-address` | Email address written out under the button, for computers with no mail app |
 | SECTION | `clients-belt` | Who I have worked with: moving strip of client names (.clients-band, .clients-belt, .client-pill in css/site.css). |
 | FEATURE | `client-pills` | One pill per client name. The list is written TWICE so the loop has no gap: change both lists |
-| FEATURE | `back-to-top` | Round arrow bottom right, appears after scrolling. Script: Back to top, at the bottom of this page |
+| FEATURE | `back-to-top` | The word Top in a round button bottom right, appears after scrolling. Script: Back to top, at the bottom of this page |
 | SCRIPT | `menu-and-helpers` | Opens and closes the mobile menu and dropdowns, sets the footer year, image fallbacks |
 | SCRIPT | `back-to-top` | Shows the back-to-top arrow after 400px of scrolling |
 | SCRIPT | `testimonials` | EDIT CLIENT QUOTES HERE. Runs the quote carousel and its arrows |
@@ -543,14 +543,14 @@ Page title: London Garden Photography · L by Lian
 | SECTION | `gallery` | Photo grid |
 | FEATURE | `gallery-grid` | Empty grid that the script fills with photos. EDIT THE PHOTO LIST in the script at the bottom: search for const GALLERY |
 | FEATURE | `gallery-lightbox` | Full-screen photo viewer, opens when a photo is clicked. Styles .lightbox, .lb-* in the page style block |
-| FEATURE | `lightbox-close` | X button of the photo viewer |
+| FEATURE | `lightbox-close` | The word Close in the photo viewer |
 | FEATURE | `lightbox-photo` | Where the big photo appears |
 | FEATURE | `lightbox-caption` | Caption under the big photo, taken from the GALLERY list |
-| FEATURE | `lightbox-prev-arrow` | Left arrow in the photo viewer |
-| FEATURE | `lightbox-next-arrow` | Right arrow in the photo viewer |
+| FEATURE | `lightbox-prev-arrow` | The word Previous in the photo viewer |
+| FEATURE | `lightbox-next-arrow` | The word Next in the photo viewer |
 | SECTION | `photography-offer` | Do your photos tell your gardens story? box with a button to the collections page |
 | FEATURE | `photography-offer-button` | Lime marker button to collections-gardens.html |
-| FEATURE | `back-to-top` | Round arrow bottom right, appears after scrolling. Script: js/back-to-top.js or the Back to top script below |
+| FEATURE | `back-to-top` | The word Top in a round button bottom right, appears after scrolling. Script: js/back-to-top.js or the Back to top script below |
 | SCRIPT | `menu-gallery-lightbox` | Mobile menu, footer year, back to top, the GALLERY photo list and the lightbox. To add a photo: copy one line in const GALLERY |
 | FEATURE | `gallery-photo-list` | EDIT GALLERY PHOTOS HERE. One entry per photo, in the order shown. Files live in assets/ or assets/portfolio-images/ |
 
@@ -581,7 +581,7 @@ Page title: Privacy Policy · L by Lian
 | SECTION | `privacy-links` | Privacy policy section: 15. Third-Party Links. Link to it with #links |
 | SECTION | `privacy-changes` | Privacy policy section: 16. Changes to This Policy. Link to it with #changes |
 | SECTION | `privacy-contact-us` | Privacy policy section: 17. Contact. Link to it with #contact-us |
-| FEATURE | `back-to-top` | Round arrow bottom right, appears after scrolling. Script: js/back-to-top.js or the Back to top script below |
+| FEATURE | `back-to-top` | The word Top in a round button bottom right, appears after scrolling. Script: js/back-to-top.js or the Back to top script below |
 | SCRIPT | `menu-and-helpers` | Footer year, mobile menu, dropdowns |
 | SCRIPT | `back-to-top-file` | js/back-to-top.js shows and hides the back-to-top arrow |
 
@@ -602,7 +602,7 @@ Page title: Squarespace or Bespoke? Garden &amp; Landscape Designers
 | FEATURE | `comparison-table` | Side by side table. Each tr is one row, each td one cell |
 | FEATURE | `article-catriona-image` | Catriona site on an iMac |
 | SECTION | `still-not-sure` | Still not sure? with a marker button to contact.html |
-| FEATURE | `back-to-top` | Round arrow bottom right, appears after scrolling. Script: js/back-to-top.js or the Back to top script below |
+| FEATURE | `back-to-top` | The word Top in a round button bottom right, appears after scrolling. Script: js/back-to-top.js or the Back to top script below |
 | SCRIPT | `menu-and-helpers` | Footer year, mobile menu, dropdowns |
 | SCRIPT | `back-to-top-file` | js/back-to-top.js shows and hides the back-to-top arrow |
 
@@ -633,7 +633,7 @@ Page title: Terms &amp; Conditions · L by Lian
 | SECTION | `terms-rights` | Terms section: ALL RIGHTS RESERVED. Link to it with #rights |
 | SECTION | `terms-severability` | Terms section: SEVERABILITY. Link to it with #severability |
 | SECTION | `terms-contact-info` | Terms section: CONTACT INFORMATION. Link to it with #contact-info |
-| FEATURE | `back-to-top` | Round arrow bottom right, appears after scrolling. Script: js/back-to-top.js or the Back to top script below |
+| FEATURE | `back-to-top` | The word Top in a round button bottom right, appears after scrolling. Script: js/back-to-top.js or the Back to top script below |
 | SCRIPT | `menu-and-helpers` | Footer year, mobile menu, dropdowns |
 | SCRIPT | `back-to-top-file` | js/back-to-top.js shows and hides the back-to-top arrow |
 
@@ -652,14 +652,14 @@ Page title: Gardens of the French Riviera · Photography · L by Lian
 | SECTION | `gallery` | Photo grid |
 | FEATURE | `gallery-grid` | Empty grid that the script fills with photos. EDIT THE PHOTO LIST in the script at the bottom: search for const GALLERY |
 | FEATURE | `gallery-lightbox` | Full-screen photo viewer, opens when a photo is clicked. Styles .lightbox, .lb-* in the page style block |
-| FEATURE | `lightbox-close` | X button of the photo viewer |
+| FEATURE | `lightbox-close` | The word Close in the photo viewer |
 | FEATURE | `lightbox-photo` | Where the big photo appears |
 | FEATURE | `lightbox-caption` | Caption under the big photo, taken from the GALLERY list |
-| FEATURE | `lightbox-prev-arrow` | Left arrow in the photo viewer |
-| FEATURE | `lightbox-next-arrow` | Right arrow in the photo viewer |
+| FEATURE | `lightbox-prev-arrow` | The word Previous in the photo viewer |
+| FEATURE | `lightbox-next-arrow` | The word Next in the photo viewer |
 | SECTION | `photography-offer` | Do your photos tell your gardens story? box with a button to the collections page |
 | FEATURE | `photography-offer-button` | Lime marker button to collections-gardens.html |
-| FEATURE | `back-to-top` | Round arrow bottom right, appears after scrolling. Script: js/back-to-top.js or the Back to top script below |
+| FEATURE | `back-to-top` | The word Top in a round button bottom right, appears after scrolling. Script: js/back-to-top.js or the Back to top script below |
 | SCRIPT | `menu-gallery-lightbox` | Mobile menu, footer year, back to top, the GALLERY photo list and the lightbox. To add a photo: copy one line in const GALLERY |
 | FEATURE | `gallery-photo-list` | EDIT GALLERY PHOTOS HERE. One entry per photo, in the order shown. Files live in assets/ or assets/portfolio-images/ |
 
@@ -681,7 +681,7 @@ Page title: Case Studies: Websites for Garden &amp; Landscape Designers
 | FEATURE | `card-parisian-illustrator` | Parisian Illustrator concept card (Nelly) |
 | SECTION | `also-photography` | Garden and landscape photography card, links to the galleries |
 | FEATURE | `card-gardens-photography` | Gardens collections and projects card (Giverny water lily image) |
-| FEATURE | `back-to-top` | Round arrow bottom right, appears after scrolling. Script: js/back-to-top.js or the Back to top script below |
+| FEATURE | `back-to-top` | The word Top in a round button bottom right, appears after scrolling. Script: js/back-to-top.js or the Back to top script below |
 | SCRIPT | `menu-and-helpers` | Footer year, mobile menu, dropdowns |
 | SCRIPT | `back-to-top-file` | js/back-to-top.js shows and hides the back-to-top arrow |
 
@@ -704,10 +704,10 @@ Page title: Free Website Check for Garden &amp; Landscape Designers
 | FEATURE | `check-speed-offer` | Sentence under the scores with a link to contact.html |
 | FEATURE | `check-case-studies-link` | Link to the case studies page |
 | SECTION | `notes-bar` | Dark bar that slides up offering notes by email. Sent to Web3Forms by js/website-check-page.js (.notes-bar in this page style block) |
-| FEATURE | `notes-bar-close` | X button that hides the notes bar |
+| FEATURE | `notes-bar-close` | The word Close, hides the notes bar |
 | FEATURE | `notes-bar-form` | Email box and send button for the notes |
 | FEATURE | `notes-bar-spam-trap` | Hidden tick box that only spam robots fill in. Do not remove |
-| FEATURE | `back-to-top` | Round arrow bottom right, appears after scrolling. Script: js/back-to-top.js or the Back to top script below |
+| FEATURE | `back-to-top` | The word Top in a round button bottom right, appears after scrolling. Script: js/back-to-top.js or the Back to top script below |
 | SCRIPT | `menu-and-helpers` | Footer year, mobile menu, dropdowns |
 | SCRIPT | `back-to-top-file` | js/back-to-top.js shows and hides the back-to-top arrow |
 | SCRIPT | `website-check-core-file` | js/website-check-core.js: the checks themselves, shared by the box and the check page |
@@ -747,7 +747,7 @@ Page title: Garden & Landscape Designer Website Redesign | L by Lian
 | FEATURE | `faq-item` | One question and answer. Copy a whole article to add one. .faq-trigger = question, .faq-panel = answer |
 | SECTION | `refresh-closing-cta` | Closing box with only the free website check (How's your website doing?) |
 | FEATURE | `website-check-box` | Free website check box, the only thing in this closing box. Heading "How's your website doing?" is the section heading (h2, text-2xl md:text-3xl). Script js/check-box.js, style .check-box in css/site.css |
-| FEATURE | `back-to-top` | Round arrow bottom right, appears after scrolling. Script: js/back-to-top.js or the Back to top script below |
+| FEATURE | `back-to-top` | The word Top in a round button bottom right, appears after scrolling. Script: js/back-to-top.js or the Back to top script below |
 | SCRIPT | `menu-faq-and-helpers` | Footer year, mobile menu, dropdowns and the FAQ open and close |
 | SCRIPT | `back-to-top-file` | js/back-to-top.js shows and hides the back-to-top arrow |
 | SCRIPT | `website-check-core-file` | js/website-check-core.js: the checks themselves, shared by the box and the check page |
@@ -768,14 +768,14 @@ Page title: Gardens of Wentworth · L by Lian
 | SECTION | `gallery` | Photo grid |
 | FEATURE | `gallery-grid` | Empty grid that the script fills with photos. EDIT THE PHOTO LIST in the script at the bottom: search for const GALLERY |
 | FEATURE | `gallery-lightbox` | Full-screen photo viewer, opens when a photo is clicked. Styles .lightbox, .lb-* in the page style block |
-| FEATURE | `lightbox-close` | X button of the photo viewer |
+| FEATURE | `lightbox-close` | The word Close in the photo viewer |
 | FEATURE | `lightbox-photo` | Where the big photo appears |
 | FEATURE | `lightbox-caption` | Caption under the big photo, taken from the GALLERY list |
-| FEATURE | `lightbox-prev-arrow` | Left arrow in the photo viewer |
-| FEATURE | `lightbox-next-arrow` | Right arrow in the photo viewer |
+| FEATURE | `lightbox-prev-arrow` | The word Previous in the photo viewer |
+| FEATURE | `lightbox-next-arrow` | The word Next in the photo viewer |
 | SECTION | `photography-offer` | Do your photos tell your gardens story? box with a button to the collections page |
 | FEATURE | `photography-offer-button` | Lime marker button to collections-gardens.html |
-| FEATURE | `back-to-top` | Round arrow bottom right, appears after scrolling. Script: js/back-to-top.js or the Back to top script below |
+| FEATURE | `back-to-top` | The word Top in a round button bottom right, appears after scrolling. Script: js/back-to-top.js or the Back to top script below |
 | SCRIPT | `menu-gallery-lightbox` | Mobile menu, footer year, back to top, the GALLERY photo list and the lightbox. To add a photo: copy one line in const GALLERY |
 | FEATURE | `gallery-photo-list` | EDIT GALLERY PHOTOS HERE. One entry per photo, in the order shown. Files live in assets/ or assets/portfolio-images/ |
 

@@ -65,8 +65,6 @@
 
 .arrow-btn:focus-visible { outline: 3px solid #05e0e9; outline-offset: 3px; }
 
-.arrow-btn svg { width: 30px; height: 30px; stroke: currentColor; }
-
 .band-carrara { background: #f1f2ec; position: relative; }
 
 .band-carrara::before { content: ""; position: absolute; inset: 0; z-index: 0; background: radial-gradient(rgba(68, 68, 67, 0.18) 1px, transparent 1px) 0 0/14px 14px; pointer-events: none; }
@@ -745,3 +743,25 @@ html[lang^="en"] .clients-belt .marquee-track { width: max-content; animation: m
 }
 .menu-word:hover { text-decoration: underline; text-underline-offset: 4px; }
 .menu-word:focus-visible { outline: 2px solid #00063d; outline-offset: 2px; }
+
+/* WORDS INSTEAD OF ICONS: Previous, Next, Close (.word-btn), Top (.top-word), Instagram and LinkedIn (.social-word).
+   Buttons are 44px tall or more, so they are easy to tap. */
+button.word-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: auto;
+  height: auto;
+  min-height: 44px;
+  padding: 0 1rem;
+  border-radius: 3px;
+  font-family: "Syne", system-ui, sans-serif;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 1.2;
+}
+button.arrow-btn.word-btn { color: #010101; }
+/* Photo viewer: pale background so the word reads on top of any photo */
+button.lb-btn.word-btn, button.lb-close.word-btn { background: rgba(255, 255, 255, 0.92); color: #010101; box-shadow: none; }
+.top-word { font-size: 16px; font-weight: 500; }
+.social-word { padding: 1rem 1.25rem; font-size: 16px; }
