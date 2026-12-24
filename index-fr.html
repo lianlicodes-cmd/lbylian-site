@@ -85,12 +85,12 @@
       type="font/woff2"
       crossorigin
     />
-    <link rel="preload" as="image" href="assets/lbylian-catriona-website-hero.webp" />
+    <link rel="preload" as="image" href="assets/home-hero-catriona-website-as-is.webp" />
     <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700&display=swap" onload="this.onload=null;this.rel='stylesheet'" />
     <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700&display=swap" /></noscript>
 
     <!-- Preload hero image (LCP) -->
-<link rel="preload" as="image" href="assets/lbylian-catriona-website-hero.webp">
+<link rel="preload" as="image" href="assets/home-hero-catriona-website-as-is.webp">
     
     <!-- Tailwind -->
 
@@ -888,18 +888,18 @@
           <!-- HERO -->
           <section class="mb-0">
             <div
-              class="relative w-full h-[60svh] sm:h-[70svh] md:h-[80svh] lg:h-[88svh] overflow-hidden"
+              class="relative isolate w-full h-[60svh] sm:h-[70svh] md:h-[76svh] lg:h-[78svh] overflow-hidden"
             >
               <div class="absolute inset-0 dot-grid z-0"></div>
 
               <!-- Static hero fallback (SEO + LCP) -->
 
          <img
-  src="assets/lbylian-catriona-website-hero.webp"
-  alt="iMac affichant le site de Catriona Rowbotham Garden Design, une création sur mesure par L by Lian."
-  width="1800"
-  height="1326"
-  class="absolute inset-0 w-full h-full object-cover z-10"
+  src="assets/home-hero-catriona-website-as-is.webp"
+                alt="Le site de Catriona Rowbotham Garden Design : son nom en blanc sur un jardin au crépuscule."
+                width="1392"
+                height="858"
+                class="hero-site-catriona absolute inset-0 w-full h-full object-cover z-10"
   loading="eager"
   decoding="async"
   fetchpriority="high"
@@ -921,15 +921,20 @@
                 />
               </noscript>
 
-              <div
-                class="absolute right-4 bottom-4 sm:right-6 sm:bottom-6 z-30 flex items-center gap-3"
-              >
+              <div class="photo-link-shade absolute right-6 bottom-5 sm:right-8 sm:bottom-8 lg:right-10 lg:bottom-10 z-30">
                 <a
                   href="web-design-case-studies.html"
-                  class="hl-btn inline-flex items-center justify-center px-4 sm:px-5 h-10 sm:h-11 r3 bg-brand-sulu text-brand-black text-sm sm:text-[15px] leading-none whitespace-nowrap font-display shadow-sm hover:bg-brand-sulu/90 active:translate-y-[1px] focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-black/40 transition"
+                  class="hl-btn hl-btn-lg inline-flex items-center justify-center px-8 r3 text-brand-black leading-none whitespace-nowrap font-display active:translate-y-[1px] focus:outline-none transition"
                   >Sélection de projets</a
                 >
               </div>
+            </div>
+            <!-- FEATURE: hero-caption | Whose website is in the hero: name and one line. Changes with each slide. Words: hero-slide-list in the Hero slideshow script -->
+            <div class="edge-x">
+              <p class="wrap mx-auto pt-4 min-h-[5.5rem] md:min-h-0 text-base leading-snug text-brand-black">
+                <span id="heroCaptionName" class="block font-semibold">Catriona Rowbotham, conceptrice de jardins</span>
+                <span id="heroCaptionLine" class="block mt-1">Son site Squarespace, remis à niveau.</span>
+              </p>
             </div>
           </section>
 
@@ -2274,27 +2279,25 @@
   const modes = ["top", "bottom", "center"];
 
   const slides = [
-    {
-      type: "image",
-      src: "assets/lbylian-catriona-website-hero.webp",
-      alt: "iMac affichant le site de Catriona Rowbotham Garden Design, une création sur mesure par L by Lian.",
-      fallback: "assets/hero.jpg",
-    },
-    {
-      type: "image",
-      src: "assets/lbylian-will-contact-hero-soft-v3.webp",
-      srcset: "assets/lbylian-will-contact-hero-soft-v3-900.webp 900w, assets/lbylian-will-contact-hero-soft-v3.webp 1448w",
-      alt: "iMac affichant la page de contact de Creative Cultivation, un site sur mesure créé pour le paysagiste Will Tomson.",
-      fallback: "assets/hero.jpg",
-    },
-    {
-      type: "image",
-      src: "assets/lbylian-gardens-ipad-hero-soft-v3.webp",
-      srcset: "assets/lbylian-gardens-ipad-hero-soft-v3-900.webp 900w, assets/lbylian-gardens-ipad-hero-soft-v3.webp 1448w",
-      alt: "iPad affichant la page de collection de photographie de jardins.",
-      fallback: "assets/hero.jpg",
-    },
-  ];
+              {
+                type: "image",
+                src: "assets/home-hero-catriona-website-as-is.webp",
+                alt: "Le site de Catriona Rowbotham Garden Design : son nom en blanc sur un jardin au crépuscule.",
+                cls: "hero-site-catriona",
+                name: "Catriona Rowbotham, conceptrice de jardins",
+                line: "Son site Squarespace, remis à niveau.",
+                fallback: "assets/hero.jpg",
+              },
+              {
+                type: "image",
+                src: "assets/home-hero-creative-cultivation-website-as-is.webp",
+                alt: "Le site de Creative Cultivation, du concepteur de jardins Will Tomson : un bassin naturel entouré de fleurs sauvages, vu du ciel.",
+                cls: "hero-site-will",
+                name: "Will Tomson, Creative Cultivation",
+                line: "Son nouveau site, conçu et créé sur mesure. Photo : John Campbell.",
+                fallback: "assets/hero.jpg",
+              },
+            ];
 
   const wait = (ms) => new Promise((r) => setTimeout(r, ms));
 
@@ -2338,6 +2341,7 @@
     } else {
       img.className =
         "absolute inset-0 w-full h-full object-cover will-change-transform";
+              if (source.cls) img.classList.add(source.cls);
     }
 
     wrap.appendChild(img);
@@ -2387,6 +2391,14 @@
       await wait(totalSlideDuration);
       return;
     }
+
+              // The words under the hero change with the slide
+              const capName = document.getElementById("heroCaptionName");
+              const capLine = document.getElementById("heroCaptionLine");
+              if (capName && capLine && source.name) {
+                capName.textContent = source.name;
+                capLine.textContent = source.line;
+              }
 
     if (!prefersReduced) {
       const common = {
