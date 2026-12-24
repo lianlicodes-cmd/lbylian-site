@@ -635,18 +635,14 @@ img, video { border-radius: 3px; }
 }
 /* View case studies on the Home and About heroes: 16px on every screen (Lian, 24 Dec 2026: "too big") */
 html[lang^="en"] .photo-link-shade .hl-btn.hl-btn-lg { font-size: 16px; font-weight: 500; min-height: 44px; }
-/* Soft dark corner behind the words, so they read on any slide (Home and About heroes) */
+/* Light patch behind the link only, so it reads on any slide or photo */
 .photo-link-shade::before {
   content: "";
   position: absolute;
   z-index: -1;
-  right: -3rem;
-  bottom: -3rem;
-  width: 30rem;
-  max-width: 100vw;
-  height: 13rem;
+  inset: -1.5rem -3rem;
   pointer-events: none;
-  background: radial-gradient(ellipse farthest-side at 62% 62%, rgba(1, 1, 1, 0.78) 0%, rgba(1, 1, 1, 0.7) 45%, rgba(1, 1, 1, 0) 100%);
+  background: radial-gradient(ellipse closest-side, rgba(1, 1, 1, 0.5) 0%, rgba(1, 1, 1, 0.42) 50%, rgba(1, 1, 1, 0) 100%);
 }
 
 /* Button size on English pages (Lian, 18 Dec 2026: "all buttons should be bigger").
@@ -771,15 +767,22 @@ button.arrow-btn.word-btn, button.lb-btn.word-btn, button.lb-close.word-btn { co
 .lb-nav { top: auto; bottom: 4px; justify-content: center; gap: 2rem; }
 .lb-nav .lb-btn { margin: 0; }
 
-/* Soft dark top-left corner behind the white heading on photo heroes
-   (Refresh, Bespoke, Aftercare, Garden Case Study), so it reads on any photo */
+/* White words on hero photos (Lian, 24 Dec 2026: no heavy dark filter).
+   No shading over the whole photo. A faint shadow hugs the letters, plus a
+   light patch behind the text block only. Bright photo? Raise --shade a little. */
 .hero-text-shade {
-  background: radial-gradient(ellipse farthest-side at 0% 0%, rgba(1, 1, 1, 0.6) 0%, rgba(1, 1, 1, 0.45) 45%, rgba(1, 1, 1, 0) 100%);
+  --shade: 0.3;
+  background: radial-gradient(ellipse 42rem 17rem at 0% 0%, rgba(1, 1, 1, var(--shade)) 0%, rgba(1, 1, 1, var(--shade)) 45%, rgba(1, 1, 1, 0) 100%);
 }
-/* Phones and tablets: the text fills more of the width, so shade the whole top of the photo */
-@media (max-width: 1023px) {
-  .hero-text-shade { background: linear-gradient(to bottom, rgba(1, 1, 1, 0.6) 0%, rgba(1, 1, 1, 0.55) 50%, rgba(1, 1, 1, 0) 85%); }
+.hero-text-shade h1,
+.hero-text-shade p,
+.photo-link-shade a {
+  text-shadow: 0 0 2px rgba(1, 1, 1, 0.75), 0 0 5px rgba(1, 1, 1, 0.65), 0 0 12px rgba(1, 1, 1, 0.55), 0 0 22px rgba(1, 1, 1, 0.45);
 }
+.hero-text-shade p { font-weight: 500; }
+/* Brighter photos: Bespoke and Garden Case Study */
+.hero-text-shade--bright { --shade: 0.42; }
+
 /* Very small phones: keep the intro clear of the Say hello tab */
 @media (max-width: 359px) {
   .hero-text-shade p { padding-right: 2.5rem; }
