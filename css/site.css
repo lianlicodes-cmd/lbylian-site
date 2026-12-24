@@ -406,6 +406,7 @@ html:has(link[rel="canonical"][href$="/contact.html"]) .say-hello-tab {
    Phone: which part of the wide picture you see (0% = left edge, 100% = right edge). */
 .hero-site-catriona { object-position: 46% 0; }
 .hero-site-will { object-position: 36% 0; }
+@media (max-width: 639px) { .hero-site-will { object-position: 50% 0; } }
 
 /* Big pale box around a section: Catriona case study, and the before/after slider on Home (EN + FR) */
 .case-box {

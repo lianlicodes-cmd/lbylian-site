@@ -888,7 +888,7 @@
           <!-- HERO -->
           <section class="mb-0">
             <div
-              class="relative isolate w-full h-[60svh] sm:h-[70svh] md:h-[76svh] lg:h-[78svh] overflow-hidden"
+              class="relative isolate w-full aspect-[527/770] max-h-[85svh] sm:aspect-auto sm:max-h-none sm:h-[70svh] md:h-[76svh] lg:h-[78svh] overflow-hidden"
             >
               <div class="absolute inset-0 dot-grid z-0"></div>
 
@@ -2292,6 +2292,7 @@
                 type: "image",
                 src: "assets/home-hero-creative-cultivation-website-as-is.webp",
                 alt: "Le site de Creative Cultivation, du concepteur de jardins Will Tomson : un bassin naturel entouré de fleurs sauvages, vu du ciel.",
+                phoneSrc: "assets/home-hero-creative-cultivation-website-phone.webp", // his phone site, shown on phones
                 cls: "hero-site-will",
                 name: "Will Tomson, Creative Cultivation",
                 line: "Son nouveau site, conçu et créé sur mesure. Photo : John Campbell.",
@@ -2327,7 +2328,8 @@
       img.srcset = source.srcset;
       img.sizes = "100vw";
     }
-    img.src = source.src;
+    const onPhone = window.matchMedia("(max-width: 639px)").matches;
+              img.src = (onPhone && source.phoneSrc) || source.src;
     img.alt = source.alt || "";
     img.loading = "eager";
     img.decoding = "async";
