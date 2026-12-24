@@ -497,6 +497,15 @@
 
       /* Airy, readable steps + tap targets (Dec 2026) */
       .spread > * { min-width: 0; }
+      /* Big pale box around each section, same look as the L by Lian case study */
+      .case-box {
+        margin: 0 auto 3rem;
+        padding: 1.75rem;
+        background: rgba(255, 255, 255, 0.6);
+        border: 2px solid rgba(191, 244, 123, 0.45);
+        border-radius: 3px;
+      }
+      @media (min-width: 768px) { .case-box { margin-bottom: 4rem; padding: 3rem; } }
       #problem .spread > div > p, #problem .spread > div > ul,
       #immersive .spread > div > p, #story .spread > div > p,
       #proof .spread > div > p, #result .spread > div > p { max-width: 65ch; }
@@ -1217,7 +1226,7 @@
 
           <!-- SECTION: step-1-problem | 1. The Problem, with the old website screenshot -->
           <section class="edge-x scroll-mt-24" id="problem">
-            <div class="wrap mx-auto spread spread--split">
+            <div class="wrap mx-auto spread case-box spread--split">
               <div>
                 <h2 class="font-headline hd2 text-brand-black">1. The Problem</h2>
                 <p class="step-sub">Her website wasn't yet showing what her gardens feel like</p>
@@ -1236,11 +1245,10 @@
               </figure>
             </div>
           </section>
-          <hr class="my-10 md:my-16 border-0 border-t border-brand-accent" />
 
           <!-- SECTION: step-2-immersive | 2. Immersive pages: homepage video and before/after portfolio pages -->
           <section class="edge-x scroll-mt-24" id="immersive">
-            <div class="wrap mx-auto spread">
+            <div class="wrap mx-auto spread case-box">
               <div>
                 <h2 class="font-headline hd2 text-brand-black">2. Immersive pages</h2>
                 <p class="step-sub">Her gardens open every page</p>
@@ -1290,11 +1298,10 @@
               </div>
             </div>
           </section>
-          <hr class="my-10 md:my-16 border-0 border-t border-brand-accent" />
 
           <!-- SECTION: step-3-story | 3. Her story: old and new About page -->
           <section class="edge-x scroll-mt-24" id="story">
-            <div class="wrap mx-auto spread">
+            <div class="wrap mx-auto spread case-box">
               <div>
                 <h2 class="font-headline hd2 text-brand-black">3. Her story</h2>
                 <p class="step-sub">Meet Catriona before you meet her</p>
@@ -1314,11 +1321,10 @@
               </div>
             </div>
           </section>
-          <hr class="my-10 md:my-16 border-0 border-t border-brand-accent" />
 
           <!-- SECTION: step-4-proof | 4. Proof: old and new Kind words section -->
           <section class="edge-x scroll-mt-24" id="proof">
-            <div class="wrap mx-auto spread">
+            <div class="wrap mx-auto spread case-box">
               <div>
                 <h2 class="font-headline hd2 text-brand-black">4. Proof</h2>
                 <p class="step-sub">Kind words, shown with the gardens they describe</p>
@@ -1338,12 +1344,11 @@
               </div>
             </div>
           </section>
-          <hr class="my-10 md:my-16 border-0 border-t border-brand-accent" />
 
 
           <!-- SECTION: photography-intro | From Flat Phone Snaps to Lived-In, Textural Images -->
           <section class="edge-x scroll-mt-24" id="photography">
-            <div class="wrap mx-auto spread">
+            <div class="wrap mx-auto spread case-box">
               <div>
                 <h2 class="font-headline hd2 text-brand-black">
                   From Flat Phone Snaps to Lived-In, Textural Images
@@ -1354,12 +1359,8 @@
                   layers; shallow depth of field draws the eye to planting.
                 </p>
               </div>
-            </div>
-          </section>
 
           <!-- SECTION: photo-before-after-slider | Drag slider: phone snap versus professional photo. Script js/retouch.js -->
-          <section class="edge-x">
-            <div class="wrap mx-auto spread">
               <div>
                 <div class="retouch-wrapper retouch-lg" data-retouch>
                   <!-- FEATURE: photo-slider-after-image | After picture (professional shoot) -->
@@ -1423,7 +1424,7 @@
 
           <!-- SECTION: retouch-chairs-slider | Retouching: Distractions Removed. Second drag slider (stacked chairs removed) -->
           <section class="edge-x">
-            <div class="wrap mx-auto spread">
+            <div class="wrap mx-auto spread case-box">
               <div>
                 <h2 class="font-headline hd2 text-brand-black">
                   Retouching: Distractions Removed
@@ -1494,12 +1495,11 @@
             </div>
           </section>
 
-          <hr class="my-10 md:my-16 border-0 border-t border-brand-accent" />
 
 
           <!-- SECTION: image-seo | Image SEO and file preparation, with an alt text screenshot -->
           <section class="edge-x scroll-mt-24" id="image-seo">
-            <div class="wrap mx-auto spread">
+            <div class="wrap mx-auto spread case-box">
               <div>
                 <h2 class="font-headline hd2 text-brand-black">
                   Image SEO &amp; file preparation for real-world search
@@ -1598,11 +1598,10 @@
 
 
 
-          <hr class="my-10 md:my-16 border-0 border-t border-brand-accent" />
 
           <!-- SECTION: step-5-result | 5. The Result with four results -->
           <section class="edge-x scroll-mt-24" id="result">
-            <div class="wrap mx-auto spread">
+            <div class="wrap mx-auto spread case-box">
               <div>
                 <h2 class="font-headline hd2 text-brand-black">5. The Result</h2>
                 <p class="step-sub">A website that feels like walking into her gardens</p>
