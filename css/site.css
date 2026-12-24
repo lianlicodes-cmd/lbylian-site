@@ -572,7 +572,6 @@ html:has(link[rel="canonical"][href$="/contact.html"]) .say-hello-tab {
 @media (min-width: 1024px) and (max-width: 1399px) {
   .price-tags-four .price-tag { padding-left: 1rem; padding-right: 1rem; }
   .price-tags-four .price-tag h3 { font-size: 1.0625rem; white-space: nowrap; }
-  html[lang^="en"] .price-tags-four .hl-btn.hl-btn-card { min-height: 56px; font-size: 16px; padding-left: 0.6rem; padding-right: 0.6rem; }
 }
 
 /* Four tags on phones: two across, two down (from 350px wide; tiny phones keep one column).
@@ -587,7 +586,7 @@ html:has(link[rel="canonical"][href$="/contact.html"]) .say-hello-tab {
   .price-tags-four .price-tag h3 + p + p,
   .price-tags-four .offer-quote { display: none; }
   .price-tags-four .price-tag__price { margin-top: auto; padding-top: 1.25rem; }
-  html[lang^="en"] .price-tags-four .hl-btn.hl-btn-card { align-self: flex-start; margin-top: 1rem; padding-left: 0.75rem; padding-right: 0.75rem; }
+  html[lang^="en"] .price-tags-four .hl-btn.hl-btn-card { align-self: flex-start; margin-top: 1rem; }
 }
 
 /* Images, videos and image frames: small 3px corners on every page (Lian, 17 Dec 2026).
@@ -636,8 +635,6 @@ img, video { border-radius: 3px; }
   color: #fff !important;
   text-decoration-color: #bff47b !important;
 }
-/* View case studies on the Home and About heroes: 16px on every screen (Lian, 24 Dec 2026: "too big") */
-html[lang^="en"] .photo-link-shade .hl-btn.hl-btn-lg { font-size: 16px; font-weight: 500; min-height: 44px; }
 /* Light patch behind the link only, so it reads on any slide or photo */
 .photo-link-shade::before {
   content: "";
@@ -648,32 +645,31 @@ html[lang^="en"] .photo-link-shade .hl-btn.hl-btn-lg { font-size: 16px; font-wei
   background: radial-gradient(ellipse closest-side, rgba(1, 1, 1, 0.5) 0%, rgba(1, 1, 1, 0.42) 50%, rgba(1, 1, 1, 0) 100%);
 }
 
-/* Button size on English pages (Lian, 18 Dec 2026: "all buttons should be bigger").
-   Every button: 48px tall, 16px text on phone; 56px tall, 18px text from 640px wide.
-   .hl-btn-lg (hero buttons: View case studies on Home and About, Get in touch on Refresh, Book a chat on Bespoke): 48/16 phone, 56/18 tablet, 64/20 desktop.
-   .hl-btn-card (service and price card buttons): 52/17 phone, 64/20 from tablet.
-   html[lang^="en"] makes these win over the Tailwind h-* and text-* classes on each button.
-   French pages are left as they were. */
-html[lang^="en"] .hl-btn {
-  height: auto;
-  min-height: 48px;
+/* One link size everywhere (Lian, 24 Dec 2026): every text link matches "View case studies" on the
+   Home hero. 16px, medium, on every page and screen, English and French.
+   !important makes this win over the Tailwind text-* and h-* classes on each link. */
+.hl-btn {
+  height: auto !important;
+  min-height: 44px;
+  font-family: "Syne", system-ui, sans-serif !important;
+  font-size: 16px !important;
+  font-weight: 500 !important;
+  letter-spacing: 0 !important;
+  line-height: 1.15 !important;
+  text-transform: none !important;
+  padding-top: 0.4em !important;
+  padding-bottom: 0.4em !important;
+}
+/* The same link, inside a sentence */
+.page-link {
+  color: #00063d;
   font-size: 16px;
-  line-height: 1.15;
-  padding-top: 0.4em;
-  padding-bottom: 0.4em;
+  font-weight: 500;
+  text-decoration: underline 2px #00063d;
+  text-underline-offset: 0.35em;
 }
-@media (min-width: 640px) {
-  html[lang^="en"] .hl-btn { min-height: 56px; font-size: 18px; }
-}
-/* .hl-btn-card: the buttons on the service and price cards (Home, Refresh, Bespoke, Aftercare).
-   52px tall, 17px text on phone; 64px, 20px from 640px wide (same as the hero buttons on desktop). */
-html[lang^="en"] .hl-btn.hl-btn-card { min-height: 52px; font-size: 17px; }
-@media (min-width: 640px) {
-  html[lang^="en"] .hl-btn.hl-btn-card { min-height: 64px; font-size: 20px; }
-}
-@media (min-width: 1024px) {
-  html[lang^="en"] .hl-btn.hl-btn-lg { min-height: 64px; font-size: 20px; }
-}
+.page-link:hover { text-decoration-thickness: 4px; }
+.page-link:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
 
 /* ============================================================
    CLIENT QUOTE ON OFFER CARDS (Home pricing, Refresh, Bespoke)
