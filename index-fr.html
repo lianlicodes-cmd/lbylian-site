@@ -948,9 +948,7 @@
                 id="arrowStage"
                 class="relative grid grid-cols-1 md:grid-cols-12 md:gap-12 lg:gap-16 items-start"
               >
-                <div class="md:col-span-3 relative"></div>
-
-                <div class="md:col-span-9 md:pl-4 lg:pl-8">
+                <div class="md:col-span-12">
                   <!-- Headline: the service line is hidden on screen but stays inside the H1 so Google and screen readers still get it -->
                   <h1
                     class="mt-6 poster font-headline text-brand-black max-w-xl md:max-w-none leading-[1.12] md:leading-[1.05] tracking-[-0.02em]"
@@ -1006,8 +1004,7 @@
 
           <div class="edge-x">
             <div class="wrap mx-auto grid grid-cols-1 md:grid-cols-12 md:gap-12 lg:gap-16">
-              <div class="md:col-span-3 relative"></div>
-              <div class="md:col-span-9 md:pl-4 lg:pl-8">
+              <div class="md:col-span-12">
               <a
                 href="contact.html"
                 class="hl-btn home-gap-margin inline-flex items-center justify-center px-5 h-11 r3 bg-brand-sulu text-brand-black text-[15px] leading-none whitespace-nowrap font-display shadow-sm hover:bg-brand-sulu/90 active:translate-y-[1px] focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-black/40 transition"
@@ -1923,6 +1920,16 @@
           });
         </script>
 
+        <!-- SCRIPT: menu-over-photo | Desktop only: at the very top of the page the menu is see-through with white words over the hero photo. Once you scroll it goes back to normal. Look: .menu-over-photo in css/site.css -->
+        <script>
+          (function () {
+            const root = document.documentElement;
+            const set = () => root.classList.toggle("menu-over-photo", window.scrollY < 40);
+            set();
+            window.addEventListener("scroll", set, { passive: true });
+          })();
+        </script>
+
         <!-- BACK TO TOP -->
         <script>
           (function () {
@@ -2221,6 +2228,7 @@
                 alt: "Le site de Catriona Rowbotham Garden Design : son nom en blanc sur l'un de ses jardins.",
                 phoneSrc: "assets/home-hero-catriona-website-phone.webp", // her phone site, shown on phones
                 cls: "hero-site-catriona",
+                top: "#10170e", // colour behind the menu on desktop, taken from the top of the picture
                 name: "Catriona Rowbotham, conceptrice de jardins",
                 line: "Son site Squarespace, remis à niveau.",
                 fallback: "assets/hero.jpg",
@@ -2231,6 +2239,7 @@
                 alt: "Le site de Creative Cultivation, du concepteur de jardins Will Tomson : un bassin naturel entouré de fleurs sauvages, vu du ciel.",
                 phoneSrc: "assets/home-hero-creative-cultivation-website-phone.webp", // his phone site, shown on phones
                 cls: "hero-site-will",
+                top: "#2b3419",
                 name: "Will Tomson, Creative Cultivation",
                 line: "Son nouveau site, conçu et créé sur mesure. Photo : John Campbell.",
                 fallback: "assets/hero.jpg",
@@ -2298,6 +2307,7 @@
     const totalSlideDuration = slideDuration * speedFactor;
     const motionMs = motionDuration * speedFactor;
 
+    if (source.top) stage.parentElement.style.setProperty("--hero-top", source.top);
     const { wrap, img } = makeFrame(source);
     stage.innerHTML = "";
     stage.appendChild(wrap);

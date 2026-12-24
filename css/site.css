@@ -415,7 +415,40 @@ html:has(link[rel="canonical"][href$="/contact.html"]) .say-hello-tab {
   html:has(.home-hero) .say-hello-tab { right: 0; }
 }
 @media (min-width: 1024px) and (orientation: landscape) {
-  .home-hero .home-hero-photo { height: calc(100svh - 5rem - var(--frame)); min-height: 30rem; }
+  /* The photo area starts at the very top of the screen, behind the menu, and fills the whole screen.
+     The client website itself starts under the menu, so the two menus never sit on top of each other. */
+  .home-hero .home-hero-photo {
+    --bar: calc(5rem + var(--frame));
+    height: 100svh;
+    min-height: 34rem;
+    margin-top: calc(-1 * var(--bar));
+    background: var(--hero-top, #10170e);
+    transition: background-color 700ms ease-out;
+  }
+  .home-hero-photo .dot-grid { display: none; }
+  .home-hero-photo > #heroStage,
+  .home-hero-photo > picture > img { top: var(--bar); height: calc(100% - var(--bar)); }
+  /* Softens the join between the menu strip and the picture */
+  .home-hero-photo::after {
+    content: "";
+    position: absolute;
+    z-index: 25;
+    left: 0;
+    right: 0;
+    top: calc(var(--bar) - 1px);
+    height: 1.25rem;
+    pointer-events: none;
+    background: linear-gradient(var(--hero-top, #10170e), transparent);
+  }
+  /* Menu at the top of the page: see-through, white words. Drop-down lists keep their white box and dark words. */
+  .menu-over-photo header { background: transparent; -webkit-backdrop-filter: none; backdrop-filter: none; }
+  .menu-over-photo header a[aria-label="L by Lian"] > :is(svg, span),
+  .menu-over-photo header nav > a,
+  .menu-over-photo header nav > .group > button,
+  .menu-over-photo header nav > .group > button svg { color: #fff; }
+  .menu-over-photo header nav > a:hover,
+  .menu-over-photo header nav > .group > button:hover { color: #bff47b; }
+  .menu-over-photo header nav > div[class*="border-brand-accent"] { background: #fff; }
 }
 
 /* White space between Home sections (EN + FR). Change --home-gap once to open up or tighten the whole page. */
