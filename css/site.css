@@ -784,3 +784,7 @@ button.arrow-btn.word-btn, button.lb-btn.word-btn, button.lb-close.word-btn { co
 @media (max-width: 359px) {
   .hero-text-shade p { padding-right: 2.5rem; }
 }
+/* Small phones: keep long hero headings to two lines */
+@media (max-width: 374px) {
+  html[lang^="fr"] .hero-text-shade h1 { font-size: 17px; letter-spacing: -0.03em; }
+}

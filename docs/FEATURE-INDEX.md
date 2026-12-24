@@ -131,6 +131,7 @@ Page title: Website Aftercare: Garden &amp; Landscape Designers | L by Lian
 | SECTION | `aftercare-hero` | Full-width photo grid with the white headline |
 | FEATURE | `aftercare-hero-image` | Hero photo. Swap the file in assets/portfolio-images/ with a NEW file name |
 | FEATURE | `aftercare-h1` | White headline: Aftercare, website maintenance for garden and landscape designers |
+| FEATURE | `aftercare-hero-button` | Underlined text link ON the hero photo, bottom right. Same place and size (16px) as View case studies on the homepage (.photo-link-shade in css/site.css). Links to contact.html |
 | SECTION | `aftercare-offers` | Tending your online garden intro and the two wide price tags |
 | FEATURE | `aftercare-intro` | Tending your online garden heading and text |
 | FEATURE | `price-tag-aftercare` | Aftercare price tag: seasonal visit metaphor, what is included, price |
@@ -250,6 +251,7 @@ Page title: Catriona Rowbotham · Garden &amp; Landscape Designer Website
 | SECTION | `main-content` | Everything between the header and the footer |
 | SECTION | `case-hero` | Full-width hero picture of Catriona site on an iMac |
 | FEATURE | `case-hero-image` | Hero picture. Swap with a NEW file name in assets/ |
+| FEATURE | `case-hero-button` | Underlined text link ON the hero photo, bottom right. Same place and size (16px) as View case studies on the homepage (.photo-link-shade in css/site.css). Links to contact.html |
 | SECTION | `case-title` | Headline and intro, plus the small pills |
 | FEATURE | `case-h1` | Main headline: How Catriona Rowbotham website came to feel like her gardens |
 | FEATURE | `case-pills` | Small labels under the intro (.pill in the page style block) |
@@ -413,6 +415,7 @@ Page title: Garden Case Study Pages: Garden &amp; Landscape Designers | L by Lia
 | SECTION | `case-study-offer-hero` | Full-width garden photo with the white headline |
 | FEATURE | `case-study-offer-hero-image` | Hero photo. Swap the file in assets/portfolio-images/ with a NEW file name |
 | FEATURE | `case-study-offer-h1` | White headline: Garden Case Study, new project pages for garden and landscape designers |
+| FEATURE | `case-study-offer-hero-button` | Underlined text link ON the hero photo, bottom right. Same place and size (16px) as View case studies on the homepage (.photo-link-shade in css/site.css). Links to contact.html |
 | SECTION | `case-study-offers` | Send me the photos intro, the two wide price tags and the extras line |
 | FEATURE | `case-study-offer-intro` | Send me the photos. I will handle the rest. Heading and text |
 | FEATURE | `price-tag-one-garden` | One garden price tag: garden metaphor line, what is included, price |
