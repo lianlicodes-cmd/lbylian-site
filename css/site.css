@@ -403,10 +403,10 @@ html:has(link[rel="canonical"][href$="/contact.html"]) .say-hello-tab {
 }
 
 /* Home hero: client websites shown as they are. Laptop: the top stays in view, so their menu shows.
-   Phone: which part of the wide picture you see (0% = left edge, 100% = right edge). */
+   Phones use their own phone screenshots (phoneSrc in the slide list). First number: 0% = left edge, 100% = right edge. */
 .hero-site-catriona { object-position: 46% 0; }
 .hero-site-will { object-position: 36% 0; }
-@media (max-width: 639px) { .hero-site-will { object-position: 50% 0; } }
+@media (max-width: 639px) { .hero-site-catriona, .hero-site-will { object-position: 50% 0; } }
 
 /* Big pale box around a section: Catriona case study, and the before/after slider on Home (EN + FR) */
 .case-box {
@@ -649,6 +649,12 @@ img, video { border-radius: 3px; }
   inset: -1.5rem -3rem;
   pointer-events: none;
   background: radial-gradient(ellipse closest-side, rgba(1, 1, 1, 0.5) 0%, rgba(1, 1, 1, 0.42) 50%, rgba(1, 1, 1, 0) 100%);
+}
+/* Home on phones: Catriona's slide has pale paving behind the link, so the patch is a little stronger */
+@media (max-width: 639px) {
+  .photo-link-shade--home::before {
+    background: radial-gradient(ellipse closest-side, rgba(1, 1, 1, 0.62) 0%, rgba(1, 1, 1, 0.56) 55%, rgba(1, 1, 1, 0) 100%);
+  }
 }
 
 /* One link size everywhere (Lian, 24 Dec 2026): every text link matches "View case studies" on the

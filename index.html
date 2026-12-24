@@ -88,7 +88,8 @@
 
     <!-- Preload hero image (LCP) -->
     <!-- META: hero-preload | Starts downloading the hero image early so the page feels fast. Must match the hero img src -->
-    <link rel="preload" as="image" href="assets/home-hero-catriona-website-as-is.webp" />
+    <link rel="preload" as="image" href="assets/home-hero-catriona-website-as-is.webp" media="(min-width: 640px)" />
+    <link rel="preload" as="image" href="assets/home-hero-catriona-website-phone.webp" media="(max-width: 639px)" />
 
     <!-- Tailwind -->
 
@@ -938,10 +939,12 @@
 
               <!-- Static hero fallback (SEO + LCP) -->
 
-              <!-- FEATURE: hero-image | First hero picture (iMac showing Catriona site). Shows instantly, then the slideshow takes over. Swap file in assets/ with a NEW file name -->
+              <!-- FEATURE: hero-image | First hero picture (Catriona website, phone and laptop versions). Shows instantly, then the slideshow takes over. Swap file in assets/ with a NEW file name -->
+              <picture>
+                <source media="(max-width: 639px)" srcset="assets/home-hero-catriona-website-phone.webp" />
               <img
                 src="assets/home-hero-catriona-website-as-is.webp"
-                alt="Catriona Rowbotham Garden Design's website: her name in white over a garden at dusk."
+                alt="Catriona Rowbotham Garden Design's website: her name in white over one of her gardens."
                 width="1392"
                 height="858"
                 class="hero-site-catriona absolute inset-0 w-full h-full object-cover z-10"
@@ -950,6 +953,7 @@
                 fetchpriority="high"
                 onerror="this.onerror=null;this.src='assets/hero.jpg';"
               />
+              </picture>
 
               <!-- FEATURE: hero-slideshow | Empty box the hero slideshow script fills with slides. Script: Hero slideshow, near the bottom of this page -->
               <div
@@ -968,7 +972,7 @@
               </noscript>
 
               <!-- FEATURE: hero-case-studies-button | Underlined text link ON the hero slideshow, bottom right, View case studies. Size: 16px text on every screen (.photo-link-shade in css/site.css). Position: absolute right-6 bottom-5 (sm:right-8 sm:bottom-8, lg:right-10 lg:bottom-10). Style: .hl-btn in css/site.css -->
-              <div class="photo-link-shade absolute right-6 bottom-5 sm:right-8 sm:bottom-8 lg:right-10 lg:bottom-10 z-30">
+              <div class="photo-link-shade photo-link-shade--home absolute right-6 bottom-5 sm:right-8 sm:bottom-8 lg:right-10 lg:bottom-10 z-30">
                 <a
                   href="web-design-case-studies.html"
                   class="hl-btn hl-btn-lg inline-flex items-center justify-center px-8 r3 text-brand-black leading-none whitespace-nowrap font-display active:translate-y-[1px] focus:outline-none transition"
@@ -2379,7 +2383,8 @@
               {
                 type: "image",
                 src: "assets/home-hero-catriona-website-as-is.webp",
-                alt: "Catriona Rowbotham Garden Design's website: her name in white over a garden at dusk.",
+                alt: "Catriona Rowbotham Garden Design's website: her name in white over one of her gardens.",
+                phoneSrc: "assets/home-hero-catriona-website-phone.webp", // her phone site, shown on phones
                 cls: "hero-site-catriona",
                 name: "Catriona Rowbotham, garden designer",
                 line: "Her Squarespace website, refreshed.",

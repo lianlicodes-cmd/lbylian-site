@@ -85,12 +85,12 @@
       type="font/woff2"
       crossorigin
     />
-    <link rel="preload" as="image" href="assets/home-hero-catriona-website-as-is.webp" />
+    <link rel="preload" as="image" href="assets/home-hero-catriona-website-as-is.webp" media="(min-width: 640px)" />
+    <link rel="preload" as="image" href="assets/home-hero-catriona-website-phone.webp" media="(max-width: 639px)" />
     <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700&display=swap" onload="this.onload=null;this.rel='stylesheet'" />
     <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700&display=swap" /></noscript>
 
     <!-- Preload hero image (LCP) -->
-<link rel="preload" as="image" href="assets/home-hero-catriona-website-as-is.webp">
     
     <!-- Tailwind -->
 
@@ -894,9 +894,11 @@
 
               <!-- Static hero fallback (SEO + LCP) -->
 
+              <picture>
+                <source media="(max-width: 639px)" srcset="assets/home-hero-catriona-website-phone.webp" />
          <img
   src="assets/home-hero-catriona-website-as-is.webp"
-                alt="Le site de Catriona Rowbotham Garden Design : son nom en blanc sur un jardin au crépuscule."
+                alt="Le site de Catriona Rowbotham Garden Design : son nom en blanc sur l'un de ses jardins."
                 width="1392"
                 height="858"
                 class="hero-site-catriona absolute inset-0 w-full h-full object-cover z-10"
@@ -905,6 +907,7 @@
   fetchpriority="high"
   onerror="this.onerror=null;this.src='assets/hero.jpg';"
 />
+              </picture>
 
               <div
                 id="heroStage"
@@ -921,7 +924,7 @@
                 />
               </noscript>
 
-              <div class="photo-link-shade absolute right-6 bottom-5 sm:right-8 sm:bottom-8 lg:right-10 lg:bottom-10 z-30">
+              <div class="photo-link-shade photo-link-shade--home absolute right-6 bottom-5 sm:right-8 sm:bottom-8 lg:right-10 lg:bottom-10 z-30">
                 <a
                   href="web-design-case-studies.html"
                   class="hl-btn hl-btn-lg inline-flex items-center justify-center px-8 r3 text-brand-black leading-none whitespace-nowrap font-display active:translate-y-[1px] focus:outline-none transition"
@@ -2282,7 +2285,8 @@
               {
                 type: "image",
                 src: "assets/home-hero-catriona-website-as-is.webp",
-                alt: "Le site de Catriona Rowbotham Garden Design : son nom en blanc sur un jardin au crépuscule.",
+                alt: "Le site de Catriona Rowbotham Garden Design : son nom en blanc sur l'un de ses jardins.",
+                phoneSrc: "assets/home-hero-catriona-website-phone.webp", // her phone site, shown on phones
                 cls: "hero-site-catriona",
                 name: "Catriona Rowbotham, conceptrice de jardins",
                 line: "Son site Squarespace, remis à niveau.",
