@@ -17,7 +17,7 @@ Each note starts with one of four labels:
 |---|---|---|
 | `META:` | Hidden page settings in the `<head>` | `<!-- META: page-title \| ... -->` |
 | `SECTION:` | A band or block of the page | `<!-- SECTION: pricing \| ... -->` |
-| `FEATURE:` | One thing on the page: a button, arrow, image, quote, form box | `<!-- FEATURE: green-arrow \| ... -->` |
+| `FEATURE:` | One thing on the page: a button, arrow, image, quote, form box | `<!-- FEATURE: home-h1 \| ... -->` |
 | `SCRIPT:` | A block of JavaScript, or a list you edit inside one | `// FEATURE: testimonial-list \| ...` |
 
 After the label: the part's **name**, then what it is, then what to edit, split by `|`.
@@ -26,7 +26,7 @@ After the label: the part's **name**, then what it is, then what to edit, split 
 
 1. Open the page file (for the homepage: `index.html`).
 2. Press **Cmd+F** (Mac) or **Ctrl+F** (Windows).
-3. Type the name, for example `green-arrow`, or a label, for example `FEATURE:`.
+3. Type the name, for example `home-h1`, or a label, for example `FEATURE:`.
 4. The element you want starts on the line just under the note.
 
 To search every file at once in VS Code: **Cmd+Shift+F** (Mac) or **Ctrl+Shift+F**, then type the name.

@@ -1,7 +1,7 @@
 # Feature index
 
 Every labelled part of the English pages, page by page.
-This file is made from the notes in the code. To find a part: open the page file and search for its name (for example `green-arrow`).
+This file is made from the notes in the code. To find a part: open the page file and search for its name (for example `home-h1`).
 
 Kinds of label:
 - `META:` hidden page settings in the head (title, description, share card, schema)
@@ -471,22 +471,18 @@ Page title: Web Designer for Garden & Landscape Designers | L by Lian
 | FEATURE | `home-mobile-services-list` | Services list in the mobile menu, opens and closes when tapped |
 | FEATURE | `menu-overlay` | Dark see-through layer behind the open mobile menu. Tap it to close the menu |
 | SECTION | `main-content` | Everything between the header and the footer |
-| SECTION | `home-hero` | Big full-width picture slideshow at the top with the View case studies button |
+| SECTION | `home-hero` | Big slideshow at the top with the View case studies link |
 | FEATURE | `hero-dot-grid` | Faint dotted background behind the hero while the image loads (.dot-grid in the page style block) |
 | FEATURE | `hero-image` | First hero picture (iMac showing Catriona site). Shows instantly, then the slideshow takes over. Swap file in assets/ with a NEW file name |
 | FEATURE | `hero-slideshow` | Empty box the hero slideshow script fills with slides. Script: Hero slideshow, near the bottom of this page |
 | FEATURE | `hero-case-studies-button` | Underlined text link ON the hero slideshow, bottom right, View case studies. Size: 16px text on every screen (.photo-link-shade in css/site.css). Position: absolute right-6 bottom-5 (sm:right-8 sm:bottom-8, lg:right-10 lg:bottom-10). Style: .hl-btn in css/site.css |
-| SECTION | `home-headline` | Big headline band: green arrow, Your work is already good, subline, three promises |
-| FEATURE | `green-arrow` | Big lime triangle pointing at the headline. Desktop and tablet only (hidden md:block). Colour text-brand-sulu (lime #bff47b). Size md:w-[160px] lg:w-[200px] xl:w-[240px] |
+| SECTION | `home-headline` | Big headline band: Your work is already good, subline, three promises |
 | FEATURE | `home-h1` | Main headline. The hidden sr-only words are for Google and screen readers only. Font: .font-headline and .poster |
 | FEATURE | `home-subline` | I make it easier to see plus the short intro. Fades in on scroll (Subline fade-in script at the bottom) |
 | FEATURE | `promise-custom-built` | The words Custom built |
 | FEATURE | `promise-no-subscription` | The words No subscription |
 | FEATURE | `promise-you-own-it` | The words You own it |
 | SECTION | `sound-familiar` | Sound familiar? Three real client problems. Bullets styled by .dot-list |
-| FEATURE | `selected-clients-cards` | Two clickable cards: Catriona and Creative Cultivation, link to their case studies |
-| FEATURE | `catriona-card-line` | One line under Catriona's picture saying what was done for her site |
-| FEATURE | `will-card-line` | One line under Will's picture saying what was made for him |
 | FEATURE | `website-check-box` | Free website check: type a web address, button sends visitors to website-check.html. Script: js/check-box.js. Style: .check-box in css/site.css |
 | FEATURE | `website-check-button` | Underlined text link inside the check box (.check-box-button .hl-btn) |
 | SECTION | `before-after` | Drag slider comparing Catriona old and new portfolio page. Script: js/retouch.js |
