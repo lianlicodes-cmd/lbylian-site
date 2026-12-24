@@ -523,7 +523,7 @@ Page title: Web Designer for Garden & Landscape Designers | L by Lian
 | FEATURE | `testimonial-list` | EDIT CLIENT QUOTES HERE. One entry per quote in the homepage carousel |
 | SCRIPT | `subline-fade` | Fades the subline in when it scrolls into view |
 | SCRIPT | `hero-slideshow` | EDIT HERO SLIDES HERE. Builds the hero slideshow inside #heroStage |
-| FEATURE | `hero-shutter` | How the next photo opens over the last one. Change this one word: "middle", "down" or "across" |
+| FEATURE | `hero-shutter` | How each new photo opens over the last one. The slideshow takes turns through this list. Words you can use: "middle", "down", "across" |
 | FEATURE | `hero-slide-list` | EDIT HERO SLIDES HERE. One entry per slide in the homepage hero slideshow |
 | SCRIPT | `shared-js-files` | js/website-check-core.js and js/check-box.js run the website check box. js/retouch.js runs the before/after slider |
 | SCRIPT | `reel-loop` | Plays the How I work video only when on screen |

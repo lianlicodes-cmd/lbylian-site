@@ -224,8 +224,8 @@ html { background-color: #f1f2ec; }
         font-variant-numeric: lining-nums;
         background-color: #fefefc;
         background-image: var(--paper-grain);
-        /* flat card: one thin dark blue line, no shadow, no grey (Lian, 24 Dec 2026) */
-        border: 1px solid #00063d;
+        /* flat card: one thin line, no shadow (Lian, 22 Dec 2026) */
+        border: 1px solid #dcd8cd;
       }
 
 @media (min-width: 768px) {
@@ -305,7 +305,7 @@ html { background-color: #f1f2ec; }
   padding: 0 1.25rem;
   font-size: 15px;
   color: #00063d;
-  border: 1px solid #00063d;
+  border: 1px solid rgba(0, 6, 61, 0.2);
 }
 @media (min-width: 640px) {
   .check-box-input {
@@ -444,7 +444,7 @@ html:has(link[rel="canonical"][href$="/contact.html"]) .say-hello-tab {
   position: relative;
   border-radius: 3px;
   overflow: hidden;
-  border: 1px solid #00063d;
+  border: 1px solid rgba(0, 6, 61, 0.06);
   background: #fff;
   line-height: 0;
 }
@@ -475,7 +475,7 @@ html:has(link[rel="canonical"][href$="/contact.html"]) .say-hello-tab {
   width: calc(100% - 24px);
   margin: 0 12px;
   height: 2px;
-  background: #00063d;
+  background: rgba(0, 0, 0, 0.25);
   outline: none;
 }
 .retouch-range::-webkit-slider-thumb {
@@ -816,8 +816,9 @@ button.arrow-btn.word-btn, button.lb-btn.word-btn, button.lb-close.word-btn { co
   html[lang^="fr"] .hero-text-shade h1 { font-size: 17px; letter-spacing: -0.03em; }
 }
 
-/* NO GREY (Lian, 24 Dec 2026): every line, outline and word is dark blue, lime or white.
-   Hint words inside form boxes too (browsers make them grey unless told). */
+/* NO GREY WORDS (Lian, 24 Dec 2026): all text is dark blue, lime or white. Thin outlines on cards,
+   photos and form boxes stay soft and pale (she tried solid dark blue and put them back).
+   Hint words inside form boxes are dark blue too (browsers make them grey unless told). */
 input::placeholder, textarea::placeholder { color: #00063d !important; opacity: 1 !important; }
 
 /* Home client quotes: shorter section. Change these two numbers to open it up or tighten it */

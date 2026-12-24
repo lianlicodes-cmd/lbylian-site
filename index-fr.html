@@ -2039,7 +2039,7 @@
 
               const imgClass =
                 "h-16 w-16 md:h-20 md:w-20 rounded-full object-cover " +
-                (t.noFrame ? "" : "ring-2 ring-brand-navy shadow-md");
+                (t.noFrame ? "" : "ring-2 ring-black/10 shadow-md");
 
               const fallbackAttr = t.fallback
                 ? ` onerror="this.onerror=null;this.src='${t.fallback}'"`
@@ -2201,12 +2201,12 @@
     "(prefers-reduced-motion: reduce)"
   ).matches;
 
-  // FEATURE: hero-shutter | How the next photo opens over the last one. Change this one word: "middle", "down" or "across"
-            const shutter = "middle";
+  // FEATURE: hero-shutter | How each new photo opens over the last one. The slideshow takes turns through this list. Words you can use: "middle", "down", "across"
+            const shutters = ["middle", "down"];
 
             // Timing in milliseconds: how long each photo stays, and how long the shutter takes
             const holdDuration = 4800;
-            const shutterDuration = 1200;
+            const shutterDuration = 500;
 
             // Where each shutter starts: inset(top right bottom left). It always ends fully open
             const shutterStart = {
@@ -2214,9 +2214,7 @@
               down: "inset(0 0 100% 0)", // slides down from the top
               across: "inset(0 100% 0 0)", // slides across from the left
             };
-            // To compare them, add ?shutter=down or ?shutter=across to the end of the page address
-            const asked = new URLSearchParams(location.search).get("shutter");
-            const startClip = shutterStart[asked] || shutterStart[shutter];
+            let turn = 0; // which shutter comes next
 
   const slides = [
               {
@@ -2291,6 +2289,7 @@
               };
 
               if (useShutter) {
+                const startClip = shutterStart[shutters[turn++ % shutters.length]];
                 const anim = frame.animate(
                   [{ clipPath: startClip }, { clipPath: "inset(0 0 0 0)" }],
                   { duration: shutterDuration, easing: "cubic-bezier(.76,0,.24,1)" }
