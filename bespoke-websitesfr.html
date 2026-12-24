@@ -420,10 +420,13 @@
         .group:active .group-active\:-translate-y-full,
         .group:hover .group-hover\:translate-y-0,
         .group:focus-within .group-focus-within\:translate-y-0,
-        .group:active .group-active\:translate-y-0,
+        .group:active .group-active\:translate-y-0 {
+          transform: none !important;
+          transition: none !important;
+        }
+        /* No transform reset here: it is what keeps the closed menu off screen */
         #siteMenu,
         #menuOverlay {
-          transform: none !important;
           transition: none !important;
         }
       }
