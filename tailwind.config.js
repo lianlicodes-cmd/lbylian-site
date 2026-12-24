@@ -29,6 +29,8 @@ module.exports = {
         display: ['"Syne"', "system-ui", "sans-serif"],
         serif: ['"Syne"', "system-ui", "sans-serif"],
       },
+      // No grey shadows anywhere (Lian, 24 Dec 2026)
+      boxShadow: Object.fromEntries(["sm", "DEFAULT", "md", "lg", "xl", "2xl"].map((k) => [k, "0 0 #0000"])),
       borderRadius: { xl: "1.25rem", "2xl": "1.5rem" },
     },
   },

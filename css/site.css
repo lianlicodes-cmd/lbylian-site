@@ -55,7 +55,7 @@
 
 .band-carrara { background: #f1f2ec; position: relative; }
 
-.band-carrara::before { content: ""; position: absolute; inset: 0; z-index: 0; background: radial-gradient(rgba(0, 6, 61, 0.18) 1px, transparent 1px) 0 0/14px 14px; pointer-events: none; }
+.band-carrara::before { content: ""; position: absolute; inset: 0; z-index: 0; background: radial-gradient(#bff47b 1px, transparent 1px) 0 0/14px 14px; pointer-events: none; }
 
 .band-carrara .quote-arrows { position: relative; z-index: 10; }
 
@@ -142,7 +142,7 @@ body.stepper-mode #headerStepper { opacity: 1; transform: translateY(0); pointer
 
 .gcard { background: var(--paper); border: var(--hairline); border-radius: 3px; overflow: hidden; display: flex; flex-direction: column; min-width: 0; }
 
-.gmedia { width: 100%; aspect-ratio: 4 / 5; overflow: hidden; background: rgba(1, 1, 1, 0.03); }
+.gmedia { width: 100%; aspect-ratio: 4 / 5; overflow: hidden; background: #fff; }
 
 .gmedia img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform 0.25s ease; }
 
@@ -158,7 +158,7 @@ body.stepper-mode #headerStepper { opacity: 1; transform: translateY(0); pointer
 
 .lb-nav { position: absolute; inset: 0; z-index: 40; display: flex; align-items: center; justify-content: space-between; pointer-events: none; }
 
-.lb-btn:hover, .lb-close:hover { background: rgba(15, 23, 42, 0.16); transform: translateY(-1px); }
+.lb-btn:hover, .lb-close:hover { background: transparent; transform: translateY(-1px); }
 
 .lb-left { margin-left: clamp(10px, 2vw, 22px); }
 
@@ -224,8 +224,8 @@ html { background-color: #f1f2ec; }
         font-variant-numeric: lining-nums;
         background-color: #fefefc;
         background-image: var(--paper-grain);
-        /* flat card: one thin line, no shadow (Lian, 22 Dec 2026) */
-        border: 1px solid #dcd8cd;
+        /* flat card: one thin dark blue line, no shadow, no grey (Lian, 24 Dec 2026) */
+        border: 1px solid #00063d;
       }
 
 @media (min-width: 768px) {
@@ -305,7 +305,7 @@ html { background-color: #f1f2ec; }
   padding: 0 1.25rem;
   font-size: 15px;
   color: #00063d;
-  border: 1px solid rgba(0, 6, 61, 0.2);
+  border: 1px solid #00063d;
 }
 @media (min-width: 640px) {
   .check-box-input {
@@ -444,7 +444,7 @@ html:has(link[rel="canonical"][href$="/contact.html"]) .say-hello-tab {
   position: relative;
   border-radius: 3px;
   overflow: hidden;
-  border: 1px solid rgba(0, 6, 61, 0.06);
+  border: 1px solid #00063d;
   background: #fff;
   line-height: 0;
 }
@@ -475,7 +475,7 @@ html:has(link[rel="canonical"][href$="/contact.html"]) .say-hello-tab {
   width: calc(100% - 24px);
   margin: 0 12px;
   height: 2px;
-  background: rgba(0, 0, 0, 0.25);
+  background: #00063d;
   outline: none;
 }
 .retouch-range::-webkit-slider-thumb {
@@ -485,13 +485,11 @@ html:has(link[rel="canonical"][href$="/contact.html"]) .say-hello-tab {
   border-radius: 999px;
   background: #bff47b;
   border: 2px solid #00063d; /* dark blue edge, so the lime dot shows on any photo */
-  box-shadow: 0 2px 8px rgba(0, 6, 61, 0.3);
   cursor: ew-resize;
-  transition: transform 0.15s ease, box-shadow 0.15s ease;
+  transition: transform 0.15s ease;
 }
 .retouch-range::-webkit-slider-thumb:hover {
   transform: scale(1.08);
-  box-shadow: 0 2px 10px rgba(0, 6, 61, 0.45);
 }
 .retouch-range::-moz-range-thumb {
   width: 26px;
@@ -499,7 +497,6 @@ html:has(link[rel="canonical"][href$="/contact.html"]) .say-hello-tab {
   border-radius: 999px;
   background: #bff47b;
   border: 2px solid #00063d; /* dark blue edge, so the lime dot shows on any photo */
-  box-shadow: 0 2px 8px rgba(0, 6, 61, 0.3);
   cursor: ew-resize;
 }
 .retouch-label {
@@ -528,7 +525,7 @@ html:has(link[rel="canonical"][href$="/contact.html"]) .say-hello-tab {
   display: flex;
   align-items: center;
   gap: 0.5rem;
-  background: rgba(0, 0, 0, 0.82);
+  background: #00063d;
   color: #fff;
   font-size: 0.9rem;
   font-weight: 600;
@@ -536,7 +533,6 @@ html:has(link[rel="canonical"][href$="/contact.html"]) .say-hello-tab {
   padding: 0.45rem 0.9rem;
   border-radius: 3px;
   border: 1px solid rgba(255, 255, 255, 0.6);
-  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.35);
   user-select: none;
   pointer-events: none;
 }
@@ -819,3 +815,11 @@ button.arrow-btn.word-btn, button.lb-btn.word-btn, button.lb-close.word-btn { co
 @media (max-width: 374px) {
   html[lang^="fr"] .hero-text-shade h1 { font-size: 17px; letter-spacing: -0.03em; }
 }
+
+/* NO GREY (Lian, 24 Dec 2026): every line, outline and word is dark blue, lime or white.
+   Hint words inside form boxes too (browsers make them grey unless told). */
+input::placeholder, textarea::placeholder { color: #00063d !important; opacity: 1 !important; }
+
+/* Home client quotes: shorter section. Change these two numbers to open it up or tighten it */
+.band-carrara.home-gap-both { padding-top: clamp(2.5rem, 4.5vw, 4rem); padding-bottom: clamp(2.5rem, 4.5vw, 4rem); }
+.band-carrara #quotes figure { padding-bottom: 1.5rem; }
