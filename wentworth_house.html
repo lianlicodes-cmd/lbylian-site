@@ -874,11 +874,12 @@
                     <img
                       id="heroImg"
                       src="assets/portfolio-images/wentworth_house_gardens-1-2-1.jpg"
+                      srcset="assets/portfolio-images/wentworth_house_gardens-1-2-1-1100w.webp 1100w, assets/portfolio-images/wentworth_house_gardens-1-2-1.jpg 1600w"
+                      sizes="(min-width: 1024px) 94vw, 91vw"
                       alt="Formal garden path and planted beds in the gardens near Wentworth Woodhouse."
                       loading="eager"
                       decoding="async"
                       fetchpriority="high"
-                      sizes="(min-width: 1024px) 1000px, 100vw"
                     />
                   </div>
                 </div>
@@ -1171,12 +1172,14 @@
             </div>
           </div>
         </footer>
-        <!-- FEATURE: say-hello-tab | "Say hello" side tab with Lian drawing: desktop and tablet only, hidden on the Contact page (css/site.css .say-hello-tab) -->
+        <!-- FEATURE: say-hello-tab | "Say hello" side tab with Lian drawing: fades out on phones and tablets while words are under it (js/say-hello.js), hidden on the Contact page (css/site.css .say-hello-tab) -->
         <a href="contact.html" class="say-hello-tab"><img src="/assets/lian-drawing-96.webp" alt="" width="34" height="34" loading="lazy" decoding="async" class="say-hello-tab__img" /><span>Say hello</span></a>
+        <script src="/js/say-hello.js" defer></script>
         <!-- FOOTER:END -->
 
         <!-- JS -->
         <!-- SCRIPT: menu-gallery-lightbox | Mobile menu, footer year, back to top, the GALLERY photo list and the lightbox. To add a photo: copy one line in const GALLERY -->
+        <script src="js/gallery-photos.js"></script>
         <script>
           document.addEventListener("DOMContentLoaded", () => {
             const yearEl = document.getElementById("year");
@@ -1442,19 +1445,19 @@
             // FEATURE: gallery-photo-list | EDIT GALLERY PHOTOS HERE. One entry per photo, in the order shown. Files live in assets/ or assets/portfolio-images/
             const GALLERY = [
               {
-                src: IMAGE_BASE + "wentworth_house_garden_centre_2_18.jpg",
+                src: IMAGE_BASE + "wentworth-house-garden-centre-2-18.webp",
                 alt: "Historic Wentworth Garden Centre courtyard with stone buildings and planted borders in South Yorkshire.",
                 caption:
                   "Stone courtyards and planted borders frame the entrance to Wentworth Garden Centre.",
               },
               {
-                src: IMAGE_BASE + "wentworth_house_garden_centre_s-24-24.jpg",
+                src: IMAGE_BASE + "wentworth-house-garden-centre-s-24-24.webp",
                 alt: "Seasonal display of plants and flowers at Wentworth Garden Centre with visitors browsing.",
                 caption:
                   "Seasonal planting displays bring colour and movement to the garden centre.",
               },
               {
-                src: IMAGE_BASE + "wentworth_house_garden_centres_21.jpg",
+                src: IMAGE_BASE + "wentworth-house-garden-centres-21.webp",
                 alt: "Outdoor plant displays and garden centre planting areas at Wentworth Gardens.",
                 caption:
                   "Layers of planting and garden displays showcase the seasonal selection.",
@@ -1466,42 +1469,42 @@
                   "Mature planting creates calm shaded spaces within the garden.",
               },
               {
-                src: IMAGE_BASE + "wentworth_house_gardens-2.jpg",
+                src: IMAGE_BASE + "wentworth-house-gardens-2.webp",
                 alt: "Garden border with layered planting and seasonal flowers at Wentworth Gardens.",
                 caption: "Mixed borders combine structure and seasonal colour.",
               },
               {
-                src: IMAGE_BASE + "wentworth_house_garden_centre_23.jpg",
+                src: IMAGE_BASE + "wentworth-house-garden-centre-23.webp",
                 alt: "Autumn garden scene at Wentworth Garden Centre with golden leaves and warm sunlight across planted borders.",
                 caption:
                   "Autumn sunlight catches the gold of turning leaves across the garden beds.",
               },
               {
-                src: IMAGE_BASE + "wentworth_house_gardens-3.jpg",
+                src: IMAGE_BASE + "wentworth-house-gardens-3.webp",
                 alt: "Garden pathway leading through planting beds and greenery at Wentworth.",
                 caption:
                   "Paths weave through lush planting and quiet garden corners.",
               },
               {
-                src: IMAGE_BASE + "wentworth_house_gardens-4.jpg",
+                src: IMAGE_BASE + "wentworth-house-gardens-4.webp",
                 alt: "Historic stone garden walls surrounded by planting at Wentworth Gardens.",
                 caption:
                   "Historic stonework frames the surrounding garden planting.",
               },
               {
-                src: IMAGE_BASE + "wentworth_house_gardens_10.jpg",
+                src: IMAGE_BASE + "wentworth-house-gardens-10.webp",
                 alt: "Summer flower beds and colourful planting at Wentworth Gardens.",
                 caption:
                   "Summer flowers bring warmth and colour across the garden.",
               },
               {
-                src: IMAGE_BASE + "wentworth_house_gardens_11.jpg",
+                src: IMAGE_BASE + "wentworth-house-gardens-11.webp",
                 alt: "Detailed view of garden planting textures and foliage at Wentworth.",
                 caption:
                   "Close planting details reveal the garden's layered textures.",
               },
               {
-                src: IMAGE_BASE + "wentworth_house_gardens_12.jpg",
+                src: IMAGE_BASE + "wentworth-house-gardens-12.webp",
                 alt: "Landscape view across planted beds and pathways in Wentworth Gardens.",
                 caption:
                   "Garden paths lead through evolving planting and seasonal colour.",
@@ -1513,42 +1516,42 @@
                   "Planting blends with the surrounding Yorkshire landscape.",
               },
               {
-                src: IMAGE_BASE + "wentworth_house_gardens_7.jpg",
+                src: IMAGE_BASE + "wentworth-house-gardens-7.webp",
                 alt: "Garden pathway surrounded by flowering plants at Wentworth Gardens.",
                 caption: "A quiet path through flowers and foliage.",
               },
               {
-                src: IMAGE_BASE + "wentworth_house_gardens_8.jpg",
+                src: IMAGE_BASE + "wentworth-house-gardens-8.webp",
                 alt: "Seasonal planting display in the gardens near Wentworth Woodhouse.",
                 caption: "Seasonal colour highlights the garden design.",
               },
               {
-                src: IMAGE_BASE + "wentworth_house_gardens_9.jpg",
+                src: IMAGE_BASE + "wentworth-house-gardens-9.webp",
                 alt: "Flower border and textured planting in Wentworth Gardens.",
                 caption: "Border planting brings rhythm and texture.",
               },
               {
-                src: IMAGE_BASE + "wentworth_house_gardenss-13.jpg",
+                src: IMAGE_BASE + "wentworth-house-gardenss-13.webp",
                 alt: "Garden pathway through dense planting at Wentworth Gardens in South Yorkshire.",
                 caption: "Paths disappear into layered green planting.",
               },
               {
-                src: IMAGE_BASE + "wentworth_house_gardenss-15.jpg",
+                src: IMAGE_BASE + "wentworth-house-gardenss-15.webp",
                 alt: "Summer flowering plants and garden borders at Wentworth House Gardens.",
                 caption: "Summer flowers brighten the garden borders.",
               },
               {
-                src: IMAGE_BASE + "wentworth_house_gardenss-5.jpg",
+                src: IMAGE_BASE + "wentworth-house-gardenss-5.webp",
                 alt: "Garden landscape with structured planting beds at Wentworth Gardens.",
                 caption: "Planting beds shape the garden landscape.",
               },
               {
-                src: IMAGE_BASE + "wentworth_house_gardenss-6.jpg",
+                src: IMAGE_BASE + "wentworth-house-gardenss-6.webp",
                 alt: "Natural planting and pathways through Wentworth House Gardens.",
                 caption: "Soft planting lines the garden paths.",
               },
               {
-                src: IMAGE_BASE + "wentworth_house_gardens_1.jpg",
+                src: IMAGE_BASE + "wentworth-house-gardens-1.webp",
                 alt: "Wide garden view with lawns and planted borders at Wentworth House Gardens.",
                 caption:
                   "Open lawns create breathing space between the garden borders.",
@@ -1577,8 +1580,7 @@
 
                 const img = document.createElement("img");
                 img.alt = item.alt || "";
-                img.sizes =
-                  "(min-width: 1280px) 25vw, (min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw";
+                useSmallPhotos(img, item.src);
                 img.fetchPriority = "low";
                 loadImage(img, item.src);
 

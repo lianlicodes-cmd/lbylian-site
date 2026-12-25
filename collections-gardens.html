@@ -675,6 +675,8 @@
                       <!-- FEATURE: card-gardens | Gardens card picture, links to the 100 Gardens gallery -->
                       <img
                         src="assets/guildford_grove_0496_1.webp"
+                        srcset="assets/guildford_grove_0496_1-800w.webp 800w, assets/guildford_grove_0496_1-1200w.webp 1200w, assets/guildford_grove_0496_1.webp 1600w"
+                        sizes="(min-width: 640px) 47vw, 91vw"
                         alt="Gardens collection cover"
                         loading="lazy"
                         decoding="async"
@@ -704,6 +706,8 @@
                       <!-- FEATURE: card-plant-portraits | Plant Portraits card picture, links to collections-plants.html -->
                       <img
                         src="assets/bougainvillea_spp.17.webp"
+                        srcset="assets/bougainvillea_spp.17-800w.webp 800w, assets/bougainvillea_spp.17-1200w.webp 1200w, assets/bougainvillea_spp.17.webp 1600w"
+                        sizes="(min-width: 640px) 47vw, 91vw"
                         alt="Close-up plant portrait of bright pink bougainvillea bracts in strong sunlight."
                         loading="lazy"
                         decoding="async"
@@ -749,6 +753,8 @@
                       <!-- FEATURE: card-london-garden | London Garden card, links to london-garden-photography.html -->
                       <img
                         src="assets/01-london-courtyard-garden-wide.webp"
+                        srcset="assets/01-london-courtyard-garden-wide-800w.webp 800w, assets/01-london-courtyard-garden-wide-1200w.webp 1200w, assets/01-london-courtyard-garden-wide.webp 1600w"
+                        sizes="(min-width: 640px) 47vw, 91vw"
                         alt="London Garden: A Study in Light & Texture"
                         loading="lazy"
                         decoding="async"
@@ -776,6 +782,8 @@
                       <!-- FEATURE: card-giverny | Giverny card, links to giverny.html -->
                       <img
                         src="assets/giverny-11-colorful-garden-panorama-11.webp"
+                        srcset="assets/giverny-11-colorful-garden-panorama-11-800w.webp 800w, assets/giverny-11-colorful-garden-panorama-11-1200w.webp 1200w, assets/giverny-11-colorful-garden-panorama-11.webp 1600w"
+                        sizes="(min-width: 640px) 47vw, 91vw"
                         alt="Le Jardin de Claude Monet"
                         loading="lazy"
                         decoding="async"
@@ -803,6 +811,8 @@
                       <!-- FEATURE: card-french-riviera | French Riviera card, links to the_french_riviera.html -->
                       <img
                         src="assets/portfolio-images/view_of_french_riveria-5.webp"
+                        srcset="assets/portfolio-images/view_of_french_riveria-5-800w.webp 800w, assets/portfolio-images/view_of_french_riveria-5-1200w.webp 1200w, assets/portfolio-images/view_of_french_riveria-5.webp 1600w"
+                        sizes="(min-width: 640px) 47vw, 91vw"
                         alt="View of the French Riviera in bright coastal light."
                         loading="lazy"
                         decoding="async"
@@ -831,6 +841,8 @@
                       <!-- FEATURE: card-wentworth | Wentworth House card, links to wentworth_house.html -->
                       <img
                         src="assets/portfolio-images/wentworth_house_gardens-14.webp"
+                        srcset="assets/portfolio-images/wentworth_house_gardens-14-800w.webp 800w, assets/portfolio-images/wentworth_house_gardens-14-1200w.webp 1200w, assets/portfolio-images/wentworth_house_gardens-14.webp 1600w"
+                        sizes="(min-width: 640px) 47vw, 91vw"
                         alt="Wentworth House gardens in soft natural light."
                         loading="lazy"
                         decoding="async"
@@ -1066,8 +1078,9 @@
             </div>
           </div>
         </footer>
-        <!-- FEATURE: say-hello-tab | "Say hello" side tab with Lian drawing: desktop and tablet only, hidden on the Contact page (css/site.css .say-hello-tab) -->
+        <!-- FEATURE: say-hello-tab | "Say hello" side tab with Lian drawing: fades out on phones and tablets while words are under it (js/say-hello.js), hidden on the Contact page (css/site.css .say-hello-tab) -->
         <a href="contact.html" class="say-hello-tab"><img src="/assets/lian-drawing-96.webp" alt="" width="34" height="34" loading="lazy" decoding="async" class="say-hello-tab__img" /><span>Say hello</span></a>
+        <script src="/js/say-hello.js" defer></script>
         <!-- FOOTER:END -->
 
         <!-- JS (menu + disclosure + year + image fallbacks) -->

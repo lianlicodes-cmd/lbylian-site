@@ -369,7 +369,7 @@ html { background-color: #f1f2ec; }
   border-radius: 3px 0 0 3px;
   border: 2px solid #bff47b;
   border-right: 0;
-  transition: background-color 150ms ease-out, padding 150ms ease-out;
+  transition: background-color 150ms ease-out, padding 150ms ease-out, opacity 150ms ease-out;
   /* Drawing above the words. The tab writes text vertically, so "row" here
      runs top to bottom. */
   display: flex;
@@ -398,6 +398,11 @@ html { background-color: #f1f2ec; }
 .say-hello-tab:hover {
   background: #050b55;
   padding-right: 0.8rem;
+}
+/* Words are underneath: step out of the way (js/say-hello.js) */
+.say-hello-tab.is-tucked:not(:focus-visible) {
+  opacity: 0;
+  pointer-events: none;
 }
 .say-hello-tab:focus-visible {
   outline: 3px solid #00063d;

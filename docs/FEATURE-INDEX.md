@@ -23,7 +23,7 @@ Kinds of label:
 | FEATURE | `footer-instagram-icon` | Instagram link, in words |
 | FEATURE | `footer-linkedin-icon` | LinkedIn link, in words |
 | FEATURE | `footer-legal` | Copyright line (the year is filled in by script), Privacy Policy and Terms links, credit line |
-| FEATURE | `say-hello-tab` | "Say hello" side tab with Lian drawing: desktop and tablet only, hidden on the Contact page (css/site.css .say-hello-tab) |
+| FEATURE | `say-hello-tab` | "Say hello" side tab with Lian drawing: fades out on phones and tablets while words are under it (js/say-hello.js), hidden on the Contact page (css/site.css .say-hello-tab) |
 
 ### partials/header-en-switch.html
 
