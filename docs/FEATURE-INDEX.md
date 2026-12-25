@@ -226,9 +226,6 @@ Page title: L by Lian Case Study · Garden &amp; Landscape Designer Websites
 | SECTION | `step-5-result` | 5. The Result |
 | FEATURE | `lightbox` | Dark full-screen picture viewer, hidden until a screenshot is clicked |
 | FEATURE | `lightbox-close` | Close button of the lightbox |
-| SECTION | `related-work` | Related Work: two cards with arrows (.explore-grid, .card-arrow) |
-| FEATURE | `related-card-case-studies` | Card back to the case studies page |
-| FEATURE | `related-card-giverny` | Card to the Giverny gallery |
 | SECTION | `footer-wrapper` | Holds the shared footer below. Edit partials/footer-en.html, not here |
 | FEATURE | `back-to-top` | The word Top in a lime circle bottom right, appears after scrolling. Script: js/back-to-top.js or the Back to top script below |
 | SCRIPT | `menu-stepper-lightbox` | Footer year, mobile menu, dropdowns, sticky step bar, lightbox, back to top |
@@ -266,7 +263,7 @@ Page title: Catriona Rowbotham · Garden &amp; Landscape Designer Website
 | FEATURE | `portfolio-before-image` | Old Homeowner Portfolio page |
 | FEATURE | `portfolio-after-image` | New Homeowner Portfolio page |
 | FEATURE | `immersive-screenshot` | Screenshot of the new garden page (.img-corner) |
-| SECTION | `step-3-story` | 3. Her story: old and new About page |
+| SECTION | `step-3-story` | 3. Catriona's story: old and new About page |
 | FEATURE | `about-before-image` | Old About page |
 | FEATURE | `about-after-image` | New About page |
 | SECTION | `step-4-proof` | 4. Proof: old and new Kind words section |
@@ -290,9 +287,6 @@ Page title: Catriona Rowbotham · Garden &amp; Landscape Designer Website
 | FEATURE | `result-boxes` | Four results in plain text, big dark blue numbers or words |
 | SECTION | `photography-offer` | Do your photos tell your gardens story? box |
 | FEATURE | `photography-offer-button` | Underlined text link to collections-gardens.html |
-| SECTION | `related-work` | Related Work: two cards with arrows (.explore-grid, .card-media, .card-arrow) |
-| FEATURE | `related-card-case-studies` | Card back to the case studies page (left arrow) |
-| FEATURE | `related-card-french-riviera` | Card to the French Riviera gallery (right arrow) |
 | SECTION | `footer-wrapper` | Holds the shared footer below. Edit the footer in partials/footer-en.html, not here |
 | FEATURE | `back-to-top` | The word Top in a lime circle bottom right, appears after scrolling. Script: js/back-to-top.js or the Back to top script below |
 | SCRIPT | `menu-and-helpers` | Footer year, mobile menu, dropdowns, back to top |
