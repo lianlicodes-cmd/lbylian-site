@@ -611,7 +611,7 @@ html:has(link[rel="canonical"][href$="/contact.html"]) .say-hello-tab {
   .price-tags-four .price-tag h3 + p + p,
   .price-tags-four .offer-quote { display: none; }
   .price-tags-four .price-tag__price { margin-top: auto; padding-top: 1.25rem; }
-  html[lang^="en"] .price-tags-four .hl-btn.hl-btn-card { align-self: flex-start; margin-top: 1rem; }
+  html[lang^="en"] .price-tags-four .hl-btn.hl-btn-card { align-self: flex-start; margin-top: 1rem; white-space: normal !important; text-align: left; line-height: 1.8 !important; text-wrap: balance; } /* the link words may take two lines on phones */
 }
 
 /* Images, videos and image frames: small 3px corners on every page (Lian, 17 Dec 2026).
