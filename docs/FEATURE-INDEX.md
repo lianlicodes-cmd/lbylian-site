@@ -471,7 +471,7 @@ Page title: Web Designer for Garden & Landscape Designers | L by Lian
 | SECTION | `main-content` | Everything between the header and the footer |
 | SECTION | `home-hero` | Big slideshow at the top with the View case studies link |
 | FEATURE | `hero-dot-grid` | Faint dotted background behind the hero while the image loads (.dot-grid in the page style block) |
-| FEATURE | `hero-image` | First hero picture (iMac showing Catriona site). Shows instantly, then the slideshow takes over. Swap file in assets/ with a NEW file name |
+| FEATURE | `hero-opening` | Opening slide: logo, lime line, Lian drawing and one sentence. The slideshow script shows a copy of it. Words: change them here. Style: .hero-opening in css/site.css |
 | FEATURE | `hero-slideshow` | Empty box the hero slideshow script fills with slides. Script: Hero slideshow, near the bottom of this page |
 | FEATURE | `hero-case-studies-button` | Underlined text link ON the hero slideshow, bottom right, View case studies. Size: 16px text on every screen (.photo-link-shade in css/site.css). Position: absolute right-6 bottom-5 (sm:right-8 sm:bottom-8, lg:right-10 lg:bottom-10). Style: .hl-btn in css/site.css |
 | SECTION | `home-headline` | Big headline band: Your work is already good, subline, three promises |

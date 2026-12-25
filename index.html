@@ -87,7 +87,7 @@
     <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700&display=swap" /></noscript>
 
     <!-- Preload hero image (LCP) -->
-    <!-- META: hero-preload | Starts downloading the hero image early so the page feels fast. Must match the hero img src -->
+    <!-- META: hero-preload | Starts downloading the second slide (Catriona) early, so it is ready when the logo slide changes. Must match her pictures in the slide list -->
     <link rel="preload" as="image" href="assets/home-hero-catriona-website-1920w.webp" media="(min-width: 1024px) and (min-aspect-ratio: 17/10)" />
     <link rel="preload" as="image" href="assets/home-hero-catriona-website-as-is.webp" media="(min-width: 640px) and (max-width: 1023px), (min-width: 1024px) and (max-aspect-ratio: 1699/1000)" />
     <link rel="preload" as="image" href="assets/home-hero-catriona-website-phone.webp" media="(max-width: 639px)" />
@@ -940,41 +940,28 @@
 
               <!-- Static hero fallback (SEO + LCP) -->
 
-              <!-- FEATURE: hero-image | First hero picture (Catriona website, phone and laptop versions). Shows instantly, then the slideshow takes over. Swap file in assets/ with a NEW file name -->
-              <picture>
-                <source media="(min-width: 1024px) and (min-aspect-ratio: 17/10)" srcset="assets/home-hero-catriona-website-1920w.webp" />
-                <source media="(max-width: 639px)" srcset="assets/home-hero-catriona-website-phone.webp" />
-              <img
-                src="assets/home-hero-catriona-website-as-is.webp"
-                alt="Catriona Rowbotham Garden Design's website: her name in white over one of her gardens."
-                width="1392"
-                height="858"
-                class="hero-site-catriona absolute inset-0 w-full h-full object-cover z-10"
-                loading="eager"
-                decoding="async"
-                fetchpriority="high"
-                onerror="this.onerror=null;this.src='assets/hero.jpg';"
-              />
-              </picture>
+              <!-- FEATURE: hero-opening | Opening slide: logo, lime line, Lian drawing and one sentence. The slideshow script shows a copy of it. Words: change them here. Style: .hero-opening in css/site.css -->
+              <div id="heroOpening" class="hero-opening">
+                <div class="hero-opening__logo" role="img" aria-label="L by Lian">
+                  <svg viewBox="120 40 144 200" aria-hidden="true">
+                    <rect x="120" y="40" width="56" height="200" rx="6" fill="currentColor" />
+                    <rect x="200" y="176" width="64" height="64" rx="4" fill="currentColor" />
+                    <circle cx="232" cy="150" r="18" fill="#bff47b" />
+                  </svg>
+                  <span class="hero-opening__name" aria-hidden="true">by&nbsp;lian</span>
+                  <span class="hero-opening__line" aria-hidden="true"></span>
+                  <img src="/assets/lian-drawing-360.webp" alt="" width="360" height="360" loading="eager" decoding="async" fetchpriority="high" />
+                </div>
+                <p class="hero-opening__words"><strong>Fresh, Artful, Authentic.</strong> Websites for garden &amp; landscape designers</p>
+              </div>
 
               <!-- FEATURE: hero-slideshow | Empty box the hero slideshow script fills with slides. Script: Hero slideshow, near the bottom of this page -->
               <div
                 id="heroStage"
                 class="hero-animates absolute inset-0 z-20"
               ></div>
-
-              <noscript>
-                <img
-                  src="assets/catriona-hero-image.webp"
-                  alt="Soft summer light over a tranquil urban garden photographed by L by Lian."
-                  width="1800"
-                  height="1333"
-                  style="width: 100%; height: 100%; object-fit: cover"
-                />
-              </noscript>
-
               <!-- FEATURE: hero-case-studies-button | Underlined text link ON the hero slideshow, bottom right, View case studies. Size: 16px text on every screen (.photo-link-shade in css/site.css). Position: absolute right-6 bottom-5 (sm:right-8 sm:bottom-8, lg:right-10 lg:bottom-10). Style: .hl-btn in css/site.css -->
-              <div class="photo-link-shade photo-link-shade--home absolute right-6 bottom-5 sm:right-8 sm:bottom-8 lg:right-10 lg:bottom-10 z-30">
+              <div class="photo-link-shade photo-link-shade--home is-on-paper absolute right-6 bottom-5 sm:right-8 sm:bottom-8 lg:right-10 lg:bottom-10 z-30">
                 <a
                   href="web-design-case-studies.html"
                   class="hl-btn hl-btn-lg inline-flex items-center justify-center px-8 r3 text-brand-black leading-none whitespace-nowrap font-display active:translate-y-[1px] focus:outline-none transition"
@@ -985,9 +972,9 @@
             </div>
             <!-- FEATURE: hero-caption | Whose website is in the hero: name and one line. Changes with each slide. Words: hero-slide-list in the Hero slideshow script -->
             <div class="edge-x">
-              <p class="wrap mx-auto pt-4 min-h-[5.5rem] md:min-h-0 text-base leading-snug text-brand-black">
-                <span id="heroCaptionName" class="block font-semibold">Catriona Rowbotham, garden designer</span>
-                <span id="heroCaptionLine" class="block mt-1">Her Squarespace website, refreshed. Photo: Lian Li.</span>
+              <p class="wrap mx-auto pt-4 min-h-[6.75rem] md:min-h-[4rem] text-base leading-snug text-brand-black">
+                <span id="heroCaptionName" class="block font-semibold"></span>
+                <span id="heroCaptionLine" class="block mt-1"></span>
               </p>
             </div>
           </section>
@@ -2297,8 +2284,8 @@
             const shutters = ["middle", "down"];
 
             // Timing in milliseconds (1000 = 1 second)
-            const firstHold = 1600; // how long the very first photo stays
-            const holdDuration = 2800; // how long every other photo stays
+            const firstHold = 2200; // how long the logo slide stays when the page opens
+            const holdDuration = 2800; // how long every slide stays after that
             const shutterDuration = 270; // how long the shutter takes
 
             // Where each shutter starts: inset(top right bottom left). It always ends fully open
@@ -2311,6 +2298,7 @@
 
             // FEATURE: hero-slide-list | EDIT HERO SLIDES HERE. One entry per slide in the homepage hero slideshow
             const slides = [
+              { type: "opening" }, // the logo slide. Its words are in the page, at hero-opening
               {
                 type: "image",
                 src: "assets/home-hero-catriona-website-as-is.webp",
@@ -2346,6 +2334,13 @@
 
             // Builds a slide and waits until its picture is fully loaded. Gives back null if it cannot load
             async function loadFrame(slide) {
+              if (slide.type === "opening") {
+                const copy = document.getElementById("heroOpening").cloneNode(true);
+                copy.removeAttribute("id");
+                copy.hidden = false;
+                await copy.querySelector("img").decode().catch(() => {});
+                return copy;
+              }
               for (const src of [pickSrc(slide), slide.fallback]) {
                 if (!src) continue;
                 const img = document.createElement("img");
@@ -2376,10 +2371,14 @@
               const changeWords = () => {
                 const capName = document.getElementById("heroCaptionName");
                 const capLine = document.getElementById("heroCaptionLine");
-                if (capName && capLine && slide.name) {
-                  capName.textContent = slide.name;
-                  capLine.textContent = slide.line;
+                if (capName && capLine) {
+                  capName.textContent = slide.name || "";
+                  capLine.textContent = slide.line || "";
                 }
+                // The link is dark blue on the logo slide and white on photos
+                const link = document.querySelector(".photo-link-shade--home");
+                if (link) link.classList.toggle("is-on-paper", slide.type === "opening");
+                window.dispatchEvent(new Event("resize")); // lets the Say hello tab check for words under it
               };
 
               if (useShutter) {
@@ -2400,9 +2399,12 @@
 
             (async () => {
               const started = wait(firstHold); // the clock starts now, not after the photos load
-              // First slide: same photo as the one already on the page, so it goes in without the shutter
+              // First slide: same logo as the one already on the page, so it goes in without the shutter
               const first = await loadFrame(slides[0]);
-              if (first) await showFrame(first, slides[0], false);
+              if (first) {
+                await showFrame(first, slides[0], false);
+                document.getElementById("heroOpening").hidden = true; // the slideshow has its own copy now
+              }
 
               for (let i = 1; ; i++) {
                 const slide = slides[i % slides.length];

@@ -829,3 +829,41 @@ input::placeholder, textarea::placeholder { color: #00063d !important; opacity: 
 /* Home client quotes: shorter section. Change these two numbers to open it up or tighten it */
 .band-carrara.home-gap-both { padding-top: clamp(2.5rem, 4.5vw, 4rem); padding-bottom: clamp(2.5rem, 4.5vw, 4rem); }
 .band-carrara #quotes figure { padding-bottom: 1.5rem; }
+
+/* Home hero: the logo slide that opens the page (index.html and index-fr.html, hero-opening).
+   Dark blue logo, lime line, Lian's drawing, one sentence. --unit sets the size of everything. */
+.hero-opening {
+  --unit: clamp(6rem, min(15vw, 24svh), 14rem); /* height of the drawing */
+  position: absolute;
+  inset: 0;
+  z-index: 10;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: calc(var(--unit) * 0.32);
+  padding: 1.5rem 1.25rem 4rem;
+  background: #f1f2ec;
+  color: #00063d;
+  text-align: center;
+}
+.hero-opening__logo { display: flex; align-items: center; justify-content: center; }
+.hero-opening__logo svg { height: calc(var(--unit) * 0.62); width: auto; flex: none; }
+.hero-opening__name {
+  flex: none;
+  margin-left: calc(var(--unit) * 0.06);
+  font-family: "Tschichold", Georgia, serif;
+  font-size: calc(var(--unit) * 0.21);
+  line-height: 1;
+  letter-spacing: 0.04em;
+  white-space: nowrap;
+}
+.hero-opening__line { flex: none; width: 2px; height: var(--unit); margin: 0 calc(var(--unit) * 0.28); background: #bff47b; }
+.hero-opening__logo img { flex: none; width: var(--unit); height: var(--unit); border-radius: 999px; }
+.hero-opening__words { font-size: clamp(1.125rem, 1.7vw, 1.625rem); line-height: 1.35; text-wrap: balance; }
+.hero-opening__words strong { display: block; font-size: clamp(1.625rem, 3.2vw, 3.25rem); font-weight: 600; line-height: 1.15; margin-bottom: 0.35em; }
+/* View case studies on the logo slide: dark blue, no patch behind it */
+.photo-link-shade--home.is-on-paper::before { display: none; }
+.hero-opening[hidden] { display: none; }
+.photo-link-shade--home.is-on-paper a { color: #00063d !important; text-decoration-color: #00063d !important; text-shadow: none; }
+@media (max-width: 374px) { .hero-opening { --unit: 5.25rem; } }
