@@ -961,7 +961,7 @@
                 class="hero-animates absolute inset-0 z-20"
               ></div>
               <!-- FEATURE: hero-case-studies-button | Underlined text link ON the hero slideshow, bottom right, View case studies. Size: 16px text on every screen (.photo-link-shade in css/site.css). Position: absolute right-6 bottom-5 (sm:right-8 sm:bottom-8, lg:right-10 lg:bottom-10). Style: .hl-btn in css/site.css -->
-              <div class="photo-link-shade photo-link-shade--home is-on-paper absolute right-6 bottom-5 sm:right-8 sm:bottom-8 lg:right-10 lg:bottom-10 z-30">
+              <div class="photo-link-shade photo-link-shade--home is-on-logo absolute right-6 bottom-5 sm:right-8 sm:bottom-8 lg:right-10 lg:bottom-10 z-30">
                 <a
                   href="web-design-case-studies.html"
                   class="hl-btn hl-btn-lg inline-flex items-center justify-center px-8 r3 text-brand-black leading-none whitespace-nowrap font-display active:translate-y-[1px] focus:outline-none transition"
@@ -2375,9 +2375,9 @@
                   capName.textContent = slide.name || "";
                   capLine.textContent = slide.line || "";
                 }
-                // The link is dark blue on the logo slide and white on photos
+                // The link needs no dark patch behind it on the logo slide
                 const link = document.querySelector(".photo-link-shade--home");
-                if (link) link.classList.toggle("is-on-paper", slide.type === "opening");
+                if (link) link.classList.toggle("is-on-logo", slide.type === "opening");
                 window.dispatchEvent(new Event("resize")); // lets the Say hello tab check for words under it
               };
 
