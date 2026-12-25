@@ -843,7 +843,7 @@ input::placeholder, textarea::placeholder { color: #00063d !important; opacity: 
   justify-content: center;
   gap: calc(var(--unit) * 0.32);
   padding: 1.5rem 1.25rem 4rem;
-  background: #00063d;
+  background: #000424; /* darker than the brand dark blue (#00063d), on this slide only */
   color: #fff;
   text-align: center;
 }
