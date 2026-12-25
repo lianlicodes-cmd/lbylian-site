@@ -263,7 +263,7 @@ Page title: Catriona Rowbotham · Garden &amp; Landscape Designer Website
 | FEATURE | `portfolio-before-image` | Old Homeowner Portfolio page |
 | FEATURE | `portfolio-after-image` | New Homeowner Portfolio page |
 | FEATURE | `immersive-screenshot` | Screenshot of the new garden page (.img-corner) |
-| SECTION | `step-3-story` | 3. Catriona's story: old and new About page |
+| SECTION | `step-3-story` | 3. Her story: old and new About page |
 | FEATURE | `about-before-image` | Old About page |
 | FEATURE | `about-after-image` | New About page |
 | SECTION | `step-4-proof` | 4. Proof: old and new Kind words section |
