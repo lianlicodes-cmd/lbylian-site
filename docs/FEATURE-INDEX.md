@@ -132,6 +132,7 @@ Page title: Website Aftercare: Garden &amp; Landscape Designers | L by Lian
 | FEATURE | `aftercare-hero-image` | Hero photo. Swap the file in assets/portfolio-images/ with a NEW file name |
 | FEATURE | `aftercare-h1` | White headline: Aftercare, website maintenance for garden and landscape designers |
 | FEATURE | `aftercare-hero-button` | Underlined text link ON the hero photo, bottom right. Same place and size (16px) as View case studies on the homepage (.photo-link-shade in css/site.css). Links to contact.html |
+| FEATURE | `aftercare-hero-credit` | Photo credit under the hero photo, same style as the homepage |
 | SECTION | `aftercare-offers` | Tending your online garden intro and the two wide price tags |
 | FEATURE | `aftercare-intro` | Tending your online garden heading and text |
 | FEATURE | `price-tag-aftercare` | Aftercare price tag: seasonal visit metaphor, what is included, price |
@@ -158,6 +159,7 @@ Page title: Bespoke Websites: Garden & Landscape Designers | L by Lian
 | FEATURE | `bespoke-hero-image` | Hero photo. Swap the file in assets/portfolio-images/ with a NEW file name |
 | FEATURE | `bespoke-h1` | White headline: Bespoke websites for garden and landscape designers |
 | FEATURE | `bespoke-hero-button` | Underlined text link ON the hero photo, bottom right. Same place and size (16px) as View case studies on the homepage (.photo-link-shade in css/site.css). Links to contact.html |
+| FEATURE | `bespoke-hero-credit` | Photo credit under the hero photo, same style as the homepage |
 | SECTION | `bespoke-offers` | Your work is already good intro and the two wide price tags (wide price tags, .price-tag-wrap plus the wide modifier class, in css/site.css) |
 | FEATURE | `bespoke-intro-heading` | Your work is already good. I make it easier to see. plus the three promises |
 | FEATURE | `price-tag-bespoke` | Bespoke Website price tag: garden metaphor line, what is included, price, quote, button |
@@ -416,6 +418,7 @@ Page title: Garden Case Study Pages: Garden &amp; Landscape Designers | L by Lia
 | FEATURE | `case-study-offer-hero-image` | Hero photo. Swap the file in assets/portfolio-images/ with a NEW file name |
 | FEATURE | `case-study-offer-h1` | White headline: Garden Case Study, new project pages for garden and landscape designers |
 | FEATURE | `case-study-offer-hero-button` | Underlined text link ON the hero photo, bottom right. Same place and size (16px) as View case studies on the homepage (.photo-link-shade in css/site.css). Links to contact.html |
+| FEATURE | `case-study-offer-hero-credit` | Photo credit under the hero photo, same style as the homepage |
 | SECTION | `case-study-offers` | Send me the photos intro, the two wide price tags and the extras line |
 | FEATURE | `case-study-offer-intro` | Send me the photos. I will handle the rest. Heading and text |
 | FEATURE | `price-tag-one-garden` | One garden price tag: garden metaphor line, what is included, price |
@@ -729,6 +732,7 @@ Page title: Garden & Landscape Designer Website Redesign | L by Lian
 | FEATURE | `refresh-hero-image` | Hero photo. Swap the file in assets/portfolio-images/ with a NEW file name |
 | FEATURE | `refresh-h1` | White headline: Squarespace website refresh, plus the short intro |
 | FEATURE | `refresh-hero-button` | Underlined text link ON the hero photo, bottom right. Same place and size (16px) as View case studies on the homepage (.photo-link-shade in css/site.css). Links to contact.html |
+| FEATURE | `refresh-hero-credit` | Photo credit under the hero photo, same style as the homepage |
 | SECTION | `refresh-offers` | Not a rebuild. A Squarespace reset. and the two wide price tags (wide price tags, .price-tag-wrap plus the wide modifier class, in css/site.css) |
 | FEATURE | `price-tag-refresh` | Website Refresh price tag: garden metaphor line, what is included, price, quote, button |
 | FEATURE | `offer-quote-refresh` | Short client quote on the Refresh tag (.offer-quote) |
