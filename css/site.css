@@ -6,10 +6,10 @@
    - HEADLINES: .poster (big homepage headline size), .hd1, .hd2
    - GREEN ARROW / TRIANGLE: .cta-triangle (the big arrow itself is an svg in each page)
    - TESTIMONIAL ARROWS: .quote-arrows, .arrow-btn
-   - BUTTONS: .lime-button, .ghost-button, .hl-btn, .hl-btn-lg (lime marker stroke and button sizes, near the end of this file)
+   - BUTTONS: .lime-button, .ghost-button, .hl-btn, .hl-btn-lg (words with a line underneath, no box, and sizes, near the end of this file)
    - MOVING STRIPS: .belt, .belt-set, .clients-band, .clients-belt, .client-pill (moving client names)
    - GALLERY CARDS: .hero-card, .gcard, .gmedia, .gcap
-   - PRICE TAGS: .price-tag, .price-tag-wrap, .price-tag__price, .price-tag__string
+   - PRICE TAGS: .price-tag, .price-tag-wrap, .price-tag__price
    - BACK-TO-TOP ARROW: phone position fix
    - WEBSITE CHECK BOX: .check-box (Home, Bespoke, Refresh, Aftercare)
    - SAY HELLO TAB: .say-hello-tab (side tab from the shared footer)
@@ -18,7 +18,7 @@
    - 3PX CORNERS: img/video rule, .img-corner, .img-corner-sm, .r3
    - ABOUT HERO VIDEO: .hero-bleed, .hero-16x9
    - FAQ: .faq-item, .faq-trigger, .faq-panel
-   Colours: lime #bff47b, cyan #05e0e9, text grey #2b2b2a, black #010101, paper #f1f2ec.
+   Colours: lime #bff47b, dark blue #00063d (all text and buttons), paper #f1f2ec. No cyan, no black (Lian, 24 Dec 2026).
    Full guide: docs/SITE-GUIDE.md */
 
 @font-face { font-family: "Tschichold"; src: url("../fonts/tschichold.woff2") format("woff2"); font-weight: normal; font-style: normal; font-display: swap; }
@@ -27,19 +27,13 @@
 
 .cta-triangle { margin-left: 1.1rem; display: inline-block; width: clamp(2.8rem, 7vw, 3.6rem); height: clamp(2.8rem, 7vw, 3.6rem); }
 
-.phone { border-radius: 3px; box-shadow: 0 30px 60px rgba(0, 0, 0, 0.35), 0 8px 20px rgba(0, 0, 0, 0.22), inset 0 0 0 2px rgba(255, 255, 255, 0.06); background: #111; overflow: hidden; }
+.phone { border-radius: 3px; box-shadow: 0 30px 60px rgba(0, 0, 0, 0.35), 0 8px 20px rgba(0, 0, 0, 0.22), inset 0 0 0 2px rgba(255, 255, 255, 0.06); background: #00063d; overflow: hidden; }
 
 @media (prefers-reduced-motion: reduce) { .hero-animates * { animation: none !important; transition: none !important; } }
 
 @keyframes marquee { 0% { transform: translateX(0); } 100% { transform: translateX(-50%); } }
 
 .quote-mark { font-size: clamp(80px, 14vw, 180px); line-height: 0.6; opacity: 0.18; }
-
-.price-tag__slot { position: absolute; top: 1.15rem; left: 50%; width: 1.5rem; height: 0.55rem; margin-left: -0.75rem; border-radius: 999px; background: #ebe7dd; box-shadow: inset 0 1px 1.5px rgba(60, 52, 38, 0.35); }
-
-.price-tag__string { position: absolute; top: 0; left: 50%; width: 12px; height: 5.95rem; margin-left: -6px; overflow: visible; pointer-events: none; z-index: 2; -webkit-mask-image: linear-gradient(to bottom, transparent, #000 55%); mask-image: linear-gradient(to bottom, transparent, #000 55%); }
-
-.price-tag__label { position: absolute; top: 3.4rem; left: 1.75rem; }
 
 .price-tag-wrap:nth-child(even):active .price-tag, .price-tag-wrap:nth-child(even):focus-within .price-tag { transform: translateY(-4px) rotate(1.2deg); }
 
@@ -57,19 +51,11 @@
 
 .quote-arrows > * { pointer-events: auto; display: flex; gap: 0.75rem; align-items: center; }
 
-.arrow-btn { width: 44px; height: 44px; border-radius: 999px; display: inline-flex; align-items: center; justify-content: center; background: rgba(191, 244, 123, 0.22); border: 1.5px solid #bff47b; color: #05e0e9; transition: transform 120ms ease-out, background-color 120ms ease-out; }
-
-.arrow-btn:hover { background: rgba(191, 244, 123, 0.32); transform: translateY(-1px); }
-
-.arrow-btn:active { transform: translateY(0); }
-
-.arrow-btn:focus-visible { outline: 3px solid #05e0e9; outline-offset: 3px; }
-
-.arrow-btn svg { width: 30px; height: 30px; stroke: currentColor; }
+.arrow-btn:focus-visible { outline: 3px solid #00063d; outline-offset: 3px; }
 
 .band-carrara { background: #f1f2ec; position: relative; }
 
-.band-carrara::before { content: ""; position: absolute; inset: 0; z-index: 0; background: radial-gradient(rgba(68, 68, 67, 0.18) 1px, transparent 1px) 0 0/14px 14px; pointer-events: none; }
+.band-carrara::before { content: ""; position: absolute; inset: 0; z-index: 0; background: radial-gradient(#bff47b 1px, transparent 1px) 0 0/14px 14px; pointer-events: none; }
 
 .band-carrara .quote-arrows { position: relative; z-index: 10; }
 
@@ -79,7 +65,7 @@
 
 .clients-band { position: relative; background: #f1f2ec; }
 
-.clients-band::before { content: ""; position: absolute; inset: 0; z-index: 0; pointer-events: none; background: radial-gradient( rgba(5, 224, 233, 0.16) 1px, transparent 1px ) 0 0/14px 14px; }
+.clients-band::before { content: ""; position: absolute; inset: 0; z-index: 0; pointer-events: none; background: radial-gradient( rgba(191, 244, 123, 0.16) 1px, transparent 1px ) 0 0/14px 14px; }
 
 .clients-band-inner { position: relative; z-index: 10; }
 
@@ -93,36 +79,36 @@
 
 .client-pill:hover { background: #050b55; transform: translateY(-1px); }
 
-.client-pill:focus-visible { outline: 2px solid #05e0e9; outline-offset: 2px; }
+.client-pill:focus-visible { outline: 2px solid #00063d; outline-offset: 2px; }
 
 @media (min-width: 1024px) { #quotes blockquote { max-width: 78ch; text-wrap: balance; } }
 
-.section-line { border-top: 1px solid rgba(5, 224, 233, 0.45); }
+.section-line { border-top: 1px solid #bff47b; }
 
-.eyebrow { font-size: 12px; letter-spacing: 0.22em; text-transform: uppercase; color: #2b2b2a; }
+.eyebrow { font-size: 12px; letter-spacing: 0.22em; text-transform: uppercase; color: #00063d; }
 
-.lime-button { display: inline-flex; align-items: center; justify-content: center; border-radius: 3px; background: #bff47b; color: #010101; padding: 0.9rem 1.35rem; font-size: 0.95rem; transition: transform 160ms ease, background 160ms ease; }
+.lime-button { display: inline-flex; align-items: center; justify-content: center; border-radius: 3px; background: #bff47b; color: #00063d; padding: 0.9rem 1.35rem; font-size: 0.95rem; transition: transform 160ms ease, background 160ms ease; }
 
 .lime-button:hover { background: #b6ee70; transform: translateY(-1px); }
 
-.ghost-button { display: inline-flex; align-items: center; justify-content: center; border-radius: 3px; border: 1px solid rgba(5, 224, 233, 0.5); color: #010101; padding: 0.9rem 1.35rem; font-size: 0.95rem; transition: background 160ms ease, color 160ms ease; }
+.ghost-button { display: inline-flex; align-items: center; justify-content: center; border-radius: 3px; border: 1px solid #bff47b; color: #00063d; padding: 0.9rem 1.35rem; font-size: 0.95rem; transition: background 160ms ease, color 160ms ease; }
 
-.ghost-button:hover { background: rgba(5, 224, 233, 0.08); }
+.ghost-button:hover { background: rgba(191, 244, 123, 0.08); }
 
-.soft-panel { position: relative; border: 1px solid rgba(5, 224, 233, 0.42); border-radius: 3px; background: rgba(255, 255, 255, 0.42); overflow: hidden; }
+.soft-panel { position: relative; border: 1px solid #bff47b; border-radius: 3px; background: rgba(255, 255, 255, 0.42); overflow: hidden; }
 
 
-.services-shell { border-top: 1px solid rgba(5, 224, 233, 0.45); }
+.services-shell { border-top: 1px solid #bff47b; }
 
 .service-icon svg { width: 100%; height: 100%; display: block; }
 
-.service-card h3 { margin-top: 1.25rem; font-size: 1.5rem; line-height: 1.08; color: #010101; text-decoration: underline; text-underline-offset: 0.14em; text-decoration-thickness: 1.5px; }
+.service-card h3 { margin-top: 1.25rem; font-size: 1.5rem; line-height: 1.08; color: #00063d; text-decoration: underline; text-underline-offset: 0.14em; text-decoration-thickness: 1.5px; }
 
 .faq-trigger { transition: color 160ms ease; }
 
-.faq-trigger:hover { color: #010101; }
+.faq-trigger:hover { color: #00063d; }
 
-.faq-trigger:focus-visible { outline: 2px solid rgba(5, 224, 233, 0.55); outline-offset: 4px; border-radius: 3px; }
+.faq-trigger:focus-visible { outline: 2px solid #00063d; outline-offset: 4px; border-radius: 3px; }
 
 .faq-panel { opacity: 0; }
 
@@ -142,9 +128,7 @@ body.lb-open, body.menu-open { overflow: hidden; }
 
 .hd2 { font-size: clamp(1.6rem, 2.3vw, 2.1rem); line-height: 1.25; font-weight: 600; letter-spacing: -0.01em; }
 
-.lede { font-size: clamp(1.05rem, 0.6vw + 1rem, 1.25rem); line-height: 1.7; color: #2b2b2a; }
-
-.pill:hover, .pill:focus-visible { background: #05e0e9; border-color: #05e0e9; color: #000; transform: translateY(-1px); }
+.lede { font-size: clamp(1.05rem, 0.6vw + 1rem, 1.25rem); line-height: 1.7; color: #00063d; }
 
 body.stepper-mode #headerNav { opacity: 0; transform: translateY(-6px); pointer-events: none; }
 
@@ -158,15 +142,15 @@ body.stepper-mode #headerStepper { opacity: 1; transform: translateY(0); pointer
 
 .gcard { background: var(--paper); border: var(--hairline); border-radius: 3px; overflow: hidden; display: flex; flex-direction: column; min-width: 0; }
 
-.gmedia { width: 100%; aspect-ratio: 4 / 5; overflow: hidden; background: rgba(1, 1, 1, 0.03); }
+.gmedia { width: 100%; aspect-ratio: 4 / 5; overflow: hidden; background: #fff; }
 
 .gmedia img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform 0.25s ease; }
 
 .gcard:hover .gmedia img, .gcard:focus-within .gmedia img { transform: scale(1.01); }
 
-.gcap { padding: 12px 14px 14px; font-size: 0.95rem; color: #2b2b2a; line-height: 1.55; text-wrap: pretty; }
+.gcap { padding: 12px 14px 14px; font-size: 0.95rem; color: #00063d; line-height: 1.55; text-wrap: pretty; }
 
-.lb-stage { position: relative; width: 100%; height: 100%; color: #010101; }
+.lb-stage { position: relative; width: 100%; height: 100%; color: #00063d; }
 
 .lb-top { position: absolute; top: 0; left: 0; right: 0; padding: 10px 14px; z-index: 30; display: flex; align-items: center; }
 
@@ -174,7 +158,7 @@ body.stepper-mode #headerStepper { opacity: 1; transform: translateY(0); pointer
 
 .lb-nav { position: absolute; inset: 0; z-index: 40; display: flex; align-items: center; justify-content: space-between; pointer-events: none; }
 
-.lb-btn:hover, .lb-close:hover { background: rgba(15, 23, 42, 0.16); transform: translateY(-1px); }
+.lb-btn:hover, .lb-close:hover { background: transparent; transform: translateY(-1px); }
 
 .lb-left { margin-left: clamp(10px, 2vw, 22px); }
 
@@ -207,6 +191,11 @@ html { background-color: #f1f2ec; }
   .bg-brand-sulu.p-\[var\(--frame\)\] header.sticky { border-top: var(--frame) solid #bff47b; }
 }
 
+/* Lime line: top, bottom and left only, on every page and screen (Lian, 24 Dec 2026). No line on the
+   right, so things that sat against it (mobile menu, dark layer, Say hello tab) go to the screen edge. */
+.bg-brand-sulu.p-\[var\(--frame\)\] { padding-right: 0; }
+#siteMenu, #menuOverlay { right: 0; }
+
 /* Mobile menu: when closed it slid only as far as its own width, so a
    sliver of it (plus its shadow) still showed along the right edge on top
    of the lime frame. Push it fully off screen, shadow included. */
@@ -218,8 +207,6 @@ html { background-color: #f1f2ec; }
         width: 100%;
         max-width: 20rem;
         margin-inline: auto;
-        padding-top: 4.5rem;
-        padding-bottom: 0;
       }
 
 .price-tag {
@@ -233,7 +220,7 @@ html { background-color: #f1f2ec; }
         z-index: 1;
         overflow: hidden;
         border-radius: 3px;
-        padding: 5.75rem 1.75rem 2.25rem;
+        padding: 2.25rem 1.75rem 2.25rem;
         font-variant-numeric: lining-nums;
         background-color: #fefefc;
         background-image: var(--paper-grain);
@@ -279,10 +266,6 @@ html { background-color: #f1f2ec; }
         flex: 1 1 auto;
         padding-left: 2.25rem;
         padding-right: 2.25rem;
-      }
-
-.price-tag-wrap--wide .price-tag__label {
-        left: 2.25rem;
       }
 
 /* Back-to-top arrow: on phones, lift it above Safari's floating toolbar,
@@ -337,7 +320,7 @@ html { background-color: #f1f2ec; }
   height: 3rem;
   padding: 0 1.5rem;
   border-radius: 3px;
-  background: #05e0e9;
+  background: #bff47b;
   color: #00063d;
   font-family: "Syne", system-ui, sans-serif;
   font-size: 15px;
@@ -345,7 +328,7 @@ html { background-color: #f1f2ec; }
   transition: background-color 150ms ease-out;
 }
 .check-box-button:hover {
-  background: rgba(5, 224, 233, 0.85);
+  background: rgba(191, 244, 123, 0.85);
 }
 .check-box-button:focus-visible {
   outline: 2px solid #00063d;
@@ -354,7 +337,7 @@ html { background-color: #f1f2ec; }
 .check-box-note {
   margin-top: 0.6rem;
   font-size: 0.875rem;
-  color: #2b2b2a;
+  color: #00063d;
 }
 .check-box-error {
   margin-top: 0.5rem;
@@ -372,7 +355,7 @@ html { background-color: #f1f2ec; }
 .say-hello-tab {
   position: fixed;
   z-index: 45;
-  right: var(--frame, 2mm);
+  right: 0;
   top: 50%;
   transform: translateY(-50%);
   writing-mode: vertical-rl;
@@ -417,11 +400,41 @@ html { background-color: #f1f2ec; }
   padding-right: 0.8rem;
 }
 .say-hello-tab:focus-visible {
-  outline: 3px solid #05e0e9;
+  outline: 3px solid #00063d;
   outline-offset: 2px;
 }
 html:has(link[rel="canonical"][href$="/contact.html"]) .say-hello-tab {
   display: none;
+}
+
+/* Home hero: client websites shown as they are. Laptop: the top stays in view, so their menu shows.
+   Phones use their own phone screenshots (phoneSrc in the slide list). First number: 0% = left edge, 100% = right edge. */
+.hero-site-catriona { object-position: 46% 0; }
+.hero-site-will { object-position: 36% 0; }
+@media (max-width: 639px) { .hero-site-catriona, .hero-site-will { object-position: 50% 0; } }
+
+/* Home hero on laptops and desktops: fills the screen under the menu bar, inside the lime line.
+   Client name and line sit just below it. */
+@media (min-width: 1024px) and (orientation: landscape) {
+  .home-hero .home-hero-photo { height: calc(100svh - 5rem - var(--frame)); min-height: 30rem; }
+}
+
+/* White space between Home sections (EN + FR). Change --home-gap once to open up or tighten the whole page. */
+:root { --home-gap: clamp(7rem, 12.5vw, 12rem); }
+.home-gap-both { padding-top: var(--home-gap); padding-bottom: var(--home-gap); }
+.home-gap-top { padding-top: var(--home-gap); }
+.home-gap-half { padding-top: calc(var(--home-gap) * 0.45); }
+.home-gap-margin { margin-top: var(--home-gap) !important; }
+
+/* Big pale box around a section: Catriona case study, and the before/after slider on Home (EN + FR) */
+.case-box {
+  padding: 1.75rem;
+  background: rgba(255, 255, 255, 0.6);
+  border: 2px solid rgba(191, 244, 123, 0.45);
+  border-radius: 3px;
+}
+@media (min-width: 768px) {
+  .case-box { padding: 3rem; }
 }
 
 /* ============================================================
@@ -431,7 +444,7 @@ html:has(link[rel="canonical"][href$="/contact.html"]) .say-hello-tab {
   position: relative;
   border-radius: 3px;
   overflow: hidden;
-  border: 1px solid rgba(0, 0, 0, 0.06);
+  border: 1px solid rgba(0, 6, 61, 0.06);
   background: #fff;
   line-height: 0;
 }
@@ -470,48 +483,39 @@ html:has(link[rel="canonical"][href$="/contact.html"]) .say-hello-tab {
   width: 26px;
   height: 26px;
   border-radius: 999px;
-  background: #55701c;
-  border: 3px solid #fff;
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25),
-    0 0 0 6px rgba(85, 112, 28, 0.18);
+  background: #bff47b;
+  border: 2px solid #00063d; /* dark blue edge, so the lime dot shows on any photo */
   cursor: ew-resize;
-  transition: transform 0.15s ease, box-shadow 0.15s ease;
+  transition: transform 0.15s ease;
 }
 .retouch-range::-webkit-slider-thumb:hover {
   transform: scale(1.08);
-  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.35),
-    0 0 0 8px rgba(243, 112, 34, 0.35);
 }
 .retouch-range::-moz-range-thumb {
   width: 26px;
   height: 26px;
   border-radius: 999px;
-  background: #55701c;
-  border: 3px solid #fff;
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25),
-    0 0 0 6px rgba(85, 112, 28, 0.18);
+  background: #bff47b;
+  border: 2px solid #00063d; /* dark blue edge, so the lime dot shows on any photo */
   cursor: ew-resize;
 }
 .retouch-label {
   position: absolute;
   top: 14px;
-  padding: 0.45rem 0.75rem;
+  padding: 0.3rem 0.7rem;
   border-radius: 3px;
   font-size: 0.85rem;
   font-weight: 600;
   letter-spacing: 0.03em;
+  line-height: 1.2; /* the wrapper sets 0, which squashed the label */
   color: #fff;
-  backdrop-filter: blur(4px);
-  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.25);
-  border: 1px solid rgba(255, 255, 255, 0.35);
+  background: #00063d;
 }
 .retouch-label.before {
   left: 14px;
-  background: #b4490b;
 }
 .retouch-label.after {
   right: 14px;
-  background: #55701c;
 }
 .retouch-hint {
   position: absolute;
@@ -521,7 +525,7 @@ html:has(link[rel="canonical"][href$="/contact.html"]) .say-hello-tab {
   display: flex;
   align-items: center;
   gap: 0.5rem;
-  background: rgba(0, 0, 0, 0.82);
+  background: #00063d;
   color: #fff;
   font-size: 0.9rem;
   font-weight: 600;
@@ -529,7 +533,6 @@ html:has(link[rel="canonical"][href$="/contact.html"]) .say-hello-tab {
   padding: 0.45rem 0.9rem;
   border-radius: 3px;
   border: 1px solid rgba(255, 255, 255, 0.6);
-  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.35);
   user-select: none;
   pointer-events: none;
 }
@@ -564,9 +567,9 @@ html:has(link[rel="canonical"][href$="/contact.html"]) .say-hello-tab {
   font-family: inherit;
   font-size: 0.8125rem;
   letter-spacing: 0.04em;
-  color: #2b2b2a;
+  color: #00063d;
 }
-.price-tag .text-brand-gray { color: #2b2b2a; }
+.price-tag .text-brand-gray { color: #00063d; }
 @media (min-width: 1024px) {
   .price-tag-wrap:not(.price-tag-wrap--wide) { display: flex; flex-direction: column; }
   .price-tag-wrap:not(.price-tag-wrap--wide) .price-tag { flex: 1 1 auto; display: flex; flex-direction: column; }
@@ -589,7 +592,6 @@ html:has(link[rel="canonical"][href$="/contact.html"]) .say-hello-tab {
 @media (min-width: 1024px) and (max-width: 1399px) {
   .price-tags-four .price-tag { padding-left: 1rem; padding-right: 1rem; }
   .price-tags-four .price-tag h3 { font-size: 1.0625rem; white-space: nowrap; }
-  html[lang^="en"] .price-tags-four .hl-btn.hl-btn-card { min-height: 56px; font-size: 16px; padding-left: 0.6rem; padding-right: 0.6rem; }
 }
 
 /* Four tags on phones: two across, two down (from 350px wide; tiny phones keep one column).
@@ -604,7 +606,7 @@ html:has(link[rel="canonical"][href$="/contact.html"]) .say-hello-tab {
   .price-tags-four .price-tag h3 + p + p,
   .price-tags-four .offer-quote { display: none; }
   .price-tags-four .price-tag__price { margin-top: auto; padding-top: 1.25rem; }
-  html[lang^="en"] .price-tags-four .hl-btn.hl-btn-card { align-self: flex-start; margin-top: 1rem; padding-left: 0.75rem; padding-right: 0.75rem; }
+  html[lang^="en"] .price-tags-four .hl-btn.hl-btn-card { align-self: flex-start; margin-top: 1rem; }
 }
 
 /* Images, videos and image frames: small 3px corners on every page (Lian, 17 Dec 2026).
@@ -622,71 +624,77 @@ img, video { border-radius: 3px; }
 /* Buttons, pills, text boxes and panels: 3px corners (Lian, 17 Dec 2026). True circles stay round. */
 .r3 { border-radius: 3px; }
 
-/* Buttons: lime marker stroke behind the words, on every button site-wide
-   (Lian, 17 Dec 2026). Not used on menus, EN/FR switch, arrows or tags. */
+/* Buttons: no box. Words with a line underneath, on every button site-wide
+   (Lian, 24 Dec 2026). The class is still called .hl-btn. */
 .hl-btn {
-  position: relative;
-  isolation: isolate;
   background: transparent !important;
-  border-color: transparent !important;
+  border: 0 !important;
+  border-radius: 0 !important;
   box-shadow: none !important;
-  color: #010101 !important;
+  color: #00063d !important;
   cursor: pointer;
   width: fit-content;
   max-width: 100%;
-  padding-left: 0.7em !important;
-  padding-right: 1.5em !important;
+  min-height: 44px; /* easy to tap */
+  min-width: 0 !important;
+  padding-left: 0 !important;
+  padding-right: 0 !important;
+  font-weight: 600;
+  text-decoration: underline !important;
+  text-decoration-color: #00063d !important; /* lime is too pale to see on the paper background (1.1:1) */
+  text-decoration-thickness: 2px !important;
+  text-underline-offset: 0.35em !important;
 }
-.hl-btn::before {
+.hl-btn:hover { text-decoration-thickness: 4px !important; }
+.hl-btn:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 3px;
+}
+/* On top of photos: white words, lime line */
+.hl-btn.hl-btn-lg {
+  color: #fff !important;
+  text-decoration-color: #bff47b !important;
+}
+/* Light patch behind the link only, so it reads on any slide or photo */
+.photo-link-shade::before {
   content: "";
   position: absolute;
   z-index: -1;
-  left: -0.7em;
-  right: -0.7em;
-  top: 4%;
-  bottom: 0;
-  background: url("../assets/ui/marker-stroke-lime.webp") center / 100% 100% no-repeat;
-  transform: rotate(-0.6deg);
-  transition: transform 180ms ease, left 180ms ease, right 180ms ease;
-  /* Flat finish, no shadow (Lian, 22 Dec 2026). */
+  inset: -1.5rem -3rem;
+  pointer-events: none;
+  background: radial-gradient(ellipse closest-side, rgba(1, 1, 1, 0.5) 0%, rgba(1, 1, 1, 0.42) 50%, rgba(1, 1, 1, 0) 100%);
 }
-.hl-btn:hover::before,
-.hl-btn:focus-visible::before {
-  left: -0.9em;
-  right: -1em;
-  transform: rotate(0deg);
-}
-.hl-btn:focus-visible {
-  outline: 2px solid #05e0e9;
-  outline-offset: 3px;
+/* Home: Catriona's slide has pale paving and flowers behind the link, so the patch is a little stronger there. Her case study hero uses --strong */
+.photo-link-shade--strong::before,
+#heroStage:has(.hero-site-catriona) ~ .photo-link-shade--home::before {
+  background: radial-gradient(ellipse closest-side, rgba(1, 1, 1, 0.66) 0%, rgba(1, 1, 1, 0.6) 60%, rgba(1, 1, 1, 0) 100%);
 }
 
-/* Button size on English pages (Lian, 18 Dec 2026: "all buttons should be bigger").
-   Every marker button: 48px tall, 16px text on phone; 56px tall, 18px text from 640px wide.
-   .hl-btn-lg (hero buttons: View case studies on Home and About, Get in touch on Refresh, Book a chat on Bespoke): 48/16 phone, 56/18 tablet, 64/20 desktop.
-   .hl-btn-card (service and price card buttons): 52/17 phone, 64/20 from tablet.
-   html[lang^="en"] makes these win over the Tailwind h-* and text-* classes on each button.
-   French pages are left as they were. */
-html[lang^="en"] .hl-btn {
-  height: auto;
-  min-height: 48px;
+/* One link size everywhere (Lian, 24 Dec 2026): every text link matches "View case studies" on the
+   Home hero. 16px, medium, on every page and screen, English and French.
+   !important makes this win over the Tailwind text-* and h-* classes on each link. */
+.hl-btn {
+  height: auto !important;
+  min-height: 44px;
+  font-family: "Syne", system-ui, sans-serif !important;
+  font-size: 16px !important;
+  font-weight: 500 !important;
+  letter-spacing: 0 !important;
+  line-height: 1.15 !important;
+  text-transform: none !important;
+  padding-top: 0.4em !important;
+  padding-bottom: 0.4em !important;
+}
+/* The same link, inside a sentence */
+.page-link {
+  color: #00063d;
   font-size: 16px;
-  line-height: 1.15;
-  padding-top: 0.4em;
-  padding-bottom: 0.4em;
+  font-weight: 500;
+  text-decoration: underline 2px #00063d;
+  text-underline-offset: 0.35em;
 }
-@media (min-width: 640px) {
-  html[lang^="en"] .hl-btn { min-height: 56px; font-size: 18px; }
-}
-/* .hl-btn-card: the buttons on the service and price cards (Home, Refresh, Bespoke, Aftercare).
-   52px tall, 17px text on phone; 64px, 20px from 640px wide (same as the hero buttons on desktop). */
-html[lang^="en"] .hl-btn.hl-btn-card { min-height: 52px; font-size: 17px; }
-@media (min-width: 640px) {
-  html[lang^="en"] .hl-btn.hl-btn-card { min-height: 64px; font-size: 20px; }
-}
-@media (min-width: 1024px) {
-  html[lang^="en"] .hl-btn.hl-btn-lg { min-height: 64px; font-size: 20px; }
-}
+.page-link:hover { text-decoration-thickness: 4px; }
+.page-link:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
 
 /* ============================================================
    CLIENT QUOTE ON OFFER CARDS (Home pricing, Refresh, Bespoke)
@@ -707,7 +715,7 @@ html[lang^="en"] .hl-btn.hl-btn-card { min-height: 52px; font-size: 17px; }
 .offer-quote figcaption {
   margin-top: 0.4rem;
   font-size: 13px;
-  color: #2b2b2a;
+  color: #00063d;
 }
 
 /* CLIENT NAMES BELT (English pages). Lian asked for the moving strip back, 22 Dec 2026.
@@ -728,3 +736,91 @@ html[lang^="en"] .clients-belt .marquee-track { width: max-content; animation: m
 @media (max-width: 767px) {
   .price-tag__from, .offer-quote figcaption, .retouch-label, .check-box-note { font-size: 16px; }
 }
+
+/* MENU AND CLOSE WORDS (phones and tablets). Words instead of the three-line and X icons.
+   44px tall, so they are easy to tap. */
+.menu-word {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 0 0.5rem;
+  margin-right: -0.5rem;
+  border-radius: 3px;
+  font-size: 16px;
+  font-weight: 500;
+  color: #00063d;
+}
+.menu-word:hover { text-decoration: underline; text-underline-offset: 4px; }
+.menu-word:focus-visible { outline: 2px solid #00063d; outline-offset: 2px; }
+
+/* WORDS INSTEAD OF ICONS: Previous, Next, Close (.word-btn), Top (.top-word), Instagram and LinkedIn (.social-word).
+   Buttons are 44px tall or more, so they are easy to tap. */
+button.word-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: auto;
+  height: auto;
+  min-height: 44px;
+  padding: 0 1rem;
+  border-radius: 3px;
+  font-family: "Syne", system-ui, sans-serif;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 1.2;
+}
+button.word-btn {
+  background: transparent;
+  border: 0;
+  box-shadow: none;
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 0.35em;
+}
+button.word-btn:hover { background: transparent; text-decoration-thickness: 4px; }
+button.arrow-btn.word-btn, button.lb-btn.word-btn, button.lb-close.word-btn { color: #00063d; }
+.top-word { font-size: 16px; font-weight: 500; }
+.social-word { padding: 1rem 1.25rem; font-size: 16px; }
+
+/* Photo viewer: Close sits above the photo, Previous and Next below it, so no words cover the picture */
+.lb-center { padding-top: 64px; padding-bottom: 60px; grid-template-rows: 100%; }
+.lb-center .lb-shell { height: 100%; }
+.lb-nav { top: auto; bottom: 4px; justify-content: center; gap: 2rem; }
+.lb-nav .lb-btn { margin: 0; }
+
+/* White words on hero photos (Lian, 24 Dec 2026: no heavy dark filter).
+   No shading over the whole photo. A faint shadow hugs the letters, plus a
+   light patch behind the text block only. Bright photo? Raise --shade a little. */
+.hero-text-shade {
+  --shade: 0.3;
+  background: radial-gradient(ellipse 42rem 17rem at 0% 0%, rgba(1, 1, 1, var(--shade)) 0%, rgba(1, 1, 1, var(--shade)) 45%, rgba(1, 1, 1, 0) 100%);
+}
+.hero-text-shade h1,
+.hero-text-shade p,
+.photo-link-shade a {
+  text-shadow: 0 0 2px rgba(1, 1, 1, 0.75), 0 0 5px rgba(1, 1, 1, 0.65), 0 0 12px rgba(1, 1, 1, 0.55), 0 0 22px rgba(1, 1, 1, 0.45);
+}
+.hero-text-shade p { font-weight: 500; }
+/* Brighter photos: Bespoke and Garden Case Study */
+.hero-text-shade--bright { --shade: 0.42; }
+
+/* Very small phones: keep the intro clear of the Say hello tab */
+@media (max-width: 359px) {
+  .hero-text-shade p { padding-right: 2.5rem; }
+}
+/* Small phones: keep long hero headings to two lines */
+@media (max-width: 374px) {
+  html[lang^="fr"] .hero-text-shade h1 { font-size: 17px; letter-spacing: -0.03em; }
+}
+
+/* NO GREY WORDS (Lian, 24 Dec 2026): all text is dark blue, lime or white. Thin outlines on cards,
+   photos and form boxes stay soft and pale (she tried solid dark blue and put them back).
+   Hint words inside form boxes are dark blue too (browsers make them grey unless told). */
+input::placeholder, textarea::placeholder { color: #00063d !important; opacity: 1 !important; }
+
+/* Home client quotes: shorter section. Change these two numbers to open it up or tighten it */
+.band-carrara.home-gap-both { padding-top: clamp(2.5rem, 4.5vw, 4rem); padding-bottom: clamp(2.5rem, 4.5vw, 4rem); }
+.band-carrara #quotes figure { padding-bottom: 1.5rem; }

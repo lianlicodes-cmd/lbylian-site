@@ -1,11 +1,11 @@
 <footer
           id="contact"
-          class="border-t border-brand-accent/30 bg-white/40"
+          class="border-t border-brand-accent bg-white/40"
         >
           <div class="edge-x">
             <div class="wrap mx-auto py-10 md:py-12">
               <div class="flex flex-col items-center gap-8">
-                <!-- FEATURE: footer-logo | Big L by Lian logo with cyan line and Lian drawing | Shared footer: edit partials/footer-en.html, then run python3 tools/sync-chrome.py -->
+                <!-- FEATURE: footer-logo | Big L by Lian logo with lime line and Lian drawing | Shared footer: edit partials/footer-en.html, then run python3 tools/sync-chrome.py -->
                 <div class="flex items-center justify-center" role="img" aria-label="L by Lian">
                   <svg
                     class="block shrink-0 h-16 w-[85px] md:h-[110px] md:w-[147px] text-brand-black"
@@ -36,7 +36,7 @@
                     >by&nbsp;lian</span
                   >
                   <span
-                    class="block shrink-0 w-[2px] h-[88px] md:h-[150px] mx-6 md:mx-14 bg-[#05e0e9]"
+                    class="block shrink-0 w-[2px] h-[88px] md:h-[150px] mx-6 md:mx-14 bg-[#bff47b]"
                     aria-hidden="true"
                   ></span>
                   <img
@@ -55,7 +55,7 @@
 
           <!-- SECTION: footer-info-row | Full-width row: email, location, social icons -->
           <div
-            class="w-full flex flex-wrap items-stretch divide-y md:divide-y-0 md:divide-x divide-dotted divide-brand-accent/60 border-y border-dotted border-brand-accent/60"
+            class="w-full flex flex-wrap items-stretch divide-y md:divide-y-0 md:divide-x divide-dotted divide-brand-accent border-y border-dotted border-brand-accent"
           >
             <!-- FEATURE: footer-email | Email link hello@lbylian.com -->
             <div
@@ -64,7 +64,7 @@
               <span class="text-brand-gray">Contact us:</span>
               <a
                 href="mailto:hello@lbylian.com"
-                class="hover:text-brand-sulu transition"
+                class="hover:underline decoration-brand-sulu decoration-2 underline-offset-4 transition"
               >
                 hello@lbylian.com
               </a>
@@ -74,63 +74,34 @@
             <div
               class="flex-1 min-w-[220px] flex items-center justify-center gap-3 py-5 px-6 text-sm text-brand-black"
             >
-              <span class="text-brand-accent" aria-hidden="true">&rarr;</span>
-              <span class="sm:whitespace-nowrap">
-                Web &amp; Brand Design &mdash; Sheffield &amp; Nationwide
+              <span class="text-brand-navy" aria-hidden="true">&rarr;</span>
+              <span class="lg:whitespace-nowrap">
+                Web &amp; Brand Design &middot; Sheffield &amp; Nationwide
               </span>
             </div>
 
-            <!-- FEATURE: footer-social | Social icons -->
+            <!-- FEATURE: footer-social | Instagram and LinkedIn links -->
             <nav aria-label="Social" class="flex items-stretch flex-nowrap">
-              <!-- FEATURE: footer-instagram-icon | Instagram icon link -->
+              <!-- FEATURE: footer-instagram-icon | Instagram link, in words -->
               <a
-                class="w-20 flex items-center justify-center text-brand-black hover:text-brand-sulu transition"
+                class="social-word flex items-center justify-center text-brand-black hover:underline decoration-brand-sulu decoration-2 underline-offset-4 transition"
                 href="https://www.instagram.com/lbylian/"
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="Instagram: @lbylian"
               >
-                <svg viewBox="0 0 24 24" class="w-6 h-6" aria-hidden="true">
-                  <path
-                    d="M7 3h10a4 4 0 0 1 4 4v10a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V7a4 4 0 0 1 4-4Z"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="1.8"
-                  />
-                  <circle
-                    cx="12"
-                    cy="12"
-                    r="3.5"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="1.8"
-                  />
-                  <circle cx="17.5" cy="6.5" r="1.2" fill="currentColor" />
-                </svg>
+                Instagram
               </a>
 
-              <!-- FEATURE: footer-linkedin-icon | LinkedIn icon link -->
+              <!-- FEATURE: footer-linkedin-icon | LinkedIn link, in words -->
               <a
-                class="w-20 flex items-center justify-center text-brand-black hover:text-brand-sulu transition border-l border-dotted border-brand-accent/60"
+                class="social-word flex items-center justify-center text-brand-black hover:underline decoration-brand-sulu decoration-2 underline-offset-4 transition border-l border-dotted border-brand-accent"
                 href="https://www.linkedin.com/in/lianli23/"
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="LinkedIn: Lian Li"
               >
-                <svg viewBox="0 0 24 24" class="w-6 h-6" aria-hidden="true">
-                  <path
-                    d="M4 3h16a1 1 0 0 1 1 1v16a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1Z"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="1.8"
-                  />
-                  <path
-                    d="M7 17v-7m0-3v.01M11 17v-4.5a2.5 2.5 0 0 1 5 0V17"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="1.8"
-                  />
-                </svg>
+                LinkedIn
               </a>
             </nav>
           </div>

@@ -91,7 +91,7 @@
     <link rel="stylesheet" href="css/site.css" />
     <style>
       :root {
-        --frame: 2mm;
+        --frame: 1mm;
       }
 
       html {
@@ -115,7 +115,7 @@
         font-size: 0.98rem;
         line-height: 1.7;
         font-weight: 400;
-        color: #111827;
+        color: #00063d;
       }
 
       
@@ -203,17 +203,6 @@
         background-repeat: repeat;
       }
 
-      .pill {
-        background: #bff47b;
-        color: #000;
-        border: 1px solid #bff47b;
-        border-radius: 3px;
-        padding: 0.4rem 0.7rem;
-        font-size: 0.8rem;
-        font-weight: 700;
-        transition: background 160ms ease, border-color 160ms ease,
-          color 160ms ease, transform 160ms ease;
-      }
       
 
       .lb-item img {
@@ -259,7 +248,7 @@
         z-index: 0;
 
         background-color: #f1f2ec;
-        background-image: url("data:image/svg+xml,%3Csvg%20width%3D%2714%27%20height%3D%2714%27%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%3E%3Ccircle%20cx%3D%272%27%20cy%3D%272%27%20r%3D%271.2%27%20fill%3D%27%2305e0e9%27%20fill-opacity%3D%270.45%27/%3E%3C/svg%3E");
+        background-image: url("data:image/svg+xml,%3Csvg%20width%3D%2714%27%20height%3D%2714%27%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%3E%3Ccircle%20cx%3D%272%27%20cy%3D%272%27%20r%3D%271.2%27%20fill%3D%27%23bff47b%27%20fill-opacity%3D%270.45%27/%3E%3C/svg%3E");
         background-size: 14px 14px;
         background-repeat: repeat;
 
@@ -398,7 +387,7 @@
                 >
                   <a
                     href="index.html"
-                    class="text-brand-black hover:text-brand-sulu"
+                    class="text-brand-black hover:underline decoration-brand-sulu decoration-2 underline-offset-4"
                     >Home</a
                   >
 
@@ -407,7 +396,7 @@
                   <div class="relative group" id="desktopWorkGroup">
                     <button
                       id="desktopWorkButton"
-                      class="inline-flex items-center gap-1 text-brand-black hover:text-brand-sulu focus:outline-none"
+                      class="inline-flex items-center gap-1 text-brand-black hover:underline decoration-brand-sulu decoration-2 underline-offset-4 focus:outline-none"
                       aria-haspopup="true"
                       aria-expanded="false"
                       aria-controls="desktopWorkMenu"
@@ -415,7 +404,7 @@
                     >
                       <span>Work</span>
                       <svg
-                        class="h-4 w-4 transition-transform duration-150 group-focus-within:rotate-180 group-hover:rotate-180 text-brand-accent"
+                        class="h-4 w-4 transition-transform duration-150 group-focus-within:rotate-180 group-hover:rotate-180 text-brand-navy"
                         viewBox="0 0 20 20"
                         fill="currentColor"
                         aria-hidden="true"
@@ -431,7 +420,7 @@
                     <div
                       id="desktopWorkMenu"
                       role="menu"
-                      class="absolute left-0 top-full z-50 mt-2 w-[170px] r3 bg-white shadow-md border border-brand-accent/30 invisible opacity-0 translate-y-1 transition-all group-hover:visible group-hover:opacity-100 group-hover:translate-y-0 group-focus-within:visible group-focus-within:opacity-100 group-focus-within:translate-y-0"
+                      class="absolute left-0 top-full z-50 mt-2 w-[170px] r3 bg-white shadow-md border border-brand-accent invisible opacity-0 translate-y-1 transition-all group-hover:visible group-hover:opacity-100 group-hover:translate-y-0 group-focus-within:visible group-focus-within:opacity-100 group-focus-within:translate-y-0"
                     >
                       <ul class="py-1 text-[13.5px]">
                         <li>
@@ -461,7 +450,7 @@
                   <div class="relative group" id="desktopServicesGroup">
                     <button
                       id="desktopServicesButton"
-                      class="inline-flex items-center gap-1 text-brand-black hover:text-brand-sulu focus:outline-none"
+                      class="inline-flex items-center gap-1 text-brand-black hover:underline decoration-brand-sulu decoration-2 underline-offset-4 focus:outline-none"
                       aria-haspopup="true"
                       aria-expanded="false"
                       aria-controls="desktopServicesMenu"
@@ -469,7 +458,7 @@
                     >
                       <span>Services</span>
                       <svg
-                        class="h-4 w-4 transition-transform duration-150 group-focus-within:rotate-180 group-hover:rotate-180 text-brand-accent"
+                        class="h-4 w-4 transition-transform duration-150 group-focus-within:rotate-180 group-hover:rotate-180 text-brand-navy"
                         viewBox="0 0 20 20"
                         fill="currentColor"
                         aria-hidden="true"
@@ -485,7 +474,7 @@
                     <div
                       id="desktopServicesMenu"
                       role="menu"
-                      class="absolute left-0 top-full z-50 mt-2 w-[170px] r3 bg-white shadow-md border border-brand-accent/30 invisible opacity-0 translate-y-1 transition-all group-hover:visible group-hover:opacity-100 group-hover:translate-y-0 group-focus-within:visible group-focus-within:opacity-100 group-focus-within:translate-y-0"
+                      class="absolute left-0 top-full z-50 mt-2 w-[170px] r3 bg-white shadow-md border border-brand-accent invisible opacity-0 translate-y-1 transition-all group-hover:visible group-hover:opacity-100 group-hover:translate-y-0 group-focus-within:visible group-focus-within:opacity-100 group-focus-within:translate-y-0"
                     >
                       <ul class="py-1 text-[13.5px]">
                         <li>
@@ -539,41 +528,27 @@
 
                   <a
                     href="about.html"
-                    class="text-brand-black hover:text-brand-sulu"
+                    class="text-brand-black hover:underline decoration-brand-sulu decoration-2 underline-offset-4"
                     >About</a
                   >
                   <a
                     href="contact.html"
-                    class="text-brand-black hover:text-brand-sulu"
+                    class="text-brand-black hover:underline decoration-brand-sulu decoration-2 underline-offset-4"
                     >Contact</a
                   >
                 </nav>
 
                 <!-- MOBILE HAMBURGER -->
-                <!-- FEATURE: case-menu-button | Burger button that opens the mobile menu -->
+                <!-- FEATURE: case-menu-button | The word Menu, opens the mobile menu -->
                 <button
                   id="menuBtn"
-                  class="lg:hidden inline-flex h-10 w-10 items-center justify-center rounded-full text-brand-accent hover:bg-brand-gray/10 focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-accent/50"
+                  class="menu-word lg:hidden"
                   aria-label="Open menu"
                   aria-controls="siteMenu"
                   aria-expanded="false"
                   type="button"
                 >
-                  <svg
-                    xmlns="http://www.w3.org/2000/svg"
-                    class="h-5 w-5"
-                    fill="none"
-                    viewBox="0 0 24 24"
-                    stroke="currentColor"
-                    stroke-width="2"
-                    aria-hidden="true"
-                  >
-                    <path
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                      d="M4 7h16M4 12h16M4 17h16"
-                    />
-                  </svg>
+                  Menu
                 </button>
               </div>
 
@@ -632,7 +607,7 @@
                     <li>
                       <a
                         href="#before"
-                        class="step-link inline-flex items-center gap-2 r3 px-2 py-1 hover:bg-black/5"
+                        class="step-link inline-flex items-center gap-2 r3 px-2 py-1 hover:bg-brand-sulu/40"
                         tabindex="-1"
                       >
                         <!-- FEATURE: step-dot | Round numbered dot with a lime border (.step-dot). Same style in the sticky bar and the page stepper -->
@@ -648,7 +623,7 @@
                     <li>
                       <a
                         href="#structure"
-                        class="step-link inline-flex items-center gap-2 r3 px-2 py-1 hover:bg-black/5"
+                        class="step-link inline-flex items-center gap-2 r3 px-2 py-1 hover:bg-brand-sulu/40"
                         tabindex="-1"
                       >
                         <span
@@ -663,7 +638,7 @@
                     <li>
                       <a
                         href="#screens"
-                        class="step-link inline-flex items-center gap-2 r3 px-2 py-1 hover:bg-black/5"
+                        class="step-link inline-flex items-center gap-2 r3 px-2 py-1 hover:bg-brand-sulu/40"
                         tabindex="-1"
                       >
                         <span
@@ -678,7 +653,7 @@
                     <li>
                       <a
                         href="#build-qa"
-                        class="step-link inline-flex items-center gap-2 r3 px-2 py-1 hover:bg-black/5"
+                        class="step-link inline-flex items-center gap-2 r3 px-2 py-1 hover:bg-brand-sulu/40"
                         tabindex="-1"
                       >
                         <span
@@ -693,7 +668,7 @@
                     <li>
                       <a
                         href="#results"
-                        class="step-link inline-flex items-center gap-2 r3 px-2 py-1 hover:bg-black/5"
+                        class="step-link inline-flex items-center gap-2 r3 px-2 py-1 hover:bg-brand-sulu/40"
                         tabindex="-1"
                       >
                         <span
@@ -724,30 +699,16 @@
         >
           <div class="flex h-full flex-col">
             <div
-              class="flex items-center justify-between p-4 border-b border-brand-accent/40"
+              class="flex items-center justify-between p-4 border-b border-brand-accent"
             >
               <span class="text-base font-display text-brand-black">Menu</span>
               <button
                 id="menuClose"
                 type="button"
-                class="p-2 rounded-full text-brand-accent hover:bg-brand-gray/10 focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-accent/40"
+                class="menu-word"
                 aria-label="Close menu"
               >
-                <svg
-                  xmlns="http://www.w3.org/2000/svg"
-                  class="h-6 w-6"
-                  fill="none"
-                  viewBox="0 0 24 24"
-                  stroke="currentColor"
-                  stroke-width="2"
-                  aria-hidden="true"
-                >
-                  <path
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                    d="M6 18L18 6M6 6l12 12"
-                  />
-                </svg>
+                Close
               </button>
             </div>
 
@@ -757,7 +718,7 @@
               <li>
                 <a
                   href="index.html"
-                  class="block py-1.5 text-brand-black hover:text-brand-sulu"
+                  class="block py-1.5 text-brand-black hover:underline decoration-brand-sulu decoration-2 underline-offset-4"
                   >Home</a
                 >
               </li>
@@ -768,13 +729,13 @@
                 <button
                   id="mobileWorkBtn"
                   type="button"
-                  class="w-full flex items-center justify-between py-1.5 text-brand-black hover:text-brand-sulu"
+                  class="w-full flex items-center justify-between py-1.5 text-brand-black hover:underline decoration-brand-sulu decoration-2 underline-offset-4"
                   aria-expanded="false"
                   aria-controls="mobileWorkPanel"
                 >
                   <span>Work</span>
                   <svg
-                    class="h-4 w-4 text-brand-accent transition-transform duration-150"
+                    class="h-4 w-4 text-brand-navy transition-transform duration-150"
                     viewBox="0 0 20 20"
                     fill="currentColor"
                     aria-hidden="true"
@@ -792,19 +753,19 @@
                   hidden
                 >
                   <ul
-                    class="pl-4 py-1 space-y-2 border-l border-brand-accent/40"
+                    class="pl-4 py-1 space-y-2 border-l border-brand-accent"
                   >
                     <li>
                       <a
                         href="web-design-case-studies.html"
-                        class="block py-1.5 text-brand-black hover:text-brand-sulu"
+                        class="block py-1.5 text-brand-black hover:underline decoration-brand-sulu decoration-2 underline-offset-4"
                         >Web Design</a
                       >
                     </li>
                     <li>
                       <a
                         href="collections-gardens.html"
-                        class="block py-1.5 text-brand-black hover:text-brand-sulu"
+                        class="block py-1.5 text-brand-black hover:underline decoration-brand-sulu decoration-2 underline-offset-4"
                         >Photography</a
                       >
                     </li>
@@ -818,13 +779,13 @@
                 <button
                   id="mobileServicesBtn"
                   type="button"
-                  class="w-full flex items-center justify-between py-1.5 text-brand-black hover:text-brand-sulu"
+                  class="w-full flex items-center justify-between py-1.5 text-brand-black hover:underline decoration-brand-sulu decoration-2 underline-offset-4"
                   aria-expanded="false"
                   aria-controls="mobileServicesPanel"
                 >
                   <span>Services</span>
                   <svg
-                    class="h-4 w-4 text-brand-accent transition-transform duration-150"
+                    class="h-4 w-4 text-brand-navy transition-transform duration-150"
                     viewBox="0 0 20 20"
                     fill="currentColor"
                     aria-hidden="true"
@@ -842,40 +803,40 @@
                   hidden
                 >
                   <ul
-                    class="pl-4 py-1 space-y-2 border-l border-brand-accent/40"
+                    class="pl-4 py-1 space-y-2 border-l border-brand-accent"
                   >
                     <li>
                       <a
                         href="bespoke-websites.html"
-                        class="block py-1.5 text-brand-black hover:text-brand-sulu"
+                        class="block py-1.5 text-brand-black hover:underline decoration-brand-sulu decoration-2 underline-offset-4"
                         >Bespoke Websites</a
                       >
                     </li>
                     <li>
                       <a
                         href="website-refresh.html"
-                        class="block py-1.5 text-brand-black hover:text-brand-sulu"
+                        class="block py-1.5 text-brand-black hover:underline decoration-brand-sulu decoration-2 underline-offset-4"
                         >Website Refresh</a
                       >
                     </li>
 <li>
                       <a
                         href="garden-case-study.html"
-                        class="block py-1.5 text-brand-black hover:text-brand-sulu"
+                        class="block py-1.5 text-brand-black hover:underline decoration-brand-sulu decoration-2 underline-offset-4"
                         >Garden Case Study</a
                       >
                     </li>
 <li>
                       <a
                         href="aftercare.html"
-                        class="block py-1.5 text-brand-black hover:text-brand-sulu"
+                        class="block py-1.5 text-brand-black hover:underline decoration-brand-sulu decoration-2 underline-offset-4"
                         >Aftercare</a
                       >
                     </li>
                     <li>
                       <a
                         href="index.html#pricing"
-                        class="block py-1.5 text-brand-black hover:text-brand-sulu"
+                        class="block py-1.5 text-brand-black hover:underline decoration-brand-sulu decoration-2 underline-offset-4"
                         >Prices</a
                       >
                     </li>
@@ -886,14 +847,14 @@
               <li>
                 <a
                   href="about.html"
-                  class="block py-1.5 text-brand-black hover:text-brand-sulu"
+                  class="block py-1.5 text-brand-black hover:underline decoration-brand-sulu decoration-2 underline-offset-4"
                   >About</a
                 >
               </li>
               <li>
                 <a
                   href="contact.html"
-                  class="block py-1.5 text-brand-black hover:text-brand-sulu"
+                  class="block py-1.5 text-brand-black hover:underline decoration-brand-sulu decoration-2 underline-offset-4"
                   >Contact</a
                 >
               </li>
@@ -911,32 +872,28 @@
         <!-- SECTION: main-content | Everything between the header and the footer -->
         <main id="main" class="relative z-10">
           <!-- ==================== HERO ==================== -->
-          <!-- SECTION: case-hero-video | Full-width, edge-to-edge looping video of the L by Lian homepage, same size and square corners as the homepage hero (Height: h-[60svh] to lg:h-[88svh], .hero-bleed in css/site.css). Fades in when ready (HERO video script at the bottom) -->
-          <section class="mb-0">
-            <div
-              class="hero-bleed relative w-full h-[60svh] sm:h-[70svh] md:h-[80svh] lg:h-[88svh] overflow-hidden bg-black"
-            >
-              <p class="sr-only" id="caseHeroDesc">
-                Looping video of the L by Lian homepage, showing website mockups on a desktop screen and an iPad in garden-filled rooms.
-              </p>
-
-              <!-- FEATURE: case-hero-video | The hero video. Swap with a NEW file name in assets/ -->
-              <video
-                id="caseHeroVideo"
-                class="absolute inset-0 block w-full h-full object-cover object-center opacity-0 transition-opacity duration-500 bg-black [transform:translateZ(0)] [backface-visibility:hidden]"
-                autoplay
-                muted
-                loop
-                playsinline
-                preload="metadata"
-                poster="assets/l-by-lian-website-homepage-mockups-poster.webp"
-                aria-describedby="caseHeroDesc"
-              >
-                <source
-                  src="assets/l-by-lian-website-homepage-mockups-loop.mp4"
-                  type="video/mp4"
+          <!-- SECTION: case-hero | The L by Lian website, full width, same size as the homepage hero (.home-hero-photo in css/site.css). The real menu sits right above, so the pictures leave the menu out -->
+          <section class="home-hero hero-bleed">
+            <figure class="relative isolate w-full aspect-[527/770] max-h-[85svh] sm:aspect-auto sm:max-h-none sm:h-[70svh] md:h-[76svh] lg:h-[78svh] home-hero-photo overflow-hidden">
+              <!-- FEATURE: case-hero-image | Hero picture: phone, tablet, wide desktop, then laptop. Swap with NEW file names in assets/ -->
+              <picture>
+                <source media="(max-width: 639px)" srcset="assets/l-by-lian-website-hero-780w.webp" />
+                <source media="(max-width: 1023px)" srcset="assets/l-by-lian-website-hero-1230w.webp" />
+                <source media="(min-aspect-ratio: 17/10)" srcset="assets/l-by-lian-website-hero-2400w.webp" />
+                <img
+                  src="assets/l-by-lian-website-hero-1800w.webp"
+                  alt="The Squarespace website refresh page on the L by Lian website: white words over ferns and pink flowers in a London garden."
+                  width="1800" height="1110"
+                  class="absolute inset-0 w-full h-full object-cover object-left-top"
+                  fetchpriority="high"
+                  loading="eager"
+                  decoding="async"
                 />
-              </video>
+              </picture>
+            </figure>
+            <!-- FEATURE: case-hero-credit | Photo credit under the hero -->
+            <div class="edge-x">
+              <p class="wrap mx-auto pt-4 text-base leading-snug text-brand-black">The L by Lian website. Photo: Lian Li.</p>
             </div>
           </section>
 
@@ -1015,7 +972,7 @@
                           <dd
                             class="mt-1 text-sm md:text-base text-brand-gray leading-relaxed"
                           >
-                            L by Lian — branding and website redesign
+                            L by Lian: branding and website redesign
                           </dd>
                         </div>
 
@@ -1187,7 +1144,7 @@
             id="before"
           >
             <div
-              class="relative r3 bg-white/60 text-brand-black p-7 md:p-12 ring-1 ring-brand-pink/25 overflow-hidden"
+              class="relative r3 bg-white/60 text-brand-black p-7 md:p-12 border-2 border-brand-sulu/45 overflow-hidden"
             >
               <!-- FEATURE: dot-grid-background | Faint dotted pattern behind the section (.dot-grid) -->
               <div
@@ -1207,7 +1164,7 @@
 
                 <div class="grid gap-6 md:grid-cols-2">
                   <figure
-                    class="overflow-hidden border-2 border-brand-sulu/45 bg-white/70 shadow-sm img-corner"
+                    class="m-0"
                   >
                     <!-- FEATURE: old-site-desktop-image | Old photography site screenshot -->
                     <img
@@ -1220,14 +1177,14 @@
                       decoding="async"
                     />
                     <figcaption
-                      class="px-4 py-3 text-xs text-brand-dust border-t border-brand-sulu/35"
+                      class="mt-3 text-[15px] text-brand-dust"
                     >
                       Old photography portfolio
                     </figcaption>
                   </figure>
 
                   <figure
-                    class="overflow-hidden border-2 border-brand-sulu/45 bg-white/70 shadow-sm img-corner"
+                    class="m-0"
                   >
                     <!-- FEATURE: old-site-mobile-image | Old mobile site screenshot -->
                     <img
@@ -1240,7 +1197,7 @@
                       decoding="async"
                     />
                     <figcaption
-                      class="px-4 py-3 text-xs text-brand-dust border-t border-brand-sulu/35"
+                      class="mt-3 text-[15px] text-brand-dust"
                     >
                       Old mobile-first web design portfolio
                     </figcaption>
@@ -1260,7 +1217,7 @@
           >
             <div class="grid gap-6 lg:grid-cols-2 items-stretch">
               <section
-                class="relative r3 bg-white/60 text-brand-black p-7 md:p-12 ring-2 ring-brand-sulu/40 overflow-hidden flex flex-col h-full"
+                class="relative r3 bg-white/60 text-brand-black p-7 md:p-12 border-2 border-brand-sulu/45 overflow-hidden flex flex-col h-full"
                 aria-label="Structure and navigation decisions"
               >
                 <div
@@ -1278,7 +1235,7 @@
                 </header>
 
                 <article
-                  class="relative mt-10 r3 border-2 border-brand-sulu/45 bg-white/70 p-6 shadow-sm flex flex-col h-full"
+                  class="relative mt-10 flex flex-col h-full"
                 >
                   <div
                     class="mt-2 flex-1 overflow-hidden bg-white shadow-sm border border-black/10 h-[420px] md:h-[520px] img-corner"
@@ -1293,7 +1250,7 @@
                     />
                   </div>
 
-                  <p class="mt-3 text-xs text-brand-dust">
+                  <p class="mt-3 text-[15px] text-brand-dust">
                     The site map: how every page connects.
                   </p>
                 </article>
@@ -1345,7 +1302,7 @@
             id="screens"
           >
             <div
-              class="relative r3 bg-white/60 text-brand-black p-7 md:p-12 ring-1 ring-brand-pink/25 overflow-hidden"
+              class="relative r3 bg-white/60 text-brand-black p-7 md:p-12 border-2 border-brand-sulu/45 overflow-hidden"
             >
               <div
                 class="pointer-events-none absolute inset-0 dot-grid opacity-[0.14]"
@@ -1370,15 +1327,15 @@
                     enjoys organic imperfection.
                   </p>
                 </div>
-                <figure class="md:col-span-7 overflow-hidden border-2 border-brand-sulu/45 bg-white/70 shadow-sm img-corner">
+                <figure class="m-0 md:col-span-7">
                   <!-- FEATURE: business-card-image | Business card and favicon picture -->
                   <img
                     src="assets/l-by-lian-card-and-favicon-1600w.webp"
                     srcset="assets/l-by-lian-card-and-favicon-800w.webp 800w, assets/l-by-lian-card-and-favicon-1600w.webp 1600w"
                     sizes="(max-width: 768px) 100vw, 60vw"
-                    alt="L by Lian business card front: L logo, a cyan line and Lian’s ink self-portrait on a lime circle. Favicon: the portrait on a lime circle, shown on navy."
+                    alt="L by Lian business card front: L logo, a lime line and Lian’s ink self-portrait on a lime circle. Favicon: the portrait on a lime circle, shown on navy."
                     width="1600" height="560" class="w-full h-auto" loading="lazy" decoding="async" />
-                  <figcaption class="px-5 py-4 text-xs text-brand-dust border-t-2 border-brand-sulu/35">
+                  <figcaption class="mt-3 text-[15px] text-brand-dust">
                     The L by Lian business card, front and favicon.
                   </figcaption>
                 </figure>
@@ -1402,7 +1359,7 @@
                       aria-label="Open homepage screenshot"
                     >
                       <figure
-                        class="overflow-hidden border-2 border-brand-sulu/45 bg-white/70 shadow-sm hover:shadow-md transition-shadow equal-card img-corner"
+                        class="m-0 equal-card"
                       >
                         <img
                           src="assets/portfolio-images/index.webp"
@@ -1414,7 +1371,7 @@
                           decoding="async"
                         />
                         <figcaption
-                          class="px-5 py-4 text-xs text-brand-dust border-t-2 border-brand-sulu/35 mt-auto"
+                          class="mt-3 text-[15px] text-brand-dust"
                         >
                           The homepage: web design comes first.
                         </figcaption>
@@ -1427,12 +1384,12 @@
           </section>
 
           <!-- MINI CONTACT CTA (after screens) -->
-          <!-- SECTION: mid-page-cta | Make it obvious. Make it beautiful. box with two marker buttons -->
+          <!-- SECTION: mid-page-cta | Make it obvious. Make it beautiful. box with two underlined text links -->
           <section class="pb-10 md:pb-12" aria-label="Call to action">
             <div class="edge-x">
               <div class="wrap mx-auto">
                 <div
-                  class="r3 bg-white/60 ring-1 ring-brand-accent/60 p-6 md:p-8 flex flex-col md:flex-row md:items-center md:justify-between gap-6"
+                  class="r3 bg-white/60 ring-1 ring-brand-accent p-6 md:p-8 flex flex-col md:flex-row md:items-center md:justify-between gap-6"
                 >
                   <div class="max-w-xl">
 
@@ -1453,18 +1410,18 @@
                   </div>
 
                   <div class="flex flex-wrap items-center gap-3">
-                    <!-- FEATURE: cta-email-button | Lime marker button that opens an email -->
+                    <!-- FEATURE: cta-email-button | Underlined text link that opens an email -->
                     <a
                       href="mailto:hello@lbylian.com?subject=Project%20enquiry%20-%20Website%20design"
-                      class="hl-btn inline-flex items-center px-5 h-11 r3 bg-brand-sulu text-brand-black font-display shadow-sm hover:bg-brand-sulu/90 active:translate-y-[1px] focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-black/40 transition"
+                      class="hl-btn inline-flex items-center px-5 h-11 r3 bg-brand-sulu text-brand-black font-display shadow-sm hover:bg-brand-sulu/90 active:translate-y-[1px] focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-navy transition"
                     >
                       Start a project
                     </a>
 
-                    <!-- FEATURE: cta-contact-button | Marker button to contact.html -->
+                    <!-- FEATURE: cta-contact-button | Underlined text link to contact.html -->
                     <a
                       href="contact.html"
-                      class="hl-btn inline-flex items-center px-5 h-11 r3 bg-transparent text-brand-black font-display ring-1 ring-brand-accent/40 hover:bg-brand-accent/10 active:translate-y-[1px] focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-black/40 transition"
+                      class="hl-btn inline-flex items-center px-5 h-11 r3 bg-transparent text-brand-black font-display ring-1 ring-brand-accent hover:bg-brand-accent/10 active:translate-y-[1px] focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-navy transition"
                     >
                       Book a quick call
                     </a>
@@ -1481,7 +1438,7 @@
             id="build-qa"
           >
             <div
-              class="relative r3 bg-white/60 text-brand-black p-7 md:p-12 ring-2 ring-brand-sulu/40 overflow-hidden"
+              class="relative r3 bg-white/60 text-brand-black p-7 md:p-12 border-2 border-brand-sulu/45 overflow-hidden"
             >
               <div
                 class="pointer-events-none absolute inset-0 dot-grid opacity-[0.10]"
@@ -1506,7 +1463,7 @@
             id="results"
           >
             <div
-              class="relative r3 bg-white/60 text-brand-black p-7 md:p-12 ring-1 ring-brand-pink/25 overflow-hidden"
+              class="relative r3 bg-white/60 text-brand-black p-7 md:p-12 border-2 border-brand-sulu/45 overflow-hidden"
             >
               <div
                 class="pointer-events-none absolute inset-0 dot-grid opacity-[0.14]"
@@ -1546,16 +1503,16 @@
                 <!-- FEATURE: lightbox-close | Close button of the lightbox -->
                 <button
                   id="lbClose"
-                  class="r3 bg-white/10 px-3 py-2 text-sm font-semibold hover:bg-white/15 focus:outline-none focus-visible:ring-2 focus-visible:ring-white/50"
+                  class="word-btn r3 bg-white/10 px-3 py-2 text-sm font-semibold hover:bg-white/15 focus:outline-none focus-visible:ring-2 focus-visible:ring-white/50"
                   aria-label="Close lightbox"
                   type="button"
                 >
-                  ✕
+                  Close
                 </button>
               </div>
 
               <div
-                class="mt-4 flex-1 bg-black/20 border border-brand-pink/35 overflow-hidden flex items-center justify-center img-corner"
+                class="mt-4 flex-1 bg-white overflow-hidden flex items-center justify-center img-corner"
               >
                 <img
                   id="lbImg"
@@ -1579,7 +1536,6 @@
           >
             <div class="wrap mx-auto space-y-6 md:space-y-8">
               <div class="space-y-1">
-                <div class="kicker">Explore More</div>
                 <h2 class="font-headline hd2 text-brand-black">Related Work</h2>
               </div>
 
@@ -1589,14 +1545,14 @@
                 <!-- FEATURE: related-card-case-studies | Card back to the case studies page -->
                 <a
                   href="web-design-case-studies.html"
-                  class="group block h-full focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-accent/40"
+                  class="group block h-full focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-navy"
                   aria-label="Browse case studies"
                 >
                   <div
-                    class="flex flex-col h-full ring-1 ring-black/10 overflow-hidden bg-white img-corner"
+                    class="flex flex-col h-full"
                   >
                     <div
-                      class="card-media-wrap relative aspect-[4/3] overflow-hidden"
+                      class="card-media-wrap relative aspect-[4/3] overflow-hidden img-corner"
                     >
                       <img
                         src="assets/will-tomson-garden-design-mockup.webp"
@@ -1623,7 +1579,7 @@
                       </span>
                     </div>
 
-                    <div class="p-3 flex flex-col flex-1">
+                    <div class="pt-3 flex flex-col flex-1">
                       <h3
                         class="text-brand-black text-[15px] font-light tracking-wide"
                       >
@@ -1640,14 +1596,14 @@
                 <!-- FEATURE: related-card-giverny | Card to the Giverny gallery -->
                 <a
                   href="giverny.html"
-                  class="group block h-full focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-accent/40"
+                  class="group block h-full focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-navy"
                   aria-label="Open Giverny garden photography gallery"
                 >
                   <div
-                    class="flex flex-col h-full ring-1 ring-black/10 overflow-hidden bg-white img-corner"
+                    class="flex flex-col h-full"
                   >
                     <div
-                      class="card-media-wrap relative aspect-[4/3] overflow-hidden"
+                      class="card-media-wrap relative aspect-[4/3] overflow-hidden img-corner"
                     >
                       <img
                         src="assets/giverny-03-water-lily-pond-reflection-3.webp"
@@ -1667,7 +1623,7 @@
                       </span>
                     </div>
 
-                    <div class="p-3 flex flex-col flex-1">
+                    <div class="pt-3 flex flex-col flex-1">
                       <h3
                         class="text-brand-black text-[15px] font-light tracking-wide"
                       >
@@ -1692,12 +1648,12 @@
           <!-- FOOTER:START (shared: edit partials/footer-en.html or footer-fr.html, then run python3 tools/sync-chrome.py) -->
         <footer
           id="contact"
-          class="border-t border-brand-accent/30 bg-white/40"
+          class="border-t border-brand-accent bg-white/40"
         >
           <div class="edge-x">
             <div class="wrap mx-auto py-10 md:py-12">
               <div class="flex flex-col items-center gap-8">
-                <!-- FEATURE: footer-logo | Big L by Lian logo with cyan line and Lian drawing | Shared footer: edit partials/footer-en.html, then run python3 tools/sync-chrome.py -->
+                <!-- FEATURE: footer-logo | Big L by Lian logo with lime line and Lian drawing | Shared footer: edit partials/footer-en.html, then run python3 tools/sync-chrome.py -->
                 <div class="flex items-center justify-center" role="img" aria-label="L by Lian">
                   <svg
                     class="block shrink-0 h-16 w-[85px] md:h-[110px] md:w-[147px] text-brand-black"
@@ -1728,7 +1684,7 @@
                     >by&nbsp;lian</span
                   >
                   <span
-                    class="block shrink-0 w-[2px] h-[88px] md:h-[150px] mx-6 md:mx-14 bg-[#05e0e9]"
+                    class="block shrink-0 w-[2px] h-[88px] md:h-[150px] mx-6 md:mx-14 bg-[#bff47b]"
                     aria-hidden="true"
                   ></span>
                   <img
@@ -1747,7 +1703,7 @@
 
           <!-- SECTION: footer-info-row | Full-width row: email, location, social icons -->
           <div
-            class="w-full flex flex-wrap items-stretch divide-y md:divide-y-0 md:divide-x divide-dotted divide-brand-accent/60 border-y border-dotted border-brand-accent/60"
+            class="w-full flex flex-wrap items-stretch divide-y md:divide-y-0 md:divide-x divide-dotted divide-brand-accent border-y border-dotted border-brand-accent"
           >
             <!-- FEATURE: footer-email | Email link hello@lbylian.com -->
             <div
@@ -1756,7 +1712,7 @@
               <span class="text-brand-gray">Contact us:</span>
               <a
                 href="mailto:hello@lbylian.com"
-                class="hover:text-brand-sulu transition"
+                class="hover:underline decoration-brand-sulu decoration-2 underline-offset-4 transition"
               >
                 hello@lbylian.com
               </a>
@@ -1766,63 +1722,34 @@
             <div
               class="flex-1 min-w-[220px] flex items-center justify-center gap-3 py-5 px-6 text-sm text-brand-black"
             >
-              <span class="text-brand-accent" aria-hidden="true">&rarr;</span>
-              <span class="sm:whitespace-nowrap">
-                Web &amp; Brand Design &mdash; Sheffield &amp; Nationwide
+              <span class="text-brand-navy" aria-hidden="true">&rarr;</span>
+              <span class="lg:whitespace-nowrap">
+                Web &amp; Brand Design &middot; Sheffield &amp; Nationwide
               </span>
             </div>
 
-            <!-- FEATURE: footer-social | Social icons -->
+            <!-- FEATURE: footer-social | Instagram and LinkedIn links -->
             <nav aria-label="Social" class="flex items-stretch flex-nowrap">
-              <!-- FEATURE: footer-instagram-icon | Instagram icon link -->
+              <!-- FEATURE: footer-instagram-icon | Instagram link, in words -->
               <a
-                class="w-20 flex items-center justify-center text-brand-black hover:text-brand-sulu transition"
+                class="social-word flex items-center justify-center text-brand-black hover:underline decoration-brand-sulu decoration-2 underline-offset-4 transition"
                 href="https://www.instagram.com/lbylian/"
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="Instagram: @lbylian"
               >
-                <svg viewBox="0 0 24 24" class="w-6 h-6" aria-hidden="true">
-                  <path
-                    d="M7 3h10a4 4 0 0 1 4 4v10a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V7a4 4 0 0 1 4-4Z"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="1.8"
-                  />
-                  <circle
-                    cx="12"
-                    cy="12"
-                    r="3.5"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="1.8"
-                  />
-                  <circle cx="17.5" cy="6.5" r="1.2" fill="currentColor" />
-                </svg>
+                Instagram
               </a>
 
-              <!-- FEATURE: footer-linkedin-icon | LinkedIn icon link -->
+              <!-- FEATURE: footer-linkedin-icon | LinkedIn link, in words -->
               <a
-                class="w-20 flex items-center justify-center text-brand-black hover:text-brand-sulu transition border-l border-dotted border-brand-accent/60"
+                class="social-word flex items-center justify-center text-brand-black hover:underline decoration-brand-sulu decoration-2 underline-offset-4 transition border-l border-dotted border-brand-accent"
                 href="https://www.linkedin.com/in/lianli23/"
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="LinkedIn: Lian Li"
               >
-                <svg viewBox="0 0 24 24" class="w-6 h-6" aria-hidden="true">
-                  <path
-                    d="M4 3h16a1 1 0 0 1 1 1v16a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1Z"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="1.8"
-                  />
-                  <path
-                    d="M7 17v-7m0-3v.01M11 17v-4.5a2.5 2.5 0 0 1 5 0V17"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="1.8"
-                  />
-                </svg>
+                LinkedIn
               </a>
             </nav>
           </div>
@@ -1876,27 +1803,15 @@
         <!-- FOOTER:END -->
 
           <!-- Back to top -->
-          <!-- FEATURE: back-to-top | Round arrow bottom right, appears after scrolling. Script: js/back-to-top.js or the Back to top script below -->
+          <!-- FEATURE: back-to-top | The word Top in a lime circle bottom right, appears after scrolling. Script: js/back-to-top.js or the Back to top script below -->
           <button
             id="backToTop"
             type="button"
-            class="hidden fixed bottom-[calc(var(--frame)+16px)] right-[calc(var(--frame)+16px)] z-50 rounded-full bg-brand-accent text-brand-black shadow-lg ring-1 ring-black/10 h-12 w-12 md:h-14 md:w-14 inline-flex items-center justify-center hover:bg-brand-accent/90 active:translate-y-[1px] focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-black/40"
+            class="top-word hidden fixed bottom-[calc(var(--frame)+16px)] right-[calc(var(--frame)+16px)] z-50 rounded-full bg-brand-accent text-brand-black shadow-lg h-12 w-12 md:h-14 md:w-14 inline-flex items-center justify-center hover:bg-brand-accent/90 active:translate-y-[1px] focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-navy"
             aria-label="Back to top"
             title="Back to top"
           >
-            <svg
-              viewBox="0 0 100 100"
-              class="w-6 h-6 md:w-7 md:h-7"
-              aria-hidden="true"
-            >
-              <path
-                d="M20 65 L50 35 L80 65 L70 65 L50 45 L30 65 Z"
-                fill="#ff1fa9"
-                stroke="#ff1fa9"
-                stroke-width="6"
-                stroke-linejoin="round"
-              />
-            </svg>
+            Top
           </button>
         </main>
       </div>
@@ -2387,32 +2302,6 @@
       })();
     </script>
 
-    <!-- SCRIPT: hero-video-fade | Fades the hero video in once it is ready -->
-    <script>
-      // HERO video: fade in once it can render a frame
-      (function () {
-        const v = document.getElementById("caseHeroVideo");
-        if (!v) return;
-
-        const show = () => v.classList.add("opacity-100");
-
-        v.addEventListener("loadeddata", show, { once: true });
-        v.addEventListener("canplay", show, { once: true });
-
-        if (v.readyState >= 2) show();
-
-        const reduceMotion = window.matchMedia(
-          "(prefers-reduced-motion: reduce)"
-        ).matches;
-
-        if (reduceMotion) {
-          v.pause();
-          v.removeAttribute("autoplay");
-          v.controls = true;
-          show();
-        }
-      })();
-    </script>
 
 
     

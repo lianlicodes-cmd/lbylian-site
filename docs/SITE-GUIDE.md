@@ -17,7 +17,7 @@ Each note starts with one of four labels:
 |---|---|---|
 | `META:` | Hidden page settings in the `<head>` | `<!-- META: page-title \| ... -->` |
 | `SECTION:` | A band or block of the page | `<!-- SECTION: pricing \| ... -->` |
-| `FEATURE:` | One thing on the page: a button, arrow, image, quote, form box | `<!-- FEATURE: green-arrow \| ... -->` |
+| `FEATURE:` | One thing on the page: a button, arrow, image, quote, form box | `<!-- FEATURE: home-h1 \| ... -->` |
 | `SCRIPT:` | A block of JavaScript, or a list you edit inside one | `// FEATURE: testimonial-list \| ...` |
 
 After the label: the part's **name**, then what it is, then what to edit, split by `|`.
@@ -26,7 +26,7 @@ After the label: the part's **name**, then what it is, then what to edit, split 
 
 1. Open the page file (for the homepage: `index.html`).
 2. Press **Cmd+F** (Mac) or **Ctrl+F** (Windows).
-3. Type the name, for example `green-arrow`, or a label, for example `FEATURE:`.
+3. Type the name, for example `home-h1`, or a label, for example `FEATURE:`.
 4. The element you want starts on the line just under the note.
 
 To search every file at once in VS Code: **Cmd+Shift+F** (Mac) or **Ctrl+Shift+F**, then type the name.
@@ -112,15 +112,15 @@ The homepage, the two case studies and the French pages have their **own** heade
 ## 4. Design rules
 
 - **Corners:** 3px on all images, videos, buttons, boxes and panels (`.r3`, `.img-corner`). Only true circles stay round (icons, dots, arrows).
-- **Buttons:** every button has the lime marker stroke behind its words. Add the class `hl-btn` to any new button. Not on menus, EN/FR, arrows or tags. **Button size** is set once in `css/site.css` for all English pages: 48px tall, 16px text on phone; 56px, 18px from tablet up. Add `hl-btn-lg` for the biggest buttons (hero View case studies on Home and About): 64px, 20px on desktop. The Contact Send button sets its own size in contact.html.
+- **Buttons:** no boxes. Every button is dark blue words with a line underneath (on photos: white words, lime line). Add the class `hl-btn` to any new button. Not on menus, EN/FR, arrows or tags. **Button size** is set once in `css/site.css` for all English pages: 48px tall, 16px text on phone; 56px, 18px from tablet up. Add `hl-btn-lg` for the biggest buttons (hero View case studies on Home and About): 64px, 20px on desktop. The Contact Send button sets its own size in contact.html.
 - **Colours** (set in `tailwind.config.js`):
 
 | Name | Colour | Used for | Tailwind class |
 |---|---|---|---|
-| Lime (sulu) | `#bff47b` | Green arrow, marker buttons, highlights | `bg-brand-sulu`, `text-brand-sulu` |
-| Cyan (accent) | `#05e0e9` | Icons, thin lines, footer line | `text-brand-accent`, `border-brand-accent` |
-| Text grey | `#2b2b2a` | All secondary text. **No lighter grey anywhere.** | `text-brand-gray` |
-| Black | `#010101` | Main text | `text-brand-black` |
+| Lime (sulu) | `#bff47b` | Green arrow, thin lines, highlights | `bg-brand-sulu`, `text-brand-sulu` |
+| Accent (same lime) | `#bff47b` | Thin lines, footer line | `text-brand-accent`, `border-brand-accent` |
+| Secondary text (same dark blue) | `#00063d` | All secondary text. **No lighter grey anywhere.** | `text-brand-gray` |
+| Dark blue | `#00063d` | Main text, logo, buttons and their lines | `text-brand-black` |
 | Carrara (paper) | `#f1f2ec` | Page background | `bg-brand-carrara` |
 | Forest | `#55701c` | Result numbers on the Catriona case study | `text-brand-forest` |
 | Navy | `#00063d` | Contact form labels and thank-you text | written as `#00063d` in the contact.html style block |

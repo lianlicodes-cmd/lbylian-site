@@ -50,7 +50,7 @@
     <link rel="stylesheet" href="css/site.css" />
     <style>
       :root {
-        --frame: 2mm;
+        --frame: 1mm;
         --cta: #f37022;
       }
 
@@ -183,8 +183,8 @@
       .book-bar { display: flex; align-items: center; justify-content: center; gap: 1.25rem; margin-top: 1.25rem; }
       .book-bar[hidden] { visibility: hidden; }
       .book:not(.is-ready) + .book-bar { display: none; }
-      .book-count { min-width: 8.5em; margin: 0; text-align: center; font-size: 1rem; color: #2b2b2a; }
-      .book-arrow { width: 48px; height: 48px; color: #010101; }
+      .book-count { min-width: 8.5em; margin: 0; text-align: center; font-size: 1rem; color: #00063d; }
+      @media (max-width: 639px) { .book-bar { gap: 0.5rem; } .book-count { min-width: 5.5em; } }
       .book-arrow[aria-disabled="true"] { opacity: 0.35; cursor: default; transform: none; }
 
       /* Phones: one page at a time, as wide as the screen allows. Turned pages leave on the left */
@@ -317,7 +317,7 @@
               >
                 <a
                   href="index.html"
-                  class="text-brand-black hover:text-brand-sulu"
+                  class="text-brand-black hover:underline decoration-brand-sulu decoration-2 underline-offset-4"
                   >Home</a
                 >
 
@@ -325,7 +325,7 @@
                 <div class="relative group" id="desktopWorkGroup">
                   <button
                     id="desktopWorkButton"
-                    class="inline-flex items-center gap-1 text-brand-black hover:text-brand-sulu focus:outline-none"
+                    class="inline-flex items-center gap-1 text-brand-black hover:underline decoration-brand-sulu decoration-2 underline-offset-4 focus:outline-none"
                     aria-haspopup="true"
                     aria-expanded="false"
                     aria-controls="desktopWorkMenu"
@@ -333,7 +333,7 @@
                   >
                     <span>Work</span>
                     <svg
-                      class="h-4 w-4 transition-transform duration-150 group-focus-within:rotate-180 group-hover:rotate-180 text-brand-accent"
+                      class="h-4 w-4 transition-transform duration-150 group-focus-within:rotate-180 group-hover:rotate-180 text-brand-navy"
                       viewBox="0 0 20 20"
                       fill="currentColor"
                       aria-hidden="true"
@@ -349,7 +349,7 @@
                   <div
                     id="desktopWorkMenu"
                     role="menu"
-                    class="absolute left-0 top-full z-50 mt-2 w-[170px] r3 bg-white shadow-md border border-brand-accent/30 invisible opacity-0 translate-y-1 transition-all group-hover:visible group-hover:opacity-100 group-hover:translate-y-0 group-focus-within:visible group-focus-within:opacity-100 group-focus-within:translate-y-0"
+                    class="absolute left-0 top-full z-50 mt-2 w-[170px] r3 bg-white shadow-md border border-brand-accent invisible opacity-0 translate-y-1 transition-all group-hover:visible group-hover:opacity-100 group-hover:translate-y-0 group-focus-within:visible group-focus-within:opacity-100 group-focus-within:translate-y-0"
                   >
                     <ul class="py-1 text-[13.5px]">
                       <li>
@@ -378,7 +378,7 @@
                 <div class="relative group" id="desktopServicesGroup">
                   <button
                     id="desktopServicesButton"
-                    class="inline-flex items-center gap-1 text-brand-black hover:text-brand-sulu focus:outline-none"
+                    class="inline-flex items-center gap-1 text-brand-black hover:underline decoration-brand-sulu decoration-2 underline-offset-4 focus:outline-none"
                     aria-haspopup="true"
                     aria-expanded="false"
                     aria-controls="desktopServicesMenu"
@@ -386,7 +386,7 @@
                   >
                     <span>Services</span>
                     <svg
-                      class="h-4 w-4 transition-transform duration-150 group-focus-within:rotate-180 group-hover:rotate-180 text-brand-accent"
+                      class="h-4 w-4 transition-transform duration-150 group-focus-within:rotate-180 group-hover:rotate-180 text-brand-navy"
                       viewBox="0 0 20 20"
                       fill="currentColor"
                       aria-hidden="true"
@@ -402,7 +402,7 @@
                   <div
                     id="desktopServicesMenu"
                     role="menu"
-                    class="absolute left-0 top-full z-50 mt-2 w-[170px] r3 bg-white shadow-md border border-brand-accent/30 invisible opacity-0 translate-y-1 transition-all group-hover:visible group-hover:opacity-100 group-hover:translate-y-0 group-focus-within:visible group-focus-within:opacity-100 group-focus-within:translate-y-0"
+                    class="absolute left-0 top-full z-50 mt-2 w-[170px] r3 bg-white shadow-md border border-brand-accent invisible opacity-0 translate-y-1 transition-all group-hover:visible group-hover:opacity-100 group-hover:translate-y-0 group-focus-within:visible group-focus-within:opacity-100 group-focus-within:translate-y-0"
                   >
                     <ul class="py-1 text-[13.5px]">
                       <li>
@@ -456,41 +456,27 @@
 
                 <a
                   href="about.html"
-                  class="text-brand-black hover:text-brand-sulu"
+                  class="text-brand-black hover:underline decoration-brand-sulu decoration-2 underline-offset-4"
                   >About</a
                 >
                 <a
                   href="contact.html"
-                  class="text-brand-black hover:text-brand-sulu"
+                  class="text-brand-black hover:underline decoration-brand-sulu decoration-2 underline-offset-4"
                   >Contact</a
                 >
               </nav>
 
-              <!-- FEATURE: shared-menu-button | Round burger button that opens the mobile menu on phones and tablets -->
+              <!-- FEATURE: shared-menu-button | The word Menu, opens the mobile menu on phones and tablets -->
               <div class="flex items-center gap-3 lg:hidden">
                 <button
                   id="menuBtn"
-                  class="inline-flex h-10 w-10 items-center justify-center rounded-full text-brand-accent hover:bg-brand-gray/10 focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-accent/50"
+                  class="menu-word"
                   aria-label="Open menu"
                   aria-controls="siteMenu"
                   aria-expanded="false"
                   type="button"
                 >
-                  <svg
-                    xmlns="http://www.w3.org/2000/svg"
-                    class="h-5 w-5"
-                    fill="none"
-                    viewBox="0 0 24 24"
-                    stroke="currentColor"
-                    stroke-width="2"
-                    aria-hidden="true"
-                  >
-                    <path
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                      d="M4 7h16M4 12h16M4 17h16"
-                    />
-                  </svg>
+                  Menu
                 </button>
               </div>
             </div>
@@ -508,32 +494,18 @@
           inert
         >
           <div class="flex h-full flex-col">
-            <!-- FEATURE: mobile-menu-top-bar | Logo and X close button at the top of the mobile menu | Shared menu: edit partials/menu-en.html, then run python3 tools/sync-chrome.py -->
+            <!-- FEATURE: mobile-menu-top-bar | The words Menu and Close at the top of the mobile menu | Shared menu: edit partials/menu-en.html, then run python3 tools/sync-chrome.py -->
             <div
-              class="flex items-center justify-between p-4 border-b border-brand-accent/40"
+              class="flex items-center justify-between p-4 border-b border-brand-accent"
             >
               <span class="text-base font-display text-brand-black">Menu</span>
               <button
                 id="menuClose"
                 type="button"
-                class="p-2 rounded-full text-brand-accent hover:bg-brand-gray/10 focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-accent/40"
+                class="menu-word"
                 aria-label="Close menu"
               >
-                <svg
-                  xmlns="http://www.w3.org/2000/svg"
-                  class="h-6 w-6"
-                  fill="none"
-                  viewBox="0 0 24 24"
-                  stroke="currentColor"
-                  stroke-width="2"
-                  aria-hidden="true"
-                >
-                  <path
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                    d="M6 18L18 6M6 6l12 12"
-                  />
-                </svg>
+                Close
               </button>
             </div>
 
@@ -544,7 +516,7 @@
               <li>
                 <a
                   href="index.html"
-                  class="block py-1.5 text-brand-black hover:text-brand-sulu"
+                  class="block py-1.5 text-brand-black hover:underline decoration-brand-sulu decoration-2 underline-offset-4"
                   >Home</a
                 >
               </li>
@@ -554,13 +526,13 @@
                 <button
                   id="mobileWorkButton"
                   type="button"
-                  class="w-full flex items-center justify-between py-1.5 text-brand-black hover:text-brand-sulu"
+                  class="w-full flex items-center justify-between py-1.5 text-brand-black hover:underline decoration-brand-sulu decoration-2 underline-offset-4"
                   aria-expanded="false"
                   aria-controls="mobileWorkPanel"
                 >
                   <span>Work</span>
                   <svg
-                    class="h-4 w-4 text-brand-accent transition-transform duration-150"
+                    class="h-4 w-4 text-brand-navy transition-transform duration-150"
                     viewBox="0 0 20 20"
                     fill="currentColor"
                     aria-hidden="true"
@@ -579,19 +551,19 @@
                   hidden
                 >
                   <ul
-                    class="pl-4 py-1 space-y-2 border-l border-brand-accent/40"
+                    class="pl-4 py-1 space-y-2 border-l border-brand-accent"
                   >
                     <li>
                       <a
                         href="web-design-case-studies.html"
-                        class="block py-1.5 text-brand-black hover:text-brand-sulu"
+                        class="block py-1.5 text-brand-black hover:underline decoration-brand-sulu decoration-2 underline-offset-4"
                         >Web Design</a
                       >
                     </li>
                     <li>
                       <a
   href="collections-gardens.html"
-  class="block py-1.5 text-brand-black hover:text-brand-sulu"
+  class="block py-1.5 text-brand-black hover:underline decoration-brand-sulu decoration-2 underline-offset-4"
   >Photography</a
 >
                     </li>
@@ -604,13 +576,13 @@
                 <button
                   id="mobileServicesButton"
                   type="button"
-                  class="w-full flex items-center justify-between py-1.5 text-brand-black hover:text-brand-sulu"
+                  class="w-full flex items-center justify-between py-1.5 text-brand-black hover:underline decoration-brand-sulu decoration-2 underline-offset-4"
                   aria-expanded="false"
                   aria-controls="mobileServicesPanel"
                 >
                   <span>Services</span>
                   <svg
-                    class="h-4 w-4 text-brand-accent transition-transform duration-150"
+                    class="h-4 w-4 text-brand-navy transition-transform duration-150"
                     viewBox="0 0 20 20"
                     fill="currentColor"
                     aria-hidden="true"
@@ -629,12 +601,12 @@
                   hidden
                 >
                   <ul
-                    class="pl-4 py-1 space-y-2 border-l border-brand-accent/40"
+                    class="pl-4 py-1 space-y-2 border-l border-brand-accent"
                   >
                     <li>
                       <a
                         href="bespoke-websites.html"
-                        class="block py-1.5 text-brand-black hover:text-brand-sulu"
+                        class="block py-1.5 text-brand-black hover:underline decoration-brand-sulu decoration-2 underline-offset-4"
                       >
                         Bespoke Websites
                       </a>
@@ -642,7 +614,7 @@
                     <li>
                       <a
                         href="website-refresh.html"
-                        class="block py-1.5 text-brand-black hover:text-brand-sulu"
+                        class="block py-1.5 text-brand-black hover:underline decoration-brand-sulu decoration-2 underline-offset-4"
                       >
                         Website Refresh
                       </a>
@@ -650,7 +622,7 @@
 <li>
                       <a
                         href="garden-case-study.html"
-                        class="block py-1.5 text-brand-black hover:text-brand-sulu"
+                        class="block py-1.5 text-brand-black hover:underline decoration-brand-sulu decoration-2 underline-offset-4"
                       >
                         Garden Case Study
                       </a>
@@ -658,7 +630,7 @@
 <li>
                       <a
                         href="aftercare.html"
-                        class="block py-1.5 text-brand-black hover:text-brand-sulu"
+                        class="block py-1.5 text-brand-black hover:underline decoration-brand-sulu decoration-2 underline-offset-4"
                       >
                         Aftercare
                       </a>
@@ -666,7 +638,7 @@
                     <li>
                       <a
                         href="index.html#pricing"
-                        class="block py-1.5 text-brand-black hover:text-brand-sulu"
+                        class="block py-1.5 text-brand-black hover:underline decoration-brand-sulu decoration-2 underline-offset-4"
                       >
                         Prices
                       </a>
@@ -678,7 +650,7 @@
               <li>
                 <a
                   href="about.html"
-                  class="block py-1.5 text-brand-black hover:text-brand-sulu"
+                  class="block py-1.5 text-brand-black hover:underline decoration-brand-sulu decoration-2 underline-offset-4"
                   >About</a
                 >
               </li>
@@ -686,7 +658,7 @@
               <li>
                 <a
                   href="contact.html"
-                  class="block py-1.5 text-brand-black hover:text-brand-sulu"
+                  class="block py-1.5 text-brand-black hover:underline decoration-brand-sulu decoration-2 underline-offset-4"
                   >Contact</a
                 >
               </li>
@@ -772,11 +744,11 @@
                   </li>
                 </ol>
                 </div>
-                <!-- FEATURE: archive-book-controls | Arrows and page number under the book. Hidden until js/archive-book.js runs -->
+                <!-- FEATURE: archive-book-controls | Previous, Next and the page number under the book. Hidden until js/archive-book.js runs -->
                 <div id="archiveBookBar" class="book-bar" hidden>
-                  <button type="button" id="bookPrev" class="arrow-btn book-arrow" aria-label="Previous page"><svg viewBox="0 0 24 24" fill="none" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5 L8 12 L15 19" /></svg></button>
+                  <button type="button" id="bookPrev" class="word-btn arrow-btn book-arrow" aria-label="Previous page">Previous</button>
                   <p id="bookCount" class="book-count" aria-live="polite">Cover</p>
-                  <button type="button" id="bookNext" class="arrow-btn book-arrow" aria-label="Next page"><svg viewBox="0 0 24 24" fill="none" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5 L16 12 L9 19" /></svg></button>
+                  <button type="button" id="bookNext" class="word-btn arrow-btn book-arrow" aria-label="Next page">Next</button>
                 </div>
               </section>
 
@@ -890,44 +862,32 @@
 
               <!-- SECTION: archive-next-step | One button to the current work -->
               <section class="edge-x py-14 md:py-20 text-center">
-                <!-- FEATURE: archive-case-studies-button | Lime marker button to web-design-case-studies.html. Style: .hl-btn in css/site.css -->
+                <!-- FEATURE: archive-case-studies-button | Underlined text link to web-design-case-studies.html. Style: .hl-btn in css/site.css -->
                 <a href="web-design-case-studies.html" class="hl-btn inline-flex items-center justify-center h-10 px-5 r3 border-2 border-brand-accent text-sm text-brand-black font-display whitespace-nowrap focus:outline-none transition">View case studies</a>
               </section>
 
         <!-- Back to top -->
-          <!-- FEATURE: back-to-top | Round arrow bottom right, appears after scrolling. Script: js/back-to-top.js or the Back to top script below -->
+          <!-- FEATURE: back-to-top | The word Top in a lime circle bottom right, appears after scrolling. Script: js/back-to-top.js or the Back to top script below -->
           <button
             id="backToTop"
-            class="fixed z-50 invisible opacity-0 pointer-events-none flex items-center justify-center rounded-full bg-brand-accent text-brand-black shadow-lg ring-1 ring-black/10 right-[calc(var(--frame)+16px)] bottom-[calc(var(--frame)+16px)] w-12 h-12 md:w-14 md:h-14 hover:bg-brand-accent/90 active:translate-y-[1px] focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-black/40"
+            class="top-word fixed z-50 invisible opacity-0 pointer-events-none flex items-center justify-center rounded-full bg-brand-accent text-brand-black shadow-lg right-[calc(var(--frame)+16px)] bottom-[calc(var(--frame)+16px)] w-12 h-12 md:w-14 md:h-14 hover:bg-brand-accent/90 active:translate-y-[1px] focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-navy"
             aria-label="Back to top"
             title="Back to top"
             type="button"
           >
-            <svg
-              viewBox="0 0 100 100"
-              class="w-6 h-6 md:w-7 md:h-7"
-              aria-hidden="true"
-            >
-              <path
-                d="M20 65 L50 35 L80 65 L70 65 L50 45 L30 65 Z"
-                fill="#ff1fa9"
-                stroke="#ff1fa9"
-                stroke-width="6"
-                stroke-linejoin="round"
-              />
-            </svg>
+            Top
           </button>
         </main>
 
         <!-- FOOTER:START (shared: edit partials/footer-en.html or footer-fr.html, then run python3 tools/sync-chrome.py) -->
         <footer
           id="contact"
-          class="border-t border-brand-accent/30 bg-white/40"
+          class="border-t border-brand-accent bg-white/40"
         >
           <div class="edge-x">
             <div class="wrap mx-auto py-10 md:py-12">
               <div class="flex flex-col items-center gap-8">
-                <!-- FEATURE: footer-logo | Big L by Lian logo with cyan line and Lian drawing | Shared footer: edit partials/footer-en.html, then run python3 tools/sync-chrome.py -->
+                <!-- FEATURE: footer-logo | Big L by Lian logo with lime line and Lian drawing | Shared footer: edit partials/footer-en.html, then run python3 tools/sync-chrome.py -->
                 <div class="flex items-center justify-center" role="img" aria-label="L by Lian">
                   <svg
                     class="block shrink-0 h-16 w-[85px] md:h-[110px] md:w-[147px] text-brand-black"
@@ -958,7 +918,7 @@
                     >by&nbsp;lian</span
                   >
                   <span
-                    class="block shrink-0 w-[2px] h-[88px] md:h-[150px] mx-6 md:mx-14 bg-[#05e0e9]"
+                    class="block shrink-0 w-[2px] h-[88px] md:h-[150px] mx-6 md:mx-14 bg-[#bff47b]"
                     aria-hidden="true"
                   ></span>
                   <img
@@ -977,7 +937,7 @@
 
           <!-- SECTION: footer-info-row | Full-width row: email, location, social icons -->
           <div
-            class="w-full flex flex-wrap items-stretch divide-y md:divide-y-0 md:divide-x divide-dotted divide-brand-accent/60 border-y border-dotted border-brand-accent/60"
+            class="w-full flex flex-wrap items-stretch divide-y md:divide-y-0 md:divide-x divide-dotted divide-brand-accent border-y border-dotted border-brand-accent"
           >
             <!-- FEATURE: footer-email | Email link hello@lbylian.com -->
             <div
@@ -986,7 +946,7 @@
               <span class="text-brand-gray">Contact us:</span>
               <a
                 href="mailto:hello@lbylian.com"
-                class="hover:text-brand-sulu transition"
+                class="hover:underline decoration-brand-sulu decoration-2 underline-offset-4 transition"
               >
                 hello@lbylian.com
               </a>
@@ -996,63 +956,34 @@
             <div
               class="flex-1 min-w-[220px] flex items-center justify-center gap-3 py-5 px-6 text-sm text-brand-black"
             >
-              <span class="text-brand-accent" aria-hidden="true">&rarr;</span>
-              <span class="sm:whitespace-nowrap">
-                Web &amp; Brand Design &mdash; Sheffield &amp; Nationwide
+              <span class="text-brand-navy" aria-hidden="true">&rarr;</span>
+              <span class="lg:whitespace-nowrap">
+                Web &amp; Brand Design &middot; Sheffield &amp; Nationwide
               </span>
             </div>
 
-            <!-- FEATURE: footer-social | Social icons -->
+            <!-- FEATURE: footer-social | Instagram and LinkedIn links -->
             <nav aria-label="Social" class="flex items-stretch flex-nowrap">
-              <!-- FEATURE: footer-instagram-icon | Instagram icon link -->
+              <!-- FEATURE: footer-instagram-icon | Instagram link, in words -->
               <a
-                class="w-20 flex items-center justify-center text-brand-black hover:text-brand-sulu transition"
+                class="social-word flex items-center justify-center text-brand-black hover:underline decoration-brand-sulu decoration-2 underline-offset-4 transition"
                 href="https://www.instagram.com/lbylian/"
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="Instagram: @lbylian"
               >
-                <svg viewBox="0 0 24 24" class="w-6 h-6" aria-hidden="true">
-                  <path
-                    d="M7 3h10a4 4 0 0 1 4 4v10a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V7a4 4 0 0 1 4-4Z"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="1.8"
-                  />
-                  <circle
-                    cx="12"
-                    cy="12"
-                    r="3.5"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="1.8"
-                  />
-                  <circle cx="17.5" cy="6.5" r="1.2" fill="currentColor" />
-                </svg>
+                Instagram
               </a>
 
-              <!-- FEATURE: footer-linkedin-icon | LinkedIn icon link -->
+              <!-- FEATURE: footer-linkedin-icon | LinkedIn link, in words -->
               <a
-                class="w-20 flex items-center justify-center text-brand-black hover:text-brand-sulu transition border-l border-dotted border-brand-accent/60"
+                class="social-word flex items-center justify-center text-brand-black hover:underline decoration-brand-sulu decoration-2 underline-offset-4 transition border-l border-dotted border-brand-accent"
                 href="https://www.linkedin.com/in/lianli23/"
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="LinkedIn: Lian Li"
               >
-                <svg viewBox="0 0 24 24" class="w-6 h-6" aria-hidden="true">
-                  <path
-                    d="M4 3h16a1 1 0 0 1 1 1v16a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1Z"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="1.8"
-                  />
-                  <path
-                    d="M7 17v-7m0-3v.01M11 17v-4.5a2.5 2.5 0 0 1 5 0V17"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="1.8"
-                  />
-                </svg>
+                LinkedIn
               </a>
             </nav>
           </div>

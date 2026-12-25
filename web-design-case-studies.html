@@ -94,7 +94,7 @@
     <link rel="stylesheet" href="css/site.css" />
     <style>
       :root {
-        --frame: 2mm;
+        --frame: 1mm;
         --cta: #f37022;
       }
 
@@ -233,14 +233,14 @@
             {
               "@type": "CreativeWork",
               "position": 1,
-              "name": "L by Lian — Creative Studio Website",
+              "name": "L by Lian: Creative Studio Website",
               "url": "https://lbylian.com/case-study-l-by-lian.html",
               "description": "A focused redesign to improve structure, hierarchy and clarity across a creative studio website."
             },
             {
               "@type": "CreativeWork",
               "position": 2,
-              "name": "Garden Designer Website — Structure & Image Direction",
+              "name": "Garden Designer Website: Structure & Image Direction",
               "url": "https://lbylian.com/catriona-rowbotham-garden-design-case-study.html",
               "description": "A project focused on structuring a portfolio and directing image selection to improve clarity and presentation."
             }
@@ -322,7 +322,7 @@
               >
                 <a
                   href="index.html"
-                  class="text-brand-black hover:text-brand-sulu"
+                  class="text-brand-black hover:underline decoration-brand-sulu decoration-2 underline-offset-4"
                   >Home</a
                 >
 
@@ -330,7 +330,7 @@
                 <div class="relative group" id="desktopWorkGroup">
                   <button
                     id="desktopWorkButton"
-                    class="inline-flex items-center gap-1 text-brand-black hover:text-brand-sulu focus:outline-none"
+                    class="inline-flex items-center gap-1 text-brand-black hover:underline decoration-brand-sulu decoration-2 underline-offset-4 focus:outline-none"
                     aria-haspopup="true"
                     aria-expanded="false"
                     aria-controls="desktopWorkMenu"
@@ -338,7 +338,7 @@
                   >
                     <span>Work</span>
                     <svg
-                      class="h-4 w-4 transition-transform duration-150 group-focus-within:rotate-180 group-hover:rotate-180 text-brand-accent"
+                      class="h-4 w-4 transition-transform duration-150 group-focus-within:rotate-180 group-hover:rotate-180 text-brand-navy"
                       viewBox="0 0 20 20"
                       fill="currentColor"
                       aria-hidden="true"
@@ -354,7 +354,7 @@
                   <div
                     id="desktopWorkMenu"
                     role="menu"
-                    class="absolute left-0 top-full z-50 mt-2 w-[170px] r3 bg-white shadow-md border border-brand-accent/30 invisible opacity-0 translate-y-1 transition-all group-hover:visible group-hover:opacity-100 group-hover:translate-y-0 group-focus-within:visible group-focus-within:opacity-100 group-focus-within:translate-y-0"
+                    class="absolute left-0 top-full z-50 mt-2 w-[170px] r3 bg-white shadow-md border border-brand-accent invisible opacity-0 translate-y-1 transition-all group-hover:visible group-hover:opacity-100 group-hover:translate-y-0 group-focus-within:visible group-focus-within:opacity-100 group-focus-within:translate-y-0"
                   >
                     <ul class="py-1 text-[13.5px]">
                       <li>
@@ -383,7 +383,7 @@
                 <div class="relative group" id="desktopServicesGroup">
                   <button
                     id="desktopServicesButton"
-                    class="inline-flex items-center gap-1 text-brand-black hover:text-brand-sulu focus:outline-none"
+                    class="inline-flex items-center gap-1 text-brand-black hover:underline decoration-brand-sulu decoration-2 underline-offset-4 focus:outline-none"
                     aria-haspopup="true"
                     aria-expanded="false"
                     aria-controls="desktopServicesMenu"
@@ -391,7 +391,7 @@
                   >
                     <span>Services</span>
                     <svg
-                      class="h-4 w-4 transition-transform duration-150 group-focus-within:rotate-180 group-hover:rotate-180 text-brand-accent"
+                      class="h-4 w-4 transition-transform duration-150 group-focus-within:rotate-180 group-hover:rotate-180 text-brand-navy"
                       viewBox="0 0 20 20"
                       fill="currentColor"
                       aria-hidden="true"
@@ -407,7 +407,7 @@
                   <div
                     id="desktopServicesMenu"
                     role="menu"
-                    class="absolute left-0 top-full z-50 mt-2 w-[170px] r3 bg-white shadow-md border border-brand-accent/30 invisible opacity-0 translate-y-1 transition-all group-hover:visible group-hover:opacity-100 group-hover:translate-y-0 group-focus-within:visible group-focus-within:opacity-100 group-focus-within:translate-y-0"
+                    class="absolute left-0 top-full z-50 mt-2 w-[170px] r3 bg-white shadow-md border border-brand-accent invisible opacity-0 translate-y-1 transition-all group-hover:visible group-hover:opacity-100 group-hover:translate-y-0 group-focus-within:visible group-focus-within:opacity-100 group-focus-within:translate-y-0"
                   >
                     <ul class="py-1 text-[13.5px]">
                       <li>
@@ -461,41 +461,27 @@
 
                 <a
                   href="about.html"
-                  class="text-brand-black hover:text-brand-sulu"
+                  class="text-brand-black hover:underline decoration-brand-sulu decoration-2 underline-offset-4"
                   >About</a
                 >
                 <a
                   href="contact.html"
-                  class="text-brand-black hover:text-brand-sulu"
+                  class="text-brand-black hover:underline decoration-brand-sulu decoration-2 underline-offset-4"
                   >Contact</a
                 >
               </nav>
 
-              <!-- FEATURE: shared-menu-button | Round burger button that opens the mobile menu on phones and tablets -->
+              <!-- FEATURE: shared-menu-button | The word Menu, opens the mobile menu on phones and tablets -->
               <div class="flex items-center gap-3 lg:hidden">
                 <button
                   id="menuBtn"
-                  class="inline-flex h-10 w-10 items-center justify-center rounded-full text-brand-accent hover:bg-brand-gray/10 focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-accent/50"
+                  class="menu-word"
                   aria-label="Open menu"
                   aria-controls="siteMenu"
                   aria-expanded="false"
                   type="button"
                 >
-                  <svg
-                    xmlns="http://www.w3.org/2000/svg"
-                    class="h-5 w-5"
-                    fill="none"
-                    viewBox="0 0 24 24"
-                    stroke="currentColor"
-                    stroke-width="2"
-                    aria-hidden="true"
-                  >
-                    <path
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                      d="M4 7h16M4 12h16M4 17h16"
-                    />
-                  </svg>
+                  Menu
                 </button>
               </div>
             </div>
@@ -513,32 +499,18 @@
           inert
         >
           <div class="flex h-full flex-col">
-            <!-- FEATURE: mobile-menu-top-bar | Logo and X close button at the top of the mobile menu | Shared menu: edit partials/menu-en.html, then run python3 tools/sync-chrome.py -->
+            <!-- FEATURE: mobile-menu-top-bar | The words Menu and Close at the top of the mobile menu | Shared menu: edit partials/menu-en.html, then run python3 tools/sync-chrome.py -->
             <div
-              class="flex items-center justify-between p-4 border-b border-brand-accent/40"
+              class="flex items-center justify-between p-4 border-b border-brand-accent"
             >
               <span class="text-base font-display text-brand-black">Menu</span>
               <button
                 id="menuClose"
                 type="button"
-                class="p-2 rounded-full text-brand-accent hover:bg-brand-gray/10 focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-accent/40"
+                class="menu-word"
                 aria-label="Close menu"
               >
-                <svg
-                  xmlns="http://www.w3.org/2000/svg"
-                  class="h-6 w-6"
-                  fill="none"
-                  viewBox="0 0 24 24"
-                  stroke="currentColor"
-                  stroke-width="2"
-                  aria-hidden="true"
-                >
-                  <path
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                    d="M6 18L18 6M6 6l12 12"
-                  />
-                </svg>
+                Close
               </button>
             </div>
 
@@ -549,7 +521,7 @@
               <li>
                 <a
                   href="index.html"
-                  class="block py-1.5 text-brand-black hover:text-brand-sulu"
+                  class="block py-1.5 text-brand-black hover:underline decoration-brand-sulu decoration-2 underline-offset-4"
                   >Home</a
                 >
               </li>
@@ -559,13 +531,13 @@
                 <button
                   id="mobileWorkButton"
                   type="button"
-                  class="w-full flex items-center justify-between py-1.5 text-brand-black hover:text-brand-sulu"
+                  class="w-full flex items-center justify-between py-1.5 text-brand-black hover:underline decoration-brand-sulu decoration-2 underline-offset-4"
                   aria-expanded="false"
                   aria-controls="mobileWorkPanel"
                 >
                   <span>Work</span>
                   <svg
-                    class="h-4 w-4 text-brand-accent transition-transform duration-150"
+                    class="h-4 w-4 text-brand-navy transition-transform duration-150"
                     viewBox="0 0 20 20"
                     fill="currentColor"
                     aria-hidden="true"
@@ -584,19 +556,19 @@
                   hidden
                 >
                   <ul
-                    class="pl-4 py-1 space-y-2 border-l border-brand-accent/40"
+                    class="pl-4 py-1 space-y-2 border-l border-brand-accent"
                   >
                     <li>
                       <a aria-current="page"
                         href="web-design-case-studies.html"
-                        class="block py-1.5 text-brand-black hover:text-brand-sulu"
+                        class="block py-1.5 text-brand-black hover:underline decoration-brand-sulu decoration-2 underline-offset-4"
                         >Web Design</a
                       >
                     </li>
                     <li>
                       <a
   href="collections-gardens.html"
-  class="block py-1.5 text-brand-black hover:text-brand-sulu"
+  class="block py-1.5 text-brand-black hover:underline decoration-brand-sulu decoration-2 underline-offset-4"
   >Photography</a
 >
                     </li>
@@ -609,13 +581,13 @@
                 <button
                   id="mobileServicesButton"
                   type="button"
-                  class="w-full flex items-center justify-between py-1.5 text-brand-black hover:text-brand-sulu"
+                  class="w-full flex items-center justify-between py-1.5 text-brand-black hover:underline decoration-brand-sulu decoration-2 underline-offset-4"
                   aria-expanded="false"
                   aria-controls="mobileServicesPanel"
                 >
                   <span>Services</span>
                   <svg
-                    class="h-4 w-4 text-brand-accent transition-transform duration-150"
+                    class="h-4 w-4 text-brand-navy transition-transform duration-150"
                     viewBox="0 0 20 20"
                     fill="currentColor"
                     aria-hidden="true"
@@ -634,12 +606,12 @@
                   hidden
                 >
                   <ul
-                    class="pl-4 py-1 space-y-2 border-l border-brand-accent/40"
+                    class="pl-4 py-1 space-y-2 border-l border-brand-accent"
                   >
                     <li>
                       <a
                         href="bespoke-websites.html"
-                        class="block py-1.5 text-brand-black hover:text-brand-sulu"
+                        class="block py-1.5 text-brand-black hover:underline decoration-brand-sulu decoration-2 underline-offset-4"
                       >
                         Bespoke Websites
                       </a>
@@ -647,7 +619,7 @@
                     <li>
                       <a
                         href="website-refresh.html"
-                        class="block py-1.5 text-brand-black hover:text-brand-sulu"
+                        class="block py-1.5 text-brand-black hover:underline decoration-brand-sulu decoration-2 underline-offset-4"
                       >
                         Website Refresh
                       </a>
@@ -655,7 +627,7 @@
 <li>
                       <a
                         href="garden-case-study.html"
-                        class="block py-1.5 text-brand-black hover:text-brand-sulu"
+                        class="block py-1.5 text-brand-black hover:underline decoration-brand-sulu decoration-2 underline-offset-4"
                       >
                         Garden Case Study
                       </a>
@@ -663,7 +635,7 @@
 <li>
                       <a
                         href="aftercare.html"
-                        class="block py-1.5 text-brand-black hover:text-brand-sulu"
+                        class="block py-1.5 text-brand-black hover:underline decoration-brand-sulu decoration-2 underline-offset-4"
                       >
                         Aftercare
                       </a>
@@ -671,7 +643,7 @@
                     <li>
                       <a
                         href="index.html#pricing"
-                        class="block py-1.5 text-brand-black hover:text-brand-sulu"
+                        class="block py-1.5 text-brand-black hover:underline decoration-brand-sulu decoration-2 underline-offset-4"
                       >
                         Prices
                       </a>
@@ -683,7 +655,7 @@
               <li>
                 <a
                   href="about.html"
-                  class="block py-1.5 text-brand-black hover:text-brand-sulu"
+                  class="block py-1.5 text-brand-black hover:underline decoration-brand-sulu decoration-2 underline-offset-4"
                   >About</a
                 >
               </li>
@@ -691,7 +663,7 @@
               <li>
                 <a
                   href="contact.html"
-                  class="block py-1.5 text-brand-black hover:text-brand-sulu"
+                  class="block py-1.5 text-brand-black hover:underline decoration-brand-sulu decoration-2 underline-offset-4"
                   >Contact</a
                 >
               </li>
@@ -720,13 +692,6 @@
                 >
                   Web design for garden &amp; landscape designers
                 </h1>
-
-                <h2
-                  class="mt-3 text-sm tracking-[0.18em] uppercase text-brand-gray"
-                >
-                  Selected case studies
-                </h2>
-
                 <p class="mt-3 text-brand-gray max-w-prose">
                   Your gardens, planting plans and photography deserve a website that
                   shows them at their best. These bespoke sites for garden and landscape
@@ -761,12 +726,13 @@
                   >
                     <div class="flex flex-col h-full">
                       <div
-                        class="relative aspect-[4/3] overflow-hidden img-corner"
+                        class="relative aspect-[17/10] overflow-hidden img-corner"
                       >
                         <img
-                          src="assets/portfolio-images/creative-cultivation-contact-mockup.webp"
-                          alt="Preview of the Creative Cultivation contact page, shown on a desktop"
-                          class="h-full w-full object-cover transition-transform duration-300 group-hover:scale-[1.03]"
+                          src="assets/home-hero-creative-cultivation-website-as-is.webp"
+                          width="1451" height="846"
+                          alt="The Creative Cultivation website by garden designer Will Tomson: a natural swimming pond among wildflowers, seen from above"
+                          class="h-full w-full object-cover object-top transition-transform duration-300 group-hover:scale-[1.03]"
                           loading="lazy"
                           decoding="async"
                         />
@@ -782,20 +748,9 @@
                           fully owns, with a simple CMS so he can update it
                           himself.
                         </p>
+                        <!-- FEATURE: card-photo-credit | Who took the photo on the card -->
+                        <p class="mt-2 text-sm text-brand-gray">Photo: John Campbell.</p>
 
-                        <div
-                          class="mt-3 flex flex-wrap gap-2 text-[11px] text-brand-gray"
-                        >
-                          <span class="px-2 py-1 r3 bg-brand-gray/5"
-                            >Brand Identity</span
-                          >
-                          <span class="px-2 py-1 r3 bg-brand-gray/5"
-                            >CMS</span
-                          >
-                          <span class="px-2 py-1 r3 bg-brand-gray/5"
-                            >Garden Design</span
-                          >
-                        </div>
                       </div>
                     </div>
                   </div>
@@ -812,15 +767,13 @@
                   >
                     <div class="flex flex-col h-full">
                       <div
-                        class="relative aspect-[4/3] overflow-hidden img-corner"
+                        class="relative aspect-[17/10] overflow-hidden img-corner"
                       >
                         <img
-                          src="assets/catriona-imac-card-crop-800.webp"
-                          srcset="assets/catriona-imac-card-crop-400.webp 400w, assets/catriona-imac-card-crop-800.webp 800w"
-                          sizes="(max-width: 768px) 100vw, 33vw"
-                          width="800" height="600"
-                          alt="Catriona Rowbotham&rsquo;s website on an iMac, opening on one of her gardens"
-                          class="h-full w-full object-cover transition-transform duration-300 group-hover:scale-[1.03]"
+                          src="assets/home-hero-catriona-website-as-is.webp"
+                          width="1392" height="858"
+                          alt="Catriona Rowbotham Garden Design's website: her name in white over one of her gardens"
+                          class="h-full w-full object-cover object-top transition-transform duration-300 group-hover:scale-[1.03]"
                           loading="lazy"
                           decoding="async"
                         />
@@ -836,28 +789,16 @@
                           from the first page, meet her on video, and read her
                           clients' words beside the gardens she made for them.
                         </p>
-
-                        <div
-                          class="mt-3 flex flex-wrap gap-2 text-[11px] text-brand-gray"
-                        >
-                          <span class="px-2 py-1 r3 bg-brand-gray/5"
-                            >Squarespace</span
-                          >
-                          <span class="px-2 py-1 r3 bg-brand-gray/5"
-                            >Website enhancement</span
-                          >
-                          <span class="px-2 py-1 r3 bg-brand-gray/5"
-                            >Garden photography</span
-                          >
-                        </div>
+                        <!-- FEATURE: card-photo-credit | Who took the photo on the card -->
+                        <p class="mt-2 text-sm text-brand-gray">Photo: Lian Li.</p>
 
                         <div class="mt-auto pt-4">
-                          <!-- FEATURE: card-tag-button | Small marker tag on the card (.hl-btn on a span) -->
+                          <!-- FEATURE: card-tag-button | Small underlined label on the card (.hl-btn on a span) -->
                           <span
                             class="hl-btn inline-flex h-8 items-center justify-center whitespace-nowrap r3 bg-brand-sulu text-brand-black font-display text-[12px] leading-[1] px-3 py-1.5 hover:bg-brand-sulu/90 transition-colors"
                             aria-hidden="true"
                           >
-                            View Case Study →
+                            View Case Study
                           </span>
                         </div>
                       </div>
@@ -872,19 +813,17 @@
                   <a
                     href="case-study-l-by-lian.html"
                     class="block h-full"
-                    aria-label="View case study: L by Lian — Creative Studio Redesign"
+                    aria-label="View case study: L by Lian: Creative Studio Redesign"
                   >
                     <div class="flex flex-col h-full">
                       <div
-                        class="relative aspect-[4/3] overflow-hidden border-2 border-brand-sulu/80 img-corner"
+                        class="relative aspect-[17/10] overflow-hidden border-2 border-brand-sulu/80 img-corner"
                       >
                         <img
-                          src="assets/lbylian-gardens-ipad-hero-soft-v3-900.webp"
-                          srcset="assets/lbylian-gardens-ipad-hero-soft-v3-480.webp 480w, assets/lbylian-gardens-ipad-hero-soft-v3-900.webp 900w"
-                          sizes="(max-width: 768px) 100vw, 33vw"
-                          width="900" height="675"
-                          alt="The L by Lian website on an iPad, beside a red poinsettia on a sunny café table"
-                          class="h-full w-full object-cover transition-transform duration-500 ease-out group-hover:scale-[1.02] motion-reduce:transition-none"
+                          src="assets/l-by-lian-website-card-1440w.webp"
+                          width="1440" height="1080"
+                          alt="The Squarespace website refresh page on the L by Lian website, with ferns and pink flowers in a London garden"
+                          class="h-full w-full object-cover object-top transition-transform duration-500 ease-out group-hover:scale-[1.02] motion-reduce:transition-none"
                           loading="lazy"
                           decoding="async"
                         />
@@ -899,27 +838,15 @@
                           strengthen the site’s structure, and make projects
                           easier to navigate and quicker to understand.
                         </p>
-
-                        <div
-                          class="mt-3 flex flex-wrap gap-2 text-[11px] text-brand-gray"
-                        >
-                          <span class="px-2 py-1 r3 bg-brand-gray/5"
-                            >UX/UI</span
-                          >
-                          <span class="px-2 py-1 r3 bg-brand-gray/5"
-                            >HTML</span
-                          >
-                          <span class="px-2 py-1 r3 bg-brand-gray/5"
-                            >Tailwind</span
-                          >
-                        </div>
+                        <!-- FEATURE: card-photo-credit | Who took the photo on the card -->
+                        <p class="mt-2 text-sm text-brand-gray">Photo: Lian Li.</p>
 
                         <div class="mt-auto pt-4">
                           <span
                             class="hl-btn inline-flex h-8 items-center justify-center whitespace-nowrap r3 bg-brand-sulu text-brand-black font-display text-[12px] leading-[1] px-3 py-1.5 hover:bg-brand-sulu/90 transition-colors"
                             aria-hidden="true"
                           >
-                            View Case Study →
+                            View Case Study
                           </span>
                         </div>
                       </div>
@@ -937,12 +864,13 @@
                   >
                     <div class="flex flex-col h-full">
                       <div
-                        class="relative aspect-[4/3] overflow-hidden img-corner"
+                        class="relative aspect-[17/10] overflow-hidden img-corner"
                       >
                         <img
-                          src="assets/portfolio-images/nelly-desktop-mockup.webp"
-                          alt="Preview of an image-led portfolio project for a Parisian illustrator"
-                          class="h-full w-full object-cover transition-transform duration-300 group-hover:scale-[1.03]"
+                          src="assets/nelly-blumenthal-concept-website-1352w.webp"
+                          width="1352" height="1014"
+                          alt="Concept design for the website of Nelly Blumenthal, a Paris author and illustrator: a girl and a cat standing on two painted planets in space"
+                          class="h-full w-full object-cover object-top transition-transform duration-300 group-hover:scale-[1.03]"
                           loading="lazy"
                           decoding="async"
                         />
@@ -950,7 +878,7 @@
 
                       <div class="p-4 flex flex-col flex-1">
                         <h3 class="text-brand-black font-display text-base">
-                          Parisian Illustrator | Portfolio Site
+                          Parisian Illustrator | Concept Portfolio Site
                         </h3>
                         <p class="mt-1 text-sm text-brand-gray max-w-prose">
                           A concept design for an immersive, visually led
@@ -959,27 +887,9 @@
                           gallery.
                         </p>
 
-                        <div
-                          class="mt-3 flex flex-wrap gap-2 text-[11px] text-brand-gray"
-                        >
-                          <span class="px-2 py-1 r3 bg-brand-gray/5"
-                            >Art Direction</span
-                          >
-                          <span class="px-2 py-1 r3 bg-brand-gray/5"
-                            >Portfolio</span
-                          >
-                          <span class="px-2 py-1 r3 bg-brand-gray/5"
-                            >Concept Design</span
-                          >
-                        </div>
-
                         <div class="mt-auto pt-4">
-                          <span
-                            class="inline-flex h-8 items-center justify-center whitespace-nowrap r3 border border-brand-gray/20 text-brand-black font-display text-[12px] leading-[1] px-3 py-1.5"
-                            aria-hidden="true"
-                          >
-                            Concept Design
-                          </span>
+                          <!-- FEATURE: card-coming-soon | Plain words, not a link: there is no page for this project yet -->
+                          <p class="text-base font-medium text-brand-black">Coming Soon</p>
                         </div>
                       </div>
                     </div>
@@ -989,23 +899,15 @@
               </div>
 
               <!-- ALSO: Photography card -->
-              <!-- SECTION: also-photography | Garden and landscape photography card, links to the galleries -->
+              <!-- SECTION: also-photography | Garden Photography card (Commissioned &amp; personal), links to the galleries -->
               <section
                 class="mt-10 md:mt-14"
                 aria-labelledby="also-photography"
               >
-                <div class="border-t border-brand-accent/40 pt-6 md:pt-8">
-
-                  <h2
-                    id="also-photography"
-                    class="font-display text-lg md:text-xl tracking-[-0.01em] text-brand-black mb-2"
-                  >
-                    Garden &amp; landscape photography
-                  </h2>
-
+                <div class="border-t border-brand-accent pt-6 md:pt-8">
                   <!-- FEATURE: card-gardens-photography | Gardens collections and projects card (Giverny water lily image) -->
                   <article
-                    class="group img-corner-sm overflow-hidden bg-white w-full h-full ring-1 ring-brand-accent/20"
+                    class="group img-corner-sm overflow-hidden bg-white w-full h-full ring-1 ring-brand-accent"
                   >
                     <a
                       href="collections-gardens.html"
@@ -1027,46 +929,23 @@
 
                         <div class="p-4 flex flex-col flex-1">
 
-                          <h3
-                            class="text-brand-black font-display text-base md:text-lg"
-                          >
-                            Gardens collections &amp; projects
-                          </h3>
+                          <h2
+                              id="also-photography"
+                              class="text-brand-black font-display text-lg md:text-xl tracking-[-0.01em]"
+                            >
+                              Garden Photography
+                            </h2>
 
-                          <p
-                            class="mt-1 text-sm text-brand-gray max-w-prose leading-relaxed"
-                          >
-                            Garden photography with true-to-life colour and
-                            considered composition, ready for websites,
-                            publications, and print.
-                          </p>
-
-                          <div
-                            class="mt-3 flex flex-wrap gap-2 text-[11px] text-brand-gray"
-                          >
-                            <span
-                              class="px-2 py-1 r3 bg-brand-gray/5"
-                            >
-                              Gardens
-                            </span>
-                            <span
-                              class="px-2 py-1 r3 bg-brand-gray/5"
-                            >
-                              Planting
-                            </span>
-                            <span
-                              class="px-2 py-1 r3 bg-brand-gray/5"
-                            >
-                              Seasonal light
-                            </span>
-                          </div>
+                            <p class="mt-1 text-base text-brand-gray">
+                              Commissioned &amp; personal garden photography: structure, planting, and seasonal light.
+                            </p>
 
                           <div class="mt-auto pt-4">
                             <span
                               class="hl-btn inline-flex h-8 items-center justify-center whitespace-nowrap r3 bg-brand-sulu text-brand-black font-display text-[12px] leading-[1] px-3 py-1.5 hover:bg-brand-sulu/90 transition-colors"
                               aria-hidden="true"
                             >
-                              View Gardens →
+                              View Gardens
                             </span>
                           </div>
                         </div>
@@ -1078,27 +957,15 @@
             </div>
           </div>
         <!-- Back to top -->
-          <!-- FEATURE: back-to-top | Round arrow bottom right, appears after scrolling. Script: js/back-to-top.js or the Back to top script below -->
+          <!-- FEATURE: back-to-top | The word Top in a lime circle bottom right, appears after scrolling. Script: js/back-to-top.js or the Back to top script below -->
           <button
             id="backToTop"
-            class="fixed z-50 invisible opacity-0 pointer-events-none flex items-center justify-center rounded-full bg-brand-accent text-brand-black shadow-lg ring-1 ring-black/10 right-[calc(var(--frame)+16px)] bottom-[calc(var(--frame)+16px)] w-12 h-12 md:w-14 md:h-14 hover:bg-brand-accent/90 active:translate-y-[1px] focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-black/40"
+            class="top-word fixed z-50 invisible opacity-0 pointer-events-none flex items-center justify-center rounded-full bg-brand-accent text-brand-black shadow-lg right-[calc(var(--frame)+16px)] bottom-[calc(var(--frame)+16px)] w-12 h-12 md:w-14 md:h-14 hover:bg-brand-accent/90 active:translate-y-[1px] focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-navy"
             aria-label="Back to top"
             title="Back to top"
             type="button"
           >
-            <svg
-              viewBox="0 0 100 100"
-              class="w-6 h-6 md:w-7 md:h-7"
-              aria-hidden="true"
-            >
-              <path
-                d="M20 65 L50 35 L80 65 L70 65 L50 45 L30 65 Z"
-                fill="#ff1fa9"
-                stroke="#ff1fa9"
-                stroke-width="6"
-                stroke-linejoin="round"
-              />
-            </svg>
+            Top
           </button>
         </main>
 
@@ -1106,12 +973,12 @@
         <!-- FOOTER:START (shared: edit partials/footer-en.html or footer-fr.html, then run python3 tools/sync-chrome.py) -->
         <footer
           id="contact"
-          class="border-t border-brand-accent/30 bg-white/40"
+          class="border-t border-brand-accent bg-white/40"
         >
           <div class="edge-x">
             <div class="wrap mx-auto py-10 md:py-12">
               <div class="flex flex-col items-center gap-8">
-                <!-- FEATURE: footer-logo | Big L by Lian logo with cyan line and Lian drawing | Shared footer: edit partials/footer-en.html, then run python3 tools/sync-chrome.py -->
+                <!-- FEATURE: footer-logo | Big L by Lian logo with lime line and Lian drawing | Shared footer: edit partials/footer-en.html, then run python3 tools/sync-chrome.py -->
                 <div class="flex items-center justify-center" role="img" aria-label="L by Lian">
                   <svg
                     class="block shrink-0 h-16 w-[85px] md:h-[110px] md:w-[147px] text-brand-black"
@@ -1142,7 +1009,7 @@
                     >by&nbsp;lian</span
                   >
                   <span
-                    class="block shrink-0 w-[2px] h-[88px] md:h-[150px] mx-6 md:mx-14 bg-[#05e0e9]"
+                    class="block shrink-0 w-[2px] h-[88px] md:h-[150px] mx-6 md:mx-14 bg-[#bff47b]"
                     aria-hidden="true"
                   ></span>
                   <img
@@ -1161,7 +1028,7 @@
 
           <!-- SECTION: footer-info-row | Full-width row: email, location, social icons -->
           <div
-            class="w-full flex flex-wrap items-stretch divide-y md:divide-y-0 md:divide-x divide-dotted divide-brand-accent/60 border-y border-dotted border-brand-accent/60"
+            class="w-full flex flex-wrap items-stretch divide-y md:divide-y-0 md:divide-x divide-dotted divide-brand-accent border-y border-dotted border-brand-accent"
           >
             <!-- FEATURE: footer-email | Email link hello@lbylian.com -->
             <div
@@ -1170,7 +1037,7 @@
               <span class="text-brand-gray">Contact us:</span>
               <a
                 href="mailto:hello@lbylian.com"
-                class="hover:text-brand-sulu transition"
+                class="hover:underline decoration-brand-sulu decoration-2 underline-offset-4 transition"
               >
                 hello@lbylian.com
               </a>
@@ -1180,63 +1047,34 @@
             <div
               class="flex-1 min-w-[220px] flex items-center justify-center gap-3 py-5 px-6 text-sm text-brand-black"
             >
-              <span class="text-brand-accent" aria-hidden="true">&rarr;</span>
-              <span class="sm:whitespace-nowrap">
-                Web &amp; Brand Design &mdash; Sheffield &amp; Nationwide
+              <span class="text-brand-navy" aria-hidden="true">&rarr;</span>
+              <span class="lg:whitespace-nowrap">
+                Web &amp; Brand Design &middot; Sheffield &amp; Nationwide
               </span>
             </div>
 
-            <!-- FEATURE: footer-social | Social icons -->
+            <!-- FEATURE: footer-social | Instagram and LinkedIn links -->
             <nav aria-label="Social" class="flex items-stretch flex-nowrap">
-              <!-- FEATURE: footer-instagram-icon | Instagram icon link -->
+              <!-- FEATURE: footer-instagram-icon | Instagram link, in words -->
               <a
-                class="w-20 flex items-center justify-center text-brand-black hover:text-brand-sulu transition"
+                class="social-word flex items-center justify-center text-brand-black hover:underline decoration-brand-sulu decoration-2 underline-offset-4 transition"
                 href="https://www.instagram.com/lbylian/"
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="Instagram: @lbylian"
               >
-                <svg viewBox="0 0 24 24" class="w-6 h-6" aria-hidden="true">
-                  <path
-                    d="M7 3h10a4 4 0 0 1 4 4v10a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V7a4 4 0 0 1 4-4Z"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="1.8"
-                  />
-                  <circle
-                    cx="12"
-                    cy="12"
-                    r="3.5"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="1.8"
-                  />
-                  <circle cx="17.5" cy="6.5" r="1.2" fill="currentColor" />
-                </svg>
+                Instagram
               </a>
 
-              <!-- FEATURE: footer-linkedin-icon | LinkedIn icon link -->
+              <!-- FEATURE: footer-linkedin-icon | LinkedIn link, in words -->
               <a
-                class="w-20 flex items-center justify-center text-brand-black hover:text-brand-sulu transition border-l border-dotted border-brand-accent/60"
+                class="social-word flex items-center justify-center text-brand-black hover:underline decoration-brand-sulu decoration-2 underline-offset-4 transition border-l border-dotted border-brand-accent"
                 href="https://www.linkedin.com/in/lianli23/"
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="LinkedIn: Lian Li"
               >
-                <svg viewBox="0 0 24 24" class="w-6 h-6" aria-hidden="true">
-                  <path
-                    d="M4 3h16a1 1 0 0 1 1 1v16a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1Z"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="1.8"
-                  />
-                  <path
-                    d="M7 17v-7m0-3v.01M11 17v-4.5a2.5 2.5 0 0 1 5 0V17"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="1.8"
-                  />
-                </svg>
+                LinkedIn
               </a>
             </nav>
           </div>
