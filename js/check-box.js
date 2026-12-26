@@ -1,4 +1,4 @@
-/* Small "How's your website doing?" boxes on Home, Bespoke and Refresh.
+/* Small "Is your website losing leads?" boxes on Home, Bespoke and Refresh.
    Sends the visitor to website-check.html, where the check starts.
    Needs js/website-check-core.js loaded first. */
 (function () {

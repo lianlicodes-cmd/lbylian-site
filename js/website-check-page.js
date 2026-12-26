@@ -1,4 +1,4 @@
-/* "How's your website doing?" page (website-check.html).
+/* "Is your website losing leads?" page (website-check.html).
    Runs Google's PageSpeed check for the address typed in (or passed as
    ?url=), shows four results, then offers Lian's notes by email.
    Needs js/website-check-core.js loaded first. */
@@ -35,7 +35,7 @@
   function stopTimer() {
     clearInterval(ticker);
     if (!progress || !button) return;
-    button.textContent = "Take a look";
+    button.textContent = "Check it in 30 seconds";
     show(progress, false);
   }
   var notesForm = document.getElementById("notes-form");
