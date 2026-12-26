@@ -591,8 +591,8 @@ html:has(link[rel="canonical"][href$="/contact.html"]) .say-hello-tab {
     .grid.price-tags-four { row-gap: 0; }
     .price-tags-four .price-tag-wrap:not(.price-tag-wrap--wide),
     .price-tags-four .price-tag-wrap:not(.price-tag-wrap--wide) .price-tag { display: grid; grid-row: span 5; grid-template-rows: subgrid; }
-    .price-tags-four .price-tag-wrap:not(.price-tag-wrap--wide) .price-tag { justify-items: start; }
-    .price-tags-four .price-tag-wrap:not(.price-tag-wrap--wide) .price-tag__price { margin-top: 0; align-self: end; }
+    .price-tags-four .price-tag-wrap:not(.price-tag-wrap--wide) .price-tag { justify-items: start; align-items: start; }
+    .price-tags-four .price-tag-wrap:not(.price-tag-wrap--wide) .price-tag__price { margin-top: 0; padding-top: 2rem; align-self: end; }
   }
   /* two by two on tablets: space between the two rows of cards */
   @media (min-width: 768px) and (max-width: 1023px) {
