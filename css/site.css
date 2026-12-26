@@ -584,6 +584,22 @@ html:has(link[rel="canonical"][href$="/contact.html"]) .say-hello-tab {
   .price-tag-wrap:not(.price-tag-wrap--wide) .price-tag__price { margin-top: auto; padding-top: 2rem; }
 }
 
+/* HOME PRICE LINE (Lian, 26 Dec 2026): "From", the price and the weeks sit on the same line on every card.
+   The cards share the same rows: intro, price, weeks, quote, link. Longer words in one card make that row taller for all. */
+@supports (grid-template-rows: subgrid) {
+  @media (min-width: 768px) {
+    .grid.price-tags-four { row-gap: 0; }
+    .price-tags-four .price-tag-wrap:not(.price-tag-wrap--wide),
+    .price-tags-four .price-tag-wrap:not(.price-tag-wrap--wide) .price-tag { display: grid; grid-row: span 5; grid-template-rows: subgrid; }
+    .price-tags-four .price-tag-wrap:not(.price-tag-wrap--wide) .price-tag { justify-items: start; }
+    .price-tags-four .price-tag-wrap:not(.price-tag-wrap--wide) .price-tag__price { margin-top: 0; align-self: end; }
+  }
+  /* two by two on tablets: space between the two rows of cards */
+  @media (min-width: 768px) and (max-width: 1023px) {
+    .price-tags-four .price-tag-wrap:nth-child(-n+2) { margin-bottom: 3.5rem; }
+  }
+}
+
 /* Wide tags side by side: line up the prices and the buttons, and let the
    spare space on the shorter tag sit above its button, not below it. */
 @media (min-width: 768px) {
