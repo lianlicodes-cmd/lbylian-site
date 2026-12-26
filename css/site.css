@@ -275,7 +275,7 @@ html { background-color: #f1f2ec; }
 }
 
 /* ============================================================
-   "HOW'S YOUR WEBSITE DOING?" BOX (Home, Bespoke, Refresh)
+   WEBSITE CHECK BOX, "IS YOUR WEBSITE LOSING LEADS?" (Home, Bespoke, Refresh)
    Used with js/check-box.js. The full check is website-check.html.
    ============================================================ */
 .check-box-title {
@@ -335,6 +335,8 @@ html { background-color: #f1f2ec; }
   outline-offset: 3px;
 }
 .check-box-note {
+  text-wrap: balance;
+  font-weight: 700;
   margin-top: 0.6rem;
   font-size: 0.875rem;
   color: #00063d;

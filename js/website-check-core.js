@@ -1,4 +1,4 @@
-/* "How's your website doing?" check: the logic, with no page code.
+/* "Is your website losing leads?" check: the logic, with no page code.
    Used by js/website-check-page.js and js/check-box.js in the browser,
    and by tests/website-check-core.test.mjs in Node. */
 (function () {
