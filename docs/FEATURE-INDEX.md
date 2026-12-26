@@ -474,12 +474,9 @@ Page title: Web Designer for Garden & Landscape Designers | L by Lian
 | FEATURE | `hero-opening` | Opening slide: logo, lime line, Lian drawing and one sentence. The slideshow script shows a copy of it. Words: change them here. Style: .hero-opening in css/site.css |
 | FEATURE | `hero-slideshow` | Empty box the hero slideshow script fills with slides. Script: Hero slideshow, near the bottom of this page |
 | FEATURE | `hero-case-studies-button` | Underlined text link ON the hero slideshow, bottom right, View case studies. Size: 16px text on every screen (.photo-link-shade in css/site.css). Position: absolute right-6 bottom-5 (sm:right-8 sm:bottom-8, lg:right-10 lg:bottom-10). Style: .hl-btn in css/site.css |
-| SECTION | `home-headline` | Big headline band: Your work is already good, subline, three promises |
+| SECTION | `home-headline` | Big headline band: Your work is already good, subline, where I work |
 | FEATURE | `home-h1` | Main headline. The hidden sr-only words are for Google and screen readers only. Font: .font-headline and .poster |
 | FEATURE | `home-subline` | I make it easier to see plus the short intro. Fades in on scroll (Subline fade-in script at the bottom) |
-| FEATURE | `promise-custom-built` | The words Custom built |
-| FEATURE | `promise-no-subscription` | The words No subscription |
-| FEATURE | `promise-you-own-it` | The words You own it |
 | SECTION | `sound-familiar` | Sound familiar? Three real client problems. Bullets styled by .dot-list |
 | FEATURE | `website-check-box` | Free website check: type a web address, button sends visitors to website-check.html. Script: js/check-box.js. Style: .check-box in css/site.css |
 | FEATURE | `website-check-button` | Underlined text link inside the check box (.check-box-button .hl-btn) |
@@ -496,6 +493,7 @@ Page title: Web Designer for Garden & Landscape Designers | L by Lian
 | FEATURE | `offer-quote-refresh` | Short client quote on the Refresh tag (.offer-quote in css/site.css) |
 | FEATURE | `price-button-refresh` | Underlined text link to website-refresh.html. Big card button: 64px, 20px text on desktop; 52px, 17px on phone (.hl-btn-card in css/site.css) |
 | FEATURE | `price-tag-bespoke` | Bespoke Website price tag |
+| FEATURE | `bespoke-promises` | Three short promises on the Bespoke tag only. One per line. Style: .offer-promises in css/site.css |
 | FEATURE | `offer-quote-bespoke` | Short client quote on the Bespoke tag |
 | FEATURE | `price-button-bespoke` | Underlined text link to bespoke-websites.html. Big card button: 64px, 20px text on desktop; 52px, 17px on phone (.hl-btn-card in css/site.css) |
 | FEATURE | `price-tag-brand-bespoke` | Brand plus Bespoke price tag |

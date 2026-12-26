@@ -609,6 +609,7 @@ html:has(link[rel="canonical"][href$="/contact.html"]) .say-hello-tab {
   .price-tags-four .price-tag h3 { font-size: 1.125rem; line-height: 1.25; min-height: 2.5em; }
   .price-tags-four .price-tag h3 + p { line-height: 1.45; }
   .price-tags-four .price-tag h3 + p + p,
+  .price-tags-four .price-tag .offer-promises + p, /* the grey line under the promises on the Bespoke tag */
   .price-tags-four .offer-quote { display: none; }
   .price-tags-four .price-tag__price { margin-top: auto; padding-top: 1.25rem; }
   html[lang^="en"] .price-tags-four .hl-btn.hl-btn-card { align-self: flex-start; margin-top: 1rem; white-space: normal !important; text-align: left; line-height: 1.8 !important; text-wrap: balance; } /* the link words may take two lines on phones */
