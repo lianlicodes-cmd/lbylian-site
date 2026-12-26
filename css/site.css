@@ -335,6 +335,7 @@ html { background-color: #f1f2ec; }
   outline-offset: 3px;
 }
 .check-box-note {
+  font-weight: 700;
   margin-top: 0.6rem;
   font-size: 0.875rem;
   color: #00063d;
