@@ -163,6 +163,7 @@ Page title: Bespoke Websites: Garden & Landscape Designers | L by Lian
 | SECTION | `bespoke-offers` | Your work is already good intro and the two wide price tags (wide price tags, .price-tag-wrap plus the wide modifier class, in css/site.css) |
 | FEATURE | `bespoke-intro-heading` | Your work is already good. I make it easier to see. plus the three promises |
 | FEATURE | `price-tag-bespoke` | Bespoke Website price tag: garden metaphor line, what is included, price, quote, button |
+| FEATURE | `client-provides` | What the client gives Lian before the start. No ticks on purpose: ticks mean "included". Same on bespoke-websitesfr.html |
 | FEATURE | `offer-quote-bespoke` | Short client quote on the Bespoke tag (.offer-quote in css/site.css) |
 | FEATURE | `price-button-bespoke` | Underlined text link to contact.html. Big card button: 64px, 20px text on desktop; 52px, 17px on phone (.hl-btn-card in css/site.css) |
 | FEATURE | `price-tag-brand-bespoke` | Brand plus Bespoke price tag. Its id brand-bespoke lets links jump here (bespoke-websites.html#brand-bespoke) |
