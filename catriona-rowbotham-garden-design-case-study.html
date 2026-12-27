@@ -489,6 +489,10 @@
       body .retouch-range::-webkit-slider-thumb { border-color: #233238; }
       body .retouch-range::-moz-range-thumb { border-color: #233238; }
       body .say-hello-tab:focus-visible, body .menu-word:focus-visible, body .page-scroll:focus-visible { outline-color: #233238; }
+      /* Lian's own logo, menu and footer stay her dark blue. Only the Say hello tab goes green (Lian, 27 Dec 2026) */
+      body :is(#siteHeader, #siteMenu, footer), body :is(#siteHeader, #siteMenu, footer) * { color: #00063d; }
+      body :is(#siteHeader, #siteMenu) .menu-word:focus-visible { outline-color: #00063d; }
+      body #menuOverlay { background-color: rgba(0, 6, 61, 0.6); }
 
 </style>
     <!-- Site styles, built once from tailwind.config.js (replaces the Tailwind CDN) -->
