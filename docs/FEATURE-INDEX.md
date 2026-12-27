@@ -727,7 +727,8 @@ Page title: Will Tomson · Garden &amp; Landscape Designer Website
 | FEATURE | `brand-quote` | What Will says about his logo |
 | SECTION | `step-3-projects` | 3. The Projects: new garden page and a before/after photo slider |
 | FEATURE | `pond-photo-slider` | Drag slider: Will's phone photo, before and after editing. Script js/retouch.js |
-| FEATURE | `project-page-image` | New Bullhouse Mill page on the live website |
+| FEATURE | `old-gallery-full-page` | Whole old gallery page in a frame that scrolls |
+| FEATURE | `berrywell-full-page` | Whole new BerryWell page in a frame that scrolls |
 | SECTION | `step-4-trust` | 4. The Trust: his own words, a clear process and his press |
 | FEATURE | `press-list` | Where Will has been featured, taken from his Press page |
 | FEATURE | `about-phone-image` | Will's About page on a phone, over the leaf print |
