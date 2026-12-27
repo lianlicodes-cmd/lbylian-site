@@ -467,7 +467,7 @@
       #proof .spread > div > p, #result .spread > div > p { max-width: 65ch; }
       #problem .spread > div > p:not(.step-sub), #problem .spread > div > ul,
       #immersive .spread > div > p:not(.step-sub), #story .spread > div > p:not(.step-sub),
-      #proof .spread > div > p:not(.step-sub), #result .spread > div > p.lede { font-size: 1.0625rem; }
+      #proof .spread > div > p:not(.step-sub), #result .spread p.lede { font-size: 1.0625rem; }
       .step-sub { margin-bottom: 1.25rem; }
       .before-after-pair { margin-top: 2rem; }
       #immersive figure.mt-5 { margin-top: 2rem; }
@@ -1567,12 +1567,21 @@
           <section class="edge-x scroll-mt-24" id="result">
             <div class="wrap mx-auto spread case-box">
               <div>
+                <div class="grid gap-6 md:grid-cols-2 md:gap-10 lg:gap-16 items-start">
+                  <div>
                 <h2 class="font-headline hd2 text-brand-black">5. The Result</h2>
                 <p class="step-sub">A website that feels like walking into her gardens</p>
                 <p class="lede">
                   Before a visitor picks up the phone, they have walked through
                   Catriona's gardens, met her, and heard from her clients.
                 </p>
+                  </div>
+                  <!-- FEATURE: result-website-link | Thumbnail of Catriona's website with a text link under it. Picture and words are one link: opens her live website in a new tab -->
+                  <a href="https://crowbothamgardendesign.co.uk/" target="_blank" rel="noopener" class="group block" aria-label="Visit Catriona's website (opens in a new tab)">
+                    <img src="assets/catriona-website-thumbnail-1280w.webp" alt="The homepage of Catriona Rowbotham Garden Design: her name in white over a garden room with alliums and a wooden bench" width="1280" height="606" class="block w-full h-auto img-corner" loading="lazy" decoding="async" />
+                    <span class="hl-btn mt-3 inline-flex items-center font-display">Visit Catriona's website</span>
+                  </a>
+                </div>
                 <p class="mt-6 text-brand-gray">In search, working alongside Catriona's SEO specialist, 99 Social:</p>
                 <!-- FEATURE: result-boxes | Four results in plain text, big dark blue numbers or words -->
                 <div
