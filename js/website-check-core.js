@@ -135,6 +135,9 @@
     return MESSAGES[kind][band];
   }
 
+  /* FEATURE: check-error-messages | What visitors read when a check can't finish.
+     The offer of Lian's own notes sits under it in website-check.html (check-personal-look-failed). */
+
   function errorMessage(status) {
     if (status === 400) {
       return "I couldn't check that address. Please check it's your full website address, for example yourgardens.co.uk.";
@@ -143,7 +146,7 @@
       return "I couldn't open that website. Please check the address and try again.";
     }
     if (status === "timeout") {
-      return "That took longer than expected. Please try again in a moment.";
+      return "Google took too long to check that website. You can try again.";
     }
     if (status === "network") {
       return "I couldn't reach Google just now. Please check your connection and try again.";

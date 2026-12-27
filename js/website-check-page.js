@@ -9,6 +9,10 @@
   var FORM_KEY = "cbb6855a-21db-44d5-b59e-a0be38dbfcb7";
   var FORM_ENDPOINT = "https://api.web3forms.com/submit";
   var TIMEOUT_MS = 60000;
+  /* FEATURE: check-slow-note | Most checks finish inside 30 seconds. Past that,
+     this line replaces "Having a look..." so the wait is honest. */
+  var SLOW_AFTER_S = 30;
+  var SLOW_NOTE = "Still looking. Some websites take up to a minute.";
 
   var W = window.WebsiteCheck;
   var form = document.getElementById("check-form");
@@ -30,6 +34,7 @@
     ticker = setInterval(function () {
       var n = Math.floor((Date.now() - start) / 1000);
       button.textContent = "Looking\u2026 " + n + (n === 1 ? " second" : " seconds");
+      if (n >= SLOW_AFTER_S && status.textContent !== SLOW_NOTE) status.textContent = SLOW_NOTE;
     }, 1000);
   }
   function stopTimer() {
@@ -44,7 +49,9 @@
   var notesDone = document.getElementById("notes-done");
   if (!W || !form) return;
 
-  var last = null; /* { url, summary } of the latest successful check */
+  var last = null; /* { url, summary } of the latest check. summary is empty if Google could not finish */
+  var lookFailed = document.getElementById("look-failed");
+  var lookResults = document.getElementById("look-results");
   var running = false;
 
   function show(el, on) {
@@ -80,15 +87,21 @@
     }
   }
 
-  function fail(reason) {
+  function fail(reason, url) {
     status.textContent = W.errorMessage(reason);
     show(retry, true);
+    /* Offer Lian's own notes, unless the address is wrong or they're offline. */
+    if (reason !== 400 && reason !== "network" && !notesSent) {
+      last = { url: url, summary: {} };
+      show(lookFailed, true);
+    }
   }
 
   function run(raw) {
     if (running) return;
     var url = W.normaliseUrl(raw);
     show(retry, false);
+    show(lookFailed, false);
     show(results, false);
     status.classList.remove("is-results");
     if (typeof hideBar === "function") hideBar();
@@ -134,8 +147,8 @@
         if (typeof scheduleBar === "function") scheduleBar();
       })
       .catch(function (err) {
-        if (err && err.name === "AbortError") fail("timeout");
-        else if (err && err.status !== undefined) fail(err.status);
+        if (err && err.name === "AbortError") fail("timeout", url);
+        else if (err && err.status !== undefined) fail(err.status, url);
         else fail("network");
       })
       .finally(function () {
@@ -190,6 +203,16 @@
     }, BAR_DELAY_MS);
   }
 
+  /* The underlined "Send me your email" words open the same bar straight away. */
+  document.querySelectorAll("[data-open-notes]").forEach(function (link) {
+    link.addEventListener("click", function () {
+      clearTimeout(barTimer);
+      show(bar, true);
+      bar.classList.add("is-shown");
+      barEmail.focus();
+    });
+  });
+
   function sendNotes(email, botcheck, errorEl) {
     var problem = W.validateEmailForm({ email: email });
     if (problem) {
@@ -218,6 +241,8 @@
       .then(function (res) {
         if (!res.ok) throw new Error("form " + res.status);
         notesSent = true;
+        show(lookFailed, false);
+        show(lookResults, false);
         errorEl.textContent = "";
         if (notesForm) {
           show(notesForm, false);

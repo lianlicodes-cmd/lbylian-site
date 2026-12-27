@@ -108,7 +108,10 @@ test("errorMessage is calm and specific", () => {
   assert.match(W.errorMessage(400), /address/i);
   assert.match(W.errorMessage(429), /busy/i);
   assert.match(W.errorMessage(500), /busy/i);
-  assert.match(W.errorMessage("timeout"), /try again/i);
+  assert.match(W.errorMessage("timeout"), /too long/i);
+  ["timeout", "unreachable", 429, 500].forEach((status) => {
+    assert.match(W.errorMessage(status), /try again/i);
+  });
 });
 
 test("validateEmailForm", () => {
