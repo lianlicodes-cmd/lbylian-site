@@ -675,7 +675,7 @@ Page title: Case Studies: Websites for Garden &amp; Landscape Designers
 | SECTION | `case-studies-intro` | Headline Web design for garden and landscape designers, subheading and intro |
 | FEATURE | `case-studies-h1` | Main headline |
 | SECTION | `case-study-cards` | Grid of four project cards (3px corners: .img-corner-sm in css/site.css) |
-| FEATURE | `card-creative-cultivation` | Creative Cultivation card: opens Will's live website in a new tab. Swap the link when his case study page exists |
+| FEATURE | `card-creative-cultivation` | Creative Cultivation card: links to his case study |
 | FEATURE | `card-photo-credit` | Who took the photo on the card |
 | FEATURE | `card-catriona` | Catriona Rowbotham Garden Design card, links to her case study |
 | FEATURE | `card-photo-credit` | Who took the photo on the card |
@@ -689,6 +689,66 @@ Page title: Case Studies: Websites for Garden &amp; Landscape Designers
 | FEATURE | `back-to-top` | The word Top in a lime circle bottom right, appears after scrolling. Script: js/back-to-top.js or the Back to top script below |
 | SCRIPT | `menu-and-helpers` | Footer year, mobile menu, dropdowns |
 | SCRIPT | `back-to-top-file` | js/back-to-top.js shows and hides the back-to-top arrow |
+
+### will-tomson-garden-design-case-study.html
+
+Page title: Will Tomson · Garden &amp; Landscape Designer Website
+
+| Label | Name | What it is |
+|---|---|---|
+| SECTION | `case-header` | Top bar. This page has its OWN header (not the shared partial). It swaps to a step bar when you scroll past the steps (Stepper script at the bottom) |
+| FEATURE | `case-logo` | L by Lian logo, top left, links home |
+| FEATURE | `case-desktop-nav` | Desktop menu: Work, Services, About, Contact (hidden under 1024px) |
+| FEATURE | `case-work-dropdown` | Desktop Work dropdown |
+| FEATURE | `case-services-dropdown` | Desktop Services dropdown |
+| FEATURE | `case-menu-button` | The word Menu, opens the mobile menu |
+| FEATURE | `sticky-step-bar` | Second header that appears on scroll with numbered steps 1 to 5. Each link jumps to a section id (#problem, #brand, #projects, #trust, #result) |
+| SECTION | `case-mobile-menu` | Mobile menu panel (own copy on this page) |
+| FEATURE | `case-mobile-work-list` | Work list in the mobile menu |
+| FEATURE | `case-mobile-services-list` | Services list in the mobile menu |
+| FEATURE | `menu-overlay` | Dark see-through layer behind the open mobile menu. Tap it to close the menu |
+| SECTION | `main-content` | Everything between the header and the footer |
+| SECTION | `case-hero` | Will's real website, full width, same pictures and size as his slide on the homepage (.home-hero-photo in css/site.css) |
+| FEATURE | `case-hero-image` | Hero picture: wide desktop, phone, then all other screens. Swap with NEW file names in assets/ |
+| FEATURE | `case-hero-button` | Underlined text link ON the hero photo, bottom right. Same place and size (16px) as View case studies on the homepage (.photo-link-shade in css/site.css). Links to contact.html |
+| FEATURE | `case-hero-credit` | Photo credit under the hero |
+| SECTION | `case-title` | Headline and intro |
+| FEATURE | `case-h1` | Main headline: How Will Tomson's website caught up with his gardens |
+| SECTION | `project-summary` | Project Summary box, same style as the L by Lian case study |
+| SECTION | `page-stepper` | Numbered steps 1 to 5 under the summary. When it scrolls off screen the sticky step bar appears in the header |
+| SECTION | `step-1-problem` | 1. The Problem, with two old website screenshots |
+| FEATURE | `problem-home-before-image` | Old homepage screenshot |
+| FEATURE | `problem-gallery-before-image` | Old gallery screenshot |
+| SECTION | `step-2-brand` | 2. The Brand: leaf print video, the pond from above, logo versions and quote |
+| FEATURE | `leaf-print-video` | Video of Lian's sketchbook of leaf prints. No sound. The logo leaf is near the end |
+| FEATURE | `leaf-and-pond-image` | Will's homepage: the white leaf logo above the pond seen from the air |
+| FEATURE | `logo-versions` | The leaf logo in black, in white and as the small browser icon |
+| FEATURE | `brand-quote` | What Will says about his logo |
+| SECTION | `step-3-projects` | 3. The Projects: new garden page and a before/after photo slider |
+| FEATURE | `pond-photo-slider` | Drag slider: Will's phone photo, before and after editing. Script js/retouch.js |
+| FEATURE | `project-page-image` | New Bullhouse Mill page on the live website |
+| SECTION | `step-4-trust` | 4. The Trust: his own words, a clear process and his press |
+| FEATURE | `press-list` | Where Will has been featured, taken from his Press page |
+| FEATURE | `about-phone-image` | Will's About page on a phone, over the leaf print |
+| SECTION | `step-5-result` | 5. The Result, with a link to the live website and Will's quote |
+| FEATURE | `result-website-link` | Picture of Will's website with a text link under it. One link: opens his live website in a new tab |
+| FEATURE | `result-quote` | What Will says about his website |
+| SECTION | `brand-bespoke-offer` | Closing box, links to the Brand + Bespoke price |
+| FEATURE | `brand-bespoke-link` | Underlined text link to the Brand + Bespoke section of bespoke-websites.html |
+| SECTION | `footer-wrapper` | Holds the shared footer below. Edit the footer in partials/footer-en.html, not here |
+| FEATURE | `footer-logo` | Big L by Lian logo with lime line and Lian drawing |
+| SECTION | `footer-info-row` | Full-width row: email, location, social icons |
+| FEATURE | `footer-email` | Email link hello@lbylian.com |
+| FEATURE | `footer-location` | Sheffield location tag |
+| FEATURE | `footer-social` | Instagram and LinkedIn links |
+| FEATURE | `footer-instagram-icon` | Instagram link, in words |
+| FEATURE | `footer-linkedin-icon` | LinkedIn link, in words |
+| FEATURE | `footer-legal` | Copyright line (the year is filled in by script), Privacy Policy and Terms links, credit line |
+| FEATURE | `say-hello-tab` | "Say hello" side tab with Lian drawing: fades out on phones and tablets while words are under it (js/say-hello.js), hidden on the Contact page (css/site.css .say-hello-tab) |
+| FEATURE | `back-to-top` | The word Top in a lime circle bottom right, appears after scrolling. Script: js/back-to-top.js or the Back to top script below |
+| SCRIPT | `menu-and-helpers` | Footer year, mobile menu, dropdowns, back to top |
+| SCRIPT | `retouch-file` | js/retouch.js runs the before/after drag slider |
+| SCRIPT | `stepper` | Shows the sticky step bar when the page steps scroll away and highlights the current step |
 
 ### website-check.html
 
