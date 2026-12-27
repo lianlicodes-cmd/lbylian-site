@@ -933,7 +933,7 @@
           <!-- SECTION: home-hero | Big slideshow at the top with the View case studies link | Laptops and desktops: fills the screen inside the lime line (.home-hero-photo in css/site.css). Phone: same shape as a phone screenshot. Tablet: sm:h-[70svh] md:h-[76svh] -->
           <section class="home-hero mb-0">
             <div
-              class="relative isolate w-full aspect-[527/770] max-h-[85svh] sm:aspect-auto sm:max-h-none sm:h-[70svh] md:h-[76svh] lg:h-[78svh] home-hero-photo overflow-hidden"
+              class="relative isolate w-full aspect-[527/770] max-h-[calc(100svh-14.5rem)] sm:aspect-auto sm:max-h-none sm:h-[70svh] md:h-[76svh] lg:h-[78svh] home-hero-photo overflow-hidden"
             >
               <!-- FEATURE: hero-dot-grid | Faint dotted background behind the hero while the image loads (.dot-grid in the page style block) -->
               <div class="absolute inset-0 dot-grid z-0"></div>
@@ -961,7 +961,9 @@
                 class="hero-animates absolute inset-0 z-20"
               ></div>
               <!-- FEATURE: hero-case-studies-button | Underlined text link ON the hero slideshow, bottom right, View case studies. Size: 16px text on every screen (.photo-link-shade in css/site.css). Position: absolute right-6 bottom-5 (sm:right-8 sm:bottom-8, lg:right-10 lg:bottom-10). Style: .hl-btn in css/site.css -->
-              <div class="photo-link-shade photo-link-shade--home is-on-logo absolute right-6 bottom-5 sm:right-8 sm:bottom-8 lg:right-10 lg:bottom-10 z-30">
+              <div class="photo-link-shade photo-link-shade--home is-on-logo flex items-center gap-7 absolute right-6 bottom-5 sm:right-8 sm:bottom-8 lg:right-10 lg:bottom-10 z-30">
+                <!-- FEATURE: hero-pause | The word Pause: stops and starts the slideshow. Words: data-pause and data-play here. Works in the Hero slideshow script -->
+                <button id="heroPause" type="button" data-pause="Pause" data-play="Play" class="hl-btn hl-btn-lg inline-flex items-center font-display leading-none">Pause</button>
                 <a
                   href="web-design-case-studies.html"
                   class="hl-btn hl-btn-lg inline-flex items-center justify-center px-8 r3 text-brand-black leading-none whitespace-nowrap font-display active:translate-y-[1px] focus:outline-none transition"
@@ -970,12 +972,10 @@
                 </a>
               </div>
             </div>
-            <!-- FEATURE: hero-caption | Whose website is in the hero: name and one line. Changes with each slide. Words: hero-slide-list in the Hero slideshow script -->
-            <div class="edge-x">
-              <p class="wrap mx-auto pt-4 min-h-[6.75rem] md:min-h-[4rem] text-base leading-snug text-brand-black">
-                <span id="heroCaptionName" class="block font-semibold"></span>
-                <span id="heroCaptionLine" class="block mt-1"></span>
-              </p>
+            <!-- FEATURE: hero-message | Stays while the photos change: what Lian offers, then whose website is on screen. On the photo on tablets and laptops, just under it on phones. Hidden on the logo slide, which says the offer itself. Offer: change it here. Names: hero-slide-list in the Hero slideshow script. Style: .hero-message in css/site.css -->
+            <div id="heroMessage" class="hero-message is-on-logo">
+              <p class="hero-message__offer">Websites for garden &amp; landscape designers</p>
+              <p class="hero-message__site"><span class="font-semibold"><span class="hero-message__on">On screen: </span><span id="heroCaptionName"></span></span> <span id="heroCaptionLine" class="block"></span></p>
             </div>
           </section>
 
@@ -2323,6 +2323,24 @@
 
             const wait = (ms) => new Promise((r) => setTimeout(r, ms));
 
+            // FEATURE: hero-pause-script | Pause and Play. Visitors who ask their device for less motion start on Pause
+            const pauseButton = document.getElementById("heroPause");
+            let paused = false;
+            function setPaused(on) {
+              paused = on;
+              if (pauseButton) pauseButton.textContent = on ? pauseButton.dataset.play : pauseButton.dataset.pause;
+            }
+            if (pauseButton) pauseButton.addEventListener("click", () => setPaused(!paused));
+            setPaused(Boolean(pauseButton) && prefersReduced);
+
+            // How long a slide stays. The clock stops while the slideshow is paused or the tab is hidden
+            async function hold(ms) {
+              for (let left = ms; left > 0 || paused; ) {
+                await wait(100);
+                if (!paused && document.visibilityState !== "hidden") left -= 100;
+              }
+            }
+
             // Picks the right picture for this screen: phone, wide desktop, or the standard one
             function pickSrc(slide) {
               const onPhone = window.matchMedia("(max-width: 639px)").matches;
@@ -2373,6 +2391,8 @@
                   capName.textContent = slide.name || "";
                   capLine.textContent = slide.line || "";
                 }
+                const message = document.getElementById("heroMessage");
+                if (message) message.classList.toggle("is-on-logo", slide.type === "opening");
                 // The link needs no dark patch behind it on the logo slide
                 const link = document.querySelector(".photo-link-shade--home");
                 if (link) link.classList.toggle("is-on-logo", slide.type === "opening");
@@ -2396,7 +2416,7 @@
             }
 
             (async () => {
-              const started = wait(firstHold); // the clock starts now, not after the photos load
+              const started = hold(firstHold); // the clock starts now, not after the photos load
               // First slide: same logo as the one already on the page, so it goes in without the shutter
               const first = await loadFrame(slides[0]);
               if (first) {
@@ -2407,8 +2427,8 @@
               for (let i = 1; ; i++) {
                 const slide = slides[i % slides.length];
                 // Load the next photo while the current one is on screen
-                const [frame] = await Promise.all([loadFrame(slide), i === 1 ? started : wait(holdDuration)]);
-                while (document.visibilityState === "hidden") await wait(1000);
+                const [frame] = await Promise.all([loadFrame(slide), i === 1 ? started : hold(holdDuration)]);
+                while (paused || document.visibilityState === "hidden") await wait(100);
                 if (frame) await showFrame(frame, slide, true);
               }
             })();
