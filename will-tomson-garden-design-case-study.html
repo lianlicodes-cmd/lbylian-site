@@ -495,11 +495,15 @@
       .case-quote { margin: 0; max-width: 46rem; }
       .case-quote blockquote { margin: 0; font-size: clamp(1.2rem, 2.4vw, 1.6rem); line-height: 1.4; color: #00063d; text-wrap: balance; }
       /* Whole-page screenshots in a frame that scrolls */
-      .page-scroll { height: min(70vh, 40rem); overflow-y: auto; border-radius: 3px; background: #fcfcfa; }
+      .page-scroll { height: min(70vh, 40rem); overflow-y: auto; border: 2px solid #00063d; border-top: 0; border-radius: 0 0 3px 3px; background: #fcfcfa; }
+      .page-label { margin: 0; padding: 0.6rem 1rem; background: #00063d; color: #fff; font-weight: 600; border-radius: 3px 3px 0 0; }
+      main .page-label { color: #fff; }
+      .page-pair { gap: 2.5rem; }
+      @media (min-width: 1024px) { .page-pair { gap: 4rem; } }
       .page-scroll img { display: block; width: 100%; height: auto; border-radius: 0; }
       .page-scroll:focus-visible { outline: 2px solid #00063d; outline-offset: 3px; }
       .page-scroll-hint { margin: 1rem 0 0; }
-      .page-scroll-hint + .before-after-pair { margin-top: 0; }
+      .page-scroll-hint + .page-pair { margin-top: 0; }
       @media (max-width: 767px) { .page-scroll { height: 26rem; } }
       .pond-slider { aspect-ratio: 1600 / 1019; }
 </style>
@@ -1328,20 +1332,22 @@
                 <p id="pond-caption" class="retouch-caption">Drag to compare Will's phone photo with the edited one. Photo: Will Tomson.</p>
               </div>
               <p class="page-scroll-hint">Scroll inside each page to see all of it.</p>
-              <div class="before-after-pair">
+              <div class="before-after-pair page-pair">
                 <figure>
                   <!-- FEATURE: old-gallery-full-page | Whole old gallery page in a frame that scrolls -->
+                  <p class="page-label">Before</p>
                   <div class="page-scroll" tabindex="0" role="region" aria-label="Old gallery page, scroll to see all of it">
                     <img src="assets/will-old-gallery-full-page-1092w.webp" width="1092" height="5401" alt="Will's old gallery page from top to bottom: nine garden photos in one column, with no names or stories (screenshot)" loading="lazy" decoding="async" />
                   </div>
-                  <figcaption class="figcap-bleed"><span class="cap">Before</span> Every garden in one column, with no names or stories.</figcaption>
+                  <figcaption class="figcap-bleed">Every garden in one column, with no names or stories.</figcaption>
                 </figure>
                 <figure>
                   <!-- FEATURE: berrywell-full-page | Whole new BerryWell page in a frame that scrolls -->
+                  <p class="page-label">After</p>
                   <div class="page-scroll" tabindex="0" role="region" aria-label="New BerryWell page, scroll to see all of it">
                     <img src="assets/will-new-berrywell-full-page-1092w.webp" width="1092" height="5567" alt="The new BerryWell page from top to bottom: the brief, a before and after, the planting, the result, a press quote and the Gardens Illustrated feature (screenshot)" loading="lazy" decoding="async" />
                   </div>
-                  <figcaption class="figcap-bleed"><span class="cap">After</span> One garden, one story: the brief, before and after, planting, result and press. Photos: John Campbell, Eva Nemeth, Hanne Hjorth and Will Tomson.</figcaption>
+                  <figcaption class="figcap-bleed">One garden, one story: the brief, before and after, planting, result and press. Photos: John Campbell, Eva Nemeth, Hanne Hjorth and Will Tomson.</figcaption>
                 </figure>
               </div>
             </div>
