@@ -438,19 +438,21 @@ html:has(link[rel="canonical"][href$="/contact.html"]) .say-hello-tab {
 /* Caption and link. Phones and tablets: dark blue words on the page, below the hero. */
 .case-hero-words__row { padding-top: 1rem; }
 .case-hero-words__row p { margin: 0; font-size: 1rem; line-height: 1.375; }
-.case-hero-words__row--link { display: flex; flex-wrap: wrap; align-items: flex-start; justify-content: space-between; gap: .75rem 2rem; }
+.case-hero-words__row--link { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 1rem 2rem; }
 /* Laptops: white words on the dark blue, right under the picture and lined up with its sides.
    --pic is the picture's width, worked out the same way as .case-hero-frame. */
 @media (min-width: 1024px) {
+  .home-hero { --case-row: 5.5rem; } /* height of the dark blue row that holds the caption and link */
+  .case-hero-space { bottom: var(--case-row); }
   .home-hero .case-hero-words {
     --strip: clamp(1.25rem, 3.2vw, 3rem);
     --band: max(100svh - 5rem - var(--frame), 30rem);
-    --pic: min(90%, (var(--band) - 2 * var(--strip)) * 2344 / 1530);
-    --under: calc((var(--band) - var(--pic) * 1530 / 2344) / 2); /* the dark blue left under the picture */
-    position: relative; z-index: 1; box-sizing: border-box; padding: 0 0 calc(var(--under) - var(--strip)); width: var(--pic); margin: calc(var(--under) * -1) auto 0;
+    --pic: min(90%, (var(--band) - var(--strip) - var(--case-row)) * 2344 / 1530);
+    --under: calc((var(--band) - var(--strip) + var(--case-row) - var(--pic) * 1530 / 2344) / 2); /* the dark blue left under the picture */
+    position: relative; z-index: 1; box-sizing: border-box; padding: 0 0 calc(var(--under) - var(--case-row)); width: max(var(--pic), 45rem); margin: calc(var(--under) * -1) auto 0;
   }
-  .home-hero .case-hero-words__row { max-width: none; height: var(--strip); padding: 0; display: flex; flex-wrap: nowrap; align-items: baseline; justify-content: space-between; gap: 2rem; }
-  .home-hero .case-hero-words__row p { color: #fff !important; line-height: var(--strip); white-space: nowrap; }
+  .home-hero .case-hero-words__row { max-width: none; height: var(--case-row); padding: 0; display: flex; flex-wrap: nowrap; align-items: baseline; justify-content: space-between; gap: 2rem; }
+  .home-hero .case-hero-words__row p { color: #fff !important; line-height: var(--case-row); white-space: nowrap; }
   .home-hero .case-hero-words__row .hl-btn { color: #fff !important; text-decoration-color: #bff47b !important; }
 }
 .case-hero-link:focus-visible { outline: 3px solid #bff47b; outline-offset: 4px; }
