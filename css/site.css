@@ -889,7 +889,7 @@ input::placeholder, textarea::placeholder { color: #00063d !important; opacity: 
 /* Home hero message (hero-message in index.html and index-fr.html): what Lian offers, and whose website is on screen.
    Phones: dark blue words under the photo. Tablets and laptops: white words on the photo, bottom left. */
 .home-hero { position: relative; }
-.hl-btn.main-link { /* the ONE main action on Home: bigger and bolder than every other link (Lian, 27 Dec 2026) */
+.hl-btn.main-link { /* the ONE main action on Home, and Send on Contact: bigger and bolder than every other link (Lian, 27 Dec 2026) */
   font-size: 1.25rem !important;
   font-weight: 700 !important;
   text-decoration-thickness: 3px !important;
