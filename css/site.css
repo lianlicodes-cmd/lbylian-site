@@ -957,3 +957,19 @@ input::placeholder, textarea::placeholder { color: #00063d !important; opacity: 
   .hero-message__offer { font-size: 1.5rem; }
 }
 @media (max-width: 374px) { .hero-opening { --unit: 5.25rem; } .hero-message { min-height: 11.75rem; } }
+
+/* ==== Whole-page screenshots in a frame that scrolls (case studies) ====
+   Used by Catriona's case study. Will's page still has its own copy in its <style> block. */
+.page-label { margin: 0; padding: 0.6rem 1rem; background: #00063d; color: #fff; font-weight: 600; border-radius: 3px 3px 0 0; }
+main .page-label { color: #fff; }
+.page-scroll { height: min(70vh, 40rem); overflow-y: auto; border: 2px solid #00063d; border-top: 0; border-radius: 0 0 3px 3px; background: #fcfcfa; }
+.page-scroll img { display: block; width: 100%; height: auto; border-radius: 0; }
+.page-scroll:focus-visible { outline: 2px solid #00063d; outline-offset: 3px; }
+.before-after-pair.page-pair { gap: 2.5rem; }
+@media (min-width: 1024px) { .before-after-pair.page-pair { gap: 4rem; } }
+.page-pair--old .page-scroll { height: 26rem; }
+@media (min-width: 768px) { .before-after-pair.page-pair--old { grid-template-columns: 1fr; } }
+@media (min-width: 1024px) { .before-after-pair.page-pair--old { grid-template-columns: repeat(3, 1fr); gap: 2rem; } }
+.page-scroll-hint { margin: 1rem 0 0; }
+.page-scroll-hint + .before-after-pair.page-pair { margin-top: 0; }
+@media (max-width: 767px) { .page-scroll { height: 26rem; } }
