@@ -1028,7 +1028,7 @@
         <main id="main">
           <!-- SECTION: case-hero | Will's real website, shown whole on a dark blue band, same as the L by Lian case study (.case-hero-* in css/site.css) -->
           <section class="home-hero hero-bleed">
-            <figure class="relative isolate w-full aspect-[527/770] max-h-[85svh] sm:aspect-auto sm:max-h-none sm:h-[70svh] md:h-[76svh] lg:h-[78svh] home-hero-photo case-hero-band overflow-hidden">
+            <figure class="relative isolate w-full aspect-[527/770] max-h-[85svh] sm:aspect-auto sm:max-h-none sm:h-[70svh] md:h-[76svh] lg:h-[78svh] home-hero-photo case-hero-band">
               <!-- FEATURE: case-hero-image | Hero picture: phone, tablet, then laptop, in the same shapes as the L by Lian hero. Swap with NEW file names in assets/ -->
               <div class="case-hero-space">
               <div class="case-hero-frame">
@@ -1046,15 +1046,17 @@
                   decoding="async"
                 />
               </picture>
-              <div class="case-hero-words">
-                <!-- FEATURE: case-hero-button | Underlined text link ON the picture, bottom left, same place as in the L by Lian hero. Links to contact.html -->
-                <a href="contact.html" class="hl-btn hl-btn-lg">Ask about your website</a>
-                <!-- FEATURE: case-hero-credit | Caption and photo credit ON the picture, bottom right (phones: above the link) -->
-                <p>His new brand and website. Photo: John Campbell.</p>
-              </div>
               </div>
               </div>
             </figure>
+            <div class="edge-x case-hero-words">
+              <div class="wrap mx-auto case-hero-words__row case-hero-words__row--link">
+                <!-- FEATURE: case-hero-credit | Caption and photo credit. Laptops: white, on the dark blue under the picture, right. Phones and tablets: below the hero -->
+                <p>His new brand and website. Photo: John Campbell.</p>
+                <!-- FEATURE: case-hero-button | Underlined text link beside the caption (laptops: left, on the dark blue). Links to contact.html -->
+                <a href="contact.html" class="hl-btn whitespace-nowrap">Ask about your website</a>
+              </div>
+            </div>
           </section>
 
           <!-- SECTION: case-title | Headline and intro -->

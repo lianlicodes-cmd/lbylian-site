@@ -435,10 +435,25 @@ html:has(link[rel="canonical"][href$="/contact.html"]) .say-hello-tab {
 @media (min-width: 1024px) { .case-hero-frame { --w: 2344; --h: 1530; } }
 .case-hero-link, .case-hero-homepage { display: block; width: 100%; height: 100%; object-fit: cover; }
 .case-hero-homepage { border: 2px solid #bff47b; }
-/* Caption and link on the picture, over a dark blue fade so the white words read on any photo */
-.case-hero-words { position: absolute; inset: auto 2px 2px; display: flex; flex-direction: column-reverse; align-items: flex-start; gap: .25rem; padding: 3rem 1rem .5rem; background: linear-gradient(to top, rgba(0, 6, 61, .85), rgba(0, 6, 61, .72) 60%, rgba(0, 6, 61, 0)); }
-.case-hero-words p { margin: 0; color: #fff !important; font-size: 1rem; line-height: 1.375; text-wrap: balance; }
-@media (min-width: 640px) { .case-hero-words { flex-direction: row; align-items: baseline; justify-content: space-between; gap: 2rem; padding: 3.5rem 2.25rem 1rem; } }
+/* Caption and link. Phones and tablets: dark blue words on the page, below the hero. */
+.case-hero-words__row { padding-top: 1rem; }
+.case-hero-words__row p { margin: 0; font-size: 1rem; line-height: 1.375; }
+.case-hero-words__row--link { display: flex; flex-wrap: wrap; align-items: flex-start; justify-content: space-between; gap: .75rem 2rem; }
+/* Laptops: white words on the dark blue, right under the picture and lined up with its sides.
+   --pic is the picture's width, worked out the same way as .case-hero-frame. */
+@media (min-width: 1024px) {
+  .home-hero .case-hero-words {
+    --strip: clamp(1.25rem, 3.2vw, 3rem);
+    --band: max(100svh - 5rem - var(--frame), 30rem);
+    --pic: min(90%, (var(--band) - 2 * var(--strip)) * 2344 / 1530);
+    --under: calc((var(--band) - var(--pic) * 1530 / 2344) / 2); /* the dark blue left under the picture */
+    position: relative; z-index: 1; box-sizing: border-box; padding: 0 0 calc(var(--under) - var(--strip)); width: var(--pic); margin: calc(var(--under) * -1) auto 0;
+  }
+  .home-hero .case-hero-words__row { max-width: none; height: var(--strip); padding: 0; display: flex; flex-wrap: nowrap; align-items: baseline; justify-content: space-between; gap: 2rem; }
+  .home-hero .case-hero-words__row--link { flex-direction: row-reverse; }
+  .home-hero .case-hero-words__row p { color: #fff !important; line-height: var(--strip); white-space: nowrap; }
+  .home-hero .case-hero-words__row .hl-btn { color: #fff !important; text-decoration-color: #bff47b !important; }
+}
 .case-hero-link:focus-visible { outline: 3px solid #bff47b; outline-offset: 4px; }
 
 /* White space between Home sections (EN + FR). Change --home-gap once to open up or tighten the whole page. */

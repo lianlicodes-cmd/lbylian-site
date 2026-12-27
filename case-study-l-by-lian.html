@@ -887,7 +887,7 @@
           <!-- ==================== HERO ==================== -->
           <!-- SECTION: case-hero | Lian's own homepage on a dark blue band that runs edge to edge, same size as the homepage hero (.home-hero-photo in css/site.css) -->
           <section class="home-hero hero-bleed">
-            <figure class="relative isolate w-full aspect-[527/770] max-h-[85svh] sm:aspect-auto sm:max-h-none sm:h-[70svh] md:h-[76svh] lg:h-[78svh] home-hero-photo case-hero-band overflow-hidden">
+            <figure class="relative isolate w-full aspect-[527/770] max-h-[85svh] sm:aspect-auto sm:max-h-none sm:h-[70svh] md:h-[76svh] lg:h-[78svh] home-hero-photo case-hero-band">
               <!-- FEATURE: case-hero-image | Picture of the homepage (the logo slide): phone, tablet, then laptop. Always shown whole. The picture is a link to all case studies, and Tell me about your site in it (.case-hero-contact) goes to the Contact form. Style: .case-hero-homepage in this page's style block. Swap with NEW file names in assets/ -->
               <div class="case-hero-space">
               <div class="case-hero-frame">
@@ -910,13 +910,11 @@
               </div>
               </div>
             </figure>
-            <div class="edge-x">
-              <div class="wrap mx-auto pt-4">
-                <!-- FEATURE: case-hero-credit | Whose website is in the picture: name and one line -->
-                <p class="text-base leading-snug text-brand-black">
-                  <span class="block font-semibold">L by Lian, web designer</span>
-                  <span class="block mt-1">The studio’s own website, designed and built from scratch.</span>
-                </p>
+            <div class="edge-x case-hero-words">
+              <div class="wrap mx-auto case-hero-words__row">
+                <!-- FEATURE: case-hero-credit | Whose website is in the picture: name and one line. Laptops: white, on the dark blue under the picture. Phones and tablets: below the hero -->
+                <p class="font-semibold">L by Lian, web designer</p>
+                <p>The studio’s own website, designed and built from scratch.</p>
               </div>
             </div>
           </section>
