@@ -439,6 +439,7 @@ html:has(link[rel="canonical"][href$="/contact.html"]) .say-hello-tab {
 .case-hero-words__row { padding-top: 1rem; }
 .case-hero-words__row p { margin: 0; font-size: 1rem; line-height: 1.375; }
 .case-hero-words__row--link { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 1rem 2rem; }
+.case-hero-words__row--link .hl-btn { margin-left: auto; } /* always on the right, phones too */
 /* Laptops: white words on the dark blue, right under the picture and lined up with its sides.
    --pic is the picture's width, worked out the same way as .case-hero-frame. */
 @media (min-width: 1024px) {
