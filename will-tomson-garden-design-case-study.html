@@ -505,7 +505,6 @@
       .page-scroll-hint { margin: 1rem 0 0; }
       .page-scroll-hint + .page-pair { margin-top: 0; }
       @media (max-width: 767px) { .page-scroll { height: 26rem; } }
-      .pond-slider { aspect-ratio: 1600 / 1019; }
 </style>
     <!-- Site styles, built once from tailwind.config.js (replaces the Tailwind CDN) -->
     <!-- META: tailwind-css | css/styles.css is BUILT from tailwind.config.js. Never edit by hand, rebuild it (docs/SITE-GUIDE.md) -->
@@ -1284,7 +1283,7 @@
             </div>
           </section>
 
-          <!-- SECTION: step-3-projects | 3. The Projects: new garden page and a before/after photo slider -->
+          <!-- SECTION: step-3-projects | 3. The Projects: whole old gallery page beside a whole new garden page -->
           <section class="edge-x scroll-mt-24" id="projects">
             <div class="wrap mx-auto spread case-box">
               <div>
@@ -1292,44 +1291,6 @@
                 <p class="step-sub">Four gardens, one steady eye</p>
                 <p>Lian chose four gardens and the photos for each. Some were by professional photographers. Others were Will's own, taken on his phone.</p>
                 <p class="mt-4">Side by side, the change in quality could have shown. So she calmed the colours and softened the edges of the phone photos, and they now sit comfortably beside the professional ones.</p>
-              </div>
-              <div>
-                <!-- FEATURE: pond-photo-slider | Drag slider: Will's phone photo, before and after editing. Script js/retouch.js -->
-                <div class="retouch-wrapper retouch-lg pond-slider" data-retouch>
-                  <img src="assets/will-pond-photo-after-1600w.webp" srcset="assets/will-pond-photo-after-800w.webp 800w, assets/will-pond-photo-after-1600w.webp 1600w" sizes="(max-width: 900px) 100vw, 90vw" alt="After editing: the Bullhouse Mill pond in calmer colours, with softer edges around it" loading="lazy" decoding="async" />
-                  <div class="retouch-overlay">
-                    <img src="assets/will-pond-photo-before-1600w.webp" srcset="assets/will-pond-photo-before-800w.webp 800w, assets/will-pond-photo-before-1600w.webp 1600w" sizes="(max-width: 900px) 100vw, 90vw" alt="" loading="lazy" decoding="async" />
-                  </div>
-                  <span class="retouch-label before">Before</span>
-                  <span class="retouch-label after">After</span>
-                  <input
-                    class="retouch-range"
-                    type="range"
-                    min="0"
-                    max="100"
-                    value="50"
-                    aria-label="Reveal before or after"
-                    aria-describedby="pond-caption"
-                  />
-
-                  <div class="retouch-hint" aria-hidden="true">
-                    <svg
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      aria-hidden="true"
-                    >
-                      <path
-                        stroke-linecap="round"
-                        stroke-linejoin="round"
-                        stroke-width="2"
-                        d="M8 12h8M4 12l4-4m-4 4l4 4M20 12l-4-4m4 4l-4 4"
-                      ></path>
-                    </svg>
-                    Drag to compare
-                  </div>
-                </div>
-                <p id="pond-caption" class="retouch-caption">Drag to compare Will's phone photo with the edited one. Photo: Will Tomson.</p>
               </div>
               <p class="page-scroll-hint">Scroll inside each page to see all of it.</p>
               <div class="before-after-pair page-pair">
@@ -1861,10 +1822,6 @@
             }
           })();
         </script>
-
-        <!-- RETOUCH SLIDER JS: js/retouch.js -->
-        <!-- SCRIPT: retouch-file | js/retouch.js runs the before/after drag slider -->
-        <script src="js/retouch.js" defer></script>
 
         <!-- ==================== STEPPER JS ==================== -->
         <!-- SCRIPT: stepper | Shows the sticky step bar when the page steps scroll away and highlights the current step -->

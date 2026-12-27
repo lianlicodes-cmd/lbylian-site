@@ -725,8 +725,7 @@ Page title: Will Tomson · Garden &amp; Landscape Designer Website
 | FEATURE | `logo-versions` | The leaf logo in black, in white and as the small browser icon |
 | FEATURE | `brand-fonts-colours` | Will's two fonts and five brand colours |
 | FEATURE | `brand-quote` | What Will says about his logo |
-| SECTION | `step-3-projects` | 3. The Projects: new garden page and a before/after photo slider |
-| FEATURE | `pond-photo-slider` | Drag slider: Will's phone photo, before and after editing. Script js/retouch.js |
+| SECTION | `step-3-projects` | 3. The Projects: whole old gallery page beside a whole new garden page |
 | FEATURE | `old-gallery-full-page` | Whole old gallery page in a frame that scrolls |
 | FEATURE | `berrywell-full-page` | Whole new BerryWell page in a frame that scrolls |
 | SECTION | `step-4-trust` | 4. The Trust: his own words, a clear process and his press |
@@ -749,7 +748,6 @@ Page title: Will Tomson · Garden &amp; Landscape Designer Website
 | FEATURE | `say-hello-tab` | "Say hello" side tab with Lian drawing: fades out on phones and tablets while words are under it (js/say-hello.js), hidden on the Contact page (css/site.css .say-hello-tab) |
 | FEATURE | `back-to-top` | The word Top in a lime circle bottom right, appears after scrolling. Script: js/back-to-top.js or the Back to top script below |
 | SCRIPT | `menu-and-helpers` | Footer year, mobile menu, dropdowns, back to top |
-| SCRIPT | `retouch-file` | js/retouch.js runs the before/after drag slider |
 | SCRIPT | `stepper` | Shows the sticky step bar when the page steps scroll away and highlights the current step |
 
 ### website-check.html
