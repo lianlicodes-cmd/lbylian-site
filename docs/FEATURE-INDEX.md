@@ -214,8 +214,8 @@ Page title: L by Lian Case Study · Garden &amp; Landscape Designer Websites
 | FEATURE | `old-site-desktop-image` | Old photography site screenshot |
 | FEATURE | `old-site-mobile-image` | Old mobile site screenshot |
 | SECTION | `step-2-structure` | 2. Structure: sitemap and style guide panels |
-| FEATURE | `sitemap-image` | Sitemap diagram |
-| FEATURE | `style-guide-panel` | Style guide board picture |
+| FEATURE | `sitemap-image` | Site map, written as real words (not a picture). Add or remove a page by editing the lists. Style: .site-map in this page's style block |
+| FEATURE | `style-guide-panel` | Style guide: letters, colours and details, written as real words (not a picture). Style: .style-board in this page's style block |
 | SECTION | `step-3-design` | 3. Design: logo and business card, then page screenshots |
 | FEATURE | `business-card-image` | Business card and favicon picture |
 | FEATURE | `lightbox-trigger` | Clickable screenshot that opens big in the lightbox (.lb-item, data-src = the big picture) |
