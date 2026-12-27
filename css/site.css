@@ -421,7 +421,7 @@ html:has(link[rel="canonical"][href$="/contact.html"]) .say-hello-tab {
 @media (max-width: 639px) { .hero-site-catriona, .hero-site-will { object-position: 50% 0; } }
 
 /* Home hero on laptops and desktops: fills the screen under the menu bar, inside the lime line.
-   Client name and line sit just below it. */
+   Client name and line sit on the photo (.hero-message). */
 @media (min-width: 1024px) and (orientation: landscape) {
   .home-hero .home-hero-photo { height: calc(100svh - 5rem - var(--frame)); min-height: 30rem; }
 }
@@ -885,4 +885,31 @@ input::placeholder, textarea::placeholder { color: #00063d !important; opacity: 
 .photo-link-shade--home.is-on-logo::before { display: none; }
 .photo-link-shade--home.is-on-logo a { text-shadow: none; }
 .hero-opening[hidden] { display: none; }
+
+/* Home hero message (hero-message in index.html and index-fr.html): what Lian offers, and whose website is on screen.
+   Phones: dark blue words under the photo. Tablets and laptops: white words on the photo, bottom left. */
+.home-hero { position: relative; }
+.hero-message { padding: 1rem 1.5rem 0; min-height: 10.5rem; color: #00063d; font-size: 16px; line-height: 1.4; }
+.hero-message.is-on-logo { visibility: hidden; }
+.hero-message__offer { font-size: 1.25rem; font-weight: 600; line-height: 1.25; margin-bottom: 0.6rem; text-wrap: balance; }
+.hero-message__on { display: none; } /* phones: the words sit right under the photo, so the name is enough */
+@media (min-width: 640px) {
+  .home-hero { overflow: clip; }
+  .hero-message__on { display: inline; }
+  .hero-message {
+    position: absolute; z-index: 30; left: 2rem; bottom: 2rem; max-width: min(40rem, calc(100% - 22rem));
+    padding: 0; min-height: 0; color: #fff; pointer-events: none;
+    text-shadow: 0 0 2px rgba(1, 1, 1, 0.75), 0 0 5px rgba(1, 1, 1, 0.65), 0 0 12px rgba(1, 1, 1, 0.55), 0 0 22px rgba(1, 1, 1, 0.45);
+  }
+  /* soft patch behind these words only, never over the whole photo */
+  .hero-message::before {
+    content: ""; position: absolute; z-index: -1; inset: -4rem -7rem -5rem -8rem;
+    background: radial-gradient(ellipse closest-side, rgba(1, 1, 1, 0.62) 0%, rgba(1, 1, 1, 0.55) 55%, rgba(1, 1, 1, 0) 100%);
+  }
+  .hero-message__site { font-weight: 500; }
+}
+@media (min-width: 1024px) {
+  .hero-message { left: 2.5rem; bottom: 2.5rem; }
+  .hero-message__offer { font-size: 1.75rem; }
+}
 @media (max-width: 374px) { .hero-opening { --unit: 5.25rem; } }

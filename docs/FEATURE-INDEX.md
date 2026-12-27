@@ -473,7 +473,9 @@ Page title: Web Designer for Garden & Landscape Designers | L by Lian
 | FEATURE | `hero-dot-grid` | Faint dotted background behind the hero while the image loads (.dot-grid in the page style block) |
 | FEATURE | `hero-opening` | Opening slide: logo, lime line, Lian drawing and one sentence. The slideshow script shows a copy of it. Words: change them here. Style: .hero-opening in css/site.css |
 | FEATURE | `hero-slideshow` | Empty box the hero slideshow script fills with slides. Script: Hero slideshow, near the bottom of this page |
+| FEATURE | `hero-pause` | The word Pause: stops and starts the slideshow. Words: data-pause and data-play here. Works in the Hero slideshow script |
 | FEATURE | `hero-case-studies-button` | Underlined text link ON the hero slideshow, bottom right, View case studies. Size: 16px text on every screen (.photo-link-shade in css/site.css). Position: absolute right-6 bottom-5 (sm:right-8 sm:bottom-8, lg:right-10 lg:bottom-10). Style: .hl-btn in css/site.css |
+| FEATURE | `hero-message` | Stays while the photos change: what Lian offers, then whose website is on screen. Hidden on the logo slide. Names: hero-slide-list in the Hero slideshow script. Style: .hero-message in css/site.css |
 | SECTION | `home-headline` | Big headline band: Your work is already good, subline, where I work |
 | FEATURE | `home-h1` | Main headline. The hidden sr-only words are for Google and screen readers only. Font: .font-headline and .poster |
 | FEATURE | `home-subline` | I make it easier to see plus the short intro. Fades in on scroll (Subline fade-in script at the bottom) |
@@ -520,6 +522,7 @@ Page title: Web Designer for Garden & Landscape Designers | L by Lian
 | SCRIPT | `hero-slideshow` | EDIT HERO SLIDES HERE. Builds the hero slideshow inside #heroStage |
 | FEATURE | `hero-shutter` | How each new photo opens over the last one. The slideshow takes turns through this list. Words you can use: "middle", "down", "across" |
 | FEATURE | `hero-slide-list` | EDIT HERO SLIDES HERE. One entry per slide in the homepage hero slideshow |
+| FEATURE | `hero-pause-script` | Pause and Play. Visitors who ask their device for less motion start on Pause |
 | SCRIPT | `shared-js-files` | js/website-check-core.js and js/check-box.js run the website check box. js/retouch.js runs the before/after slider |
 | SCRIPT | `reel-loop` | Plays the How I work video only when on screen |
 
