@@ -502,6 +502,7 @@
       @media (min-width: 1024px) { .page-pair { gap: 4rem; } }
       .page-scroll img { display: block; width: 100%; height: auto; border-radius: 0; }
       .page-scroll:focus-visible { outline: 2px solid #00063d; outline-offset: 3px; }
+      .page-pair--old .page-scroll { height: 26rem; }
       .page-scroll-hint { margin: 1rem 0 0; }
       .page-scroll-hint + .page-pair { margin-top: 0; }
       @media (max-width: 767px) { .page-scroll { height: 26rem; } }
@@ -1207,7 +1208,7 @@
             </div>
           </section>
 
-          <!-- SECTION: step-1-problem | 1. The Problem, with two old website screenshots -->
+          <!-- SECTION: step-1-problem | 1. The Problem, with all four old pages in frames that scroll -->
           <section class="edge-x scroll-mt-24" id="problem">
             <div class="wrap mx-auto spread case-box">
               <div>
@@ -1215,16 +1216,39 @@
                 <p class="step-sub">His business had outgrown his website</p>
                 <p>Will ran his own website on a Squarespace template, and ran it well. Then the business grew, and the press came to see his wildlife gardens and ponds. The website no longer showed the business he had become.</p>
               </div>
-              <div class="before-after-pair">
+              <p class="page-scroll-hint">Scroll inside each page to see all of it.</p>
+              <div class="before-after-pair page-pair page-pair--old">
                 <figure>
-                  <!-- FEATURE: problem-home-before-image | Old homepage screenshot -->
-                  <img src="assets/will-old-homepage-before-1200w.webp" alt="Will's old homepage: the words Gardens for Nature over a garden photo, with the business name in plain letters (screenshot)" width="1200" height="799" loading="lazy" decoding="async" />
-                  <figcaption class="figcap-bleed"><span class="cap">Before</span> His name in plain letters, no logo.</figcaption>
+                  <!-- FEATURE: problem-old-home-page | Whole old Home page in a frame that scrolls -->
+                  <p class="page-label">Before: Home</p>
+                  <div class="page-scroll" tabindex="0" role="region" aria-label="Old homepage, scroll to see all of it">
+                    <img src="assets/will-old-home-full-page-1092w.webp" width="1092" height="2234" alt="Will's old homepage from top to bottom: the words Gardens for Nature over a garden photo, a short introduction and two garden photos (screenshot)" loading="lazy" decoding="async" />
+                  </div>
+                  <figcaption class="figcap-bleed">His name in plain letters at the top.</figcaption>
                 </figure>
                 <figure>
-                  <!-- FEATURE: problem-gallery-before-image | Old gallery screenshot -->
-                  <img src="assets/will-old-gallery-before-1200w.webp" alt="Will's old gallery page: garden photos in one long column with no names (screenshot)" width="1200" height="799" loading="lazy" decoding="async" />
-                  <figcaption class="figcap-bleed"><span class="cap">Before</span> One long column of gardens, with no names.</figcaption>
+                  <!-- FEATURE: problem-old-gallery-page | Whole old Gallery page in a frame that scrolls -->
+                  <p class="page-label">Before: Gallery</p>
+                  <div class="page-scroll" tabindex="0" role="region" aria-label="Old gallery page, scroll to see all of it">
+                    <img src="assets/will-old-gallery-full-page-1092w.webp" width="1092" height="5401" alt="Will's old gallery page from top to bottom: nine garden photos in one column, with no names or stories (screenshot)" loading="lazy" decoding="async" />
+                  </div>
+                  <figcaption class="figcap-bleed">One long column of gardens, with no names.</figcaption>
+                </figure>
+                <figure>
+                  <!-- FEATURE: problem-old-services-page | Whole old Services page in a frame that scrolls -->
+                  <p class="page-label">Before: Services</p>
+                  <div class="page-scroll" tabindex="0" role="region" aria-label="Old services page, scroll to see all of it">
+                    <img src="assets/will-old-services-full-page-1092w.webp" width="1092" height="1570" alt="Will's old services page from top to bottom: a garden plan, then five services described in small text (screenshot)" loading="lazy" decoding="async" />
+                  </div>
+                  <figcaption class="figcap-bleed">A garden plan, then small text.</figcaption>
+                </figure>
+                <figure>
+                  <!-- FEATURE: problem-old-about-page | Whole old About page in a frame that scrolls -->
+                  <p class="page-label">Before: About</p>
+                  <div class="page-scroll" tabindex="0" role="region" aria-label="Old about page, scroll to see all of it">
+                    <img src="assets/will-old-about-full-page-1092w.webp" width="1092" height="2752" alt="Will's old about page from top to bottom: his ethos and story over a faded garden photo, then his Gardens Illustrated interview (screenshot)" loading="lazy" decoding="async" />
+                  </div>
+                  <figcaption class="figcap-bleed">His story over a faded photo, with his press below. Portrait: Andrew Montgomery.</figcaption>
                 </figure>
               </div>
             </div>
