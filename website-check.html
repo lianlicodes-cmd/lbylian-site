@@ -753,6 +753,13 @@
               >
                 Try again
               </button>
+              <!-- FEATURE: check-personal-look-failed | Shown only when Google can't finish the check. The underlined words open the notes bar -->
+              <p id="look-failed" class="mt-8 max-w-2xl text-[17px] leading-[1.8] text-brand-black" hidden>
+                I can look at it myself instead.
+                <button type="button" class="page-link" data-open-notes>Send me your email</button>
+                and I&rsquo;ll write 3 short notes about your website, free, within 3 working days.
+                Or write to me at hello@lbylian.com.
+              </p>
 
               <!-- SECTION: check-results | Results area, hidden until the check finishes. The four scores are filled in by js/website-check-page.js -->
               <section id="check-results" hidden aria-labelledby="results-title">
@@ -782,6 +789,13 @@
                 </div>
                 <p class="mt-4 text-sm text-brand-gray">
                   Scores out of 100. They vary a little each time you check.
+                </p>
+
+                <!-- FEATURE: check-personal-look | Offer of Lian's own notes, right under the scores. The underlined words open the notes bar -->
+                <p id="look-results" class="mt-8 max-w-2xl text-[17px] leading-[1.8] text-brand-black">
+                  Those are Google&rsquo;s scores. Want my view too?
+                  <button type="button" class="page-link" data-open-notes>Send me your email</button>
+                  and I&rsquo;ll write 3 short notes about your website, free, within 3 working days.
                 </p>
 
                 <!-- Speed offer: js/website-check-page.js shows it when speed is under 90. -->

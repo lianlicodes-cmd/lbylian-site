@@ -109,9 +109,8 @@ test("errorMessage is calm and specific", () => {
   assert.match(W.errorMessage(429), /busy/i);
   assert.match(W.errorMessage(500), /busy/i);
   assert.match(W.errorMessage("timeout"), /too long/i);
-  /* When the check can't finish, say what to do next and give the email. */
   ["timeout", "unreachable", 429, 500].forEach((status) => {
-    assert.match(W.errorMessage(status), /send me your link at hello@lbylian\.com/i);
+    assert.match(W.errorMessage(status), /try again/i);
   });
 });
 
@@ -170,7 +169,7 @@ test("scoreMessage for a missing score", () => {
 test("errorMessage for a site Google can't open", () => {
   assert.equal(
     W.errorMessage("unreachable"),
-    "I couldn't open that website. Please check the address. If it's right, send me your link at hello@lbylian.com and I'll check it for you."
+    "I couldn't open that website. Please check the address and try again."
   );
 });
 test("isUnreachableError spots Google's page-load failures", () => {

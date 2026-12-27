@@ -136,23 +136,22 @@
   }
 
   /* FEATURE: check-error-messages | What visitors read when a check can't finish.
-     Each one says what to do next. SEND_LINK is the shared ending with the email. */
-  var SEND_LINK = "send me your link at hello@lbylian.com and I'll check it for you.";
+     The offer of Lian's own notes sits under it in website-check.html (check-personal-look-failed). */
 
   function errorMessage(status) {
     if (status === 400) {
       return "I couldn't check that address. Please check it's your full website address, for example yourgardens.co.uk.";
     }
     if (status === "unreachable") {
-      return "I couldn't open that website. Please check the address. If it's right, " + SEND_LINK;
+      return "I couldn't open that website. Please check the address and try again.";
     }
     if (status === "timeout") {
-      return "Google took too long to check that website. Try again, or " + SEND_LINK;
+      return "Google took too long to check that website. You can try again.";
     }
     if (status === "network") {
       return "I couldn't reach Google just now. Please check your connection and try again.";
     }
-    return "Google's checker is busy at the moment. Try again in a minute, or " + SEND_LINK;
+    return "Google's checker is busy at the moment. Please try again in a minute.";
   }
 
   function validateEmailForm(form) {

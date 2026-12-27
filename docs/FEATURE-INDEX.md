@@ -698,8 +698,10 @@ Page title: Free Website Check for Garden &amp; Landscape Designers
 | FEATURE | `check-progress-squares` | Little squares that light up while the check runs (.check-squares in this page style block) |
 | FEATURE | `check-status` | Status text while checking, and errors |
 | FEATURE | `check-retry-button` | Try again button, shown only if the check fails |
+| FEATURE | `check-personal-look-failed` | Shown only when Google can't finish the check. The underlined words open the notes bar |
 | SECTION | `check-results` | Results area, hidden until the check finishes. The four scores are filled in by js/website-check-page.js |
 | FEATURE | `check-score-cards` | Four score boxes: Speed, Photos, Accessibility, Google basics (scores out of 100) |
+| FEATURE | `check-personal-look` | Offer of Lian's own notes, right under the scores. The underlined words open the notes bar |
 | FEATURE | `check-speed-offer` | Sentence under the scores with a link to contact.html |
 | FEATURE | `check-case-studies-link` | Link to the case studies page |
 | SECTION | `notes-bar` | Dark bar that slides up offering notes by email. Sent to Web3Forms by js/website-check-page.js (.notes-bar in this page style block) |
