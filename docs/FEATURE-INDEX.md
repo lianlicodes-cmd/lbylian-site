@@ -314,7 +314,7 @@ Page title: Gardens · Photography · L by Lian
 | FEATURE | `card-wentworth` | Wentworth House card, links to wentworth_house.html |
 | FEATURE | `back-to-top` | The word Top in a lime circle bottom right, appears after scrolling. Script: js/back-to-top.js or the Back to top script below |
 | SECTION | `photography-offer` | Do your photos tell your gardens story? box |
-| FEATURE | `photography-offer-button` | Underlined text link |
+| FEATURE | `photography-offer-button` | Ask about a shoot: big underlined link to contact.html (.main-link in css/site.css) |
 | SCRIPT | `menu-and-helpers` | Footer year, mobile menu, dropdowns |
 | SCRIPT | `back-to-top-file` | js/back-to-top.js shows and hides the back-to-top arrow |
 
