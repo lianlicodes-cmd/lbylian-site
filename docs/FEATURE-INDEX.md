@@ -129,7 +129,7 @@ Page title: Website Aftercare: Garden &amp; Landscape Designers | L by Lian
 | FEATURE | `menu-overlay` | Dark see-through layer behind the open mobile menu. Tap it to close the menu |
 | SECTION | `main-content` | Everything between the header and the footer |
 | SECTION | `aftercare-hero` | Full-width garden photo with the white headline |
-| FEATURE | `aftercare-hero-image` | Hero photo. Swap the file in assets/portfolio-images/ with a NEW file name |
+| FEATURE | `aftercare-hero-image` | Hero photo: clipped evergreens at Wentworth. Every service page has its OWN hero photo (Lian, 27 Dec 2026). Swap the file in assets/portfolio-images/ with a NEW file name |
 | FEATURE | `aftercare-h1` | White headline: Aftercare, website maintenance for garden and landscape designers |
 | FEATURE | `aftercare-hero-button` | Underlined text link ON the hero photo, bottom right. Same place and size (16px) as View case studies on the homepage (.photo-link-shade in css/site.css). Links to contact.html |
 | FEATURE | `aftercare-hero-credit` | Photo credit under the hero photo, same style as the homepage |
