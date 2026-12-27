@@ -482,6 +482,16 @@
       .logo-set div.on-dark { background: #00063d; }
       .logo-set img { width: 100%; height: auto; border-radius: 0; }
       .logo-set img.is-icon { width: 45%; }
+      .brand-board { padding: clamp(1rem, 4vw, 3rem); background: #fcfcfa; border-radius: 3px; }
+      .brand-fonts { display: grid; gap: 2rem; }
+      @media (min-width: 768px) { .brand-fonts { grid-template-columns: 1fr 1fr; gap: 3rem; } }
+      .brand-fonts img { width: 100%; max-width: 30rem; border-radius: 0; }
+      .brand-fonts figure + figure img { width: 93%; max-width: 28rem; }
+      main ul.brand-colours { list-style: none; margin: 2.5rem 0 0; padding: 0; display: flex; flex-wrap: wrap; justify-content: center; gap: 1.5rem 0.5rem; text-align: center; font-size: 0.9rem; line-height: 1.5; }
+      .brand-colours li { width: calc((100% - 1rem) / 3); }
+      @media (min-width: 768px) { .brand-colours li { width: calc((100% - 2rem) / 5); } }
+      .brand-colours span { display: block; width: 100%; max-width: 9rem; padding: 0; aspect-ratio: 1; margin: 0 auto 0.75rem; border-radius: 50%; }
+      .brand-colours .is-paper { border: 1px solid #172713; }
       .case-quote { margin: 0; max-width: 46rem; }
       .case-quote blockquote { margin: 0; font-size: clamp(1.2rem, 2.4vw, 1.6rem); line-height: 1.4; color: #00063d; text-wrap: balance; }
       .pond-slider { aspect-ratio: 1600 / 1019; }
@@ -1233,6 +1243,26 @@
                     <div class="on-dark"><img class="is-icon" src="assets/creative-cultivation-leaf-icon.webp" alt="The leaf as a small browser icon" loading="lazy" decoding="async" /></div>
                   </div>
                 </figure>
+              </div>
+              <!-- FEATURE: brand-fonts-colours | Will's two fonts (pictures) and five brand colours (round swatches: change the colour code in style and in the text) -->
+              <div class="brand-board">
+                <div class="brand-fonts">
+                  <figure>
+                    <img src="assets/will-font-argesta-display.webp" width="1166" height="650" alt="Argesta Display: the alphabet and numbers" loading="lazy" decoding="async" />
+                    <figcaption class="figcap-bleed">Argesta Display</figcaption>
+                  </figure>
+                  <figure>
+                    <img src="assets/will-font-manrope-light.webp" width="1088" height="639" alt="Manrope Light: the alphabet and numbers" loading="lazy" decoding="async" />
+                    <figcaption class="figcap-bleed">Manrope Light</figcaption>
+                  </figure>
+                </div>
+                <ul class="brand-colours">
+                  <li><span style="background:#172713"></span>Dark green<br />#172713</li>
+                  <li><span style="background:#5B6E55"></span>Moss green<br />#5B6E55</li>
+                  <li><span style="background:#328E13"></span>Leaf green<br />#328E13</li>
+                  <li><span style="background:#C69524"></span>Gold<br />#C69524</li>
+                  <li><span style="background:#FCFCFA" class="is-paper"></span>Paper<br />#FCFCFA</li>
+                </ul>
               </div>
               <!-- FEATURE: brand-quote | What Will says about his logo -->
               <figure class="case-quote">

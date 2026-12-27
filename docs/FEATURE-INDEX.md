@@ -723,6 +723,7 @@ Page title: Will Tomson · Garden &amp; Landscape Designer Website
 | FEATURE | `leaf-print-video` | Video of Lian's sketchbook of leaf prints. No sound. The logo leaf is near the end |
 | FEATURE | `leaf-and-pond-image` | Will's homepage: the white leaf logo above the pond seen from the air |
 | FEATURE | `logo-versions` | The leaf logo in black, in white and as the small browser icon |
+| FEATURE | `brand-fonts-colours` | Will's two fonts and five brand colours |
 | FEATURE | `brand-quote` | What Will says about his logo |
 | SECTION | `step-3-projects` | 3. The Projects: new garden page and a before/after photo slider |
 | FEATURE | `pond-photo-slider` | Drag slider: Will's phone photo, before and after editing. Script js/retouch.js |
