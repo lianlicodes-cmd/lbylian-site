@@ -2374,6 +2374,28 @@
           "desktopServicesMenu"
         );
 
+        // ==================== FAQ ACCORDION ====================
+        document.querySelectorAll(".faq-trigger").forEach((trigger) => {
+          trigger.addEventListener("click", () => {
+            const item = trigger.closest(".faq-item");
+            const isOpen = item.classList.contains("is-open");
+
+            document
+              .querySelectorAll(".faq-item.is-open")
+              .forEach((openItem) => {
+                openItem.classList.remove("is-open");
+                openItem
+                  .querySelector(".faq-trigger")
+                  .setAttribute("aria-expanded", "false");
+              });
+
+            if (!isOpen) {
+              item.classList.add("is-open");
+              trigger.setAttribute("aria-expanded", "true");
+            }
+          });
+        });
+
         // ==================== PAGE CLEANUP ====================
         window.addEventListener("pagehide", () =>
           document.body.classList.remove("overflow-hidden")
