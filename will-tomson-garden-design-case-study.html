@@ -1028,7 +1028,7 @@
         <main id="main">
           <!-- SECTION: case-hero | Will's real website, shown whole on a dark blue band, same as the L by Lian case study (.case-hero-* in css/site.css) -->
           <section class="home-hero hero-bleed">
-            <figure class="relative isolate w-full aspect-[527/770] max-h-[85svh] sm:aspect-auto sm:max-h-none sm:h-[70svh] md:h-[76svh] lg:h-[78svh] home-hero-photo case-hero-band overflow-hidden">
+            <figure class="relative isolate w-full aspect-[527/770] max-h-[85svh] sm:aspect-auto sm:max-h-none sm:h-[70svh] md:h-[76svh] lg:h-[78svh] home-hero-photo case-hero-band">
               <!-- FEATURE: case-hero-image | Hero picture: phone, tablet, then laptop, in the same shapes as the L by Lian hero. Swap with NEW file names in assets/ -->
               <div class="case-hero-space">
               <div class="case-hero-frame">
@@ -1049,12 +1049,12 @@
               </div>
               </div>
             </figure>
-            <div class="edge-x">
-              <div class="wrap mx-auto pt-4 flex flex-wrap items-start justify-between gap-x-8 gap-y-3">
-                <!-- FEATURE: case-hero-credit | Photo credit under the hero -->
-                <p class="text-base leading-snug text-brand-black">His new brand and website. Photo: John Campbell.</p>
-                <!-- FEATURE: case-hero-button | Underlined text link under the hero, on the right. Links to contact.html -->
-                <a href="contact.html" class="hl-btn whitespace-nowrap">Ask about your website</a>
+            <div class="edge-x case-hero-words">
+              <div class="wrap mx-auto case-hero-words__row case-hero-words__row--link">
+                <!-- FEATURE: case-hero-credit | Caption and photo credit. Laptops: white, on the dark blue under the picture, left. Phones and tablets: below the hero -->
+                <p>Will Tomson's new brand and website. Photo: John Campbell.</p>
+                <!-- FEATURE: case-hero-button | Main link after the caption, same size as Tell me about your site on the homepage (.main-link in css/site.css) (laptops: right, on the dark blue). Links to contact.html -->
+                <a href="contact.html" class="hl-btn main-link">Ask about your website</a>
               </div>
             </div>
           </section>
