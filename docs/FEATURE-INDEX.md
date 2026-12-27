@@ -674,7 +674,7 @@ Page title: Case Studies: Websites for Garden &amp; Landscape Designers
 | SECTION | `case-studies-intro` | Headline Web design for garden and landscape designers, subheading and intro |
 | FEATURE | `case-studies-h1` | Main headline |
 | SECTION | `case-study-cards` | Grid of four project cards (3px corners: .img-corner-sm in css/site.css) |
-| FEATURE | `card-creative-cultivation` | Creative Cultivation card: picture, title, short text, link |
+| FEATURE | `card-creative-cultivation` | Creative Cultivation card: opens Will's live website in a new tab. Swap the link when his case study page exists |
 | FEATURE | `card-photo-credit` | Who took the photo on the card |
 | FEATURE | `card-catriona` | Catriona Rowbotham Garden Design card, links to her case study |
 | FEATURE | `card-photo-credit` | Who took the photo on the card |
