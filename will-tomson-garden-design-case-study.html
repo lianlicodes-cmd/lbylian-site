@@ -506,10 +506,6 @@
       .page-scroll-hint + .page-pair { margin-top: 0; }
       @media (max-width: 767px) { .page-scroll { height: 26rem; } }
 
-      /* Hero: --w and --h are the size of the picture file for each screen (.case-hero-frame in css/site.css) */
-      .case-hero-frame { --w: 527; --h: 770; }
-      @media (min-width: 640px) { .case-hero-frame { --w: 1451; --h: 846; } }
-      @media (min-width: 1024px) and (min-aspect-ratio: 17/10) { .case-hero-frame { --w: 1621; --h: 763; } }
 </style>
     <!-- Site styles, built once from tailwind.config.js (replaces the Tailwind CDN) -->
     <!-- META: tailwind-css | css/styles.css is BUILT from tailwind.config.js. Never edit by hand, rebuild it (docs/SITE-GUIDE.md) -->
@@ -1032,18 +1028,18 @@
         <main id="main">
           <!-- SECTION: case-hero | Will's real website, shown whole on a dark blue band, same as the L by Lian case study (.case-hero-* in css/site.css) -->
           <section class="home-hero hero-bleed">
-            <figure class="relative isolate w-full aspect-[527/770] max-h-[85svh] sm:aspect-auto sm:max-h-none sm:h-[70svh] md:h-[76svh] lg:h-[78svh] home-hero-photo case-hero-band case-hero-band--wide overflow-hidden">
-              <!-- FEATURE: case-hero-image | Hero picture: wide desktop, phone, then all other screens. Swap with NEW file names in assets/ -->
+            <figure class="relative isolate w-full aspect-[527/770] max-h-[85svh] sm:aspect-auto sm:max-h-none sm:h-[70svh] md:h-[76svh] lg:h-[78svh] home-hero-photo case-hero-band overflow-hidden">
+              <!-- FEATURE: case-hero-image | Hero picture: phone, tablet, then laptop, in the same shapes as the L by Lian hero. Swap with NEW file names in assets/ -->
               <div class="case-hero-space">
               <div class="case-hero-frame">
               <picture>
-                <source media="(min-width: 1024px) and (min-aspect-ratio: 17/10)" srcset="assets/home-hero-creative-cultivation-website-1621w.webp" width="1621" height="763" />
-                <source media="(max-width: 639px)" srcset="assets/home-hero-creative-cultivation-website-phone.webp" width="527" height="770" />
+                <source media="(max-width: 639px)" srcset="assets/case-study-hero-will-phone.webp" width="394" height="770" />
+                <source media="(max-width: 1023px)" srcset="assets/case-study-hero-will-tablet.webp" width="761" height="846" />
                 <img
                   id="gg-image"
-                  src="assets/home-hero-creative-cultivation-website-as-is.webp"
+                  src="assets/case-study-hero-will-laptop.webp"
                   alt="The Creative Cultivation website: a white leaf logo over a natural swimming pond among wildflowers, seen from above."
-                  width="1451" height="846"
+                  width="1296" height="846"
                   class="case-hero-homepage"
                   fetchpriority="high"
                   loading="eager"
