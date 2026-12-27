@@ -479,8 +479,10 @@
       .leaf-video { display: block; width: 100%; max-width: 18rem; height: auto; aspect-ratio: 9 / 16; border-radius: 3px; }
       .logo-set { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0.75rem; margin-top: 1.5rem; }
       .logo-set div { display: grid; place-items: center; aspect-ratio: 4 / 3; padding: 10%; border-radius: 3px; background: #fff; }
-      /* Will's own dark green, not the site's dark blue: hero band, Before/After bars and outlines, white leaf logo */
-      .case-hero-band, .page-label, .logo-set div.on-dark { background: #172713; }
+      /* Will's own dark green, not the site's dark blue: hero band, Before/After bars and outlines, white leaf logo, Say hello tab */
+      .case-hero-band, .page-label, .logo-set div.on-dark, .say-hello-tab { background: #172713; }
+      .say-hello-tab:hover { background: #24391f; }
+      .say-hello-tab:focus-visible { outline-color: #172713; }
       .logo-set img { width: 100%; height: auto; border-radius: 0; }
       .logo-set img.is-icon { width: 45%; }
       .brand-board { padding: clamp(1rem, 4vw, 3rem); background: #fcfcfa; border-radius: 3px; }
