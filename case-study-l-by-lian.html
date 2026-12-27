@@ -274,10 +274,6 @@
       }
 
       
-      /* Hero: the homepage picture sits on a dark blue band and is always shown whole */
-      .case-hero-band { --gap: clamp(1.25rem, 3.2vw, 3rem); background: #00063d; }
-      .case-hero-homepage { position: absolute; left: 5%; top: var(--gap); width: 90%; height: calc(100% - 2 * var(--gap)); object-fit: contain; }
-
       /* Site map and style guide in step 2 */
       .site-map h3, .style-board h3 { font-size: 1.0625rem; font-weight: 600; line-height: 1.4; }
       .site-map__home { display: inline-block; padding: .5rem 1rem; background: #00063d; color: #fff; font-weight: 600; border-radius: 3px; }
@@ -895,27 +891,34 @@
         <!-- SECTION: main-content | Everything between the header and the footer -->
         <main id="main" class="relative z-10">
           <!-- ==================== HERO ==================== -->
-          <!-- SECTION: case-hero | Lian's real homepage on a dark blue band, full width, same size as the homepage hero (.home-hero-photo in css/site.css) -->
+          <!-- SECTION: case-hero | Will's website photo, full width: same picture, size, link and caption as his slide on the homepage (.home-hero-photo in css/site.css) -->
           <section class="home-hero hero-bleed">
-            <figure class="relative isolate w-full aspect-[527/770] max-h-[85svh] sm:aspect-auto sm:max-h-none sm:h-[70svh] md:h-[76svh] lg:h-[78svh] home-hero-photo case-hero-band overflow-hidden">
-              <!-- FEATURE: case-hero-image | Picture of the homepage: phone, tablet, then laptop. Always shown whole. Style: .case-hero-homepage in this page's style block. Swap with NEW file names in assets/ -->
+            <figure class="relative isolate w-full aspect-[527/770] max-h-[85svh] sm:aspect-auto sm:max-h-none sm:h-[70svh] md:h-[76svh] lg:h-[78svh] home-hero-photo overflow-hidden">
+              <!-- FEATURE: case-hero-image | Hero picture: phone, wide desktop, then all other screens. The same files as Will's slide on the homepage. Swap with NEW file names in assets/ -->
               <picture>
-                <source media="(max-width: 639px)" srcset="assets/l-by-lian-homepage-hero-phone.webp" />
-                <source media="(max-width: 1023px)" srcset="assets/l-by-lian-homepage-hero-tablet.webp" />
+                <source media="(max-width: 639px)" srcset="assets/home-hero-creative-cultivation-website-no-menu-phone.webp" />
+                <source media="(min-width: 1024px) and (min-aspect-ratio: 19/10)" srcset="assets/home-hero-creative-cultivation-website-no-menu-1621w.webp" />
                 <img
-                  src="assets/l-by-lian-homepage-hero-laptop.webp"
-                  alt="The L by Lian homepage: Will Tomson’s wildlife pond on his Creative Cultivation website, with the headline Your work is already good underneath."
-                  width="2160" height="1388"
-                  class="case-hero-homepage"
+                  src="assets/home-hero-creative-cultivation-website-no-menu-as-is.webp"
+                  alt="The Creative Cultivation website by garden designer Will Tomson: a natural swimming pond among wildflowers, seen from above."
+                  width="1451" height="846"
+                  class="hero-site-will absolute inset-0 w-full h-full object-cover"
                   fetchpriority="high"
                   loading="eager"
                   decoding="async"
                 />
               </picture>
+              <!-- FEATURE: case-hero-button | Underlined text link ON the hero photo, bottom right, same as the homepage. Goes to all case studies -->
+              <div class="photo-link-shade photo-link-shade--home absolute right-6 bottom-5 sm:right-8 sm:bottom-8 lg:right-10 lg:bottom-10 z-10">
+                <a href="web-design-case-studies.html" class="hl-btn hl-btn-lg inline-flex items-center justify-center px-8 r3 text-brand-black leading-none whitespace-nowrap font-display active:translate-y-[1px] focus:outline-none transition">View case studies</a>
+              </div>
             </figure>
-            <!-- FEATURE: case-hero-credit | Photo credit under the hero -->
+            <!-- FEATURE: case-hero-credit | Whose website is in the picture: name and one line, same words as the homepage -->
             <div class="edge-x">
-              <p class="wrap mx-auto pt-4 text-base leading-snug text-brand-black">The L by Lian homepage. Photo: John Campbell.</p>
+              <p class="wrap mx-auto pt-4 text-base leading-snug text-brand-black">
+                <span class="block font-semibold">Will Tomson, Creative Cultivation</span>
+                <span class="block mt-1">His new website, designed and built from scratch. Photo: John Campbell.</span>
+              </p>
             </div>
           </section>
 
