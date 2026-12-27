@@ -205,9 +205,8 @@
 
       
 
-      .lb-item img {
-        max-height: 70vh;
-      }
+      /* Homepage picture in step 3: shown whole, never cropped */
+      .lb-item { max-width: 60rem; }
 
       .equal-card {
         height: 100%;
@@ -275,6 +274,33 @@
       }
 
       
+      /* Hero: the homepage picture sits on a dark blue band and is always shown whole */
+      .case-hero-band { background: #00063d; }
+      .case-hero-link { position: absolute; inset: clamp(1.25rem, 3.2vw, 3rem) 5%; display: flex; align-items: center; justify-content: center; }
+      .case-hero-link picture { display: contents; }
+      .case-hero-link:focus-visible { outline: 3px solid #bff47b; outline-offset: 6px; }
+      .case-hero-homepage { width: auto; height: auto; max-width: 100%; max-height: 100%; border: 2px solid #bff47b; }
+
+      /* Site map and style guide in step 2 */
+      .site-map h3, .style-board h3 { font-size: 1.0625rem; font-weight: 600; line-height: 1.4; }
+      .site-map__home { display: inline-block; padding: .5rem 1rem; background: #00063d; color: #fff; font-weight: 600; border-radius: 3px; }
+      .site-map__groups { position: relative; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2rem 1.5rem; margin-top: 2rem; }
+      .site-map__groups::before { content: ""; position: absolute; left: 1.5rem; top: -2rem; width: 2px; height: 2rem; background: #bff47b; }
+      .site-map__groups > div { border-top: 2px solid #bff47b; padding-top: 1rem; }
+      .site-map ul { margin-top: .5rem; font-size: 1rem; line-height: 1.4; }
+      .site-map li + li { margin-top: .6rem; }
+      .site-map__top { font-size: 1rem; }
+      .site-map__home { margin-right: .75rem; }
+      .style-board { display: grid; gap: 2rem; }
+      .style-board > div { border-top: 2px solid #bff47b; padding-top: 1rem; }
+      .style-board__letters { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.5rem; margin-top: .75rem; }
+      .style-board__letters p, .style-board ul { font-size: 1rem; line-height: 1.6; }
+      .style-board__big { display: block; font-size: clamp(3.5rem, 6vw, 5rem); line-height: 1.15; }
+      .style-board__colours { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; margin-top: .75rem; }
+      .style-board__colours span { display: block; height: 4.5rem; margin-bottom: .5rem; border: 1px solid #bff47b; border-radius: 3px; }
+      .style-board__details { display: grid; gap: 1rem; margin-top: .75rem; }
+      .style-board__link { font-weight: 500; text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 6px; }
+      .style-board__squares { display: block; height: 8px; margin-bottom: .5rem; background: repeating-linear-gradient(90deg, #bff47b 0 8px, transparent 8px 16px); }
           .step-sub { font-size: clamp(1.1rem, 1.8vw, 1.3rem); color: #00063d; margin-top: .5rem; }
 </style>
 
@@ -872,28 +898,34 @@
         <!-- SECTION: main-content | Everything between the header and the footer -->
         <main id="main" class="relative z-10">
           <!-- ==================== HERO ==================== -->
-          <!-- SECTION: case-hero | The L by Lian website, full width, same size as the homepage hero (.home-hero-photo in css/site.css). The real menu sits right above, so the pictures leave the menu out -->
+          <!-- SECTION: case-hero | Lian's own homepage on a dark blue band that runs edge to edge, same size as the homepage hero (.home-hero-photo in css/site.css) -->
           <section class="home-hero hero-bleed">
-            <figure class="relative isolate w-full aspect-[527/770] max-h-[85svh] sm:aspect-auto sm:max-h-none sm:h-[70svh] md:h-[76svh] lg:h-[78svh] home-hero-photo overflow-hidden">
-              <!-- FEATURE: case-hero-image | Hero picture: phone, tablet, wide desktop, then laptop. Swap with NEW file names in assets/ -->
+            <figure class="relative isolate w-full aspect-[527/770] max-h-[85svh] sm:aspect-auto sm:max-h-none sm:h-[70svh] md:h-[76svh] lg:h-[78svh] home-hero-photo case-hero-band overflow-hidden">
+              <!-- FEATURE: case-hero-image | Picture of the homepage (the logo slide): phone, tablet, then laptop. Always shown whole. The whole picture is a link to all case studies, because View case studies is part of the picture. Style: .case-hero-homepage in this page's style block. Swap with NEW file names in assets/ -->
+              <a href="web-design-case-studies.html" class="case-hero-link">
               <picture>
-                <source media="(max-width: 639px)" srcset="assets/l-by-lian-website-hero-780w.webp" />
-                <source media="(max-width: 1023px)" srcset="assets/l-by-lian-website-hero-1230w.webp" />
-                <source media="(min-aspect-ratio: 17/10)" srcset="assets/l-by-lian-website-hero-2400w.webp" />
+                <source media="(max-width: 639px)" srcset="assets/l-by-lian-home-logo-hero-phone.webp" width="858" height="1388" />
+                <source media="(max-width: 1023px)" srcset="assets/l-by-lian-home-logo-hero-tablet.webp" width="1382" height="1537" />
                 <img
-                  src="assets/l-by-lian-website-hero-1800w.webp"
-                  alt="The Squarespace website refresh page on the L by Lian website: white words over ferns and pink flowers in a London garden."
-                  width="1800" height="1110"
-                  class="absolute inset-0 w-full h-full object-cover object-left-top"
+                  src="assets/l-by-lian-home-logo-hero-laptop.webp"
+                  alt="The L by Lian homepage: the logo and Lian’s ink self-portrait on dark blue, with the words Fresh, Artful, Authentic. Websites for garden &amp; landscape designers. Opens all case studies."
+                  width="2344" height="1530"
+                  class="case-hero-homepage"
                   fetchpriority="high"
                   loading="eager"
                   decoding="async"
                 />
               </picture>
+              </a>
             </figure>
-            <!-- FEATURE: case-hero-credit | Photo credit under the hero -->
             <div class="edge-x">
-              <p class="wrap mx-auto pt-4 text-base leading-snug text-brand-black">The L by Lian website. Photo: Lian Li.</p>
+              <div class="wrap mx-auto pt-4">
+                <!-- FEATURE: case-hero-credit | Whose website is in the picture: name and one line -->
+                <p class="text-base leading-snug text-brand-black">
+                  <span class="block font-semibold">L by Lian, web designer</span>
+                  <span class="block mt-1">The studio’s own website, designed and built from scratch.</span>
+                </p>
+              </div>
             </div>
           </section>
 
@@ -1234,29 +1266,47 @@
                   </p>
                 </header>
 
-                <article
-                  class="relative mt-10 flex flex-col h-full"
-                >
-                  <div
-                    class="mt-2 flex-1 overflow-hidden bg-white shadow-sm border border-black/10 h-[420px] md:h-[520px] img-corner"
-                  >
-                    <!-- FEATURE: sitemap-image | Sitemap diagram -->
-                    <img
-                      src="assets/portfolio-images/sitemaplbylian.png"
-                      alt="Sitemap diagram showing the site navigation hierarchy and user paths across Home, UI/UX Web Design, Photography, Shop, About, and Contact."
-                      class="w-full h-full object-contain bg-white/80"
-                      loading="lazy"
-                      decoding="async"
-                    />
+                <!-- FEATURE: sitemap-image | Site map, written as real words (not a picture). Add or remove a page by editing the lists. Style: .site-map in this page's style block -->
+                <div class="site-map relative mt-10">
+                  <p class="site-map__top"><span class="site-map__home">Home</span> Free website check</p>
+                  <div class="site-map__groups">
+                    <div>
+                      <h3>Work</h3>
+                      <ul>
+                        <li>Web design case studies</li>
+                        <li>Garden photography</li>
+                        <li>Plant portraits</li>
+                      </ul>
+                    </div>
+                    <div>
+                      <h3>Services</h3>
+                      <ul>
+                        <li>Bespoke Websites</li>
+                        <li>Website Refresh</li>
+                        <li>Garden Case Study</li>
+                        <li>Aftercare</li>
+                      </ul>
+                    </div>
+                    <div>
+                      <h3>About</h3>
+                      <ul>
+                        <li>Editorial archive</li>
+                      </ul>
+                    </div>
+                    <div>
+                      <h3>Contact</h3>
+                      <ul>
+                        <li>Enquiry form</li>
+                      </ul>
+                    </div>
                   </div>
-
-                  <p class="mt-3 text-[15px] text-brand-dust">
-                    The site map: how every page connects.
+                  <p class="mt-8 text-[15px] text-brand-dust">
+                    The site map: how the main pages connect.
                   </p>
-                </article>
+                </div>
               </section>
 
-              <!-- FEATURE: style-guide-panel | Style guide board picture -->
+              <!-- FEATURE: style-guide-panel | Style guide: letters, colours and details, written as real words (not a picture). Style: .style-board in this page's style block -->
               <section
                 id="style-guide"
                 class="relative r3 bg-white/60 text-brand-black p-7 md:p-12 border-2 border-brand-sulu/45 overflow-hidden flex flex-col h-full scroll-mt-24"
@@ -1278,19 +1328,30 @@
                   </p>
                 </header>
 
-                <article class="relative mt-10 flex flex-col h-full">
-                  <div
-                    class="flex-1 overflow-hidden bg-white/70 shadow-sm ring-1 ring-black/10 h-[420px] md:h-[520px] img-corner"
-                  >
-                    <img
-                      src="assets/portfolio-images/style.png"
-                      alt="Style guide board showing typography, colour palette, iconography, and button styles."
-                      class="w-full h-full object-cover object-top bg-white/80 scale-[1.06] origin-top"
-                      loading="lazy"
-                      decoding="async"
-                    />
+                <div class="style-board relative mt-10">
+                  <div>
+                    <h3>Letters</h3>
+                    <div class="style-board__letters">
+                      <p><span class="style-board__big font-headline">Aa</span>Syne, for every word</p>
+                      <p><span class="style-board__big by-lian">Aa</span>Tschichold, for the logo</p>
+                    </div>
                   </div>
-                </article>
+                  <div>
+                    <h3>Colours</h3>
+                    <ul class="style-board__colours">
+                      <li><span style="background:#00063d"></span>Dark blue<br />#00063d</li>
+                      <li><span style="background:#bff47b"></span>Lime<br />#bff47b</li>
+                      <li><span style="background:#f1f2ec"></span>Pale stone<br />#f1f2ec</li>
+                    </ul>
+                  </div>
+                  <div>
+                    <h3>Details</h3>
+                    <ul class="style-board__details">
+                      <li><span class="style-board__link">Underlined links</span></li>
+                      <li><span class="style-board__squares" aria-hidden="true"></span>Lime squares between steps</li>
+                    </ul>
+                  </div>
+                </div>
               </section>
             </div>
           </section>
@@ -1354,18 +1415,20 @@
                     <button
                       type="button"
                       class="lb-item w-full text-left h-full"
-                      data-src="assets/portfolio-images/index.webp"
-                      data-alt="Screenshot of the website homepage showing the header navigation and hero intro section."
+                      data-src="assets/l-by-lian-homepage-dec-2026-1920.webp"
+                      data-alt="The L by Lian homepage: a client’s garden website fills the top, with the headline Your work is already good underneath."
                       aria-label="Open homepage screenshot"
                     >
                       <figure
                         class="m-0 equal-card"
                       >
                         <img
-                          src="assets/portfolio-images/index.webp"
-                          alt="Screenshot of the website homepage showing the header navigation and hero intro section."
+                          src="assets/l-by-lian-homepage-dec-2026-1920.webp"
+                          srcset="assets/l-by-lian-homepage-dec-2026-960.webp 960w, assets/l-by-lian-homepage-dec-2026-1920.webp 1920w"
+                          sizes="(max-width: 1024px) 100vw, 960px"
+                          alt="The L by Lian homepage: a client’s garden website fills the top, with the headline Your work is already good underneath."
                           width="1920"
-                          height="1103"
+                          height="1540"
                           class="w-full h-auto object-cover bg-white/80"
                           loading="lazy"
                           decoding="async"
@@ -1373,7 +1436,7 @@
                         <figcaption
                           class="mt-3 text-[15px] text-brand-dust"
                         >
-                          The homepage: web design comes first.
+                          The homepage: a client’s garden first, then one clear headline.
                         </figcaption>
                       </figure>
                     </button>

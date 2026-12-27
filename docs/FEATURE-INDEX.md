@@ -201,9 +201,9 @@ Page title: L by Lian Case Study · Garden &amp; Landscape Designer Websites
 | FEATURE | `case-mobile-services-list` | Services list in the mobile menu |
 | FEATURE | `menu-overlay` | Dark see-through layer behind the open mobile menu. Tap it to close the menu |
 | SECTION | `main-content` | Everything between the header and the footer |
-| SECTION | `case-hero` | The L by Lian website, full width, same size as the homepage hero (.home-hero-photo in css/site.css). The real menu sits right above, so the pictures leave the menu out |
-| FEATURE | `case-hero-image` | Hero picture: phone, tablet, wide desktop, then laptop. Swap with NEW file names in assets/ |
-| FEATURE | `case-hero-credit` | Photo credit under the hero |
+| SECTION | `case-hero` | Lian's own homepage on a dark blue band that runs edge to edge, same size as the homepage hero (.home-hero-photo in css/site.css) |
+| FEATURE | `case-hero-image` | Picture of the homepage (the logo slide): phone, tablet, then laptop. Always shown whole. The whole picture is a link to all case studies, because View case studies is part of the picture. Style: .case-hero-homepage in this page's style block. Swap with NEW file names in assets/ |
+| FEATURE | `case-hero-credit` | Whose website is in the picture: name and one line |
 | SECTION | `case-title` | Green arrow and headline |
 | FEATURE | `green-arrow-case-study` | Big lime triangle beside the headline, same as the homepage green arrow. Desktop and tablet only |
 | FEATURE | `case-h1` | Main headline: How L by Lian rebuilt its own website |
@@ -214,8 +214,8 @@ Page title: L by Lian Case Study · Garden &amp; Landscape Designer Websites
 | FEATURE | `old-site-desktop-image` | Old photography site screenshot |
 | FEATURE | `old-site-mobile-image` | Old mobile site screenshot |
 | SECTION | `step-2-structure` | 2. Structure: sitemap and style guide panels |
-| FEATURE | `sitemap-image` | Sitemap diagram |
-| FEATURE | `style-guide-panel` | Style guide board picture |
+| FEATURE | `sitemap-image` | Site map, written as real words (not a picture). Add or remove a page by editing the lists. Style: .site-map in this page's style block |
+| FEATURE | `style-guide-panel` | Style guide: letters, colours and details, written as real words (not a picture). Style: .style-board in this page's style block |
 | SECTION | `step-3-design` | 3. Design: logo and business card, then page screenshots |
 | FEATURE | `business-card-image` | Business card and favicon picture |
 | FEATURE | `lightbox-trigger` | Clickable screenshot that opens big in the lightbox (.lb-item, data-src = the big picture) |
