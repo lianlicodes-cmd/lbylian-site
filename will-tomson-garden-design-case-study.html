@@ -479,7 +479,8 @@
       .leaf-video { display: block; width: 100%; max-width: 18rem; height: auto; aspect-ratio: 9 / 16; border-radius: 3px; }
       .logo-set { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0.75rem; margin-top: 1.5rem; }
       .logo-set div { display: grid; place-items: center; aspect-ratio: 4 / 3; padding: 10%; border-radius: 3px; background: #fff; }
-      .logo-set div.on-dark { background: #00063d; }
+      /* Will's own dark green, not the site's dark blue: hero band, Before/After bars and outlines, white leaf logo */
+      .case-hero-band, .page-label, .logo-set div.on-dark { background: #172713; }
       .logo-set img { width: 100%; height: auto; border-radius: 0; }
       .logo-set img.is-icon { width: 45%; }
       .brand-board { padding: clamp(1rem, 4vw, 3rem); background: #fcfcfa; border-radius: 3px; }
@@ -495,8 +496,8 @@
       .case-quote { margin: 0; max-width: 46rem; }
       .case-quote blockquote { margin: 0; font-size: clamp(1.2rem, 2.4vw, 1.6rem); line-height: 1.4; color: #00063d; text-wrap: balance; }
       /* Whole-page screenshots in a frame that scrolls */
-      .page-scroll { height: min(70vh, 40rem); overflow-y: auto; border: 2px solid #00063d; border-top: 0; border-radius: 0 0 3px 3px; background: #fcfcfa; }
-      .page-label { margin: 0; padding: 0.6rem 1rem; background: #00063d; color: #fff; font-weight: 600; border-radius: 3px 3px 0 0; }
+      .page-scroll { height: min(70vh, 40rem); overflow-y: auto; border: 2px solid #172713; border-top: 0; border-radius: 0 0 3px 3px; background: #fcfcfa; }
+      .page-label { margin: 0; padding: 0.6rem 1rem; color: #fff; font-weight: 600; border-radius: 3px 3px 0 0; }
       main .page-label { color: #fff; }
       .page-pair { gap: 2.5rem; }
       @media (min-width: 1024px) { .page-pair { gap: 4rem; } }
@@ -1029,7 +1030,7 @@
 
         <!-- SECTION: main-content | Everything between the header and the footer -->
         <main id="main">
-          <!-- SECTION: case-hero | Will's real website, shown whole on a dark blue band, same as the L by Lian case study (.case-hero-* in css/site.css) -->
+          <!-- SECTION: case-hero | Will's real website, shown whole on a band in Will's dark green, same shape as the L by Lian case study (.case-hero-* in css/site.css) -->
           <section class="home-hero hero-bleed">
             <figure class="relative isolate w-full aspect-[527/770] max-h-[85svh] sm:aspect-auto sm:max-h-none sm:h-[70svh] md:h-[76svh] lg:h-[78svh] home-hero-photo case-hero-band">
               <!-- FEATURE: case-hero-image | Hero picture: phone, tablet, then laptop, in the same shapes as the L by Lian hero. Swap with NEW file names in assets/ -->
@@ -1054,9 +1055,9 @@
             </figure>
             <div class="edge-x case-hero-words">
               <div class="wrap mx-auto case-hero-words__row case-hero-words__row--link">
-                <!-- FEATURE: case-hero-credit | Caption and photo credit. Laptops: white, on the dark blue under the picture, left. Phones and tablets: below the hero -->
+                <!-- FEATURE: case-hero-credit | Caption and photo credit. Laptops: white, on the dark green under the picture, left. Phones and tablets: below the hero -->
                 <p>Will Tomson's new brand and website. Photo: John Campbell.</p>
-                <!-- FEATURE: case-hero-button | Main link after the caption, same size as Tell me about your site on the homepage (.main-link in css/site.css) (laptops: right, on the dark blue). Links to contact.html -->
+                <!-- FEATURE: case-hero-button | Main link after the caption, same size as Tell me about your site on the homepage (.main-link in css/site.css) (laptops: right, on the dark green). Links to contact.html -->
                 <a href="contact.html" class="hl-btn main-link">Ask about your website</a>
               </div>
             </div>
