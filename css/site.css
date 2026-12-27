@@ -426,6 +426,17 @@ html:has(link[rel="canonical"][href$="/contact.html"]) .say-hello-tab {
   .home-hero .home-hero-photo { height: calc(100svh - 5rem - var(--frame)); min-height: 30rem; }
 }
 
+/* Case study heroes (L by Lian, Catriona, Will): the client's website, always shown whole, in a lime outline on a dark blue band.
+   Each page sets --w and --h on .case-hero-frame: the size of the picture file for that screen. */
+.case-hero-band { background: #00063d; }
+.case-hero-space { position: absolute; inset: clamp(1.25rem, 3.2vw, 3rem) 5%; display: grid; place-items: center; container-type: size; }
+.case-hero-frame { position: relative; width: min(100cqw, 100cqh * var(--w) / var(--h)); aspect-ratio: var(--w) / var(--h); }
+.case-hero-link, .case-hero-homepage { display: block; width: 100%; height: 100%; }
+.case-hero-homepage { border: 2px solid #bff47b; }
+.case-hero-link:focus-visible { outline: 3px solid #bff47b; outline-offset: 4px; }
+/* Tablets held upright: a wide picture gets a shorter band, so there is no big empty blue above and below it */
+@media (min-width: 640px) and (max-aspect-ratio: 1/1) { .home-hero .case-hero-band--wide { height: auto; min-height: 0; aspect-ratio: 3/2; } }
+
 /* White space between Home sections (EN + FR). Change --home-gap once to open up or tighten the whole page. */
 :root { --home-gap: clamp(7rem, 12.5vw, 12rem); }
 .home-gap-both { padding-top: var(--home-gap); padding-bottom: var(--home-gap); }
