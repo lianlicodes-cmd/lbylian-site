@@ -475,7 +475,8 @@ Page title: Web Designer for Garden & Landscape Designers | L by Lian
 | FEATURE | `hero-slideshow` | Empty box the hero slideshow script fills with slides. Script: Hero slideshow, near the bottom of this page |
 | FEATURE | `hero-pause` | The word Pause: stops and starts the slideshow. Words: data-pause and data-play here. Works in the Hero slideshow script |
 | FEATURE | `hero-case-studies-button` | Underlined text link ON the hero slideshow, bottom right, View case studies. Size: 16px text on every screen (.photo-link-shade in css/site.css). Position: absolute right-6 bottom-5 (sm:right-8 sm:bottom-8, lg:right-10 lg:bottom-10). Style: .hl-btn in css/site.css |
-| FEATURE | `hero-message` | Stays while the photos change: what Lian offers, then whose website is on screen. Hidden on the logo slide. Names: hero-slide-list in the Hero slideshow script. Style: .hero-message in css/site.css |
+| FEATURE | `hero-message` | Stays while the photos change: what Lian offers, then whose website is on screen. On the logo slide only the link stays (plus the offer on phones). Names: hero-slide-list in the Hero slideshow script. Style: .hero-message in css/site.css |
+| FEATURE | `main-link-hero` | THE main action on this page, bigger and bolder than every other link: goes to the Contact form. Size: .main-link in css/site.css |
 | SECTION | `home-headline` | Big headline band: Your work is already good, subline, where I work |
 | FEATURE | `home-h1` | Main headline. The hidden sr-only words are for Google and screen readers only. Font: .font-headline and .poster |
 | FEATURE | `home-subline` | I make it easier to see plus the short intro. Fades in on scroll (Subline fade-in script at the bottom) |
@@ -508,9 +509,9 @@ Page title: Web Designer for Garden & Landscape Designers | L by Lian
 | SECTION | `how-i-work` | How I work: video of Lian plus three numbered steps |
 | FEATURE | `lian-working-video` | Looping video of Lian at her desk. File assets/lian-working-reel.mp4. Loads only when scrolled into view (Reel loop script at the bottom) |
 | FEATURE | `how-i-work-steps` | Three steps 01, 02, 03. Edit the words inside each article |
-| SECTION | `mini-contact` | Ready to make the site work harder? box with one Share your website button and the email address |
-| FEATURE | `mini-contact-email-button` | Underlined text link, Share your website, the only button in this box: opens an email to hello@lbylian.com with the subject My website. Size comes from .hl-btn in css/site.css |
-| FEATURE | `mini-contact-email-address` | Email address written out under the button, for computers with no mail app |
+| SECTION | `mini-contact` | Ready to make the site work harder? box with the main link and the email address |
+| FEATURE | `main-link-closing` | The main action again, same words as at the top: goes to the Contact form. Size: .main-link in css/site.css |
+| FEATURE | `mini-contact-email-address` | Email address under the main link, for people who prefer email |
 | SECTION | `clients-belt` | Who I have worked with: moving strip of client names (.clients-band, .clients-belt, .client-pill in css/site.css). |
 | FEATURE | `client-pills` | One pill per client name. The list is written TWICE so the loop has no gap: change both lists |
 | FEATURE | `back-to-top` | The word Top in a lime circle bottom right, appears after scrolling. Script: Back to top, at the bottom of this page |

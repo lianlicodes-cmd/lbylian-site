@@ -933,7 +933,7 @@
           <!-- SECTION: home-hero | Big slideshow at the top with the View case studies link | Laptops and desktops: fills the screen inside the lime line (.home-hero-photo in css/site.css). Phone: same shape as a phone screenshot. Tablet: sm:h-[70svh] md:h-[76svh] -->
           <section class="home-hero mb-0">
             <div
-              class="relative isolate w-full aspect-[527/770] max-h-[calc(100svh-14.5rem)] sm:aspect-auto sm:max-h-none sm:h-[70svh] md:h-[76svh] lg:h-[78svh] home-hero-photo overflow-hidden"
+              class="relative isolate w-full aspect-[527/770] max-h-[calc(100svh-17rem)] min-h-[21.5rem] sm:min-h-0 sm:aspect-auto sm:max-h-none sm:h-[70svh] md:h-[76svh] lg:h-[78svh] home-hero-photo overflow-hidden"
             >
               <!-- FEATURE: hero-dot-grid | Faint dotted background behind the hero while the image loads (.dot-grid in the page style block) -->
               <div class="absolute inset-0 dot-grid z-0"></div>
@@ -952,7 +952,7 @@
                   <span class="hero-opening__line" aria-hidden="true"></span>
                   <img src="/assets/lian-drawing-360.webp" alt="" width="360" height="360" loading="eager" decoding="async" fetchpriority="high" />
                 </div>
-                <p class="hero-opening__words"><strong>Fresh, Artful, Authentic.</strong> Websites for garden &amp; landscape designers</p>
+                <p class="hero-opening__words"><strong>Fresh, Artful, Authentic.</strong> <span class="hero-opening__offer">Websites for garden &amp; landscape designers</span></p>
               </div>
 
               <!-- FEATURE: hero-slideshow | Empty box the hero slideshow script fills with slides. Script: Hero slideshow, near the bottom of this page -->
@@ -972,9 +972,11 @@
                 </a>
               </div>
             </div>
-            <!-- FEATURE: hero-message | Stays while the photos change: what Lian offers, then whose website is on screen. On the photo on tablets and laptops, just under it on phones. Hidden on the logo slide, which says the offer itself. Offer: change it here. Names: hero-slide-list in the Hero slideshow script. Style: .hero-message in css/site.css -->
+            <!-- FEATURE: hero-message | Stays while the photos change: what Lian offers, then whose website is on screen. On the photo on tablets and laptops, just under it on phones. On the logo slide only the link stays (plus the offer on phones), because the slide says the rest. Offer: change it here. Names: hero-slide-list in the Hero slideshow script. Style: .hero-message in css/site.css -->
             <div id="heroMessage" class="hero-message is-on-logo">
               <p class="hero-message__offer">Websites for garden &amp; landscape designers</p>
+              <!-- FEATURE: main-link-hero | THE main action on this page, bigger and bolder than every other link: goes to the Contact form. The same words are used in the before and after section and the last box. Size: .main-link in css/site.css -->
+              <a href="contact.html" class="hl-btn main-link hero-message__link">Tell me about your site</a>
               <p class="hero-message__site"><span class="font-semibold"><span class="hero-message__on">On screen: </span><span id="heroCaptionName"></span></span> <span id="heroCaptionLine" class="block"></span></p>
             </div>
           </section>
@@ -1122,7 +1124,7 @@
                   That&rsquo;s what I bring to your site.
                 </p>
                 <!-- FEATURE: before-after-button | Underlined text link under the before/after text, goes to contact.html -->
-                <a href="contact.html" class="hl-btn lime-button mt-8 font-display">Tell me about your site</a>
+                <a href="contact.html" class="hl-btn main-link mt-8 font-display">Tell me about your site</a>
                 </div>
               </div>
             </div>
@@ -1435,7 +1437,7 @@
           </section>
 
           <!-- MINI CONTACT CTA -->
-          <!-- SECTION: mini-contact | Ready to make the site work harder? box with one Share your website button and the email address -->
+          <!-- SECTION: mini-contact | Ready to make the site work harder? box with the main link and the email address -->
           <section class="home-gap-both">
             <div class="edge-x">
               <div class="wrap mx-auto">
@@ -1460,15 +1462,10 @@
                   <div
                     class="flex flex-col items-start md:items-end gap-3 w-full md:w-auto md:shrink-0"
                   >
-                    <!-- FEATURE: mini-contact-email-button | Underlined text link, Share your website, the only button in this box: opens an email to hello@lbylian.com with the subject My website. Size comes from .hl-btn in css/site.css -->
-                    <a
-                      href="mailto:hello@lbylian.com?subject=My%20website"
-                      class="hl-btn inline-flex items-center justify-center px-6 sm:px-7 r3 bg-brand-sulu text-brand-black text-center leading-tight font-display shadow-sm hover:bg-brand-sulu/90"
-                    >
-                      Share your website
-                    </a>
+                    <!-- FEATURE: main-link-closing | The main action again, same words as at the top: goes to the Contact form. Size: .main-link in css/site.css -->
+                    <a href="contact.html" class="hl-btn main-link font-display">Tell me about your site</a>
 
-                    <!-- FEATURE: mini-contact-email-address | Email address written out under the button, for computers with no mail app -->
+                    <!-- FEATURE: mini-contact-email-address | Email address under the main link, for people who prefer email -->
                     <p class="text-base md:text-sm text-brand-gray md:text-right">
                       <a href="mailto:hello@lbylian.com" class="text-brand-black underline underline-offset-4">hello@lbylian.com</a><br />
                       I reply within one working day.

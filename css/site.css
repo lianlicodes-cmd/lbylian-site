@@ -889,9 +889,19 @@ input::placeholder, textarea::placeholder { color: #00063d !important; opacity: 
 /* Home hero message (hero-message in index.html and index-fr.html): what Lian offers, and whose website is on screen.
    Phones: dark blue words under the photo. Tablets and laptops: white words on the photo, bottom left. */
 .home-hero { position: relative; }
-.hero-message { padding: 1rem 1.5rem 0; min-height: 10.5rem; color: #00063d; font-size: 16px; line-height: 1.4; }
-.hero-message.is-on-logo { visibility: hidden; }
-.hero-message__offer { font-size: 1.25rem; font-weight: 600; line-height: 1.25; margin-bottom: 0.6rem; text-wrap: balance; }
+.hl-btn.main-link { /* the ONE main action on Home: bigger and bolder than every other link (Lian, 27 Dec 2026) */
+  font-size: 1.25rem !important;
+  font-weight: 700 !important;
+  text-decoration-thickness: 3px !important;
+  white-space: nowrap;
+}
+.hl-btn.main-link:hover { text-decoration-thickness: 5px !important; }
+@media (min-width: 1024px) { .hl-btn.main-link { font-size: 1.5rem !important; } }
+.hero-message { display: flex; flex-direction: column; align-items: flex-start; padding: 1rem 1.5rem 0; min-height: 13rem; color: #00063d; font-size: 16px; line-height: 1.4; }
+.hero-message.is-on-logo .hero-message__site { visibility: hidden; }
+@media (max-width: 639px) { .hero-opening__offer { display: none; } } /* phones: the offer is always right under the photo */
+.hero-message__offer { font-size: 1.25rem; font-weight: 600; line-height: 1.25; margin-bottom: 0.25rem; text-wrap: balance; }
+.hero-message__link { margin-bottom: 0.25rem; }
 .hero-message__on { display: none; } /* phones: the words sit right under the photo, so the name is enough */
 @media (min-width: 640px) {
   .home-hero { overflow: clip; }
@@ -906,7 +916,10 @@ input::placeholder, textarea::placeholder { color: #00063d !important; opacity: 
     content: ""; position: absolute; z-index: -1; inset: -4rem -7rem -5rem -8rem;
     background: radial-gradient(ellipse closest-side, rgba(1, 1, 1, 0.62) 0%, rgba(1, 1, 1, 0.55) 55%, rgba(1, 1, 1, 0) 100%);
   }
+  .hero-message.is-on-logo .hero-message__offer { visibility: hidden; }
+  .hero-message.is-on-logo::before { display: none; }
   .hero-message__site { font-weight: 500; }
+  .hero-message__link { order: 3; margin: 0.6rem 0 0; pointer-events: auto; color: #fff !important; text-decoration-color: #bff47b !important; }
 }
 @media (min-width: 1024px) {
   .hero-message { left: 2.5rem; bottom: 2.5rem; }
