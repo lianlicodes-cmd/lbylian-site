@@ -48,5 +48,8 @@
   window.addEventListener("resize", queue);
   window.addEventListener("load", queue);
   document.addEventListener("click", () => setTimeout(queue, 350));
+  /* Website check page: look again when a message or the results appear. */
+  const checkStatus = document.getElementById("check-status");
+  if (checkStatus) new MutationObserver(queue).observe(checkStatus, { childList: true });
   queue();
 })();
