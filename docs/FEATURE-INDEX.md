@@ -23,7 +23,7 @@ Kinds of label:
 | FEATURE | `footer-instagram-icon` | Instagram link, in words |
 | FEATURE | `footer-linkedin-icon` | LinkedIn link, in words |
 | FEATURE | `footer-legal` | Copyright line (the year is filled in by script), Privacy Policy and Terms links, credit line |
-| FEATURE | `say-hello-tab` | "Say hello" side tab with Lian drawing: fades out on phones and tablets while words are under it (js/say-hello.js), hidden on the Contact page (css/site.css .say-hello-tab) |
+| FEATURE | `say-hello-tab` | "Say hello" side tab with Lian drawing: fades out while words or pictures are under it, then comes back (js/say-hello.js), hidden on the Contact page (css/site.css .say-hello-tab) |
 
 ### partials/header-en-switch.html
 
@@ -745,7 +745,7 @@ Page title: Will Tomson · Garden &amp; Landscape Designer Website
 | FEATURE | `footer-instagram-icon` | Instagram link, in words |
 | FEATURE | `footer-linkedin-icon` | LinkedIn link, in words |
 | FEATURE | `footer-legal` | Copyright line (the year is filled in by script), Privacy Policy and Terms links, credit line |
-| FEATURE | `say-hello-tab` | "Say hello" side tab with Lian drawing: fades out on phones and tablets while words are under it (js/say-hello.js), hidden on the Contact page (css/site.css .say-hello-tab) |
+| FEATURE | `say-hello-tab` | "Say hello" side tab with Lian drawing: fades out while words or pictures are under it, then comes back (js/say-hello.js), hidden on the Contact page (css/site.css .say-hello-tab) |
 | FEATURE | `back-to-top` | The word Top in a lime circle bottom right, appears after scrolling. Script: js/back-to-top.js or the Back to top script below |
 | SCRIPT | `menu-and-helpers` | Footer year, mobile menu, dropdowns, back to top |
 | SCRIPT | `stepper` | Shows the sticky step bar when the page steps scroll away and highlights the current step |

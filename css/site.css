@@ -401,7 +401,7 @@ html { background-color: #f1f2ec; }
   background: #050b55;
   padding-right: 0.8rem;
 }
-/* Words are underneath: step out of the way (js/say-hello.js) */
+/* Words or pictures are underneath: step out of the way (js/say-hello.js) */
 .say-hello-tab.is-tucked:not(:focus-visible) {
   opacity: 0;
   pointer-events: none;
