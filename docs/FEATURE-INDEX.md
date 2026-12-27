@@ -713,7 +713,7 @@ Page title: Will Tomson · Garden &amp; Landscape Designer Website
 | FEATURE | `case-hero-button` | Underlined text link ON the hero photo, bottom right. Same place and size (16px) as View case studies on the homepage (.photo-link-shade in css/site.css). Links to contact.html |
 | FEATURE | `case-hero-credit` | Photo credit under the hero |
 | SECTION | `case-title` | Headline and intro |
-| FEATURE | `case-h1` | Main headline: How Will Tomson's website caught up with his gardens |
+| FEATURE | `case-h1` | Main headline: A new home for Will Tomson's wildlife gardens |
 | SECTION | `project-summary` | Project Summary box, same style as the L by Lian case study |
 | SECTION | `page-stepper` | Numbered steps 1 to 5 under the summary. When it scrolls off screen the sticky step bar appears in the header |
 | SECTION | `step-1-problem` | 1. The Problem, with two old website screenshots |
