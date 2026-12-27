@@ -201,8 +201,8 @@ Page title: L by Lian Case Study · Garden &amp; Landscape Designer Websites
 | FEATURE | `case-mobile-services-list` | Services list in the mobile menu |
 | FEATURE | `menu-overlay` | Dark see-through layer behind the open mobile menu. Tap it to close the menu |
 | SECTION | `main-content` | Everything between the header and the footer |
-| SECTION | `case-hero` | The L by Lian website, full width, same size as the homepage hero (.home-hero-photo in css/site.css). The real menu sits right above, so the pictures leave the menu out |
-| FEATURE | `case-hero-image` | Hero picture: phone, tablet, wide desktop, then laptop. Swap with NEW file names in assets/ |
+| SECTION | `case-hero` | Lian's real homepage on a dark blue band, full width, same size as the homepage hero (.home-hero-photo in css/site.css) |
+| FEATURE | `case-hero-image` | Picture of the homepage: phone, tablet, then laptop. Always shown whole. Style: .case-hero-homepage in this page's style block. Swap with NEW file names in assets/ |
 | FEATURE | `case-hero-credit` | Photo credit under the hero |
 | SECTION | `case-title` | Green arrow and headline |
 | FEATURE | `green-arrow-case-study` | Big lime triangle beside the headline, same as the homepage green arrow. Desktop and tablet only |
