@@ -716,9 +716,8 @@ Page title: Will Tomson · Garden &amp; Landscape Designer Website
 | FEATURE | `case-h1` | Main headline: How did Will Tomson's website grow to match his gardens? |
 | SECTION | `project-summary` | Project Summary box, same style as the L by Lian case study |
 | SECTION | `page-stepper` | Numbered steps 1 to 5 under the summary. When it scrolls off screen the sticky step bar appears in the header |
-| SECTION | `step-1-problem` | 1. The Problem, with all four old pages in frames that scroll |
+| SECTION | `step-1-problem` | 1. The Problem, with three old pages in frames that scroll |
 | FEATURE | `problem-old-home-page` | Whole old Home page in a frame that scrolls |
-| FEATURE | `problem-old-gallery-page` | Whole old Gallery page in a frame that scrolls |
 | FEATURE | `problem-old-services-page` | Whole old Services page in a frame that scrolls |
 | FEATURE | `problem-old-about-page` | Whole old About page in a frame that scrolls |
 | SECTION | `step-2-brand` | 2. The Brand: leaf print video, the pond from above, logo versions and quote |

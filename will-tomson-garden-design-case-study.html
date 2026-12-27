@@ -503,6 +503,8 @@
       .page-scroll img { display: block; width: 100%; height: auto; border-radius: 0; }
       .page-scroll:focus-visible { outline: 2px solid #00063d; outline-offset: 3px; }
       .page-pair--old .page-scroll { height: 26rem; }
+      @media (min-width: 768px) { .page-pair--old { grid-template-columns: 1fr; } }
+      @media (min-width: 1024px) { .page-pair--old { grid-template-columns: repeat(3, 1fr); gap: 2rem; } }
       .page-scroll-hint { margin: 1rem 0 0; }
       .page-scroll-hint + .page-pair { margin-top: 0; }
       @media (max-width: 767px) { .page-scroll { height: 26rem; } }
@@ -1208,7 +1210,7 @@
             </div>
           </section>
 
-          <!-- SECTION: step-1-problem | 1. The Problem, with all four old pages in frames that scroll -->
+          <!-- SECTION: step-1-problem | 1. The Problem, with three old pages in frames that scroll -->
           <section class="edge-x scroll-mt-24" id="problem">
             <div class="wrap mx-auto spread case-box">
               <div>
@@ -1225,14 +1227,6 @@
                     <img src="assets/will-old-home-full-page-1092w.webp" width="1092" height="2234" alt="Will's old homepage from top to bottom: the words Gardens for Nature over a garden photo, a short introduction and two garden photos (screenshot)" loading="lazy" decoding="async" />
                   </div>
                   <figcaption class="figcap-bleed">His name in plain letters at the top.</figcaption>
-                </figure>
-                <figure>
-                  <!-- FEATURE: problem-old-gallery-page | Whole old Gallery page in a frame that scrolls -->
-                  <p class="page-label">Before: Gallery</p>
-                  <div class="page-scroll" tabindex="0" role="region" aria-label="Old gallery page, scroll to see all of it">
-                    <img src="assets/will-old-gallery-full-page-1092w.webp" width="1092" height="5401" alt="Will's old gallery page from top to bottom: nine garden photos in one column, with no names or stories (screenshot)" loading="lazy" decoding="async" />
-                  </div>
-                  <figcaption class="figcap-bleed">One long column of gardens, with no names.</figcaption>
                 </figure>
                 <figure>
                   <!-- FEATURE: problem-old-services-page | Whole old Services page in a frame that scrolls -->
