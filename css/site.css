@@ -478,11 +478,11 @@ html:has(link[rel="canonical"][href$="/contact.html"]) .say-hello-tab {
   position: absolute;
   left: 0;
   right: 0;
-  bottom: 12px;
-  width: calc(100% - 24px);
-  margin: 0 12px;
+  top: calc(50% - 1px); /* round handle sits halfway down the picture (Lian, 27 Dec 2026) */
+  width: calc(100% + 26px); /* half a handle over each edge, so the handle stays on the dividing line */
+  margin: 0 -13px;
   height: 2px;
-  background: rgba(0, 0, 0, 0.25);
+  background: transparent; /* no line across the middle of the picture */
   outline: none;
 }
 .retouch-range::-webkit-slider-thumb {
