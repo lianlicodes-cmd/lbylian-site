@@ -9,6 +9,10 @@
   var FORM_KEY = "cbb6855a-21db-44d5-b59e-a0be38dbfcb7";
   var FORM_ENDPOINT = "https://api.web3forms.com/submit";
   var TIMEOUT_MS = 60000;
+  /* FEATURE: check-slow-note | Most checks finish inside 30 seconds. Past that,
+     this line replaces "Having a look..." so the wait is honest. */
+  var SLOW_AFTER_S = 30;
+  var SLOW_NOTE = "Still looking. Some websites take up to a minute.";
 
   var W = window.WebsiteCheck;
   var form = document.getElementById("check-form");
@@ -30,6 +34,7 @@
     ticker = setInterval(function () {
       var n = Math.floor((Date.now() - start) / 1000);
       button.textContent = "Looking\u2026 " + n + (n === 1 ? " second" : " seconds");
+      if (n >= SLOW_AFTER_S && status.textContent !== SLOW_NOTE) status.textContent = SLOW_NOTE;
     }, 1000);
   }
   function stopTimer() {
