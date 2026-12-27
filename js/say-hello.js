@@ -1,12 +1,13 @@
-/* "Say hello" tab on phones and tablets: fades out while words, links or form
-   boxes are underneath it, and comes back over photos and empty space, so it
-   never covers anything a visitor is reading. Loaded by the shared footer. */
+/* "Say hello" tab, every screen size: fades out while words, pictures, videos,
+   links or form boxes are underneath it, and comes back over empty space, so
+   it never covers anything a visitor is looking at. Loaded by the shared footer. */
 (function () {
   const tab = document.querySelector(".say-hello-tab");
   if (!tab) return;
-  const small = window.matchMedia("(max-width: 1023px)");
   const things = "main *, footer *";
   const moving = ".clients-belt, .belt-track"; // the moving strips of client names
+  const pictures = /^(IMG|VIDEO|CANVAS|IFRAME|SVG)$/i;
+  const boxes = /^(INPUT|TEXTAREA|SELECT)$/;
   const gap = 6;
   let waiting = false;
 
@@ -17,14 +18,38 @@
     r.bottom > t.top - gap &&
     r.top < t.bottom + gap;
 
+  /* The part of a picture you can really see: carousels and frames cut the rest off */
+  function visiblePart(el) {
+    const r = el.getBoundingClientRect();
+    const seen = { left: r.left, right: r.right, top: r.top, bottom: r.bottom };
+    for (let p = el.parentElement; p && p !== document.body; p = p.parentElement) {
+      const style = getComputedStyle(p);
+      const box = p.getBoundingClientRect();
+      if (style.overflowX !== "visible") {
+        seen.left = Math.max(seen.left, box.left);
+        seen.right = Math.min(seen.right, box.right);
+      }
+      if (style.overflowY !== "visible") {
+        seen.top = Math.max(seen.top, box.top);
+        seen.bottom = Math.min(seen.bottom, box.bottom);
+      }
+    }
+    seen.width = seen.right - seen.left;
+    return seen;
+  }
+  const isShown = (el) =>
+    !el.checkVisibility || el.checkVisibility({ opacityProperty: true, visibilityProperty: true });
+
   function covered() {
     const t = tab.getBoundingClientRect();
     const range = document.createRange();
     for (const el of document.querySelectorAll(moving))
       if (overlaps(el.getBoundingClientRect(), t)) return true;
     for (const el of document.querySelectorAll(things)) {
+      if (tab.contains(el)) continue; // the tab's own words and drawing
       if (!overlaps(el.getBoundingClientRect(), t)) continue;
-      if (/^(INPUT|TEXTAREA)$/.test(el.tagName)) return true;
+      if (boxes.test(el.tagName)) return true;
+      if (pictures.test(el.tagName) && isShown(el) && overlaps(visiblePart(el), t)) return true;
       for (const node of el.childNodes) {
         if (node.nodeType !== 3 || !node.data.trim()) continue;
         range.selectNodeContents(node);
@@ -36,7 +61,7 @@
 
   function update() {
     waiting = false;
-    tab.classList.toggle("is-tucked", small.matches && covered());
+    tab.classList.toggle("is-tucked", covered());
   }
   function queue() {
     if (waiting) return;
@@ -44,12 +69,11 @@
     requestAnimationFrame(update);
   }
 
-  window.addEventListener("scroll", queue, { passive: true });
+  window.addEventListener("scroll", queue, { passive: true, capture: true });
   window.addEventListener("resize", queue);
   window.addEventListener("load", queue);
   document.addEventListener("click", () => setTimeout(queue, 350));
-  /* Website check page: look again when a message or the results appear. */
-  const checkStatus = document.getElementById("check-status");
-  if (checkStatus) new MutationObserver(queue).observe(checkStatus, { childList: true });
+  /* Slideshows, moving quotes and late results change the page without a scroll: look again now and then. */
+  setInterval(() => { if (!document.hidden) queue(); }, 500);
   queue();
 })();

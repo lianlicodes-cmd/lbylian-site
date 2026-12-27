@@ -472,6 +472,7 @@
       .before-after-pair { margin-top: 2rem; }
       #immersive figure.mt-5 { margin-top: 2rem; }
       .step-link { min-width: 44px; min-height: 44px; }
+
 </style>
     <!-- Site styles, built once from tailwind.config.js (replaces the Tailwind CDN) -->
     <!-- META: tailwind-css | css/styles.css is BUILT from tailwind.config.js. Never edit by hand, rebuild it (docs/SITE-GUIDE.md) -->
@@ -992,32 +993,36 @@
 
         <!-- SECTION: main-content | Everything between the header and the footer -->
         <main id="main">
-          <!-- SECTION: case-hero | Catriona's real website, full width, same pictures and size as her slide on the homepage (.home-hero-photo in css/site.css) -->
+          <!-- SECTION: case-hero | Catriona's real website, shown whole on a dark blue band, same as the L by Lian case study (.case-hero-* in css/site.css) -->
           <section class="home-hero hero-bleed">
-            <figure class="relative isolate w-full aspect-[527/770] max-h-[85svh] sm:aspect-auto sm:max-h-none sm:h-[70svh] md:h-[76svh] lg:h-[78svh] home-hero-photo overflow-hidden">
-              <!-- FEATURE: case-hero-image | Hero picture: wide desktop, phone, then all other screens. Swap with NEW file names in assets/ -->
+            <figure class="relative isolate w-full aspect-[527/770] max-h-[85svh] sm:aspect-auto sm:max-h-none sm:h-[70svh] md:h-[76svh] lg:h-[78svh] home-hero-photo case-hero-band overflow-hidden">
+              <!-- FEATURE: case-hero-image | Hero picture: phone, tablet, then laptop, in the same shapes as the L by Lian hero. Swap with NEW file names in assets/ -->
+              <div class="case-hero-space">
+              <div class="case-hero-frame">
               <picture>
-                <source media="(min-width: 1024px) and (min-aspect-ratio: 17/10)" srcset="assets/home-hero-catriona-website-1920w.webp" />
-                <source media="(max-width: 639px)" srcset="assets/home-hero-catriona-website-phone.webp" />
+                <source media="(max-width: 639px)" srcset="assets/case-study-hero-catriona-phone.webp" width="335" height="655" />
+                <source media="(max-width: 1023px)" srcset="assets/case-study-hero-catriona-tablet.webp" width="771" height="858" />
                 <img
                   id="gg-image"
-                  src="assets/home-hero-catriona-website-as-is.webp"
+                  src="assets/case-study-hero-catriona-laptop.webp"
                   alt="Catriona Rowbotham Garden Design's website: her name in white over one of her gardens."
-                  width="1392" height="858"
-                  class="hero-site-catriona absolute inset-0 w-full h-full object-cover"
+                  width="1314" height="858"
+                  class="case-hero-homepage"
                   fetchpriority="high"
                   loading="eager"
                   decoding="async"
                 />
               </picture>
-              <!-- FEATURE: case-hero-button | Underlined text link ON the hero photo, bottom right. Same place and size (16px) as View case studies on the homepage (.photo-link-shade in css/site.css). Links to contact.html -->
-              <div class="photo-link-shade photo-link-shade--strong absolute right-6 bottom-5 sm:right-8 sm:bottom-8 lg:right-10 lg:bottom-10 z-10">
-                <a href="contact.html" class="hl-btn hl-btn-lg inline-flex items-center justify-center px-8 r3 text-brand-black leading-none whitespace-nowrap font-display active:translate-y-[1px] focus:outline-none transition">Ask about your website</a>
+              </div>
               </div>
             </figure>
-            <!-- FEATURE: case-hero-credit | Photo credit under the hero -->
             <div class="edge-x">
-              <p class="wrap mx-auto pt-4 text-base leading-snug text-brand-black">Her Squarespace website, refreshed. Photo: Lian Li.</p>
+              <div class="wrap mx-auto pt-4 flex flex-wrap items-start justify-between gap-x-8 gap-y-3">
+                <!-- FEATURE: case-hero-credit | Photo credit under the hero -->
+                <p class="text-base leading-snug text-brand-black">Her Squarespace website, refreshed. Photo: Lian Li.</p>
+                <!-- FEATURE: case-hero-button | Underlined text link under the hero, on the right. Links to contact.html -->
+                <a href="contact.html" class="hl-btn whitespace-nowrap">Ask about your website</a>
+              </div>
             </div>
           </section>
 
@@ -1831,7 +1836,7 @@
             </div>
           </div>
         </footer>
-        <!-- FEATURE: say-hello-tab | "Say hello" side tab with Lian drawing: fades out on phones and tablets while words are under it (js/say-hello.js), hidden on the Contact page (css/site.css .say-hello-tab) -->
+        <!-- FEATURE: say-hello-tab | "Say hello" side tab with Lian drawing: fades out while words or pictures are under it, then comes back (js/say-hello.js), hidden on the Contact page (css/site.css .say-hello-tab) -->
         <a href="contact.html" class="say-hello-tab"><img src="/assets/lian-drawing-96.webp" alt="" width="34" height="34" loading="lazy" decoding="async" class="say-hello-tab__img" /><span>Say hello</span></a>
         <script src="/js/say-hello.js" defer></script>
         <!-- FOOTER:END -->

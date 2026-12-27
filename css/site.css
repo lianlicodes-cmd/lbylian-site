@@ -401,7 +401,7 @@ html { background-color: #f1f2ec; }
   background: #050b55;
   padding-right: 0.8rem;
 }
-/* Words are underneath: step out of the way (js/say-hello.js) */
+/* Words or pictures are underneath: step out of the way (js/say-hello.js) */
 .say-hello-tab.is-tucked:not(:focus-visible) {
   opacity: 0;
   pointer-events: none;
@@ -425,6 +425,17 @@ html:has(link[rel="canonical"][href$="/contact.html"]) .say-hello-tab {
 @media (min-width: 1024px) and (orientation: landscape) {
   .home-hero .home-hero-photo { height: calc(100svh - 5rem - var(--frame)); min-height: 30rem; }
 }
+
+/* Case study heroes (L by Lian, Catriona, Will): the client's website, always shown whole, in a lime outline on a dark blue band.
+   --w and --h set the frame's shape (phone, tablet, laptop). It is the same on every case study, so every hero picture must be made in these shapes. */
+.case-hero-band { background: #00063d; }
+.case-hero-space { position: absolute; inset: clamp(1.25rem, 3.2vw, 3rem) 5%; display: grid; place-items: center; container-type: size; }
+.case-hero-frame { --w: 858; --h: 1678; position: relative; width: min(100cqw, 100cqh * var(--w) / var(--h)); aspect-ratio: var(--w) / var(--h); }
+@media (min-width: 640px) { .case-hero-frame { --w: 1382; --h: 1537; } }
+@media (min-width: 1024px) { .case-hero-frame { --w: 2344; --h: 1530; } }
+.case-hero-link, .case-hero-homepage { display: block; width: 100%; height: 100%; object-fit: cover; }
+.case-hero-homepage { border: 2px solid #bff47b; }
+.case-hero-link:focus-visible { outline: 3px solid #bff47b; outline-offset: 4px; }
 
 /* White space between Home sections (EN + FR). Change --home-gap once to open up or tighten the whole page. */
 :root { --home-gap: clamp(7rem, 12.5vw, 12rem); }
