@@ -276,10 +276,10 @@
       
       /* Hero: the homepage picture sits on a dark blue band and is always shown whole */
       .case-hero-band { background: #00063d; }
-      .case-hero-band picture { position: absolute; inset: clamp(1.25rem, 3.2vw, 3rem) 5%; display: flex; align-items: center; justify-content: center; }
+      .case-hero-link { position: absolute; inset: clamp(1.25rem, 3.2vw, 3rem) 5%; display: flex; align-items: center; justify-content: center; }
+      .case-hero-link picture { display: contents; }
+      .case-hero-link:focus-visible { outline: 3px solid #bff47b; outline-offset: 6px; }
       .case-hero-homepage { width: auto; height: auto; max-width: 100%; max-height: 100%; border: 2px solid #bff47b; }
-      .case-hero-caption { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-start; gap: .75rem 2rem; }
-      .case-hero-caption .hl-btn { color: #00063d !important; text-decoration-color: #00063d !important; text-shadow: none !important; }
 
       /* Site map and style guide in step 2 */
       .site-map h3, .style-board h3 { font-size: 1.0625rem; font-weight: 600; line-height: 1.4; }
@@ -901,30 +901,30 @@
           <!-- SECTION: case-hero | Lian's own homepage on a dark blue band that runs edge to edge, same size as the homepage hero (.home-hero-photo in css/site.css) -->
           <section class="home-hero hero-bleed">
             <figure class="relative isolate w-full aspect-[527/770] max-h-[85svh] sm:aspect-auto sm:max-h-none sm:h-[70svh] md:h-[76svh] lg:h-[78svh] home-hero-photo case-hero-band overflow-hidden">
-              <!-- FEATURE: case-hero-image | Picture of the homepage: phone, tablet, then laptop. Always shown whole. Style: .case-hero-homepage in this page's style block. Swap with NEW file names in assets/ -->
+              <!-- FEATURE: case-hero-image | Picture of the homepage (Will's slide): phone, tablet, then laptop. Always shown whole. The whole picture is a link to all case studies, because View case studies is part of the picture. Style: .case-hero-homepage in this page's style block. Swap with NEW file names in assets/ -->
+              <a href="web-design-case-studies.html" class="case-hero-link">
               <picture>
-                <source media="(max-width: 639px)" srcset="assets/l-by-lian-own-homepage-hero-phone.webp" width="858" height="1657" />
-                <source media="(max-width: 1023px)" srcset="assets/l-by-lian-own-homepage-hero-tablet.webp" width="1306" height="1403" />
+                <source media="(max-width: 639px)" srcset="assets/l-by-lian-home-pond-hero-phone.webp" width="858" height="1626" />
+                <source media="(max-width: 1023px)" srcset="assets/l-by-lian-home-pond-hero-tablet.webp" width="1382" height="1692" />
                 <img
-                  src="assets/l-by-lian-own-homepage-hero-laptop.webp"
-                  alt="The L by Lian homepage: the logo and Lian’s ink self-portrait on dark blue, with the headline Your work is already good underneath."
-                  width="2160" height="1401"
+                  src="assets/l-by-lian-home-pond-hero-laptop.webp"
+                  alt="The L by Lian homepage, showing the website made for garden designer Will Tomson: a swimming pond among wildflowers. Opens all case studies."
+                  width="2336" height="1540"
                   class="case-hero-homepage"
                   fetchpriority="high"
                   loading="eager"
                   decoding="async"
                 />
               </picture>
+              </a>
             </figure>
             <div class="edge-x">
-              <div class="case-hero-caption wrap mx-auto pt-4">
+              <div class="wrap mx-auto pt-4">
                 <!-- FEATURE: case-hero-credit | Whose website is in the picture: name and one line -->
                 <p class="text-base leading-snug text-brand-black">
                   <span class="block font-semibold">L by Lian, web designer</span>
-                  <span class="block mt-1">The studio’s own website, designed and built from scratch.</span>
+                  <span class="block mt-1">The studio’s own homepage, showing a client’s website. Photo: John Campbell.</span>
                 </p>
-                <!-- FEATURE: case-hero-button | Underlined text link beside the caption. Goes to all case studies -->
-                <a href="web-design-case-studies.html" class="hl-btn hl-btn-lg text-brand-black whitespace-nowrap font-display">View case studies</a>
               </div>
             </div>
           </section>
