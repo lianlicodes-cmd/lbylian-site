@@ -450,7 +450,6 @@ html:has(link[rel="canonical"][href$="/contact.html"]) .say-hello-tab {
     position: relative; z-index: 1; box-sizing: border-box; padding: 0 0 calc(var(--under) - var(--strip)); width: var(--pic); margin: calc(var(--under) * -1) auto 0;
   }
   .home-hero .case-hero-words__row { max-width: none; height: var(--strip); padding: 0; display: flex; flex-wrap: nowrap; align-items: baseline; justify-content: space-between; gap: 2rem; }
-  .home-hero .case-hero-words__row--link { flex-direction: row-reverse; }
   .home-hero .case-hero-words__row p { color: #fff !important; line-height: var(--strip); white-space: nowrap; }
   .home-hero .case-hero-words__row .hl-btn { color: #fff !important; text-decoration-color: #bff47b !important; }
 }
