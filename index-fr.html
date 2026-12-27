@@ -905,12 +905,12 @@
                 >
               </div>
             </div>
-            <!-- FEATURE: hero-message | Stays while the photos change: what Lian offers, then whose website is on screen. On the photo on tablets and laptops, just under it on phones. On the logo slide only the link stays (plus the offer on phones), because the slide says the rest. Offer: change it here. Names: hero-slide-list in the Hero slideshow script. Style: .hero-message in css/site.css -->
+            <!-- FEATURE: hero-message | Stays while the photos change: what Lian offers, then one short line: whose website it is and who took the photo. On the photo on tablets and laptops, just under it on phones. On the logo slide only the link stays (plus the offer on phones), because the slide says the rest. Offer: change it here. Short line: caption in hero-slide-list in the Hero slideshow script. Style: .hero-message in css/site.css -->
             <div id="heroMessage" class="hero-message is-on-logo">
               <p class="hero-message__offer">Sites web pour paysagistes et concepteurs de jardins</p>
               <!-- FEATURE: main-link-hero | THE main action on this page, bigger and bolder than every other link: goes to the Contact form. The same words are used in the before and after section and the last box. Size: .main-link in css/site.css -->
               <a href="contact.html" class="hl-btn main-link hero-message__link">Parlez-moi de votre site</a>
-              <p class="hero-message__site"><span class="font-semibold"><span class="hero-message__on">À l’écran : </span><span id="heroCaptionName"></span></span> <span id="heroCaptionLine" class="block"></span></p>
+              <p id="heroCaption" class="hero-message__site"></p>
             </div>
           </section>
 
@@ -2149,8 +2149,7 @@
                 phoneSrc: "assets/home-hero-catriona-website-no-menu-phone.webp", // her phone site, shown on phones
                 wide: { src: "assets/home-hero-catriona-website-no-menu-1920w.webp", when: "(min-width: 1024px) and (min-aspect-ratio: 17/10)" }, // sharper picture for wide desktop screens
                 cls: "hero-site-catriona",
-                name: "Catriona Rowbotham, conceptrice de jardins",
-                line: "Son site Squarespace, remis à niveau. Photo : Lian Li.",
+                caption: "Site de Catriona Rowbotham. Photo : Lian Li.",
                 fallback: "assets/hero.jpg",
               },
               {
@@ -2160,8 +2159,7 @@
                 phoneSrc: "assets/home-hero-creative-cultivation-website-no-menu-phone.webp", // his phone site, shown on phones
                 wide: { src: "assets/home-hero-creative-cultivation-website-no-menu-1621w.webp", when: "(min-width: 1024px) and (min-aspect-ratio: 19/10)" },
                 cls: "hero-site-will",
-                name: "Will Tomson, Creative Cultivation",
-                line: "Son nouveau site, conçu et créé sur mesure. Photo : John Campbell.",
+                caption: "Site de Will Tomson. Photo : John Campbell.",
                 fallback: "assets/hero.jpg",
               },
             ];
@@ -2230,12 +2228,8 @@
 
               // The words under the hero change with the slide, halfway through the shutter
               const changeWords = () => {
-                const capName = document.getElementById("heroCaptionName");
-                const capLine = document.getElementById("heroCaptionLine");
-                if (capName && capLine) {
-                  capName.textContent = slide.name || "";
-                  capLine.textContent = slide.line || "";
-                }
+                const caption = document.getElementById("heroCaption");
+                if (caption) caption.textContent = slide.caption || "";
                 const message = document.getElementById("heroMessage");
                 if (message) message.classList.toggle("is-on-logo", slide.type === "opening");
                 // The link needs no dark patch behind it on the logo slide
