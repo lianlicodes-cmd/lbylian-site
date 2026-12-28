@@ -427,6 +427,15 @@ html:has(link[rel="canonical"][href$="/contact.html"]) .say-hello-tab {
   background: linear-gradient(to top, rgba(10, 20, 6, 0.75) 0%, rgba(10, 20, 6, 0.55) 32%, rgba(10, 20, 6, 0.22) 68%, rgba(10, 20, 6, 0) 100%);
 }
 
+/* Catriona's slide: the same vignette, only where her bright daytime photo shows (phones and wide desktops, same
+   sizes as phoneSrc and wide in the slide list), so "See what's possible" reads. Her night photo is dark enough already */
+@media (max-width: 639px), (min-width: 1024px) and (min-aspect-ratio: 17/10) {
+  #heroStage figure:has(> .hero-site-catriona)::after {
+    content: ""; position: absolute; inset: auto 0 0; height: 38%; pointer-events: none;
+    background: linear-gradient(to top, rgba(10, 20, 6, 0.75) 0%, rgba(10, 20, 6, 0.55) 32%, rgba(10, 20, 6, 0.22) 68%, rgba(10, 20, 6, 0) 100%);
+  }
+}
+
 /* Home hero on laptops and desktops: fills the screen under the menu bar, inside the lime line.
    The short line (client and photo credit) sits on the photo (.hero-message). */
 @media (min-width: 1024px) and (orientation: landscape) {
