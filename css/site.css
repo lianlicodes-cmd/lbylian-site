@@ -420,11 +420,11 @@ html:has(link[rel="canonical"][href$="/contact.html"]) .say-hello-tab {
 .hero-site-catriona { object-position: 46% 0; }
 .hero-site-will { object-position: 36% 0; }
 @media (max-width: 639px) { .hero-site-catriona, .hero-site-will { object-position: 50% 0; } }
-/* Will's slide: a subtle vignette, even all the way across the bottom of the photo (Lian, 28 Dec 2026), so Pause and
-   the words read without a patch behind them. Dark green from the photo, not grey. Last number of the first colour = strength */
+/* Will's slide: a vignette, even all the way across the bottom of the photo (Lian, 28 Dec 2026), so Pause and
+   the words read without a patch or outline. Dark green from the photo, not grey. Last number of the first colour = strength */
 #heroStage figure:has(> .hero-site-will)::after {
-  content: ""; position: absolute; inset: auto 0 0; height: 34%; pointer-events: none;
-  background: linear-gradient(to top, rgba(10, 20, 6, 0.6) 0%, rgba(10, 20, 6, 0.42) 30%, rgba(10, 20, 6, 0.16) 68%, rgba(10, 20, 6, 0) 100%);
+  content: ""; position: absolute; inset: auto 0 0; height: 38%; pointer-events: none;
+  background: linear-gradient(to top, rgba(10, 20, 6, 0.85) 0%, rgba(10, 20, 6, 0.64) 32%, rgba(10, 20, 6, 0.26) 68%, rgba(10, 20, 6, 0) 100%);
 }
 
 /* Home hero on laptops and desktops: fills the screen under the menu bar, inside the lime line.
@@ -727,10 +727,7 @@ img, video { border-radius: 3px; }
   color: #fff !important;
   text-decoration-color: #bff47b !important;
 }
-/* Words and Pause ON hero photos: NO grey patch behind them (Lian, 28 Dec 2026).
-   A thin dark blue edge hugs the letters instead, so white words still read on pale photos. */
-:root { --letter-edge: 0 0 1px #00063d, 0 0 2px #00063d, 0 0 3px #00063d, 0 1px 4px rgba(0, 6, 61, 0.7); }
-.photo-link-shade .hl-btn { text-shadow: var(--letter-edge); }
+/* Words and Pause ON hero photos: plain white. NO grey patch behind them and NO outline or shadow round the letters (Lian, 28 Dec 2026) */
 
 /* One link size everywhere (Lian, 24 Dec 2026): every text link matches Pause on the
    Home hero. 16px, medium, on every page and screen, English and French.
@@ -853,10 +850,7 @@ button.arrow-btn.word-btn, button.lb-btn.word-btn, button.lb-close.word-btn { co
 .lb-nav { top: auto; bottom: 4px; justify-content: center; gap: 2rem; }
 .lb-nav .lb-btn { margin: 0; }
 
-/* White headings on hero photos: no shading on the photo at all (Lian, 28 Dec 2026), only the
-   thin dark blue letter edge (--letter-edge, above). */
-.hero-text-shade h1,
-.hero-text-shade p { text-shadow: var(--letter-edge); }
+/* White headings on hero photos: no shading, no outline (Lian, 28 Dec 2026) */
 .hero-text-shade p { font-weight: 500; }
 
 /* Very small phones: keep the intro clear of the Say hello tab */
@@ -909,8 +903,6 @@ input::placeholder, textarea::placeholder { color: #00063d !important; opacity: 
 .hero-opening__logo img { flex: none; width: var(--unit); height: var(--unit); border-radius: 999px; }
 .hero-opening__words { font-size: clamp(1.125rem, 1.7vw, 1.625rem); line-height: 1.35; text-wrap: balance; }
 .hero-opening__words strong { display: block; font-size: clamp(1.625rem, 3.2vw, 3.25rem); font-weight: 600; line-height: 1.15; margin-bottom: 0.35em; }
-/* Pause on the logo slide: no letter edge, the slide is dark already */
-.photo-link-shade--home.is-on-logo .hl-btn { text-shadow: none; }
 .hero-opening[hidden] { display: none; }
 
 /* Home hero message (hero-message in index.html and index-fr.html): what Lian offers, then one short line: whose website it is and the photo credit.
@@ -934,7 +926,6 @@ input::placeholder, textarea::placeholder { color: #00063d !important; opacity: 
   .hero-message {
     position: absolute; z-index: 30; left: 2rem; bottom: 2rem; max-width: min(40rem, calc(100% - 22rem));
     padding: 0; min-height: 0; color: #fff; pointer-events: none;
-    text-shadow: var(--letter-edge);
   }
   .hero-message.is-on-logo .hero-message__offer { visibility: hidden; }
   .hero-message__site { font-weight: 500; }
