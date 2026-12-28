@@ -1098,51 +1098,11 @@
           />
 
           <!-- BEFORE / AFTER: a website, not a photo -->
-          <!-- SECTION: before-after | Drag slider comparing Will Tomson old and new home page. Script: js/retouch.js -->
+          <!-- SECTION: before-after | Will Tomson old and new Home page side by side, same layout as step 3 of his case study -->
           <section class="home-gap-both" aria-label="Before and after">
             <div class="edge-x">
-              <div class="wrap mx-auto case-box grid lg:grid-cols-12 gap-y-12 lg:gap-x-12 lg:gap-y-0">
-                <div class="lg:col-span-7 lg:col-start-6 lg:row-start-1 lg:self-start">
-                  <div class="retouch-wrapper retouch-lg retouch-tall" data-retouch>
-                    <!-- FEATURE: before-after-after-image | The AFTER picture (new site) -->
-                    <img
-                      src="assets/will-new-home-page-after.webp"
-                      srcset="assets/will-new-home-page-after-700w.webp 700w, assets/will-new-home-page-after.webp 1500w"
-                      sizes="(min-width: 1024px) 55vw, 100vw"
-                      alt="After: Will Tomson&rsquo;s new home page opens on a wildlife pond seen from above, with his leaf logo and the name Creative Cultivation (screenshot)."
-                      width="1500"
-                      height="1125"
-                      loading="lazy"
-                      decoding="async"
-                    />
-                    <div class="retouch-overlay">
-                      <!-- FEATURE: before-after-before-image | The BEFORE picture (old site), revealed by the slider -->
-                      <img
-                        src="assets/will-old-home-page-before.webp"
-                        srcset="assets/will-old-home-page-before-700w.webp 700w, assets/will-old-home-page-before.webp 1500w"
-                        sizes="(min-width: 1024px) 55vw, 100vw"
-                        alt=""
-                        width="1500"
-                        height="1125"
-                        loading="lazy"
-                        decoding="async"
-                      />
-                    </div>
-                    <span class="retouch-label before">Before</span>
-                    <span class="retouch-label after">After</span>
-                    <!-- FEATURE: before-after-slider | The drag handle (input type range, .retouch-range). Script: js/retouch.js -->
-                    <input
-                      class="retouch-range"
-                      type="range"
-                      min="0"
-                      max="100"
-                      value="50"
-                      aria-label="Reveal before or after"
-                    />
-                  </div>
-                  <p class="mt-2 text-base md:text-sm text-brand-gray">Will Tomson&rsquo;s home page, before and after. New photo: John Campbell.</p>
-                </div>
-                <div class="lg:col-span-5 lg:col-start-1 lg:row-start-1">
+              <div class="wrap mx-auto case-box will-pages">
+                <div>
                 <h3 class="font-display text-2xl md:text-3xl font-semibold tracking-[-0.02em] text-brand-black max-w-2xl">
                   Your work, landing as it should.
                 </h3>
@@ -1163,6 +1123,25 @@
                 <!-- FEATURE: before-after-button | Underlined text link under the before/after text, goes to contact.html -->
                 <a href="contact.html" class="hl-btn main-link mt-8 font-display">Tell me about your site</a>
                 </div>
+              <p class="page-scroll-hint">Scroll inside each page to see all of it.</p>
+              <div class="before-after-pair page-pair">
+                <figure>
+                  <!-- FEATURE: before-after-old-home | Whole old Home page in a frame that scrolls -->
+                  <p class="page-label">Before</p>
+                  <div class="page-scroll" tabindex="0" role="region" aria-label="Old home page, scroll to see all of it">
+                    <img src="assets/will-old-home-full-page-1092w.webp" width="1092" height="2234" alt="Will's old homepage from top to bottom: the words Gardens for Nature over a garden photo, a short introduction and two garden photos (screenshot)" loading="lazy" decoding="async" />
+                  </div>
+                  <figcaption class="figcap-bleed">His name in plain letters at the top.</figcaption>
+                </figure>
+                <figure>
+                  <!-- FEATURE: before-after-new-home | Whole new Home page in a frame that scrolls -->
+                  <p class="page-label">After</p>
+                  <div class="page-scroll" tabindex="0" role="region" aria-label="New home page, scroll to see all of it">
+                    <img src="assets/will-new-home-full-page-1092w.webp" width="1092" height="5367" alt="Will's new homepage from top to bottom: a pond seen from above, his leaf logo, his gardens by name, a drawing of a garden, his portrait and what his clients say (screenshot)" loading="lazy" decoding="async" />
+                  </div>
+                  <figcaption class="figcap-bleed">His leaf logo, his gardens by name and his clients&rsquo; words. Photos: John Campbell, Eva Nemeth, Hanne Hjorth and Will Tomson.</figcaption>
+                </figure>
+              </div>
               </div>
             </div>
           </section>
@@ -2422,10 +2401,9 @@
     </div>
 
 
-    <!-- SCRIPT: shared-js-files | js/website-check-core.js and js/check-box.js run the website check box. js/retouch.js runs the before/after slider -->
+    <!-- SCRIPT: shared-js-files | js/website-check-core.js and js/check-box.js run the website check box. -->
     <script src="js/website-check-core.js" defer></script>
     <script src="js/check-box.js" defer></script>
-      <script src="js/retouch.js" defer></script>
       <!-- SCRIPT: reel-loop | Plays the How I work video only when on screen -->
       <script>
       // Reel loop: loads only when it scrolls into view, pauses when out of view,

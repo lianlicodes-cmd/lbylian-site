@@ -479,7 +479,7 @@ html:has(link[rel="canonical"][href$="/contact.html"]) .say-hello-tab {
 .home-gap-half { padding-top: calc(var(--home-gap) * 0.45); }
 .home-gap-margin { margin-top: var(--home-gap) !important; }
 
-/* Big pale box around a section: Catriona case study, and the before/after slider on Home (EN + FR) */
+/* Big pale box around a section: Catriona case study, and the before/after pages on Home (EN + FR) */
 .case-box {
   padding: 1.75rem;
   background: rgba(255, 255, 255, 0.6);
@@ -491,7 +491,403 @@ html:has(link[rel="canonical"][href$="/contact.html"]) .say-hello-tab {
 }
 
 /* ============================================================
-   BEFORE / AFTER SLIDER (homepage and Catriona case study)
+   BEFORE / AFTER SLIDER (Catriona case study)
+   ============================================================ */
+.retouch-wrapper {
+  position: relative;
+  border-radius: 3px;
+  overflow: hidden;
+  border: 1px solid rgba(0, 6, 61, 0.06);
+  background: #fff;
+  line-height: 0;
+}
+.retouch-lg {
+  aspect-ratio: 16/9;
+  width: 100%;
+}
+.retouch-wrapper img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 0;
+}
+.retouch-overlay {
+  position: absolute;
+  inset: 0 50% 0 0;
+  overflow: hidden;
+  transition: inset 0.05s linear;
+}
+.retouch-range {
+  -webkit-appearance: none;
+  appearance: none;
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: calc(50% - 1px); /* round handle sits halfway down the picture (Lian, 27 Dec 2026) */
+  width: calc(100% + 26px); /* half a handle over each edge, so the handle stays on the dividing line */
+  margin: 0 -13px;
+  height: 2px;
+  background: transparent; /* no line across the middle of the picture */
+  outline: none;
+}
+.retouch-range::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  width: 26px;
+  height: 26px;
+  border-radius: 999px;
+  background: #bff47b;
+  border: 2px solid #00063d; /* dark blue edge, so the lime dot shows on any photo */
+  cursor: ew-resize;
+  transition: transform 0.15s ease;
+}
+.retouch-range::-webkit-slider-thumb:hover {
+  transform: scale(1.08);
+}
+.retouch-range::-moz-range-thumb {
+  width: 26px;
+  height: 26px;
+  border-radius: 999px;
+  background: #bff47b;
+  border: 2px solid #00063d; /* dark blue edge, so the lime dot shows on any photo */
+  cursor: ew-resize;
+}
+.retouch-label {
+  position: absolute;
+  top: 14px;
+  padding: 0.3rem 0.7rem;
+  border-radius: 3px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  line-height: 1.2; /* the wrapper sets 0, which squashed the label */
+  color: #fff;
+  background: #00063d;
+}
+.retouch-label.before {
+  left: 14px;
+}
+.retouch-label.after {
+  right: 14px;
+}
+.retouch-hint {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  bottom: 14px;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: #00063d;
+  color: #fff;
+  font-size: 0.9rem;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  padding: 0.45rem 0.9rem;
+  border-radius: 3px;
+  border: 1px solid rgba(255, 255, 255, 0.6);
+  user-select: none;
+  pointer-events: none;
+}
+.retouch-hint svg {
+  width: 18px;
+  height: 18px;
+  stroke-width: 2.6;
+}
+.retouch-hint.hidden {
+  display: none;
+}
+
+/* ==== Price tags (homepage, Bespoke and Refresh pages) ==== */
+.price-tag-wrap {
+        position: relative;
+        width: 100%;
+        max-width: 20rem;
+        margin-inline: auto;
+      }
+
+.price-tag {
+        transform-origin: 50% 1.4rem;
+        transition: transform 400ms cubic-bezier(0.2, 0.8, 0.2, 1);
+      }
+
+.price-tag {
+        --paper-grain: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.45 0 0 0 0 0.42 0 0 0 0 0.36 0 0 0 0.03 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+        position: relative;
+        z-index: 1;
+        overflow: hidden;
+        border-radius: 3px;
+        padding: 2.25rem 1.75rem 2.25rem;
+        font-variant-numeric: lining-nums;
+        background-color: #fefefc;
+        background-image: var(--paper-grain);
+        /* flat card: one thin line, no shadow (Lian, 22 Dec 2026) */
+        border: 1px solid #dcd8cd;
+      }
+
+@media (min-width: 768px) {
+        .price-tag {
+          padding-bottom: 2.5rem;
+        }
+      }
+
+@media (hover: hover) {
+        .price-tag-wrap:hover .price-tag {
+          transform: translateY(-4px) rotate(-1.2deg);
+        }
+        .price-tag-wrap:nth-child(even):hover .price-tag {
+          transform: translateY(-4px) rotate(1.2deg);
+        }
+      }
+
+.price-tag-wrap:active .price-tag,
+      .price-tag-wrap:focus-within .price-tag {
+        transform: translateY(-4px) rotate(-1.2deg);
+      }
+
+@media (prefers-reduced-motion: reduce) {
+        .price-tag-wrap,
+        .price-tag-wrap:hover,
+        .price-tag-wrap:active .price-tag,
+        .price-tag-wrap:focus-within .price-tag {
+          transform: none !important;
+          transition: none;
+        }
+      }
+
+/* Wide tags (Bespoke, Refresh, Aftercare). Must come after the base
+   .price-tag-wrap rule, or its 20rem max-width wins and the tag stays narrow. */
+.price-tag-wrap--wide { max-width: 28rem; display: flex; flex-direction: column; }
+
+.price-tag-wrap--wide .price-tag {
+        flex: 1 1 auto;
+        padding-left: 2.25rem;
+        padding-right: 2.25rem;
+      }
+
+/* Back-to-top arrow: on phones, lift it above Safari's floating toolbar,
+   which otherwise covers the bottom-right corner. */
+@media (max-width: 767px) {
+  #backToTop { bottom: calc(var(--frame) + 88px); }
+}
+
+/* ============================================================
+   WEBSITE CHECK BOX, "IS YOUR WEBSITE LOSING LEADS?" (Home, Bespoke, Refresh)
+   Used with js/check-box.js. The full check is website-check.html.
+   ============================================================ */
+.check-box-title {
+  font-family: "Syne", system-ui, -apple-system, "Segoe UI", sans-serif;
+  font-weight: 600;
+  font-size: 1.25rem;
+  line-height: 1.2;
+  color: #00063d;
+}
+.check-box-row {
+  margin-top: 0.75rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  max-width: 34rem;
+}
+@media (min-width: 640px) {
+  .check-box-row {
+    flex-direction: row;
+  }
+}
+.check-box-input {
+  width: 100%;
+  height: 3rem;
+  border-radius: 3px;
+  background: #fff;
+  padding: 0 1.25rem;
+  font-size: 15px;
+  color: #00063d;
+  border: 1px solid rgba(0, 6, 61, 0.2);
+}
+@media (min-width: 640px) {
+  .check-box-input {
+    flex: 1;
+  }
+}
+.check-box-input:focus-visible {
+  outline: 2px solid #00063d;
+  outline-offset: 2px;
+}
+.check-box-button {
+  height: 3rem;
+  padding: 0 1.5rem;
+  border-radius: 3px;
+  background: #bff47b;
+  color: #00063d;
+  font-family: "Syne", system-ui, sans-serif;
+  font-size: 15px;
+  white-space: nowrap;
+  transition: background-color 150ms ease-out;
+}
+.check-box-button:hover {
+  background: rgba(191, 244, 123, 0.85);
+}
+.check-box-button:focus-visible {
+  outline: 2px solid #00063d;
+  outline-offset: 3px;
+}
+.check-box-note {
+  text-wrap: balance;
+  font-weight: 700;
+  margin-top: 0.6rem;
+  font-size: 0.875rem;
+  color: #00063d;
+}
+.check-box-error {
+  margin-top: 0.5rem;
+  font-size: 0.875rem;
+  color: #00063d;
+}
+.check-box-error:empty {
+  display: none;
+}
+
+/* ============================================================
+   "SAY HELLO" SIDE TAB (added to every page through the shared footer)
+   Shown on phones, tablets and desktop; hidden on the Contact page.
+   ============================================================ */
+.say-hello-tab {
+  position: fixed;
+  z-index: 45;
+  right: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  writing-mode: vertical-rl;
+  background: #00063d;
+  color: #fff;
+  font-family: "Syne", system-ui, -apple-system, "Segoe UI", sans-serif;
+  font-weight: 500;
+  font-size: 13px;
+  letter-spacing: 0.04em;
+  padding: 0.8rem 0.45rem;
+  border-radius: 3px 0 0 3px;
+  border: 2px solid #bff47b;
+  border-right: 0;
+  transition: background-color 150ms ease-out, padding 150ms ease-out, opacity 150ms ease-out;
+  /* Drawing above the words. The tab writes text vertically, so "row" here
+     runs top to bottom. */
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 0.6rem;
+}
+.say-hello-tab__img {
+  width: 28px;
+  height: 28px;
+  border-radius: 999px;
+  display: block;
+}
+@media (min-width: 768px) {
+  .say-hello-tab {
+    font-size: 15px;
+    padding: 1.1rem 0.6rem;
+    border-radius: 3px 0 0 3px;
+    gap: 0.75rem;
+  }
+  .say-hello-tab__img {
+    width: 34px;
+    height: 34px;
+  }
+}
+.say-hello-tab:hover {
+  background: #050b55;
+  padding-right: 0.8rem;
+}
+/* Words or pictures are underneath: step out of the way (js/say-hello.js) */
+.say-hello-tab.is-tucked:not(:focus-visible) {
+  opacity: 0;
+  pointer-events: none;
+}
+.say-hello-tab:focus-visible {
+  outline: 3px solid #00063d;
+  outline-offset: 2px;
+}
+html:has(link[rel="canonical"][href$="/contact.html"]) .say-hello-tab {
+  display: none;
+}
+
+/* Home hero: client websites shown as they are. Laptop: the top stays in view, so their menu shows.
+   Phones use their own phone screenshots (phoneSrc in the slide list). First number: 0% = left edge, 100% = right edge. */
+.hero-site-catriona { object-position: 46% 0; }
+.hero-site-will { object-position: 36% 0; }
+@media (max-width: 639px) { .hero-site-catriona, .hero-site-will { object-position: 50% 0; } }
+/* Will's slide: a vignette, even all the way across the bottom of the photo (Lian, 28 Dec 2026), so the link and
+   the words read without a patch or outline. Dark green from the photo, not grey. Last number of the first colour = strength */
+#heroStage figure:has(> .hero-site-will)::after {
+  content: ""; position: absolute; inset: auto 0 0; height: 38%; pointer-events: none;
+  background: linear-gradient(to top, rgba(10, 20, 6, 0.75) 0%, rgba(10, 20, 6, 0.55) 32%, rgba(10, 20, 6, 0.22) 68%, rgba(10, 20, 6, 0) 100%);
+}
+
+/* Catriona's slide: the same vignette, only where her bright daytime photo shows (phones and wide desktops, same
+   sizes as phoneSrc and wide in the slide list), so the "View projects" link reads. Her night photo is dark enough already */
+@media (max-width: 639px), (min-width: 1024px) and (min-aspect-ratio: 17/10) {
+  #heroStage figure:has(> .hero-site-catriona)::after {
+    content: ""; position: absolute; inset: auto 0 0; height: 38%; pointer-events: none;
+    background: linear-gradient(to top, rgba(10, 20, 6, 0.75) 0%, rgba(10, 20, 6, 0.55) 32%, rgba(10, 20, 6, 0.22) 68%, rgba(10, 20, 6, 0) 100%);
+  }
+}
+
+/* Home hero on laptops and desktops: fills the screen under the menu bar, inside the lime line.
+   The short line (client and photo credit) sits on the photo (.hero-message). */
+@media (min-width: 1024px) and (orientation: landscape) {
+  .home-hero .home-hero-photo { height: calc(100svh - 5rem - var(--frame)); min-height: 30rem; }
+}
+
+/* Case study heroes (L by Lian, Catriona, Will): the client's website, always shown whole on a dark band.
+   Dark blue for L by Lian, the client's own dark green on Catriona's and Will's pages (set in each page).
+   --w and --h set the frame's shape (phone, tablet, laptop). It is the same on every case study, so every hero picture must be made in these shapes. */
+.case-hero-band { background: #00063d; }
+.case-hero-space { position: absolute; inset: clamp(1.25rem, 3.2vw, 3rem) 5%; display: grid; place-items: center; container-type: size; }
+.case-hero-frame { --w: 858; --h: 1678; position: relative; width: min(100cqw, 100cqh * var(--w) / var(--h)); aspect-ratio: var(--w) / var(--h); }
+@media (min-width: 640px) { .case-hero-frame { --w: 1382; --h: 1537; } }
+@media (min-width: 1024px) { .case-hero-frame { --w: 2344; --h: 1530; } }
+.case-hero-link, .case-hero-homepage { display: block; width: 100%; height: 100%; object-fit: cover; }
+.case-hero-link .case-hero-homepage { border: 2px solid #bff47b; } /* lime line: L by Lian only, not on client heroes (Lian, 28 Dec 2026) */
+/* Caption. Phones and tablets: dark blue words on the page, below the hero. */
+.case-hero-words__row { padding-top: 1rem; }
+.case-hero-words__row p { margin: 0; font-size: 1rem; line-height: 1.375; }
+/* Laptops: white words on the dark blue, right under the picture and lined up with its sides.
+   --pic is the picture's width, worked out the same way as .case-hero-frame. */
+@media (min-width: 1024px) {
+  .home-hero { --case-row: 5.5rem; } /* height of the dark blue row that holds the caption */
+  .case-hero-space { bottom: var(--case-row); }
+  .home-hero .case-hero-words {
+    --strip: clamp(1.25rem, 3.2vw, 3rem);
+    --band: max(100svh - 5rem - var(--frame), 30rem);
+    --pic: min(90%, (var(--band) - var(--strip) - var(--case-row)) * 2344 / 1530);
+    --under: calc((var(--band) - var(--strip) + var(--case-row) - var(--pic) * 1530 / 2344) / 2); /* the dark blue left under the picture */
+    position: relative; z-index: 1; box-sizing: border-box; padding: 0 0 calc(var(--under) - var(--case-row)); width: max(var(--pic), 52rem); margin: calc(var(--under) * -1) auto 0;
+  }
+  .home-hero .case-hero-words__row { max-width: none; height: var(--case-row); padding: 0; display: flex; flex-wrap: nowrap; align-items: baseline; justify-content: space-between; gap: 2rem; }
+  .home-hero .case-hero-words__row p { color: #fff !important; line-height: var(--case-row); white-space: nowrap; }
+}
+.case-hero-link:focus-visible { outline: 3px solid #bff47b; outline-offset: 4px; }
+
+/* White space between Home sections (EN + FR). Change --home-gap once to open up or tighten the whole page. */
+:root { --home-gap: clamp(7rem, 12.5vw, 12rem); }
+.home-gap-both { padding-top: var(--home-gap); padding-bottom: var(--home-gap); }
+.home-gap-top { padding-top: var(--home-gap); }
+.home-gap-half { padding-top: calc(var(--home-gap) * 0.45); }
+.home-gap-margin { margin-top: var(--home-gap) !important; }
+
+/* Big pale box around a section: Catriona case study, and the before/after pages on Home (EN + FR) */
+.case-box {
+  padding: 1.75rem;
+  background: rgba(255, 255, 255, 0.6);
+  border: 2px solid rgba(191, 244, 123, 0.45);
+  border-radius: 3px;
+}
+@media (min-width: 768px) {
+  .case-box { padding: 3rem; }
+}
+
+/* ============================================================
+   BEFORE / AFTER SLIDER (Catriona case study)
    ============================================================ */
 .retouch-wrapper {
   position: relative;
@@ -957,6 +1353,18 @@ main .page-label { color: #fff; }
 .page-scroll-hint { margin: 1rem 0 0; }
 .page-scroll-hint + .before-after-pair.page-pair { margin-top: 0; }
 @media (max-width: 767px) { .page-scroll { height: 26rem; } }
+
+/* Home (EN + FR): Will's old and new Home page, same layout and dark green as step 3 of his case study.
+   His case study has these rules in its own style block, so change both together. */
+.will-pages { display: grid; gap: clamp(18px, 3vw, 28px); }
+.will-pages > * { min-width: 0; }
+.will-pages .before-after-pair { display: grid; margin-top: 0; }
+@media (min-width: 768px) { .will-pages .before-after-pair { grid-template-columns: 1fr 1fr; } }
+.will-pages figure { margin: 0; min-width: 0; }
+.will-pages .page-label { background: #172713; }
+.will-pages .page-scroll { border-color: #172713; }
+.will-pages .page-label, .will-pages .page-scroll-hint { font-size: 0.98rem; line-height: 1.7; }
+.will-pages .figcap-bleed { margin: 0.75rem 0 0; font-size: 0.95rem; line-height: 1.5; }
 
 /* Previous and next case study, at the bottom of each case study: small label with an arrow, large light name under it
    (same layout as the project pages on Will's website). Previous on the left, next on the right, phones too. */
