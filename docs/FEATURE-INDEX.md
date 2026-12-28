@@ -725,6 +725,7 @@ Page title: Will Tomson · Garden &amp; Landscape Designer Website
 | FEATURE | `leaf-and-pond-image` | Will's homepage: the white leaf logo above the pond seen from the air |
 | FEATURE | `logo-versions` | The leaf logo in black, in white and as the small browser icon |
 | FEATURE | `brand-fonts-colours` | Will's two fonts and five brand colours |
+| FEATURE | `brand-colours-note` | Where the colours came from |
 | FEATURE | `brand-quote` | What Will says about his logo |
 | SECTION | `step-3-projects` | 3. The Projects: whole old gallery page beside a whole new garden page |
 | FEATURE | `old-gallery-full-page` | Whole old gallery page in a frame that scrolls |
