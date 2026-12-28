@@ -930,8 +930,8 @@
                 class="hero-animates absolute inset-0 z-20"
               ></div>
               <div class="photo-link-shade photo-link-shade--home flex items-center gap-7 absolute right-6 bottom-5 sm:right-8 sm:bottom-8 lg:right-10 lg:bottom-10 z-30">
-                <!-- FEATURE: hero-pause | The word Pause: stops and starts the slideshow. Words: data-pause and data-play here. Works in the Hero slideshow script -->
-                <button id="heroPause" type="button" data-pause="Pause" data-play="Lecture" class="hl-btn hl-btn-lg inline-flex items-center font-display leading-none">Pause</button>
+                <!-- FEATURE: hero-projects-link | Underlined text link on the hero slideshow, bottom right: goes to the Case Studies page. Style: .hl-btn in css/site.css -->
+                <a id="heroProjects" href="web-design-case-studies.html" class="hl-btn hl-btn-lg inline-flex items-center font-display leading-none whitespace-nowrap">Voir les projets</a>
               </div>
             </div>
             <!-- FEATURE: hero-message | Stays while the photos change: what Lian offers, then one short line: whose website it is and who took the photo. On the photo on tablets and laptops, just under it on phones. On the logo slide it is hidden (phones keep the offer), because the slide says it already. Offer: change it here. Short line: caption in hero-slide-list in the Hero slideshow script. Style: .hero-message in css/site.css -->
@@ -2300,17 +2300,10 @@
 
   const wait = (ms) => new Promise((r) => setTimeout(r, ms));
 
-  // FEATURE: hero-pause-script | Pause and Play. Visitors who ask their device for less motion start on Pause
-  const pauseButton = document.getElementById("heroPause");
-  let paused = false;
-  function setPaused(on) {
-    paused = on;
-    if (pauseButton) pauseButton.textContent = on ? pauseButton.dataset.play : pauseButton.dataset.pause;
-  }
-  if (pauseButton) pauseButton.addEventListener("click", () => setPaused(!paused));
-  setPaused(Boolean(pauseButton) && prefersReduced);
+  // FEATURE: hero-less-motion | Visitors who ask their device for less motion see the logo slide only. For everyone else the slideshow runs by itself
+  const paused = prefersReduced;
 
-  // How long a slide stays. The clock stops while the slideshow is paused or the tab is hidden
+  // How long a slide stays. The clock stops while the tab is hidden
   async function hold(ms) {
     for (let left = ms; left > 0 || paused; ) {
       await wait(100);

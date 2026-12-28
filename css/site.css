@@ -420,11 +420,20 @@ html:has(link[rel="canonical"][href$="/contact.html"]) .say-hello-tab {
 .hero-site-catriona { object-position: 46% 0; }
 .hero-site-will { object-position: 36% 0; }
 @media (max-width: 639px) { .hero-site-catriona, .hero-site-will { object-position: 50% 0; } }
-/* Will's slide: a vignette, even all the way across the bottom of the photo (Lian, 28 Dec 2026), so Pause and
+/* Will's slide: a vignette, even all the way across the bottom of the photo (Lian, 28 Dec 2026), so the link and
    the words read without a patch or outline. Dark green from the photo, not grey. Last number of the first colour = strength */
 #heroStage figure:has(> .hero-site-will)::after {
   content: ""; position: absolute; inset: auto 0 0; height: 38%; pointer-events: none;
   background: linear-gradient(to top, rgba(10, 20, 6, 0.75) 0%, rgba(10, 20, 6, 0.55) 32%, rgba(10, 20, 6, 0.22) 68%, rgba(10, 20, 6, 0) 100%);
+}
+
+/* Catriona's slide: the same vignette, only where her bright daytime photo shows (phones and wide desktops, same
+   sizes as phoneSrc and wide in the slide list), so the "View projects" link reads. Her night photo is dark enough already */
+@media (max-width: 639px), (min-width: 1024px) and (min-aspect-ratio: 17/10) {
+  #heroStage figure:has(> .hero-site-catriona)::after {
+    content: ""; position: absolute; inset: auto 0 0; height: 38%; pointer-events: none;
+    background: linear-gradient(to top, rgba(10, 20, 6, 0.75) 0%, rgba(10, 20, 6, 0.55) 32%, rgba(10, 20, 6, 0.22) 68%, rgba(10, 20, 6, 0) 100%);
+  }
 }
 
 /* Home hero on laptops and desktops: fills the screen under the menu bar, inside the lime line.
@@ -719,9 +728,9 @@ img, video { border-radius: 3px; }
   color: #fff !important;
   text-decoration-color: #bff47b !important;
 }
-/* Words and Pause ON hero photos: plain white. NO grey patch behind them and NO outline or shadow round the letters (Lian, 28 Dec 2026) */
+/* Words and links ON hero photos: plain white. NO grey patch behind them and NO outline or shadow round the letters (Lian, 28 Dec 2026) */
 
-/* One link size everywhere (Lian, 24 Dec 2026): every text link matches Pause on the
+/* One link size everywhere (Lian, 24 Dec 2026): every text link matches View projects on the
    Home hero. 16px, medium, on every page and screen, English and French.
    !important makes this win over the Tailwind text-* and h-* classes on each link. */
 .hl-btn {
