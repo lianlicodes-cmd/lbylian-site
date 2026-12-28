@@ -227,6 +227,7 @@ Page title: L by Lian Case Study · Garden &amp; Landscape Designer Websites
 | SECTION | `step-5-result` | 5. The Result |
 | FEATURE | `lightbox` | Dark full-screen picture viewer, hidden until a screenshot is clicked |
 | FEATURE | `lightbox-close` | Close button of the lightbox |
+| SECTION | `case-study-nav` | Previous and next case study links. Style .case-nav in css/site.css |
 | SECTION | `footer-wrapper` | Holds the shared footer below. Edit partials/footer-en.html, not here |
 | FEATURE | `back-to-top` | The word Top in a lime circle bottom right, appears after scrolling. Script: js/back-to-top.js or the Back to top script below |
 | SCRIPT | `menu-stepper-lightbox` | Footer year, mobile menu, dropdowns, sticky step bar, lightbox, back to top |
@@ -289,6 +290,7 @@ Page title: Catriona Rowbotham · Garden &amp; Landscape Designer Website
 | FEATURE | `result-boxes` | Four results in plain text, big dark blue numbers or words |
 | SECTION | `photography-offer` | Do your photos tell your gardens story? box |
 | FEATURE | `photography-offer-button` | Underlined text link to collections-gardens.html |
+| SECTION | `case-study-nav` | Previous and next case study links. Style .case-nav in css/site.css |
 | SECTION | `footer-wrapper` | Holds the shared footer below. Edit the footer in partials/footer-en.html, not here |
 | FEATURE | `back-to-top` | The word Top in a lime circle bottom right, appears after scrolling. Script: js/back-to-top.js or the Back to top script below |
 | SCRIPT | `menu-and-helpers` | Footer year, mobile menu, dropdowns, back to top |
@@ -738,6 +740,7 @@ Page title: Will Tomson · Garden &amp; Landscape Designer Website
 | FEATURE | `result-quote` | What Will says about his website |
 | SECTION | `brand-bespoke-offer` | Closing box, links to the Brand + Bespoke price |
 | FEATURE | `brand-bespoke-link` | Underlined text link to the Brand + Bespoke section of bespoke-websites.html |
+| SECTION | `case-study-nav` | Previous and next case study links. Style .case-nav in css/site.css |
 | SECTION | `footer-wrapper` | Holds the shared footer below. Edit the footer in partials/footer-en.html, not here |
 | FEATURE | `footer-logo` | Big L by Lian logo with lime line and Lian drawing |
 | SECTION | `footer-info-row` | Full-width row: email, location, social icons |

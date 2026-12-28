@@ -17,6 +17,7 @@
    - CLIENT QUOTE ON OFFER CARDS: .offer-quote
    - 3PX CORNERS: img/video rule, .img-corner, .img-corner-sm, .r3
    - ABOUT HERO VIDEO: .hero-bleed, .hero-16x9
+   - CASE STUDY PREVIOUS / NEXT: .case-nav
    - FAQ: .faq-item, .faq-trigger, .faq-panel
    Colours: lime #bff47b, dark blue #00063d (all text and buttons), paper #f1f2ec. No cyan, no black (Lian, 24 Dec 2026).
    Full guide: docs/SITE-GUIDE.md */
@@ -973,3 +974,11 @@ main .page-label { color: #fff; }
 .page-scroll-hint { margin: 1rem 0 0; }
 .page-scroll-hint + .before-after-pair.page-pair { margin-top: 0; }
 @media (max-width: 767px) { .page-scroll { height: 26rem; } }
+
+/* Previous and next case study, at the bottom of each case study. Previous on the left, next on the right, phones too. */
+.case-nav { display: flex; justify-content: space-between; align-items: flex-start; gap: 1.5rem; padding-top: 2.5rem; padding-bottom: 5rem; }
+.case-nav__link { display: flex; flex-direction: column; max-width: 48%; color: #00063d; font-size: 1rem; line-height: 1.4; text-decoration: none; }
+.case-nav__link--next { align-items: flex-end; text-align: right; }
+.case-nav__link .hl-btn { display: inline-flex; align-items: center; }
+.case-nav__link:hover .hl-btn { text-decoration-thickness: 4px !important; }
+.case-nav__link:focus-visible { outline: 2px solid #00063d; outline-offset: 4px; }
