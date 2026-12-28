@@ -484,7 +484,7 @@ Page title: Web Designer for Garden & Landscape Designers | L by Lian
 | FEATURE | `will-card-line` | One line under Will's picture saying what was made for him |
 | FEATURE | `website-check-box` | Free website check: type a web address, button sends visitors to website-check.html. Script: js/check-box.js. Style: .check-box in css/site.css |
 | FEATURE | `website-check-button` | Underlined text link inside the check box (.check-box-button .hl-btn) |
-| SECTION | `before-after` | Drag slider comparing Catriona old and new portfolio page. Script: js/retouch.js |
+| SECTION | `before-after` | Drag slider comparing Will Tomson old and new home page. Script: js/retouch.js |
 | FEATURE | `before-after-after-image` | The AFTER picture (new site) |
 | FEATURE | `before-after-before-image` | The BEFORE picture (old site), revealed by the slider |
 | FEATURE | `before-after-slider` | The drag handle (input type range, .retouch-range). Script: js/retouch.js |

@@ -602,6 +602,11 @@ html:has(link[rel="canonical"][href$="/contact.html"]) .say-hello-tab {
 .retouch-wrapper.retouch-tall {
   aspect-ratio: 4 / 3;
 }
+/* Before / After labels at the bottom here, so they don't cover Will's leaf logo and menu */
+.retouch-tall .retouch-label {
+  top: auto;
+  bottom: 14px;
+}
 
 /* ==== Price tags: prices with more authority (Dec 2026) ====
    The price is the biggest thing on the tag after the title; "From" sits small
