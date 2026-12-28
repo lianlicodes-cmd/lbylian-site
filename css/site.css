@@ -437,15 +437,13 @@ html:has(link[rel="canonical"][href$="/contact.html"]) .say-hello-tab {
 @media (min-width: 1024px) { .case-hero-frame { --w: 2344; --h: 1530; } }
 .case-hero-link, .case-hero-homepage { display: block; width: 100%; height: 100%; object-fit: cover; }
 .case-hero-link .case-hero-homepage { border: 2px solid #bff47b; } /* lime line: L by Lian only, not on client heroes (Lian, 28 Dec 2026) */
-/* Caption and link. Phones and tablets: dark blue words on the page, below the hero. */
+/* Caption. Phones and tablets: dark blue words on the page, below the hero. */
 .case-hero-words__row { padding-top: 1rem; }
 .case-hero-words__row p { margin: 0; font-size: 1rem; line-height: 1.375; }
-.case-hero-words__row--link { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 1rem 2rem; }
-.case-hero-words__row--link .hl-btn { margin-left: auto; } /* always on the right, phones too */
 /* Laptops: white words on the dark blue, right under the picture and lined up with its sides.
    --pic is the picture's width, worked out the same way as .case-hero-frame. */
 @media (min-width: 1024px) {
-  .home-hero { --case-row: 5.5rem; } /* height of the dark blue row that holds the caption and link */
+  .home-hero { --case-row: 5.5rem; } /* height of the dark blue row that holds the caption */
   .case-hero-space { bottom: var(--case-row); }
   .home-hero .case-hero-words {
     --strip: clamp(1.25rem, 3.2vw, 3rem);
@@ -456,7 +454,6 @@ html:has(link[rel="canonical"][href$="/contact.html"]) .say-hello-tab {
   }
   .home-hero .case-hero-words__row { max-width: none; height: var(--case-row); padding: 0; display: flex; flex-wrap: nowrap; align-items: baseline; justify-content: space-between; gap: 2rem; }
   .home-hero .case-hero-words__row p { color: #fff !important; line-height: var(--case-row); white-space: nowrap; }
-  .home-hero .case-hero-words__row .hl-btn { color: #fff !important; text-decoration-color: #bff47b !important; }
 }
 .case-hero-link:focus-visible { outline: 3px solid #bff47b; outline-offset: 4px; }
 
@@ -728,7 +725,7 @@ img, video { border-radius: 3px; }
   background: radial-gradient(ellipse closest-side, rgba(1, 1, 1, 0.66) 0%, rgba(1, 1, 1, 0.6) 60%, rgba(1, 1, 1, 0) 100%);
 }
 
-/* One link size everywhere (Lian, 24 Dec 2026): every text link matches "View case studies" on the
+/* One link size everywhere (Lian, 24 Dec 2026): every text link matches Pause on the
    Home hero. 16px, medium, on every page and screen, English and French.
    !important makes this win over the Tailwind text-* and h-* classes on each link. */
 .hl-btn {
@@ -915,7 +912,7 @@ input::placeholder, textarea::placeholder { color: #00063d !important; opacity: 
 .hero-opening__logo img { flex: none; width: var(--unit); height: var(--unit); border-radius: 999px; }
 .hero-opening__words { font-size: clamp(1.125rem, 1.7vw, 1.625rem); line-height: 1.35; text-wrap: balance; }
 .hero-opening__words strong { display: block; font-size: clamp(1.625rem, 3.2vw, 3.25rem); font-weight: 600; line-height: 1.15; margin-bottom: 0.35em; }
-/* View case studies on the logo slide: no dark patch behind it, the slide is dark already */
+/* Pause on the logo slide: no dark patch behind it, the slide is dark already */
 .photo-link-shade--home.is-on-logo::before { display: none; }
 .photo-link-shade--home.is-on-logo a { text-shadow: none; }
 .hero-opening[hidden] { display: none; }
@@ -931,11 +928,10 @@ input::placeholder, textarea::placeholder { color: #00063d !important; opacity: 
 }
 .hl-btn.main-link:hover { text-decoration-thickness: 5px !important; }
 @media (min-width: 1024px) { .hl-btn.main-link { font-size: 1.5rem !important; } }
-.hero-message { display: flex; flex-direction: column; align-items: flex-start; padding: 1rem 1.5rem 0; min-height: 10.5rem; color: #00063d; font-size: 16px; line-height: 1.4; }
+.hero-message { display: flex; flex-direction: column; align-items: flex-start; padding: 1rem 1.5rem 0; min-height: 8rem; color: #00063d; font-size: 16px; line-height: 1.4; }
 .hero-message.is-on-logo .hero-message__site { visibility: hidden; }
 @media (max-width: 639px) { .hero-opening__offer { display: none; } } /* phones: the offer is always right under the photo */
 .hero-message__offer { font-size: 1.125rem; font-weight: 600; line-height: 1.25; margin-bottom: 0.25rem; text-wrap: balance; }
-.hero-message__link { margin-bottom: 0.25rem; }
 .hero-message__site { text-wrap: balance; } /* small phones: if it needs two rows, no lone word on the second */
 @media (min-width: 640px) {
   .home-hero { overflow: clip; }
@@ -952,7 +948,6 @@ input::placeholder, textarea::placeholder { color: #00063d !important; opacity: 
   .hero-message.is-on-logo .hero-message__offer { visibility: hidden; }
   .hero-message.is-on-logo::before { display: none; }
   .hero-message__site { font-weight: 500; }
-  .hero-message__link { order: 3; margin: 0.6rem 0 0; pointer-events: auto; color: #fff !important; text-decoration-color: #bff47b !important; }
 }
 @media (min-width: 1024px) {
   .hero-message { left: 2.5rem; bottom: 2.5rem; }
