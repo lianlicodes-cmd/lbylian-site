@@ -427,7 +427,8 @@ html:has(link[rel="canonical"][href$="/contact.html"]) .say-hello-tab {
   .home-hero .home-hero-photo { height: calc(100svh - 5rem - var(--frame)); min-height: 30rem; }
 }
 
-/* Case study heroes (L by Lian, Catriona, Will): the client's website, always shown whole, in a lime outline on a dark blue band.
+/* Case study heroes (L by Lian, Catriona, Will): the client's website, always shown whole on a dark band.
+   Dark blue for L by Lian, the client's own dark green on Catriona's and Will's pages (set in each page).
    --w and --h set the frame's shape (phone, tablet, laptop). It is the same on every case study, so every hero picture must be made in these shapes. */
 .case-hero-band { background: #00063d; }
 .case-hero-space { position: absolute; inset: clamp(1.25rem, 3.2vw, 3rem) 5%; display: grid; place-items: center; container-type: size; }
@@ -435,7 +436,7 @@ html:has(link[rel="canonical"][href$="/contact.html"]) .say-hello-tab {
 @media (min-width: 640px) { .case-hero-frame { --w: 1382; --h: 1537; } }
 @media (min-width: 1024px) { .case-hero-frame { --w: 2344; --h: 1530; } }
 .case-hero-link, .case-hero-homepage { display: block; width: 100%; height: 100%; object-fit: cover; }
-.case-hero-homepage { border: 2px solid #bff47b; }
+.case-hero-link .case-hero-homepage { border: 2px solid #bff47b; } /* lime line: L by Lian only, not on client heroes (Lian, 28 Dec 2026) */
 /* Caption and link. Phones and tablets: dark blue words on the page, below the hero. */
 .case-hero-words__row { padding-top: 1rem; }
 .case-hero-words__row p { margin: 0; font-size: 1rem; line-height: 1.375; }
