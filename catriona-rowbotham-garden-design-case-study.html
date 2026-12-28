@@ -219,11 +219,11 @@
         font-size: 0.98rem;
         line-height: 1.7;
         font-weight: 400;
-        color: #00063d;
+        color: #233238;
       }
 
       main ul li::marker {
-        color: #00063d;
+        color: #233238;
       }
 
       main strong {
@@ -244,7 +244,7 @@
       figcaption {
         font-family: "Syne", system-ui, sans-serif;
         font-size: 0.95rem;
-        color: #00063d;
+        color: #233238;
         margin-top: 0.5rem;
       }
 
@@ -263,11 +263,11 @@
         margin-top: 0.75rem; /* plain text under the slider, no box */
         font-family: "Syne", system-ui, sans-serif;
         font-size: 0.95rem;
-        color: #00063d;
+        color: #233238;
       }
 
       .cap {
-        color: #00063d;
+        color: #233238;
         font-weight: 700;
         margin-right: 0.35rem;
       }
@@ -313,7 +313,7 @@
         border-radius: 9999px;
         border: 1px solid #bff47b;
         background: rgba(191, 244, 123, 0.16);
-        color: #00063d;
+        color: #233238;
         flex: 0 0 auto;
       }
       .results-arrow svg {
@@ -347,7 +347,7 @@
         border-radius: 999px;
         border: 2px solid rgba(191, 244, 123, 0.75);
         background: #f4f5f2;
-        color: #00063d;
+        color: #233238;
         font-weight: 600;
         font-size: 15px;
         transition: background 160ms ease, border-color 160ms ease,
@@ -394,7 +394,7 @@
       .step-label {
         font-size: 13px;
         line-height: 1.2;
-        color: #00063d;
+        color: #233238;
         text-align: center;
         white-space: nowrap;
       }
@@ -403,7 +403,7 @@
       .step-link.is-active .step-dot {
         background: #bff47b;
         border-color: #bff47b;
-        color: #00063d;
+        color: #233238;
         transform: translateY(-1px);
       }
 
@@ -453,9 +453,9 @@
       .after-placeholder {
         aspect-ratio: 3 / 2; display: flex; align-items: center; justify-content: center;
         text-align: center; border: 2px dashed #bff47b; border-radius: 3px;
-        background: #f1f2ec; color: #00063d; font-size: 0.95rem; line-height: 1.5; padding: 1rem;
+        background: #f1f2ec; color: #233238; font-size: 0.95rem; line-height: 1.5; padding: 1rem;
       }
-      .step-sub { font-size: clamp(1.15rem, 2vw, 1.4rem); line-height: 1.4; color: #00063d; margin: 0.25rem 0 0.75rem; }
+      .step-sub { font-size: clamp(1.15rem, 2vw, 1.4rem); line-height: 1.4; color: #233238; margin: 0.25rem 0 0.75rem; }
 
       /* Airy, readable steps + tap targets (Dec 2026) */
       .spread > * { min-width: 0; }
@@ -472,6 +472,27 @@
       .before-after-pair { margin-top: 2rem; }
       #immersive figure.mt-5 { margin-top: 2rem; }
       .step-link { min-width: 44px; min-height: 44px; }
+
+      /* Catriona's own dark green (#233238, from her Get in touch button) instead of the site's dark blue, on this page only.
+         "body" in front makes these win over css/site.css and css/styles.css */
+      body.text-brand-black, body .text-brand-black, body .text-brand-gray, body .text-brand-dust, body .text-brand-navy,
+      body .hover\:text-brand-black:hover { color: #233238; }
+      body .marker\:text-brand-navy::marker, body .marker\:text-brand-navy *::marker { color: #233238; }
+      body .bg-brand-black\/60 { background-color: rgba(35, 50, 56, 0.6); }
+      body .focus-visible\:ring-brand-navy:focus-visible { --tw-ring-color: #233238; }
+      body .case-hero-band, body .page-label { background: #233238; }
+      body .page-scroll, body .retouch-wrapper { border-color: #233238; }
+      body .lede, body .menu-word, body .page-link { color: #233238; }
+      body .hl-btn:not(.main-link) { color: #233238 !important; text-decoration-color: #233238 !important; }
+      @media (max-width: 1023px) { body .hl-btn.main-link { color: #233238 !important; text-decoration-color: #233238 !important; } } /* laptops: white, on the band */
+      body .say-hello-tab, body .retouch-label, body .retouch-hint { background: #233238; }
+      body .retouch-range::-webkit-slider-thumb { border-color: #233238; }
+      body .retouch-range::-moz-range-thumb { border-color: #233238; }
+      body .say-hello-tab:focus-visible, body .menu-word:focus-visible, body .page-scroll:focus-visible { outline-color: #233238; }
+      /* Lian's own logo, menu and footer stay her dark blue. Only the Say hello tab goes green (Lian, 27 Dec 2026) */
+      body :is(#siteHeader, #siteMenu, footer), body :is(#siteHeader, #siteMenu, footer) * { color: #00063d; }
+      body :is(#siteHeader, #siteMenu) .menu-word:focus-visible { outline-color: #00063d; }
+      body #menuOverlay { background-color: rgba(0, 6, 61, 0.6); }
 
 </style>
     <!-- Site styles, built once from tailwind.config.js (replaces the Tailwind CDN) -->
@@ -993,7 +1014,7 @@
 
         <!-- SECTION: main-content | Everything between the header and the footer -->
         <main id="main">
-          <!-- SECTION: case-hero | Catriona's real website, shown whole on a dark blue band, same as the L by Lian case study (.case-hero-* in css/site.css) -->
+          <!-- SECTION: case-hero | Catriona's real website, shown whole on a band in Catriona's dark green, same as the L by Lian case study (.case-hero-* in css/site.css) -->
           <section class="home-hero hero-bleed">
             <figure class="relative isolate w-full aspect-[527/770] max-h-[85svh] sm:aspect-auto sm:max-h-none sm:h-[70svh] md:h-[76svh] lg:h-[78svh] home-hero-photo case-hero-band">
               <!-- FEATURE: case-hero-image | Hero picture: phone, tablet, then laptop, in the same shapes as the L by Lian hero. Swap with NEW file names in assets/ -->
@@ -1018,9 +1039,9 @@
             </figure>
             <div class="edge-x case-hero-words">
               <div class="wrap mx-auto case-hero-words__row case-hero-words__row--link">
-                <!-- FEATURE: case-hero-credit | Caption and photo credit. Laptops: white, on the dark blue under the picture, left. Phones and tablets: below the hero -->
+                <!-- FEATURE: case-hero-credit | Caption and photo credit. Laptops: white, on the dark green under the picture, left. Phones and tablets: below the hero -->
                 <p>Catriona Rowbotham's Squarespace website, refreshed. Photo: Lian Li.</p>
-                <!-- FEATURE: case-hero-button | Main link after the caption, same size as Tell me about your site on the homepage (.main-link in css/site.css) (laptops: right, on the dark blue). Links to contact.html -->
+                <!-- FEATURE: case-hero-button | Main link after the caption, same size as Tell me about your site on the homepage (.main-link in css/site.css) (laptops: right, on the dark green). Links to contact.html -->
                 <a href="contact.html" class="hl-btn main-link">Ask about your website</a>
               </div>
             </div>
@@ -1179,9 +1200,9 @@
             </div>
           </section>
 
-          <!-- SECTION: step-1-problem | 1. The Problem, with the old website screenshot -->
+          <!-- SECTION: step-1-problem | 1. The Problem, with three old pages in frames that scroll -->
           <section class="edge-x scroll-mt-24" id="problem">
-            <div class="wrap mx-auto spread case-box spread--split">
+            <div class="wrap mx-auto spread case-box">
               <div>
                 <h2 class="font-headline hd2 text-brand-black">1. The Problem</h2>
                 <p class="step-sub">Her website wasn't yet showing what her gardens feel like</p>
@@ -1193,15 +1214,37 @@
                   <li>Kind words waiting to be paired with their gardens</li>
                 </ul>
               </div>
-              <figure>
-                <!-- FEATURE: problem-before-image | Old website screenshot -->
-                <img src="assets/catrionarowbotham.webp" alt="Catriona Rowbotham's website before the changes (screenshot)" loading="lazy" decoding="async" />
-                <figcaption class="figcap-bleed"><span class="cap">Before</span> Strong work, quiet website.</figcaption>
-              </figure>
+              <p class="page-scroll-hint">Scroll inside each page to see all of it.</p>
+              <div class="before-after-pair page-pair page-pair--old">
+                <figure>
+                  <!-- FEATURE: old-home-full-page | Whole old Home page in a frame that scrolls -->
+                  <p class="page-label">Before: Home</p>
+                  <div class="page-scroll" tabindex="0" role="region" aria-label="Old homepage, scroll to see all of it">
+                    <img src="assets/catriona-old-home-full-page-1092w.webp" width="1092" height="4857" alt="Catriona's old homepage from top to bottom: one garden photo, a short introduction, a row of gardens, two drawings, text-only reviews and news (screenshot)" loading="lazy" decoding="async" />
+                  </div>
+                  <figcaption class="figcap-bleed">Strong work, quiet website.</figcaption>
+                </figure>
+                <figure>
+                  <!-- FEATURE: old-services-full-page | Whole old Services page in a frame that scrolls -->
+                  <p class="page-label">Before: Services</p>
+                  <div class="page-scroll" tabindex="0" role="region" aria-label="Old services page, scroll to see all of it">
+                    <img src="assets/catriona-old-services-full-page-1092w.webp" width="1092" height="4264" alt="Catriona's old Commercial and Public Organisation Services page from top to bottom: a plain beige banner, a drawing, then each design phase described in small text (screenshot)" loading="lazy" decoding="async" />
+                  </div>
+                  <figcaption class="figcap-bleed">A plain banner, then drawings and text.</figcaption>
+                </figure>
+                <figure>
+                  <!-- FEATURE: old-blog-full-page | Whole old Blog page in a frame that scrolls -->
+                  <p class="page-label">Before: Blog</p>
+                  <div class="page-scroll" tabindex="0" role="region" aria-label="Old blog page, scroll to see all of it">
+                    <img src="assets/catriona-old-blog-full-page-1092w.webp" width="1092" height="2565" alt="Catriona's old blog page from top to bottom: a plain beige banner with an introduction, then blog posts with photos in three columns (screenshot)" loading="lazy" decoding="async" />
+                  </div>
+                  <figcaption class="figcap-bleed">A plain banner above her writing.</figcaption>
+                </figure>
+              </div>
             </div>
           </section>
 
-          <!-- SECTION: step-2-immersive | 2. Immersive pages: homepage video and before/after portfolio pages -->
+          <!-- SECTION: step-2-immersive | 2. Immersive pages: homepage video and before/after portfolio pages in frames that scroll -->
           <section class="edge-x scroll-mt-24" id="immersive">
             <div class="wrap mx-auto spread case-box">
               <div>
@@ -1220,16 +1263,23 @@
                   <figcaption class="figcap-bleed"><span class="cap">After</span> Her homepage opens on a full-width carousel of four gardens.</figcaption>
                 </figure>
               </div>
-              <div class="before-after-pair">
+              <p class="page-scroll-hint">Scroll inside each page to see all of it.</p>
+              <div class="before-after-pair page-pair">
                 <figure>
-                  <!-- FEATURE: portfolio-before-image | Old Homeowner Portfolio page -->
-                  <img src="assets/catriona-old-portfolio-page-before.webp" alt="Catriona's old Homeowner Portfolio page: a plain beige banner with a title and no photo (screenshot)" loading="lazy" decoding="async" />
-                  <figcaption class="figcap-bleed"><span class="cap">Before</span> A plain banner, no garden.</figcaption>
+                  <!-- FEATURE: old-portfolio-full-page | Whole old Homeowner Portfolio page in a frame that scrolls -->
+                  <p class="page-label">Before</p>
+                  <div class="page-scroll" tabindex="0" role="region" aria-label="Old portfolio page, scroll to see all of it">
+                    <img src="assets/catriona-old-portfolio-full-page-1092w.webp" width="1092" height="3685" alt="Catriona's old Homeowner Portfolio page from top to bottom: a plain beige banner with a title and no photo, then a grid of garden photos (screenshot)" loading="lazy" decoding="async" />
+                  </div>
+                  <figcaption class="figcap-bleed">A plain banner, no garden.</figcaption>
                 </figure>
                 <figure>
-                  <!-- FEATURE: portfolio-after-image | New Homeowner Portfolio page -->
-                  <img src="assets/catriona-new-portfolio-page-after.webp" alt="Catriona's new Homeowner Portfolio page: an evening garden photo behind the page title (screenshot)" loading="lazy" decoding="async" />
-                  <figcaption class="figcap-bleed"><span class="cap">After</span> A garden hero sets the mood.</figcaption>
+                  <!-- FEATURE: new-portfolio-full-page | Whole new Homeowner Portfolio page in a frame that scrolls -->
+                  <p class="page-label">After</p>
+                  <div class="page-scroll" tabindex="0" role="region" aria-label="New portfolio page, scroll to see all of it">
+                    <img src="assets/catriona-new-portfolio-full-page-1092w.webp" width="1092" height="3841" alt="Catriona's new Homeowner Portfolio page from top to bottom: an evening garden photo behind the page title, then the re-ordered grid of garden photos (screenshot)" loading="lazy" decoding="async" />
+                  </div>
+                  <figcaption class="figcap-bleed">A garden hero sets the mood.</figcaption>
                 </figure>
               </div>
               <div>
@@ -1254,7 +1304,7 @@
             </div>
           </section>
 
-          <!-- SECTION: step-3-story | 3. Her story: old and new About page -->
+          <!-- SECTION: step-3-story | 3. Her story: old and new About page in frames that scroll -->
           <section class="edge-x scroll-mt-24" id="story">
             <div class="wrap mx-auto spread case-box">
               <div>
@@ -1262,16 +1312,23 @@
                 <p class="step-sub">Meet Catriona before you meet her</p>
                 <p>The About page had no hero. It now opens with a warm portrait, then a short video that follows her journey from architecture to garden design.</p>
               </div>
-              <div class="before-after-pair">
+              <p class="page-scroll-hint">Scroll inside each page to see all of it.</p>
+              <div class="before-after-pair page-pair">
                 <figure>
-                  <!-- FEATURE: about-before-image | Old About page -->
-                  <img src="assets/catriona-old-about-page-before.webp" alt="Catriona's old About page: empty space at the top and a small portrait (screenshot)" loading="lazy" decoding="async" />
-                  <figcaption class="figcap-bleed"><span class="cap">Before</span> Empty space, small portrait.</figcaption>
+                  <!-- FEATURE: old-about-full-page | Whole old About page in a frame that scrolls -->
+                  <p class="page-label">Before</p>
+                  <div class="page-scroll" tabindex="0" role="region" aria-label="Old about page, scroll to see all of it">
+                    <img src="assets/catriona-old-about-full-page-1092w.webp" width="1092" height="3468" alt="Catriona's old About page from top to bottom: empty space at the top, a small portrait beside her story, then garden photos (screenshot)" loading="lazy" decoding="async" />
+                  </div>
+                  <figcaption class="figcap-bleed">Empty space, small portrait.</figcaption>
                 </figure>
                 <figure>
-                  <!-- FEATURE: about-after-image | New About page -->
-                  <img src="assets/catriona-new-about-page-after-1200w.webp" srcset="assets/catriona-new-about-page-after-800w.webp 800w, assets/catriona-new-about-page-after-1200w.webp 1200w" sizes="(max-width: 768px) 100vw, 50vw" alt="Catriona's new About page: a portrait hero in her garden, then her story on video (screenshot)" loading="lazy" decoding="async" />
-                  <figcaption class="figcap-bleed"><span class="cap">After</span> Portrait hero and her story on video.</figcaption>
+                  <!-- FEATURE: new-about-full-page | Whole new About page in a frame that scrolls -->
+                  <p class="page-label">After</p>
+                  <div class="page-scroll" tabindex="0" role="region" aria-label="New about page, scroll to see all of it">
+                    <img src="assets/catriona-new-about-full-page-1092w.webp" width="1092" height="2575" alt="Catriona's new About page from top to bottom: a portrait hero in her garden, then her story beside a video (screenshot)" loading="lazy" decoding="async" />
+                  </div>
+                  <figcaption class="figcap-bleed">Portrait hero and her story on video.</figcaption>
                 </figure>
               </div>
             </div>
@@ -1293,7 +1350,7 @@
                 </figure>
                 <figure>
                   <!-- FEATURE: kind-words-after-image | New Kind words section -->
-                  <img src="assets/catriona-new-kind-words-after.webp" alt="Catriona's new Kind words section: each client review under a photo of their garden (screenshot)" loading="lazy" decoding="async" />
+                  <img src="assets/catriona-new-kind-words-heading-1272w.webp" width="1272" height="838" alt="Catriona's new Kind words section: each client review under a photo of their garden (screenshot)" loading="lazy" decoding="async" />
                   <figcaption class="figcap-bleed"><span class="cap">After</span> Each review under its garden.</figcaption>
                 </figure>
               </div>
@@ -1574,7 +1631,7 @@
                   </a>
                 </div>
                 <p class="mt-6 text-brand-gray">In search, working alongside Catriona's SEO specialist, 99 Social:</p>
-                <!-- FEATURE: result-boxes | Four results in plain text, big dark blue numbers or words -->
+                <!-- FEATURE: result-boxes | Four results in plain text, big dark green numbers or words -->
                 <div
                   class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 mt-4"
                 >
