@@ -420,6 +420,12 @@ html:has(link[rel="canonical"][href$="/contact.html"]) .say-hello-tab {
 .hero-site-catriona { object-position: 46% 0; }
 .hero-site-will { object-position: 36% 0; }
 @media (max-width: 639px) { .hero-site-catriona, .hero-site-will { object-position: 50% 0; } }
+/* Will's slide: a subtle vignette, even all the way across the bottom of the photo (Lian, 28 Dec 2026), so Pause and
+   the words read without a patch behind them. Dark green from the photo, not grey. Last number of the first colour = strength */
+#heroStage figure:has(> .hero-site-will)::after {
+  content: ""; position: absolute; inset: auto 0 0; height: 34%; pointer-events: none;
+  background: linear-gradient(to top, rgba(10, 20, 6, 0.6) 0%, rgba(10, 20, 6, 0.42) 30%, rgba(10, 20, 6, 0.16) 68%, rgba(10, 20, 6, 0) 100%);
+}
 
 /* Home hero on laptops and desktops: fills the screen under the menu bar, inside the lime line.
    The short line (client and photo credit) sits on the photo (.hero-message). */
