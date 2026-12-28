@@ -2282,7 +2282,7 @@
                 if (caption) caption.textContent = slide.caption || "";
                 const message = document.getElementById("heroMessage");
                 if (message) message.classList.toggle("is-on-logo", slide.type === "opening");
-                // The link needs no dark patch behind it on the logo slide
+                // The link needs no letter edge on the logo slide
                 const link = document.querySelector(".photo-link-shade--home");
                 if (link) link.classList.toggle("is-on-logo", slide.type === "opening");
                 window.dispatchEvent(new Event("resize")); // lets the Say hello tab check for words under it

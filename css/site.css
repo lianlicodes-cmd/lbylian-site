@@ -713,20 +713,12 @@ img, video { border-radius: 3px; }
   color: #fff !important;
   text-decoration-color: #bff47b !important;
 }
-/* Light patch behind the link only, so it reads on any slide or photo */
-.photo-link-shade::before {
-  content: "";
-  position: absolute;
-  z-index: -1;
-  inset: -1.5rem -3rem;
-  pointer-events: none;
-  background: radial-gradient(ellipse closest-side, rgba(1, 1, 1, 0.5) 0%, rgba(1, 1, 1, 0.42) 50%, rgba(1, 1, 1, 0) 100%);
-}
-/* Home: Catriona's slide has pale paving and flowers behind the link, so the patch is a little stronger there. Her case study hero uses --strong */
-.photo-link-shade--strong::before,
-#heroStage:has(.hero-site-catriona) ~ .photo-link-shade--home::before {
-  background: radial-gradient(ellipse closest-side, rgba(1, 1, 1, 0.66) 0%, rgba(1, 1, 1, 0.6) 60%, rgba(1, 1, 1, 0) 100%);
-}
+/* Words and links ON hero photos: NO grey patch behind them (Lian, 28 Dec 2026).
+   A thin dark blue edge hugs the letters instead, so white words still read on pale photos. */
+:root { --letter-edge: 0 0 1px #00063d, 0 0 2px #00063d, 0 0 3px #00063d, 0 1px 4px rgba(0, 6, 61, 0.7); }
+.photo-link-shade .hl-btn { text-shadow: var(--letter-edge); }
+/* About: the desk in the video is nearly white, so the link is dark blue there with a thin white edge */
+.photo-link-shade--pale .hl-btn { color: #00063d !important; text-decoration-color: #00063d !important; text-shadow: 0 0 1px #fff, 0 0 2px #fff, 0 0 3px #fff, 0 0 5px rgba(255, 255, 255, 0.8); }
 
 /* One link size everywhere (Lian, 24 Dec 2026): every text link matches "View case studies" on the
    Home hero. 16px, medium, on every page and screen, English and French.
@@ -857,8 +849,7 @@ button.arrow-btn.word-btn, button.lb-btn.word-btn, button.lb-close.word-btn { co
   background: radial-gradient(ellipse 42rem 17rem at 0% 0%, rgba(1, 1, 1, var(--shade)) 0%, rgba(1, 1, 1, var(--shade)) 45%, rgba(1, 1, 1, 0) 100%);
 }
 .hero-text-shade h1,
-.hero-text-shade p,
-.photo-link-shade a {
+.hero-text-shade p {
   text-shadow: 0 0 2px rgba(1, 1, 1, 0.75), 0 0 5px rgba(1, 1, 1, 0.65), 0 0 12px rgba(1, 1, 1, 0.55), 0 0 22px rgba(1, 1, 1, 0.45);
 }
 .hero-text-shade p { font-weight: 500; }
@@ -915,9 +906,8 @@ input::placeholder, textarea::placeholder { color: #00063d !important; opacity: 
 .hero-opening__logo img { flex: none; width: var(--unit); height: var(--unit); border-radius: 999px; }
 .hero-opening__words { font-size: clamp(1.125rem, 1.7vw, 1.625rem); line-height: 1.35; text-wrap: balance; }
 .hero-opening__words strong { display: block; font-size: clamp(1.625rem, 3.2vw, 3.25rem); font-weight: 600; line-height: 1.15; margin-bottom: 0.35em; }
-/* View case studies on the logo slide: no dark patch behind it, the slide is dark already */
-.photo-link-shade--home.is-on-logo::before { display: none; }
-.photo-link-shade--home.is-on-logo a { text-shadow: none; }
+/* View case studies on the logo slide: no letter edge, the slide is dark already */
+.photo-link-shade--home.is-on-logo .hl-btn { text-shadow: none; }
 .hero-opening[hidden] { display: none; }
 
 /* Home hero message (hero-message in index.html and index-fr.html): what Lian offers, then one short line: whose website it is and the photo credit.
@@ -942,15 +932,9 @@ input::placeholder, textarea::placeholder { color: #00063d !important; opacity: 
   .hero-message {
     position: absolute; z-index: 30; left: 2rem; bottom: 2rem; max-width: min(40rem, calc(100% - 22rem));
     padding: 0; min-height: 0; color: #fff; pointer-events: none;
-    text-shadow: 0 0 2px rgba(1, 1, 1, 0.75), 0 0 5px rgba(1, 1, 1, 0.65), 0 0 12px rgba(1, 1, 1, 0.55), 0 0 22px rgba(1, 1, 1, 0.45);
-  }
-  /* soft patch behind these words only, never over the whole photo */
-  .hero-message::before {
-    content: ""; position: absolute; z-index: -1; inset: -4rem -7rem -5rem -8rem;
-    background: radial-gradient(ellipse closest-side, rgba(1, 1, 1, 0.62) 0%, rgba(1, 1, 1, 0.55) 55%, rgba(1, 1, 1, 0) 100%);
+    text-shadow: var(--letter-edge);
   }
   .hero-message.is-on-logo .hero-message__offer { visibility: hidden; }
-  .hero-message.is-on-logo::before { display: none; }
   .hero-message__site { font-weight: 500; }
   .hero-message__link { order: 3; margin: 0.6rem 0 0; pointer-events: auto; color: #fff !important; text-decoration-color: #bff47b !important; }
 }
