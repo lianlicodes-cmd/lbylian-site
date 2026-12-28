@@ -14,7 +14,9 @@
       e.preventDefault();
       var url = W.normaliseUrl(input.value);
       if (!url) {
+        // French page: its own words come from data-error on the form
         error.textContent =
+          form.dataset.error ||
           "Please enter your website address, for example yourgardens.co.uk";
         input.focus();
         return;
