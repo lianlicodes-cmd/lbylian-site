@@ -275,12 +275,6 @@
 
       
       /* Hero: the dark blue band and frame are shared (.case-hero-* in css/site.css) */
-      /* --left, --top, --wide, --tall: where "Tell me about your site" sits in the picture */
-      .case-hero-frame { --left: 7.2%; --top: 90.7%; --wide: 62.8%; --tall: 6.8%; }
-      @media (min-width: 640px) { .case-hero-frame { --left: 4.7%; --top: 90.6%; --wide: 31.9%; --tall: 6.1%; } }
-      @media (min-width: 1024px) { .case-hero-frame { --left: 3.8%; --top: 88.1%; --wide: 25.1%; --tall: 7.2%; } }
-      .case-hero-contact { position: absolute; left: var(--left); top: var(--top); width: var(--wide); height: var(--tall); }
-      .case-hero-contact:focus-visible { outline: 3px solid #bff47b; outline-offset: 4px; }
 
       /* Site map and style guide in step 2 */
       .site-map h3, .style-board h3 { font-size: 1.0625rem; font-weight: 600; line-height: 1.4; }
@@ -888,15 +882,15 @@
           <!-- SECTION: case-hero | Lian's own homepage on a dark blue band that runs edge to edge, same size as the homepage hero (.home-hero-photo in css/site.css) -->
           <section class="home-hero hero-bleed">
             <figure class="relative isolate w-full aspect-[527/770] max-h-[85svh] sm:aspect-auto sm:max-h-none sm:h-[70svh] md:h-[76svh] lg:h-[78svh] home-hero-photo case-hero-band">
-              <!-- FEATURE: case-hero-image | Picture of the homepage (the logo slide): phone, tablet, then laptop. Always shown whole. The picture is a link to all case studies, and Tell me about your site in it (.case-hero-contact) goes to the Contact form. Style: .case-hero-homepage in this page's style block. Swap with NEW file names in assets/ -->
+              <!-- FEATURE: case-hero-image | Picture of the homepage (the logo slide): phone, tablet, then laptop. Always shown whole. The picture is a link to all case studies. Style: .case-hero-homepage in this page's style block. Swap with NEW file names in assets/ -->
               <div class="case-hero-space">
               <div class="case-hero-frame">
               <a href="web-design-case-studies.html" class="case-hero-link">
               <picture>
-                <source media="(max-width: 639px)" srcset="assets/l-by-lian-home-hero-short-caption-phone.webp" width="858" height="1678" />
-                <source media="(max-width: 1023px)" srcset="assets/l-by-lian-home-hero-short-caption-tablet.webp" width="1382" height="1537" />
+                <source media="(max-width: 639px)" srcset="assets/l-by-lian-home-hero-no-links-phone.webp" width="858" height="1678" />
+                <source media="(max-width: 1023px)" srcset="assets/l-by-lian-home-hero-no-links-tablet.webp" width="1382" height="1537" />
                 <img
-                  src="assets/l-by-lian-home-hero-short-caption-laptop.webp"
+                  src="assets/l-by-lian-home-hero-no-links-laptop.webp"
                   alt="The L by Lian homepage: the logo and Lian’s ink self-portrait on dark blue, with the words Fresh, Artful, Authentic. Websites for garden &amp; landscape designers. Opens all case studies."
                   width="2344" height="1530"
                   class="case-hero-homepage"
@@ -906,7 +900,6 @@
                 />
               </picture>
               </a>
-              <a href="contact.html" class="case-hero-contact" aria-label="Tell me about your site"></a>
               </div>
               </div>
             </figure>

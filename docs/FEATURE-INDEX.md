@@ -104,7 +104,6 @@ Page title: About Lian · Garden & Landscape Web Designer, Sheffield
 | SECTION | `main-content` | Everything between the header and the footer |
 | SECTION | `about-hero-video` | Full-width, edge-to-edge looping studio video at the top with the View case studies button (.hero-bleed, .hero-16x9 in css/site.css) |
 | FEATURE | `about-hero-video` | Studio video of Lian. Swap the file in assets/ with a NEW file name and update src and poster |
-| FEATURE | `about-case-studies-button` | Underlined text link ON the hero video, bottom right, View case studies. Size: 16px text on every screen (.photo-link-shade in css/site.css). Position: absolute right-3 bottom-3 on phone (tighter than the homepage so it stays off Lian's hands), sm:right-8 sm:bottom-8, lg:right-10 lg:bottom-10. Style: .hl-btn in css/site.css |
 | SECTION | `about-intro` | Headline Fresh. Artful. Authentic. and the intro text |
 | FEATURE | `about-h1` | Main headline (.font-headline) |
 | FEATURE | `about-credentials` | Small line of facts: 20+ years, Paris and London, Gardens Illustrated, Sheffield |
@@ -131,7 +130,6 @@ Page title: Website Aftercare: Garden &amp; Landscape Designers | L by Lian
 | SECTION | `aftercare-hero` | Full-width garden photo with the white headline |
 | FEATURE | `aftercare-hero-image` | Hero photo: clipped evergreens at Wentworth. Every service page has its OWN hero photo (Lian, 27 Dec 2026). Swap the file in assets/portfolio-images/ with a NEW file name |
 | FEATURE | `aftercare-h1` | White headline: Aftercare, website maintenance for garden and landscape designers |
-| FEATURE | `aftercare-hero-button` | Underlined text link ON the hero photo, bottom right. Same place and size (16px) as View case studies on the homepage (.photo-link-shade in css/site.css). Links to contact.html |
 | FEATURE | `aftercare-hero-credit` | Photo credit under the hero photo, same style as the homepage |
 | SECTION | `aftercare-offers` | Tending your online garden intro and the two wide price tags |
 | FEATURE | `aftercare-intro` | Tending your online garden heading and text |
@@ -158,7 +156,6 @@ Page title: Bespoke Websites: Garden & Landscape Designers | L by Lian
 | SECTION | `bespoke-hero` | Full-width garden photo with the white headline on top |
 | FEATURE | `bespoke-hero-image` | Hero photo. Swap the file in assets/portfolio-images/ with a NEW file name |
 | FEATURE | `bespoke-h1` | White headline: Bespoke websites for garden and landscape designers |
-| FEATURE | `bespoke-hero-button` | Underlined text link ON the hero photo, bottom right. Same place and size (16px) as View case studies on the homepage (.photo-link-shade in css/site.css). Links to contact.html |
 | FEATURE | `bespoke-hero-credit` | Photo credit under the hero photo, same style as the homepage |
 | SECTION | `bespoke-offers` | Your work is already good intro and the two wide price tags (wide price tags, .price-tag-wrap plus the wide modifier class, in css/site.css) |
 | FEATURE | `bespoke-intro-heading` | Your work is already good. I make it easier to see. plus the three promises |
@@ -203,7 +200,7 @@ Page title: L by Lian Case Study · Garden &amp; Landscape Designer Websites
 | FEATURE | `menu-overlay` | Dark see-through layer behind the open mobile menu. Tap it to close the menu |
 | SECTION | `main-content` | Everything between the header and the footer |
 | SECTION | `case-hero` | Lian's own homepage on a dark blue band that runs edge to edge, same size as the homepage hero (.home-hero-photo in css/site.css) |
-| FEATURE | `case-hero-image` | Picture of the homepage (the logo slide): phone, tablet, then laptop. Always shown whole. The picture is a link to all case studies, and Tell me about your site in it (.case-hero-contact) goes to the Contact form. Style: .case-hero-homepage in this page's style block. Swap with NEW file names in assets/ |
+| FEATURE | `case-hero-image` | Picture of the homepage (the logo slide): phone, tablet, then laptop. Always shown whole. The picture is a link to all case studies. Style: .case-hero-homepage in this page's style block. Swap with NEW file names in assets/ |
 | FEATURE | `case-hero-credit` | Whose website is in the picture: name and one line |
 | SECTION | `case-title` | Green arrow and headline |
 | FEATURE | `green-arrow-case-study` | Big lime triangle beside the headline, same as the homepage green arrow. Desktop and tablet only |
@@ -252,7 +249,6 @@ Page title: Catriona Rowbotham · Garden &amp; Landscape Designer Website
 | SECTION | `main-content` | Everything between the header and the footer |
 | SECTION | `case-hero` | Catriona's real website, full width, same pictures and size as her slide on the homepage (.home-hero-photo in css/site.css) |
 | FEATURE | `case-hero-image` | Hero picture: wide desktop, phone, then all other screens. Swap with NEW file names in assets/ |
-| FEATURE | `case-hero-button` | Underlined text link ON the hero photo, bottom right. Same place and size (16px) as View case studies on the homepage (.photo-link-shade in css/site.css). Links to contact.html |
 | FEATURE | `case-hero-credit` | Photo credit under the hero |
 | SECTION | `case-title` | Headline and intro |
 | FEATURE | `case-h1` | Main headline: How Catriona Rowbotham website came to feel like her gardens |
@@ -415,7 +411,6 @@ Page title: Garden Case Study Pages: Garden &amp; Landscape Designers | L by Lia
 | SECTION | `case-study-offer-hero` | Full-width garden photo with the white headline |
 | FEATURE | `case-study-offer-hero-image` | Hero photo. Swap the file in assets/portfolio-images/ with a NEW file name |
 | FEATURE | `case-study-offer-h1` | White headline: Garden Case Study, new project pages for garden and landscape designers |
-| FEATURE | `case-study-offer-hero-button` | Underlined text link ON the hero photo, bottom right. Same place and size (16px) as View case studies on the homepage (.photo-link-shade in css/site.css). Links to contact.html |
 | FEATURE | `case-study-offer-hero-credit` | Photo credit under the hero photo, same style as the homepage |
 | SECTION | `case-study-offers` | Send me the photos intro, the two wide price tags and the extras line |
 | FEATURE | `case-study-offer-intro` | Send me the photos. I will handle the rest. Heading and text |
@@ -478,9 +473,7 @@ Page title: Web Designer for Garden & Landscape Designers | L by Lian
 | FEATURE | `hero-opening` | Opening slide: logo, lime line, Lian drawing and one sentence. The slideshow script shows a copy of it. Words: change them here. Style: .hero-opening in css/site.css |
 | FEATURE | `hero-slideshow` | Empty box the hero slideshow script fills with slides. Script: Hero slideshow, near the bottom of this page |
 | FEATURE | `hero-pause` | The word Pause: stops and starts the slideshow. Words: data-pause and data-play here. Works in the Hero slideshow script |
-| FEATURE | `hero-case-studies-button` | Underlined text link ON the hero slideshow, bottom right, View case studies. Size: 16px text on every screen (.photo-link-shade in css/site.css). Position: absolute right-6 bottom-5 (sm:right-8 sm:bottom-8, lg:right-10 lg:bottom-10). Style: .hl-btn in css/site.css |
 | FEATURE | `hero-message` | Stays while the photos change: what Lian offers, then whose website is on screen. On the logo slide only the link stays (plus the offer on phones). Names: hero-slide-list in the Hero slideshow script. Style: .hero-message in css/site.css |
-| FEATURE | `main-link-hero` | THE main action on this page, bigger and bolder than every other link: goes to the Contact form. Size: .main-link in css/site.css |
 | SECTION | `home-headline` | Big headline band: Your work is already good, subline, where I work |
 | FEATURE | `home-h1` | Main headline. The hidden sr-only words are for Google and screen readers only. Font: .font-headline and .poster |
 | FEATURE | `home-subline` | I make it easier to see plus the short intro. Fades in on scroll (Subline fade-in script at the bottom) |
@@ -518,7 +511,7 @@ Page title: Web Designer for Garden & Landscape Designers | L by Lian
 | FEATURE | `lian-working-video` | Looping video of Lian at her desk. File assets/lian-working-reel.mp4. Loads only when scrolled into view (Reel loop script at the bottom) |
 | FEATURE | `how-i-work-steps` | Three steps 01, 02, 03. Edit the words inside each article |
 | SECTION | `mini-contact` | Ready to make the site work harder? box with the main link and the email address |
-| FEATURE | `main-link-closing` | The main action again, same words as at the top: goes to the Contact form. Size: .main-link in css/site.css |
+| FEATURE | `main-link-closing` | The main action again, same words as in the before and after section: goes to the Contact form. Size: .main-link in css/site.css |
 | FEATURE | `mini-contact-email-address` | Email address under the main link, for people who prefer email |
 | SECTION | `clients-belt` | Who I have worked with: moving strip of client names (.clients-band, .clients-belt, .client-pill in css/site.css). |
 | FEATURE | `client-pills` | One pill per client name. The list is written TWICE so the loop has no gap: change both lists |
@@ -716,7 +709,6 @@ Page title: Will Tomson · Garden &amp; Landscape Designer Website
 | SECTION | `main-content` | Everything between the header and the footer |
 | SECTION | `case-hero` | Will's real website, full width, same pictures and size as his slide on the homepage (.home-hero-photo in css/site.css) |
 | FEATURE | `case-hero-image` | Hero picture: wide desktop, phone, then all other screens. Swap with NEW file names in assets/ |
-| FEATURE | `case-hero-button` | Underlined text link ON the hero photo, bottom right. Same place and size (16px) as View case studies on the homepage (.photo-link-shade in css/site.css). Links to contact.html |
 | FEATURE | `case-hero-credit` | Photo credit under the hero |
 | SECTION | `case-title` | Headline and intro |
 | FEATURE | `case-h1` | Main headline: How did Will Tomson's website grow to match his gardens? |
@@ -800,7 +792,6 @@ Page title: Garden & Landscape Designer Website Redesign | L by Lian
 | SECTION | `refresh-hero` | Full-width garden photo with the white headline on top |
 | FEATURE | `refresh-hero-image` | Hero photo. Swap the file in assets/portfolio-images/ with a NEW file name |
 | FEATURE | `refresh-h1` | White headline: Squarespace website refresh, plus the short intro |
-| FEATURE | `refresh-hero-button` | Underlined text link ON the hero photo, bottom right. Same place and size (16px) as View case studies on the homepage (.photo-link-shade in css/site.css). Links to contact.html |
 | FEATURE | `refresh-hero-credit` | Photo credit under the hero photo, same style as the homepage |
 | SECTION | `refresh-offers` | Not a rebuild. A Squarespace reset. and the two wide price tags (wide price tags, .price-tag-wrap plus the wide modifier class, in css/site.css) |
 | FEATURE | `price-tag-refresh` | Website Refresh price tag: garden metaphor line, what is included, price, quote, button |
