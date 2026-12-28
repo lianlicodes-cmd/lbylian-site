@@ -420,6 +420,12 @@ html:has(link[rel="canonical"][href$="/contact.html"]) .say-hello-tab {
 .hero-site-catriona { object-position: 46% 0; }
 .hero-site-will { object-position: 36% 0; }
 @media (max-width: 639px) { .hero-site-catriona, .hero-site-will { object-position: 50% 0; } }
+/* Will's slide: a vignette, even all the way across the bottom of the photo (Lian, 28 Dec 2026), so Pause and
+   the words read without a patch or outline. Dark green from the photo, not grey. Last number of the first colour = strength */
+#heroStage figure:has(> .hero-site-will)::after {
+  content: ""; position: absolute; inset: auto 0 0; height: 38%; pointer-events: none;
+  background: linear-gradient(to top, rgba(10, 20, 6, 0.75) 0%, rgba(10, 20, 6, 0.55) 32%, rgba(10, 20, 6, 0.22) 68%, rgba(10, 20, 6, 0) 100%);
+}
 
 /* Home hero on laptops and desktops: fills the screen under the menu bar, inside the lime line.
    The short line (client and photo credit) sits on the photo (.hero-message). */
@@ -721,20 +727,7 @@ img, video { border-radius: 3px; }
   color: #fff !important;
   text-decoration-color: #bff47b !important;
 }
-/* Light patch behind the link only, so it reads on any slide or photo */
-.photo-link-shade::before {
-  content: "";
-  position: absolute;
-  z-index: -1;
-  inset: -1.5rem -3rem;
-  pointer-events: none;
-  background: radial-gradient(ellipse closest-side, rgba(1, 1, 1, 0.5) 0%, rgba(1, 1, 1, 0.42) 50%, rgba(1, 1, 1, 0) 100%);
-}
-/* Home: Catriona's slide has pale paving and flowers behind the link, so the patch is a little stronger there. Her case study hero uses --strong */
-.photo-link-shade--strong::before,
-#heroStage:has(.hero-site-catriona) ~ .photo-link-shade--home::before {
-  background: radial-gradient(ellipse closest-side, rgba(1, 1, 1, 0.66) 0%, rgba(1, 1, 1, 0.6) 60%, rgba(1, 1, 1, 0) 100%);
-}
+/* Words and Pause ON hero photos: plain white. NO grey patch behind them and NO outline or shadow round the letters (Lian, 28 Dec 2026) */
 
 /* One link size everywhere (Lian, 24 Dec 2026): every text link matches Pause on the
    Home hero. 16px, medium, on every page and screen, English and French.
@@ -857,21 +850,8 @@ button.arrow-btn.word-btn, button.lb-btn.word-btn, button.lb-close.word-btn { co
 .lb-nav { top: auto; bottom: 4px; justify-content: center; gap: 2rem; }
 .lb-nav .lb-btn { margin: 0; }
 
-/* White words on hero photos (Lian, 24 Dec 2026: no heavy dark filter).
-   No shading over the whole photo. A faint shadow hugs the letters, plus a
-   light patch behind the text block only. Bright photo? Raise --shade a little. */
-.hero-text-shade {
-  --shade: 0.3;
-  background: radial-gradient(ellipse 42rem 17rem at 0% 0%, rgba(1, 1, 1, var(--shade)) 0%, rgba(1, 1, 1, var(--shade)) 45%, rgba(1, 1, 1, 0) 100%);
-}
-.hero-text-shade h1,
-.hero-text-shade p,
-.photo-link-shade a {
-  text-shadow: 0 0 2px rgba(1, 1, 1, 0.75), 0 0 5px rgba(1, 1, 1, 0.65), 0 0 12px rgba(1, 1, 1, 0.55), 0 0 22px rgba(1, 1, 1, 0.45);
-}
+/* White headings on hero photos: no shading, no outline (Lian, 28 Dec 2026) */
 .hero-text-shade p { font-weight: 500; }
-/* Brighter photos: Bespoke and Garden Case Study */
-.hero-text-shade--bright { --shade: 0.42; }
 
 /* Very small phones: keep the intro clear of the Say hello tab */
 @media (max-width: 359px) {
@@ -923,9 +903,6 @@ input::placeholder, textarea::placeholder { color: #00063d !important; opacity: 
 .hero-opening__logo img { flex: none; width: var(--unit); height: var(--unit); border-radius: 999px; }
 .hero-opening__words { font-size: clamp(1.125rem, 1.7vw, 1.625rem); line-height: 1.35; text-wrap: balance; }
 .hero-opening__words strong { display: block; font-size: clamp(1.625rem, 3.2vw, 3.25rem); font-weight: 600; line-height: 1.15; margin-bottom: 0.35em; }
-/* Pause on the logo slide: no dark patch behind it, the slide is dark already */
-.photo-link-shade--home.is-on-logo::before { display: none; }
-.photo-link-shade--home.is-on-logo a { text-shadow: none; }
 .hero-opening[hidden] { display: none; }
 
 /* Home hero message (hero-message in index.html and index-fr.html): what Lian offers, then one short line: whose website it is and the photo credit.
@@ -949,15 +926,8 @@ input::placeholder, textarea::placeholder { color: #00063d !important; opacity: 
   .hero-message {
     position: absolute; z-index: 30; left: 2rem; bottom: 2rem; max-width: min(40rem, calc(100% - 22rem));
     padding: 0; min-height: 0; color: #fff; pointer-events: none;
-    text-shadow: 0 0 2px rgba(1, 1, 1, 0.75), 0 0 5px rgba(1, 1, 1, 0.65), 0 0 12px rgba(1, 1, 1, 0.55), 0 0 22px rgba(1, 1, 1, 0.45);
-  }
-  /* soft patch behind these words only, never over the whole photo */
-  .hero-message::before {
-    content: ""; position: absolute; z-index: -1; inset: -4rem -7rem -5rem -8rem;
-    background: radial-gradient(ellipse closest-side, rgba(1, 1, 1, 0.62) 0%, rgba(1, 1, 1, 0.55) 55%, rgba(1, 1, 1, 0) 100%);
   }
   .hero-message.is-on-logo .hero-message__offer { visibility: hidden; }
-  .hero-message.is-on-logo::before { display: none; }
   .hero-message__site { font-weight: 500; }
 }
 @media (min-width: 1024px) {

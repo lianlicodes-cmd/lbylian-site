@@ -895,7 +895,7 @@
                 id="heroStage"
                 class="hero-animates absolute inset-0 z-20"
               ></div>
-              <div class="photo-link-shade photo-link-shade--home is-on-logo flex items-center gap-7 absolute right-6 bottom-5 sm:right-8 sm:bottom-8 lg:right-10 lg:bottom-10 z-30">
+              <div class="photo-link-shade photo-link-shade--home flex items-center gap-7 absolute right-6 bottom-5 sm:right-8 sm:bottom-8 lg:right-10 lg:bottom-10 z-30">
                 <!-- FEATURE: hero-pause | The word Pause: stops and starts the slideshow. Words: data-pause and data-play here. Works in the Hero slideshow script -->
                 <button id="heroPause" type="button" data-pause="Pause" data-play="Lecture" class="hl-btn hl-btn-lg inline-flex items-center font-display leading-none">Pause</button>
               </div>
@@ -2275,9 +2275,6 @@
                 if (caption) caption.textContent = slide.caption || "";
                 const message = document.getElementById("heroMessage");
                 if (message) message.classList.toggle("is-on-logo", slide.type === "opening");
-                // Pause needs no dark patch behind it on the logo slide
-                const link = document.querySelector(".photo-link-shade--home");
-                if (link) link.classList.toggle("is-on-logo", slide.type === "opening");
                 window.dispatchEvent(new Event("resize")); // lets the Say hello tab check for words under it
               };
 
