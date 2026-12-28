@@ -975,10 +975,13 @@ main .page-label { color: #fff; }
 .page-scroll-hint + .before-after-pair.page-pair { margin-top: 0; }
 @media (max-width: 767px) { .page-scroll { height: 26rem; } }
 
-/* Previous and next case study, at the bottom of each case study. Previous on the left, next on the right, phones too. */
-.case-nav { display: flex; justify-content: space-between; align-items: flex-start; gap: 1.5rem; padding-top: 2.5rem; padding-bottom: 5rem; }
-.case-nav__link { display: flex; flex-direction: column; max-width: 48%; color: #00063d; font-size: 1rem; line-height: 1.4; text-decoration: none; }
+/* Previous and next case study, at the bottom of each case study: small label with an arrow, large light name under it
+   (same layout as the project pages on Will's website). Previous on the left, next on the right, phones too. */
+.case-nav { display: flex; justify-content: space-between; align-items: flex-start; gap: 1.5rem; padding-top: 3rem; padding-bottom: 5rem; }
+.case-nav__link { display: flex; flex-direction: column; gap: 0.5rem; max-width: 48%; min-height: 44px; color: #00063d; text-decoration: none; }
 .case-nav__link--next { align-items: flex-end; text-align: right; }
-.case-nav__link .hl-btn { display: inline-flex; align-items: center; }
-.case-nav__link:hover .hl-btn { text-decoration-thickness: 4px !important; }
+.case-nav__label { font-size: 0.8125rem; line-height: 1.4; letter-spacing: 0.08em; text-transform: uppercase; }
+.case-nav__name { font-family: "Syne", system-ui, sans-serif; font-weight: 400; font-size: clamp(1.25rem, 2.2vw, 1.75rem); line-height: 1.25; text-decoration: underline transparent; text-decoration-thickness: 2px; text-underline-offset: 0.3em; }
+.case-nav__link:hover .case-nav__name { text-decoration-color: #00063d; }
 .case-nav__link:focus-visible { outline: 2px solid #00063d; outline-offset: 4px; }
+@media (max-width: 639px) { .case-nav__more { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); } } /* phones show only "Previous" and "Next" */
