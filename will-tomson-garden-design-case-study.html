@@ -485,13 +485,17 @@
       .say-hello-tab:focus-visible { outline-color: #172713; }
       .logo-set img { width: 100%; height: auto; border-radius: 0; }
       .logo-set img.is-icon { width: 45%; }
-      .brand-board .brand-note { margin: 2rem auto 0; max-width: 34rem; text-align: center; text-wrap: balance; }
+      /* Under the board: where the colours came from (left), Will's quote (right). Phones: one under the other */
+      .brand-words { display: grid; gap: 2rem; margin-top: 2.5rem; }
+      .brand-words .brand-note, .brand-words .case-quote { margin: 0; }
+      .brand-words .brand-note { max-width: 30rem; }
+      @media (min-width: 768px) { .brand-words { grid-template-columns: 1fr 1fr; gap: 3rem; align-items: start; padding: 0 clamp(1rem, 4vw, 3rem); } } /* same columns as the two fonts */
       .brand-board { padding: clamp(1rem, 4vw, 3rem); background: #fcfcfa; border-radius: 3px; }
       .brand-fonts { display: grid; gap: 2rem; }
       @media (min-width: 768px) { .brand-fonts { grid-template-columns: 1fr 1fr; gap: 3rem; } }
       .brand-fonts img { width: 100%; max-width: 30rem; border-radius: 0; }
       .brand-fonts figure + figure img { width: 93%; max-width: 28rem; }
-      main ul.brand-colours { list-style: none; margin: 2.5rem 0 0; padding: 0; display: flex; flex-wrap: wrap; justify-content: center; gap: 1.5rem 0.5rem; text-align: center; font-size: 0.9rem; line-height: 1.5; }
+      main ul.brand-colours { list-style: none; margin: clamp(4rem, 8vw, 6.5rem) 0 0; padding: 0; display: flex; flex-wrap: wrap; justify-content: center; gap: 1.5rem 0.5rem; text-align: center; font-size: 0.9rem; line-height: 1.5; }
       .brand-colours li { width: calc((100% - 1rem) / 3); }
       @media (min-width: 768px) { .brand-colours li { width: calc((100% - 2rem) / 5); } }
       .brand-colours span { display: block; width: 100%; max-width: 9rem; padding: 0; aspect-ratio: 1; margin: 0 auto 0.75rem; border-radius: 50%; }
@@ -1301,14 +1305,16 @@
                   <li><span style="background:#C69524"></span>Gold<br />#C69524</li>
                   <li><span style="background:#FCFCFA" class="is-paper"></span>Paper<br />#FCFCFA</li>
                 </ul>
+              </div>
+              <div class="brand-words">
                 <!-- FEATURE: brand-colours-note | Where the colours came from -->
                 <p class="brand-note">Moss, leaf, a little gold. Each colour was chosen from a Japanese dictionary of colour, a quiet nod to the time Will spent in Japan, honing his craft.</p>
+                <!-- FEATURE: brand-quote | What Will says about his logo -->
+                <figure class="case-quote">
+                  <blockquote>“I was bowled over by the hand-printed leaf logo she created; a unique, bespoke piece that gave my branding real identity.”</blockquote>
+                  <figcaption>Will Tomson, Creative Cultivation</figcaption>
+                </figure>
               </div>
-              <!-- FEATURE: brand-quote | What Will says about his logo -->
-              <figure class="case-quote">
-                <blockquote>“I was bowled over by the hand-printed leaf logo she created; a unique, bespoke piece that gave my branding real identity.”</blockquote>
-                <figcaption>Will Tomson, Creative Cultivation</figcaption>
-              </figure>
             </div>
           </section>
 
