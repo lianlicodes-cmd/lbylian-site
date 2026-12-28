@@ -485,6 +485,10 @@ Page title: Web Designer for Garden & Landscape Designers | L by Lian
 | FEATURE | `home-h1` | Main headline. The hidden sr-only words are for Google and screen readers only. Font: .font-headline and .poster |
 | FEATURE | `home-subline` | I make it easier to see plus the short intro. Fades in on scroll (Subline fade-in script at the bottom) |
 | SECTION | `sound-familiar` | Sound familiar? Three real client problems. Bullets styled by .dot-list |
+| SECTION | `selected-clients` | Catriona and Will: a picture of each website and one line on what was done |
+| FEATURE | `selected-clients-cards` | Two clickable cards: Catriona and Creative Cultivation, link to their case studies |
+| FEATURE | `catriona-card-line` | One line under Catriona's picture saying what was done for her site |
+| FEATURE | `will-card-line` | One line under Will's picture saying what was made for him |
 | FEATURE | `website-check-box` | Free website check: type a web address, button sends visitors to website-check.html. Script: js/check-box.js. Style: .check-box in css/site.css |
 | FEATURE | `website-check-button` | Underlined text link inside the check box (.check-box-button .hl-btn) |
 | SECTION | `before-after` | Drag slider comparing Catriona old and new portfolio page. Script: js/retouch.js |
