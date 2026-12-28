@@ -841,20 +841,11 @@ button.arrow-btn.word-btn, button.lb-btn.word-btn, button.lb-close.word-btn { co
 .lb-nav { top: auto; bottom: 4px; justify-content: center; gap: 2rem; }
 .lb-nav .lb-btn { margin: 0; }
 
-/* White words on hero photos (Lian, 24 Dec 2026: no heavy dark filter).
-   No shading over the whole photo. A faint shadow hugs the letters, plus a
-   light patch behind the text block only. Bright photo? Raise --shade a little. */
-.hero-text-shade {
-  --shade: 0.3;
-  background: radial-gradient(ellipse 42rem 17rem at 0% 0%, rgba(1, 1, 1, var(--shade)) 0%, rgba(1, 1, 1, var(--shade)) 45%, rgba(1, 1, 1, 0) 100%);
-}
+/* White headings on hero photos: no shading on the photo at all (Lian, 28 Dec 2026), only the
+   thin dark blue letter edge (--letter-edge, above). */
 .hero-text-shade h1,
-.hero-text-shade p {
-  text-shadow: 0 0 2px rgba(1, 1, 1, 0.75), 0 0 5px rgba(1, 1, 1, 0.65), 0 0 12px rgba(1, 1, 1, 0.55), 0 0 22px rgba(1, 1, 1, 0.45);
-}
+.hero-text-shade p { text-shadow: var(--letter-edge); }
 .hero-text-shade p { font-weight: 500; }
-/* Brighter photos: Bespoke and Garden Case Study */
-.hero-text-shade--bright { --shade: 0.42; }
 
 /* Very small phones: keep the intro clear of the Say hello tab */
 @media (max-width: 359px) {
