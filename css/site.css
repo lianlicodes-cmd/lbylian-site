@@ -620,7 +620,7 @@ html:has(link[rel="canonical"][href$="/contact.html"]) .say-hello-tab {
 
 /* PRICE CARD LINKS (28 Dec 2026): the links name an outcome, so some are long.
    They take a second line instead of running past the edge of the card. */
-.price-tag > .hl-btn { white-space: normal !important; justify-content: flex-start; text-align: left; line-height: 1.6 !important; text-wrap: balance; }
+.price-tag > .hl-btn { white-space: normal !important; align-items: flex-start; justify-content: flex-start; text-align: left; line-height: 1.6 !important; text-wrap: balance; }
 /* French Home on small laptops: room for two lines on every card, so the prices stay on the same line */
 @media (min-width: 1024px) and (max-width: 1279px) {
   html[lang^="fr"] .price-tag-wrap:not(.price-tag-wrap--wide) .price-tag > .hl-btn { align-items: flex-start; min-height: 4em; }
