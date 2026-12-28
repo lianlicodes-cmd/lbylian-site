@@ -615,6 +615,14 @@ html:has(link[rel="canonical"][href$="/contact.html"]) .say-hello-tab {
   .price-tag-wrap:not(.price-tag-wrap--wide) .price-tag__price { margin-top: auto; padding-top: 2rem; }
 }
 
+/* PRICE CARD LINKS (28 Dec 2026): the links name an outcome, so some are long.
+   They take a second line instead of running past the edge of the card. */
+.price-tag > .hl-btn { white-space: normal !important; align-items: flex-start; justify-content: flex-start; text-align: left; line-height: 1.6 !important; text-wrap: balance; }
+/* French Home on small laptops: room for two lines on every card, so the prices stay on the same line */
+@media (min-width: 1024px) and (max-width: 1279px) {
+  html[lang^="fr"] .price-tag-wrap:not(.price-tag-wrap--wide) .price-tag > .hl-btn { align-items: flex-start; min-height: 4em; }
+}
+
 /* HOME PRICE LINE (Lian, 26 Dec 2026): "From", the price and the weeks sit on the same line on every card.
    The cards share the same rows: intro, price, weeks, quote, link. Longer words in one card make that row taller for all. */
 @supports (grid-template-rows: subgrid) {
@@ -661,7 +669,10 @@ html:has(link[rel="canonical"][href$="/contact.html"]) .say-hello-tab {
   .price-tags-four .price-tag .offer-promises + p, /* the grey line under the promises on the Bespoke tag */
   .price-tags-four .offer-quote { display: none; }
   .price-tags-four .price-tag__price { margin-top: auto; padding-top: 1.25rem; }
-  html[lang^="en"] .price-tags-four .hl-btn.hl-btn-card { align-self: flex-start; margin-top: 1rem; white-space: normal !important; text-align: left; line-height: 1.8 !important; text-wrap: balance; } /* the link words may take two lines on phones */
+  html[lang^="en"] .price-tags-four .hl-btn.hl-btn-card { align-self: flex-start; margin-top: 1rem; white-space: normal !important; text-align: left; line-height: 1.8 !important; text-wrap: balance; } /* the link words may take two or three lines on phones */
+  /* same height for both links in a row, so the prices above them stay on the same line */
+  html[lang^="en"] .price-tags-four .price-tag > .hl-btn.hl-btn-card { align-items: flex-start; min-height: 4.4em !important; }
+  html[lang^="en"] .price-tags-four .price-tag-wrap:nth-child(n+3) .price-tag > .hl-btn.hl-btn-card { min-height: 6.2em !important; }
 }
 
 /* Images, videos and image frames: small 3px corners on every page (Lian, 17 Dec 2026).
