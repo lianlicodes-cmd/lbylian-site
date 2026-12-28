@@ -468,12 +468,11 @@ Page title: Web Designer for Garden & Landscape Designers | L by Lian
 | FEATURE | `home-mobile-services-list` | Services list in the mobile menu, opens and closes when tapped |
 | FEATURE | `menu-overlay` | Dark see-through layer behind the open mobile menu. Tap it to close the menu |
 | SECTION | `main-content` | Everything between the header and the footer |
-| SECTION | `home-hero` | Big slideshow at the top with one link to the case studies, and Pause |
+| SECTION | `home-hero` | Big slideshow at the top with one link to the case studies |
 | FEATURE | `hero-dot-grid` | Faint dotted background behind the hero while the image loads (.dot-grid in the page style block) |
 | FEATURE | `hero-opening` | Opening slide: logo, lime line, Lian drawing and one sentence. The slideshow script shows a copy of it. Words: change them here. Style: .hero-opening in css/site.css |
 | FEATURE | `hero-slideshow` | Empty box the hero slideshow script fills with slides. Script: Hero slideshow, near the bottom of this page |
-| FEATURE | `hero-projects-link` | Underlined text link on the hero slideshow, left of Pause: goes to the Case Studies page. Style: .hl-btn in css/site.css |
-| FEATURE | `hero-pause` | The word Pause: stops and starts the slideshow. Words: data-pause and data-play here. Works in the Hero slideshow script |
+| FEATURE | `hero-projects-link` | Underlined text link on the hero slideshow, bottom right: goes to the Case Studies page. Style: .hl-btn in css/site.css |
 | FEATURE | `hero-message` | Stays while the photos change: what Lian offers, then whose website is on screen. On the logo slide only the link stays (plus the offer on phones). Names: hero-slide-list in the Hero slideshow script. Style: .hero-message in css/site.css |
 | SECTION | `home-headline` | Big headline band: Your work is already good, subline, where I work |
 | FEATURE | `home-h1` | Main headline. The hidden sr-only words are for Google and screen readers only. Font: .font-headline and .poster |
@@ -525,7 +524,7 @@ Page title: Web Designer for Garden & Landscape Designers | L by Lian
 | SCRIPT | `hero-slideshow` | EDIT HERO SLIDES HERE. Builds the hero slideshow inside #heroStage |
 | FEATURE | `hero-shutter` | How each new photo opens over the last one. The slideshow takes turns through this list. Words you can use: "middle", "down", "across" |
 | FEATURE | `hero-slide-list` | EDIT HERO SLIDES HERE. One entry per slide in the homepage hero slideshow |
-| FEATURE | `hero-pause-script` | Pause and Play. Visitors who ask their device for less motion start on Pause |
+| FEATURE | `hero-less-motion` | Visitors who ask their device for less motion see the logo slide only. For everyone else the slideshow runs by itself |
 | SCRIPT | `shared-js-files` | js/website-check-core.js and js/check-box.js run the website check box. js/retouch.js runs the before/after slider |
 | SCRIPT | `reel-loop` | Plays the How I work video only when on screen |
 
