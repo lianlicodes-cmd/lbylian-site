@@ -1365,6 +1365,10 @@ main .page-label { color: #fff; }
 .will-pages .page-scroll { border-color: #172713; }
 .will-pages .page-label, .will-pages .page-scroll-hint { font-size: 0.98rem; line-height: 1.7; }
 .will-pages .figcap-bleed { margin: 0.75rem 0 0; font-size: 0.95rem; line-height: 1.5; }
+/* What Lian did / what Will did: two columns, one under the other on phones */
+.will-pages-roles { display: grid; gap: 2rem; margin-top: 1.5rem; }
+@media (min-width: 768px) { .will-pages-roles { grid-template-columns: 1fr 1fr; gap: 2.5rem; } }
+@media (min-width: 1024px) { .will-pages-roles { gap: 4rem; } }
 .will-pages-link { justify-self: end; margin-top: 1rem; } /* right-hand side, under After (Lian, 29 Dec 2026) */
 @media (max-width: 767px) {
   .will-pages .before-after-pair.page-pair { gap: 0.75rem; }
