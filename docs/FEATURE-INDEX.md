@@ -379,17 +379,34 @@ Page title: Editorial Archive | Websites for Garden &amp; Landscape Designers
 | SECTION | `archive-intro` | Page headline and the short text under it |
 | FEATURE | `archive-h1` | Main headline |
 | FEATURE | `archive-garden-line` | The one line that ties the old work to garden and landscape clients |
-| SECTION | `archive-grid` | Grid of the 8 photos, nothing cropped to fit. Styles: Archive grid in the style block above |
-| FEATURE | `archive-grid-top` | Large photo on the left, four small ones on the right. If a photo changes shape, update its --r (width divided by height) |
-| FEATURE | `archive-photo-clementine` | Clementine with the birdcage |
-| FEATURE | `archive-photo-martin-parr` | PLACEHOLDER, small copy (235 x 320px): Martin Parr in a garden |
-| FEATURE | `archive-photo-lolita-lempicka` | PLACEHOLDER, small copy (320 x 320px): Lolita Lempicka group on the sofas |
-| FEATURE | `archive-photo-irina-volkonskii` | PLACEHOLDER, small copy (241 x 320px): Irina Volkonskii, red shoes |
-| FEATURE | `archive-photo-julia` | PLACEHOLDER, small copy (320 x 318px): Julia, Nova magazine |
-| FEATURE | `archive-grid-bottom` | Two small photos on the left, large photo on the right |
-| FEATURE | `archive-photo-nova-cover` | PLACEHOLDER, small copy (241 x 320px): Nova cover, blue dress |
-| FEATURE | `archive-photo-ines-fifi` | PLACEHOLDER, small copy (320 x 226px): Ines de la Fressange and Fifi Chachnil, magazine spread |
+| SECTION | `archive-grid` | Grid of 27 photos, whole pictures. Each photo-row is a pair on phones; on laptops two pairs share a line. Styles: Archive grid in the style block above |
 | FEATURE | `archive-photo-peugeot` | Peugeot 206 advert with the baby |
+| FEATURE | `archive-photo-julia` | PLACEHOLDER, small copy (320 x 318px): Julia, Nova magazine |
+| FEATURE | `archive-photo-lolita-lempicka` | PLACEHOLDER, small copy (320 x 320px): Lolita Lempicka group on the sofas |
+| FEATURE | `archive-photo-little-boots-rwd-magazine-spread` | Little Boots, RWD (file is 500 x 268px, small) |
+| FEATURE | `archive-photo-martin-parr` | PLACEHOLDER, small copy (235 x 320px): Martin Parr in a garden |
+| FEATURE | `archive-photo-aran-islands-brown-cardigan-reportage` | Aran Islands, brown cardigan (file is 500 x 348px, small) |
+| FEATURE | `archive-photo-george-davies-you-magazine-spread` | George Davies, You magazine (file is 500 x 344px, small) |
+| FEATURE | `archive-photo-nova-magazine-cover-baby-hooligan` | Nova cover, tartan (file is 370 x 500px, small) |
+| FEATURE | `archive-photo-fiac-galerie-kreo-madame-figaro` | FIAC, Kreo (file is 500 x 413px, small) |
+| FEATURE | `archive-photo-hassan-hajjaj-voyager-magazine` | Hassan Hajjaj, Voyager (file is 387 x 500px, small) |
+| FEATURE | `archive-photo-nova-magazine-cover-paris-ouvert-lete` | Nova cover, blue dress (file is 376 x 500px, small) |
+| FEATURE | `archive-photo-adrienne-pauly-magies-noires-spread` | Adrienne Pauly, Magies noires (file is 500 x 358px, small) |
+| FEATURE | `archive-photo-irina-volkonskii` | PLACEHOLDER, small copy (241 x 320px): Irina Volkonskii, red shoes |
+| FEATURE | `archive-photo-metropolitan-magazine-one-table-one-day` | Metropolitan, One table one day (file is 500 x 286px, small) |
+| FEATURE | `archive-photo-mademoiselle-magazine-bracelets-shoes-spread` | Mademoiselle, bracelets and shoes (file is 500 x 344px, small) |
+| FEATURE | `archive-photo-nova-magazine-cover-on-arrete-de-se-cacher` | Nova cover, red hat (file is 363 x 500px, small) |
+| FEATURE | `archive-photo-living-north-resident-souvenir-gallery` | Living North Resident, Souvenir Gallery (file is 351 x 500px, small) |
+| FEATURE | `archive-photo-fiac-mouvements-modernes-madame-figaro` | FIAC, Mouvements Modernes (file is 500 x 382px, small) |
+| FEATURE | `archive-photo-clementine` | Clementine with the birdcage |
+| FEATURE | `archive-photo-madame-figaro-psychanalyse-du-sac` | Madame Figaro, handbag story (file is 500 x 359px, small) |
+| FEATURE | `archive-photo-jenny-mannerheim-shoes-magazine-page` | Jenny Mannerheim (file is 366 x 500px, small) |
+| FEATURE | `archive-photo-nova-magazine-cover-anarchicos` | Nova cover, Anarchicos (file is 367 x 500px, small) |
+| FEATURE | `archive-photo-ines-de-la-fressange-fifi-chachnil-spread` | Ines de la Fressange and Fifi Chachnil (file is 500 x 353px, small) |
+| FEATURE | `archive-photo-fiac-dansk-mobelkunst-madame-figaro` | FIAC, Dansk Møbelkunst (file is 361 x 500px, small) |
+| FEATURE | `archive-photo-madame-figaro-asos-spread` | Madame Figaro, ASOS (file is 500 x 292px, small) |
+| FEATURE | `archive-photo-aran-islands-white-jumper-reportage` | Aran Islands, white jumper (file is 500 x 339px, small) |
+| FEATURE | `archive-photo-martin-parr-teatime-madame-figaro-article` | Martin Parr, online article (file is 370 x 500px, small) |
 | SECTION | `clients-belt` | Who I have worked with: moving strip of client names, same as the homepage (.clients-band, .clients-belt, .client-pill in css/site.css) |
 | FEATURE | `client-pills` | One pill per client name. Copy one div to add a client. The list is written TWICE so the loop has no gap: change both lists, and the homepage |
 | SECTION | `archive-next-step` | One button to the current work |

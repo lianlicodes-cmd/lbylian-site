@@ -117,12 +117,13 @@
 
       /* Styles for this page only go below. Shared styles go in css/site.css. */
 
-      /* ==== Archive grid: 8 photos in two blocks, whole pictures, edges lined up ====
+      /* ==== Archive grid: 27 photos, whole pictures, edges lined up ====
          Each photo's share of a row is its shape: --r = width divided by height.
-         Laptop: one large photo beside small ones. Phone: large photos full width, small ones in pairs. */
+         Laptop: one large photo beside small ones. Phone: large photos full width, small ones in pairs.
+         --cols and --rows on a block are worked out from the photo shapes: change them if you swap a photo for a different shape. */
       .photo-grid { --gap: 0.5rem; display: grid; gap: var(--gap); max-width: 72rem; margin-inline: auto; }
       .photo-block { display: grid; gap: var(--gap); }
-      .photo-side { display: grid; gap: var(--gap); }
+      .photo-side, .photo-line { display: grid; gap: var(--gap); }
       .photo-row { display: flex; gap: var(--gap); }
       .photo-grid img { display: block; width: 100%; height: auto; }
       .photo-row img { flex: var(--r) 1 0; width: 0; min-width: 0; height: auto; aspect-ratio: var(--r); object-fit: cover; }
@@ -134,8 +135,9 @@
         .photo-side-fill { position: absolute; inset: 0; display: grid; gap: var(--gap); grid-template-rows: var(--rows, 1fr 1fr); }
         .photo-side .photo-row { min-height: 0; }
         .photo-side .photo-row img { height: 100%; aspect-ratio: auto; }
-        .photo-row-stack { display: contents; }
-        .photo-side .photo-row-stack img { width: 100%; min-height: 0; }
+        /* four in a line: both pairs share one row */
+        .photo-line { display: flex; }
+        .photo-line .photo-row { display: contents; }
       }
       @media (max-width: 767px) { .photo-side-fill { display: grid; gap: var(--gap); } }
 
@@ -617,40 +619,104 @@
                 <p class="mt-3 text-base md:text-lg leading-relaxed text-brand-gray">Today I design strategic websites for garden and landscape designers, built around their photos. I also photograph selected gardens.</p>
               </section>
 
-              <!-- SECTION: archive-grid | Grid of the 8 photos, nothing cropped to fit. Styles: Archive grid in the style block above -->
+              <!-- SECTION: archive-grid | Grid of 27 photos, whole pictures. Each photo-row is a pair on phones; on laptops two pairs share a line. Styles: Archive grid in the style block above -->
               <section class="mt-10 md:mt-14" aria-label="Selected photographs">
                 <div class="photo-grid">
-                  <!-- FEATURE: archive-grid-top | Large photo on the left, four small ones on the right. If a photo changes shape, update its --r (width divided by height) -->
-                  <div class="photo-block" style="--cols: 1.133fr 1fr">
-                    <!-- FEATURE: archive-photo-clementine | Clementine with the birdcage | Swap: use a NEW file name in assets/portfolio-images/, 3 sizes (640, 1024, 1600px wide), then update src, srcset, width and height -->
-                    <img style="--r: 0.989" loading="eager" src="assets/portfolio-images/clementine-birdcage-editorial-archive-1024w.webp" srcset="assets/portfolio-images/clementine-birdcage-editorial-archive-640w.webp 640w, assets/portfolio-images/clementine-birdcage-editorial-archive-1024w.webp 1024w, assets/portfolio-images/clementine-birdcage-editorial-archive-1600w.webp 1600w" sizes="(max-width: 767px) 95vw, (max-width: 1240px) 52vw, 610px" alt="Clementine Dupontavice in a red headscarf, crouched on a chair beside a white birdcage in an overgrown courtyard" width="1600" height="1618" decoding="async" />
-                    <div class="photo-side"><div class="photo-side-fill">
+                  <div class="photo-block" style="--cols: 1.612fr 1fr">
+                    <!-- FEATURE: archive-photo-peugeot | Peugeot 206 advert with the baby | Swap: use a NEW file name in assets/portfolio-images/, 3 sizes (640, 1024, 1600px wide), then update src, srcset, width and height -->
+                    <img style="--r: 1.531" loading="eager" src="assets/portfolio-images/peugeot-206-baby-advertising-archive-1024w.webp" srcset="assets/portfolio-images/peugeot-206-baby-advertising-archive-640w.webp 640w, assets/portfolio-images/peugeot-206-baby-advertising-archive-1024w.webp 1024w, assets/portfolio-images/peugeot-206-baby-advertising-archive-1600w.webp 1600w" sizes="(max-width: 767px) 95vw, (max-width: 1240px) 58vw, 680px" alt="Peugeot 206 advert: a smiling baby held up against a blue sky, with the car showing faintly through" width="1600" height="1045" decoding="async" />
+                    <div class="photo-side" style="--rows: 1.000fr 1.116fr"><div class="photo-side-fill">
                       <div class="photo-row">
-                        <!-- FEATURE: archive-photo-martin-parr | PLACEHOLDER, small copy (235 x 320px): Martin Parr in a garden | To swap: replace martin-parr-shoes-editorial-madame-figaro-07jpg-11-belt.webp with a version at least 1600px on its long side, under a NEW file name, and update src, width and height -->
-                        <img style="--r: 0.734" loading="lazy" src="assets/portfolio-images/martin-parr-shoes-editorial-madame-figaro-07jpg-11-belt.webp" alt="Martin Parr standing on a lawn in front of a planted garden border, for Madame Figaro" width="235" height="320" decoding="async" />
+                        <!-- FEATURE: archive-photo-julia | PLACEHOLDER, small copy (320 x 318px): Julia, Nova magazine | To swap: replace julia-fashion-editorial-nova-magazine-01-15-belt.webp with a version at least 1600px on its long side, under a NEW file name, and update src, width and height -->
+                        <img style="--r: 1.006" loading="lazy" src="assets/portfolio-images/julia-fashion-editorial-nova-magazine-01-15-belt.webp" alt="Julia in a dark printed dress with a red tartan suitcase, for Nova magazine" width="320" height="318" decoding="async" />
                         <!-- FEATURE: archive-photo-lolita-lempicka | PLACEHOLDER, small copy (320 x 320px): Lolita Lempicka group on the sofas | To swap: replace lolita-lempicka-generational-portrait-madame-figaro-01-16-belt.webp with a version at least 1600px on its long side, under a NEW file name, and update src, width and height -->
                         <img style="--r: 1.000" loading="lazy" src="assets/portfolio-images/lolita-lempicka-generational-portrait-madame-figaro-01-16-belt.webp" alt="Lolita Lempicka group portrait of five women in an elegant sitting room, for Madame Figaro" width="320" height="320" decoding="async" />
                       </div>
                       <div class="photo-row">
-                        <!-- FEATURE: archive-photo-irina-volkonskii | PLACEHOLDER, small copy (241 x 320px): Irina Volkonskii, red shoes | To swap: replace irina-volkonskii-red-shoes-artist-studio-fashion-editorial-01-5-belt.webp with a version at least 1600px on its long side, under a NEW file name, and update src, width and height -->
-                        <img style="--r: 0.753" loading="lazy" src="assets/portfolio-images/irina-volkonskii-red-shoes-artist-studio-fashion-editorial-01-5-belt.webp" alt="Irina Volkonskii in red boots, holding a pair of red shoes on strings" width="241" height="320" decoding="async" />
-                        <!-- FEATURE: archive-photo-julia | PLACEHOLDER, small copy (320 x 318px): Julia, Nova magazine | To swap: replace julia-fashion-editorial-nova-magazine-01-15-belt.webp with a version at least 1600px on its long side, under a NEW file name, and update src, width and height -->
-                        <img style="--r: 1.006" loading="lazy" src="assets/portfolio-images/julia-fashion-editorial-nova-magazine-01-15-belt.webp" alt="Julia in a dark printed dress with a red tartan suitcase, for Nova magazine" width="320" height="318" decoding="async" />
+                        <!-- FEATURE: archive-photo-little-boots-rwd-magazine-spread | Little Boots, RWD (file is 500 x 268px, small) | To swap: use a NEW file name, then update src, --r, width and height -->
+                        <img style="--r: 1.866" loading="lazy" src="assets/portfolio-images/little-boots-rwd-magazine-spread-archive.webp" alt="RWD magazine spread: the singer Little Boots lying on patterned fabric with headphones round her neck" width="500" height="268" decoding="async" />
                       </div>
                     </div></div>
                   </div>
-                  <!-- FEATURE: archive-grid-bottom | Two small photos on the left, large photo on the right -->
-                  <div class="photo-block" style="--cols: 1fr 3.17fr">
-                    <div class="photo-side" style="--rows: 1.88fr 1fr"><div class="photo-side-fill">
-                      <div class="photo-row photo-row-stack">
-                        <!-- FEATURE: archive-photo-nova-cover | PLACEHOLDER, small copy (241 x 320px): Nova cover, blue dress | To swap: replace nova-magazine-cover-02-29-belt.webp with a version at least 1600px on its long side, under a NEW file name, and update src, width and height -->
-                        <img style="--r: 0.753" loading="lazy" src="assets/portfolio-images/nova-magazine-cover-02-29-belt.webp" alt="Nova magazine cover: a woman in a ruffled blue dress against a blue sky" width="241" height="320" decoding="async" />
-                        <!-- FEATURE: archive-photo-ines-fifi | PLACEHOLDER, small copy (320 x 226px): Ines de la Fressange and Fifi Chachnil, magazine spread | To swap: replace ines-de-la-fressange-fifi-chachnil-editorial-madame-figaro-03-24-belt.webp with a version at least 1600px on its long side, under a NEW file name, and update src, width and height -->
-                        <img style="--r: 1.416" loading="lazy" src="assets/portfolio-images/ines-de-la-fressange-fifi-chachnil-editorial-madame-figaro-03-24-belt.webp" alt="Madame Figaro magazine spread with Ines de la Fressange and Fifi Chachnil" width="320" height="226" decoding="async" />
+                  <div class="photo-line">
+                    <div class="photo-row">
+                      <!-- FEATURE: archive-photo-martin-parr | PLACEHOLDER, small copy (235 x 320px): Martin Parr in a garden | To swap: replace martin-parr-shoes-editorial-madame-figaro-07jpg-11-belt.webp with a version at least 1600px on its long side, under a NEW file name, and update src, width and height -->
+                      <img style="--r: 0.734" loading="lazy" src="assets/portfolio-images/martin-parr-shoes-editorial-madame-figaro-07jpg-11-belt.webp" alt="Martin Parr standing on a lawn in front of a planted garden border, for Madame Figaro" width="235" height="320" decoding="async" />
+                      <!-- FEATURE: archive-photo-aran-islands-brown-cardigan-reportage | Aran Islands, brown cardigan (file is 500 x 348px, small) | To swap: use a NEW file name, then update src, --r, width and height -->
+                      <img style="--r: 1.437" loading="lazy" src="assets/portfolio-images/aran-islands-brown-cardigan-reportage-archive.webp" alt="Magazine reportage from the Aran Islands: a red-haired girl in a chunky brown cardigan by the sea" width="500" height="348" decoding="async" />
+                    </div>
+                    <div class="photo-row">
+                      <!-- FEATURE: archive-photo-george-davies-you-magazine-spread | George Davies, You magazine (file is 500 x 344px, small) | To swap: use a NEW file name, then update src, --r, width and height -->
+                      <img style="--r: 1.453" loading="lazy" src="assets/portfolio-images/george-davies-you-magazine-spread-archive.webp" alt="You magazine spread: George Davies cutting fabric at a table in a clothing studio" width="500" height="344" decoding="async" />
+                      <!-- FEATURE: archive-photo-nova-magazine-cover-baby-hooligan | Nova cover, tartan (file is 370 x 500px, small) | To swap: use a NEW file name, then update src, --r, width and height -->
+                      <img style="--r: 0.740" loading="lazy" src="assets/portfolio-images/nova-magazine-cover-baby-hooligan-archive.webp" alt="Nova magazine cover: a woman with short dark hair in a black top and red tartan" width="370" height="500" decoding="async" />
+                    </div>
+                  </div>
+                  <div class="photo-line">
+                    <div class="photo-row">
+                      <!-- FEATURE: archive-photo-fiac-galerie-kreo-madame-figaro | FIAC, Kreo (file is 500 x 413px, small) | To swap: use a NEW file name, then update src, --r, width and height -->
+                      <img style="--r: 1.211" loading="lazy" src="assets/portfolio-images/fiac-galerie-kreo-madame-figaro-archive.webp" alt="Clémence and Didier Krzentowski of Kreo standing in a white gallery, for Madame Figaro" width="500" height="413" decoding="async" />
+                      <!-- FEATURE: archive-photo-hassan-hajjaj-voyager-magazine | Hassan Hajjaj, Voyager (file is 387 x 500px, small) | To swap: use a NEW file name, then update src, --r, width and height -->
+                      <img style="--r: 0.774" loading="lazy" src="assets/portfolio-images/hassan-hajjaj-voyager-magazine-archive.webp" alt="Hassan Hajjaj laughing in a colourful shop full of patterned fabric, on a Voyager magazine page" width="387" height="500" decoding="async" />
+                    </div>
+                    <div class="photo-row">
+                      <!-- FEATURE: archive-photo-nova-magazine-cover-paris-ouvert-lete | Nova cover, blue dress (file is 376 x 500px, small) | To swap: use a NEW file name, then update src, --r, width and height -->
+                      <img style="--r: 0.752" loading="lazy" src="assets/portfolio-images/nova-magazine-cover-paris-ouvert-lete-archive.webp" alt="Nova magazine cover: a woman in a ruffled blue top against a blue sky" width="376" height="500" decoding="async" />
+                      <!-- FEATURE: archive-photo-adrienne-pauly-magies-noires-spread | Adrienne Pauly, Magies noires (file is 500 x 358px, small) | To swap: use a NEW file name, then update src, --r, width and height -->
+                      <img style="--r: 1.397" loading="lazy" src="assets/portfolio-images/adrienne-pauly-magies-noires-spread-archive.webp" alt="Magazine spread, Magies noires: Adrienne Pauly in a black dress, blowing a kiss" width="500" height="358" decoding="async" />
+                    </div>
+                  </div>
+                  <div class="photo-block" style="--cols: 1fr 1.362fr">
+                    <div class="photo-side" style="--rows: 1.000fr 1.148fr 1.244fr"><div class="photo-side-fill">
+                      <div class="photo-row">
+                        <!-- FEATURE: archive-photo-irina-volkonskii | PLACEHOLDER, small copy (241 x 320px): Irina Volkonskii, red shoes | To swap: replace irina-volkonskii-red-shoes-artist-studio-fashion-editorial-01-5-belt.webp with a version at least 1600px on its long side, under a NEW file name, and update src, width and height -->
+                        <img style="--r: 0.753" loading="lazy" src="assets/portfolio-images/irina-volkonskii-red-shoes-artist-studio-fashion-editorial-01-5-belt.webp" alt="Irina Volkonskii in red boots, holding a pair of red shoes on strings" width="241" height="320" decoding="async" />
+                        <!-- FEATURE: archive-photo-metropolitan-magazine-one-table-one-day | Metropolitan, One table one day (file is 500 x 286px, small) | To swap: use a NEW file name, then update src, --r, width and height -->
+                        <img style="--r: 1.748" loading="lazy" src="assets/portfolio-images/metropolitan-magazine-one-table-one-day-archive.webp" alt="Metropolitan magazine spread, One table one day: four portraits in warm light" width="500" height="286" decoding="async" />
+                      </div>
+                      <div class="photo-row">
+                        <!-- FEATURE: archive-photo-mademoiselle-magazine-bracelets-shoes-spread | Mademoiselle, bracelets and shoes (file is 500 x 344px, small) | To swap: use a NEW file name, then update src, --r, width and height -->
+                        <img style="--r: 1.453" loading="lazy" src="assets/portfolio-images/mademoiselle-magazine-bracelets-shoes-spread-archive.webp" alt="Magazine spread: a woman wearing stacks of coloured bracelets, and a woman sitting among rows of shoes" width="500" height="344" decoding="async" />
+                        <!-- FEATURE: archive-photo-nova-magazine-cover-on-arrete-de-se-cacher | Nova cover, red hat (file is 363 x 500px, small) | To swap: use a NEW file name, then update src, --r, width and height -->
+                        <img style="--r: 0.726" loading="lazy" src="assets/portfolio-images/nova-magazine-cover-on-arrete-de-se-cacher-archive.webp" alt="Nova magazine cover: close portrait of a woman in a red knitted hat, smoking" width="363" height="500" decoding="async" />
+                      </div>
+                      <div class="photo-row">
+                        <!-- FEATURE: archive-photo-living-north-resident-souvenir-gallery | Living North Resident, Souvenir Gallery (file is 351 x 500px, small) | To swap: use a NEW file name, then update src, --r, width and height -->
+                        <img style="--r: 0.702" loading="lazy" src="assets/portfolio-images/living-north-resident-souvenir-gallery-archive.webp" alt="Living North Resident page: a woman holding a toy fox in a shop with bright blue shelves" width="351" height="500" decoding="async" />
+                        <!-- FEATURE: archive-photo-fiac-mouvements-modernes-madame-figaro | FIAC, Mouvements Modernes (file is 500 x 382px, small) | To swap: use a NEW file name, then update src, --r, width and height -->
+                        <img style="--r: 1.309" loading="lazy" src="assets/portfolio-images/fiac-mouvements-modernes-madame-figaro-archive.webp" alt="Chloé Braunstein and Sophie Mainier of Mouvements Modernes beside a white architectural model, for Madame Figaro" width="500" height="382" decoding="async" />
                       </div>
                     </div></div>
-                    <!-- FEATURE: archive-photo-peugeot | Peugeot 206 advert with the baby | Swap: use a NEW file name in assets/portfolio-images/, 3 sizes (640, 1024, 1600px wide), then update src, srcset, width and height -->
-                    <img style="--r: 1.531" loading="lazy" src="assets/portfolio-images/peugeot-206-baby-advertising-archive-1024w.webp" srcset="assets/portfolio-images/peugeot-206-baby-advertising-archive-640w.webp 640w, assets/portfolio-images/peugeot-206-baby-advertising-archive-1024w.webp 1024w, assets/portfolio-images/peugeot-206-baby-advertising-archive-1600w.webp 1600w" sizes="(max-width: 767px) 95vw, (max-width: 1240px) 74vw, 870px" alt="Peugeot 206 advert: a smiling baby held up against a blue sky, with the car showing faintly through" width="1600" height="1045" decoding="async" />
+                    <!-- FEATURE: archive-photo-clementine | Clementine with the birdcage | Swap: use a NEW file name in assets/portfolio-images/, 3 sizes (640, 1024, 1600px wide), then update src, srcset, width and height -->
+                    <img style="--r: 0.989" loading="lazy" src="assets/portfolio-images/clementine-birdcage-editorial-archive-1024w.webp" srcset="assets/portfolio-images/clementine-birdcage-editorial-archive-640w.webp 640w, assets/portfolio-images/clementine-birdcage-editorial-archive-1024w.webp 1024w, assets/portfolio-images/clementine-birdcage-editorial-archive-1600w.webp 1600w" sizes="(max-width: 767px) 95vw, (max-width: 1240px) 58vw, 670px" alt="Clementine Dupontavice in a red headscarf, crouched on a chair beside a white birdcage in an overgrown courtyard" width="1600" height="1618" decoding="async" />
+                  </div>
+                  <div class="photo-line">
+                    <div class="photo-row">
+                      <!-- FEATURE: archive-photo-madame-figaro-psychanalyse-du-sac | Madame Figaro, handbag story (file is 500 x 359px, small) | To swap: use a NEW file name, then update src, --r, width and height -->
+                      <img style="--r: 1.393" loading="lazy" src="assets/portfolio-images/madame-figaro-psychanalyse-du-sac-archive.webp" alt="Madame Figaro spread, Psychanalyse du sac: a woman balancing a basket on her head in a cobbled street, and a woman in a purple cardigan" width="500" height="359" decoding="async" />
+                      <!-- FEATURE: archive-photo-jenny-mannerheim-shoes-magazine-page | Jenny Mannerheim (file is 366 x 500px, small) | To swap: use a NEW file name, then update src, --r, width and height -->
+                      <img style="--r: 0.732" loading="lazy" src="assets/portfolio-images/jenny-mannerheim-shoes-magazine-page-archive.webp" alt="Jenny Mannerheim in a white dress beside a tall pile of shoes, on a magazine page" width="366" height="500" decoding="async" />
+                    </div>
+                    <div class="photo-row">
+                      <!-- FEATURE: archive-photo-nova-magazine-cover-anarchicos | Nova cover, Anarchicos (file is 367 x 500px, small) | To swap: use a NEW file name, then update src, --r, width and height -->
+                      <img style="--r: 0.734" loading="lazy" src="assets/portfolio-images/nova-magazine-cover-anarchicos-archive.webp" alt="Nova magazine fashion supplement cover: a man in a long silver coat in front of a wooden shed" width="367" height="500" decoding="async" />
+                      <!-- FEATURE: archive-photo-ines-de-la-fressange-fifi-chachnil-spread | Ines de la Fressange and Fifi Chachnil (file is 500 x 353px, small) | To swap: use a NEW file name, then update src, --r, width and height -->
+                      <img style="--r: 1.416" loading="lazy" src="assets/portfolio-images/ines-de-la-fressange-fifi-chachnil-spread-archive.webp" alt="Madame Figaro magazine spread with Ines de la Fressange and Fifi Chachnil" width="500" height="353" decoding="async" />
+                    </div>
+                  </div>
+                  <div class="photo-line">
+                    <div class="photo-row">
+                      <!-- FEATURE: archive-photo-fiac-dansk-mobelkunst-madame-figaro | FIAC, Dansk Møbelkunst (file is 361 x 500px, small) | To swap: use a NEW file name, then update src, --r, width and height -->
+                      <img style="--r: 0.722" loading="lazy" src="assets/portfolio-images/fiac-dansk-mobelkunst-madame-figaro-archive.webp" alt="Marie Wettergren of Dansk Møbelkunst seated on a round wooden chair by Hans J. Wegner, for Madame Figaro" width="361" height="500" decoding="async" />
+                      <!-- FEATURE: archive-photo-madame-figaro-asos-spread | Madame Figaro, ASOS (file is 500 x 292px, small) | To swap: use a NEW file name, then update src, --r, width and height -->
+                      <img style="--r: 1.712" loading="lazy" src="assets/portfolio-images/madame-figaro-asos-spread-archive.webp" alt="Madame Figaro spread about ASOS: two people beside rails of clothes" width="500" height="292" decoding="async" />
+                    </div>
+                    <div class="photo-row">
+                      <!-- FEATURE: archive-photo-aran-islands-white-jumper-reportage | Aran Islands, white jumper (file is 500 x 339px, small) | To swap: use a NEW file name, then update src, --r, width and height -->
+                      <img style="--r: 1.475" loading="lazy" src="assets/portfolio-images/aran-islands-white-jumper-reportage-archive.webp" alt="Magazine reportage from the Aran Islands: a smiling girl in a white wool hat and thick white jumper" width="500" height="339" decoding="async" />
+                      <!-- FEATURE: archive-photo-martin-parr-teatime-madame-figaro-article | Martin Parr, online article (file is 370 x 500px, small) | To swap: use a NEW file name, then update src, --r, width and height -->
+                      <img style="--r: 0.740" loading="lazy" src="assets/portfolio-images/martin-parr-teatime-madame-figaro-article-archive.webp" alt="Madame Figaro online article, Teatime chez Martin Parr, with Martin Parr standing in his garden" width="370" height="500" decoding="async" />
+                    </div>
                   </div>
                 </div>
               </section>
