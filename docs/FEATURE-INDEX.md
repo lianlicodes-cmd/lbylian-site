@@ -485,6 +485,7 @@ Page title: Web Designer for Garden & Landscape Designers | L by Lian
 | FEATURE | `website-check-box` | Free website check: type a web address, button sends visitors to website-check.html. Script: js/check-box.js. Style: .check-box in css/site.css |
 | FEATURE | `website-check-button` | Underlined text link inside the check box (.check-box-button .hl-btn) |
 | SECTION | `before-after` | Will Tomson old and new Home page side by side, same layout as step 3 of his case study |
+| FEATURE | `before-after-label` | Small label above the two pages: whose website it is |
 | FEATURE | `before-after-old-home` | Whole old Home page in a frame that scrolls |
 | FEATURE | `before-after-new-home` | Whole new Home page in a frame that scrolls |
 | FEATURE | `before-after-what-i-did` | Short list: what Lian did for Will |
