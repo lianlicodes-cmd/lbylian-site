@@ -219,9 +219,8 @@ Page title: L by Lian Case Study · Garden &amp; Landscape Designer Websites
 | SECTION | `step-3-design` | 3. Design: logo and business card, then page screenshots |
 | FEATURE | `business-card-image` | Business card and favicon picture |
 | FEATURE | `lightbox-trigger` | Clickable screenshot that opens big in the lightbox (.lb-item, data-src = the big picture) |
-| SECTION | `mid-page-cta` | Make it obvious. Make it beautiful. box with two lime pill buttons |
+| SECTION | `mid-page-cta` | Make it obvious. Make it beautiful. box with one lime pill button |
 | FEATURE | `cta-email-button` | Lime pill button that opens an email. Style: .lime-pill in css/site.css |
-| FEATURE | `cta-contact-button` | Lime pill button to contact.html. Style: .lime-pill in css/site.css |
 | SECTION | `step-4-build-test` | 4. Build and test |
 | SECTION | `step-5-result` | 5. The Result |
 | FEATURE | `lightbox` | Dark full-screen picture viewer, hidden until a screenshot is clicked |
