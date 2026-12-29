@@ -961,12 +961,12 @@ main .page-label { color: #fff; }
 .will-pages .page-scroll { border-color: #172713; }
 .will-pages .page-label { font-size: 0.98rem; line-height: 1.7; }
 .will-pages .figcap-bleed { margin: 0.75rem 0 0; font-size: 0.95rem; line-height: 1.5; }
-/* What Lian did for Will: two columns lined up with Before and After, one column on phones */
+/* Taster of what Lian did for Will: three lines, then two links (side by side on laptops, stacked on phones) */
 .will-pages-roles { margin-top: 1.5rem; }
-.will-pages-roles ul { margin-bottom: 1.25rem; } /* room above "Visit Will's website" */
+.will-pages-roles ul { margin-bottom: 1.25rem; } /* room above the links */
 .will-pages-roles li { padding-bottom: 0.5rem; break-inside: avoid; }
-@media (min-width: 768px) { .will-pages-roles ul { columns: 2; column-gap: 2.5rem; } }
-@media (min-width: 1024px) { .will-pages-roles ul { column-gap: 4rem; } }
+.will-pages-more { display: flex; flex-wrap: wrap; gap: 0.75rem 2rem; }
+@media (max-width: 767px) { .will-pages-more { flex-direction: column; align-items: flex-start; } }
 .will-pages-link { justify-self: end; margin-top: 1rem; } /* right-hand side, under After (Lian, 29 Dec 2026) */
 @media (max-width: 767px) {
   .will-pages .before-after-pair.page-pair { gap: 0.75rem; }

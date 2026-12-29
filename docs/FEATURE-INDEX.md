@@ -488,7 +488,8 @@ Page title: Web Designer for Garden & Landscape Designers | L by Lian
 | FEATURE | `before-after-label` | Small label above the two pages: whose website it is |
 | FEATURE | `before-after-old-home` | Whole old Home page in a frame that scrolls |
 | FEATURE | `before-after-new-home` | Whole new Home page in a frame that scrolls |
-| FEATURE | `before-after-what-i-did` | Short list: what Lian did for Will |
+| FEATURE | `before-after-what-i-did` | Taster: three things Lian did for Will, the rest is on his case study |
+| FEATURE | `before-after-case-study` | Link to the full case study |
 | FEATURE | `before-after-will-website` | Link to Will's own website, opens in a new tab |
 | FEATURE | `before-after-button` | Underlined text link under the before/after pages, goes to contact.html |
 | SECTION | `testimonials` | Client quotes carousel with arrows. Quotes are written in the TESTIMONIALS script near the bottom of this page, not here |
