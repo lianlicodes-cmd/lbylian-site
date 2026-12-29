@@ -489,6 +489,7 @@ Page title: Web Designer for Garden & Landscape Designers | L by Lian
 | FEATURE | `before-after-new-home` | Whole new Home page in a frame that scrolls |
 | FEATURE | `before-after-button` | Underlined text link under the before/after pages, goes to contact.html |
 | SECTION | `testimonials` | Client quotes carousel with arrows. Quotes are written in the TESTIMONIALS script near the bottom of this page, not here |
+| FEATURE | `testimonials-heading` | Heading above the client quotes |
 | FEATURE | `testimonial-text` | Box the quote text is put into by JS. Edit the quotes in the TESTIMONIALS script |
 | FEATURE | `testimonial-arrows` | The words Previous and Next (.arrow-btn, .word-btn, .quote-arrows in css/site.css) |
 | SECTION | `pricing` | Four ways to work together: four hanging price tags. One row on laptops, two by two on tablets and phones (phones hide the grey line and the quote to keep text at 16px). Styles: .price-tag, .price-tag-wrap in css/site.css |

@@ -1272,6 +1272,7 @@ input::placeholder, textarea::placeholder { color: #00063d !important; opacity: 
 /* Home client quotes: shorter section. Change these two numbers to open it up or tighten it */
 .band-carrara.home-gap-both { padding-top: clamp(2.5rem, 4.5vw, 4rem); padding-bottom: clamp(2.5rem, 4.5vw, 4rem); }
 .band-carrara #quotes figure { padding-bottom: 1.5rem; }
+#testimonials-title { margin: 0 0.9rem clamp(0.75rem, 1.5vw, 1.25rem); } /* lines up with the lime box under it */
 
 /* Home hero: the logo slide that opens the page (index.html and index-fr.html, hero-opening).
    Dark blue background, white logo, lime line, Lian's drawing, one sentence. --unit sets the size of everything. */
