@@ -1367,6 +1367,7 @@ main .page-label { color: #fff; }
 .will-pages .figcap-bleed { margin: 0.75rem 0 0; font-size: 0.95rem; line-height: 1.5; }
 /* What Lian did for Will: two columns lined up with Before and After, one column on phones */
 .will-pages-roles { margin-top: 1.5rem; }
+.will-pages-roles ul { margin-bottom: 1.25rem; } /* room above "Visit Will's website" */
 .will-pages-roles li { padding-bottom: 0.5rem; break-inside: avoid; }
 @media (min-width: 768px) { .will-pages-roles ul { columns: 2; column-gap: 2.5rem; } }
 @media (min-width: 1024px) { .will-pages-roles ul { column-gap: 4rem; } }
