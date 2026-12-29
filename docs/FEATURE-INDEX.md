@@ -489,7 +489,10 @@ Page title: Web Designer for Garden & Landscape Designers | L by Lian
 | SECTION | `selected-clients` | Catriona and Will: a picture of each website and one line on what was done |
 | FEATURE | `selected-clients-cards` | Two clickable cards: Catriona and Creative Cultivation, link to their case studies |
 | FEATURE | `catriona-card-line` | One line under Catriona's picture saying what was done for her site |
+| FEATURE | `catriona-website-link` | Link to the client's own live website, opens in a new tab |
+| FEATURE | `catriona-card-quote` | Catriona's own words on the result, taken from their testimonial (.offer-quote in css/site.css) |
 | FEATURE | `will-card-line` | One line under Will's picture saying what was made for him |
+| FEATURE | `will-website-link` | Link to the client's own live website, opens in a new tab |
 | FEATURE | `website-check-box` | Free website check: type a web address, button sends visitors to website-check.html. Script: js/check-box.js. Style: .check-box in css/site.css |
 | FEATURE | `website-check-button` | Lime pill button inside the check box. Style: .lime-pill in css/site.css |
 | SECTION | `before-after` | Will Tomson old and new Home page side by side, same layout as step 3 of his case study |
