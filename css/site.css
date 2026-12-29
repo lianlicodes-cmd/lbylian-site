@@ -356,10 +356,11 @@ html { background-color: #f1f2ec; }
    "SAY HELLO" SIDE TAB (added to every page through the shared footer)
    Shown on phones, tablets and desktop; hidden on the Contact page.
    ============================================================ */
+/* A slim pill (Lian, 29 Dec 2026): same round ends as the lime buttons, just clear of the screen edge. */
 .say-hello-tab {
   position: fixed;
   z-index: 45;
-  right: 0;
+  right: 6px;
   top: 50%;
   transform: translateY(-50%);
   writing-mode: vertical-rl;
@@ -368,42 +369,48 @@ html { background-color: #f1f2ec; }
   font-family: "Syne", system-ui, -apple-system, "Segoe UI", sans-serif;
   font-weight: 500;
   font-size: 13px;
+  line-height: 1;
   letter-spacing: 0.04em;
-  padding: 0.8rem 0.45rem;
-  border-radius: 3px 0 0 3px;
+  box-sizing: border-box;
+  width: 32px; /* how slim it looks */
+  padding: 4px 0 0.9rem;
+  border-radius: 999px;
   border: 2px solid #bff47b;
-  border-right: 0;
-  transition: background-color 150ms ease-out, padding 150ms ease-out, opacity 150ms ease-out;
+  transition: background-color 150ms ease-out, opacity 150ms ease-out;
   /* Drawing above the words. The tab writes text vertically, so "row" here
      runs top to bottom. */
   display: flex;
   flex-direction: row;
   align-items: center;
-  gap: 0.6rem;
+  gap: 0.5rem;
 }
+.say-hello-tab::after { content: ""; position: absolute; inset: -2px -8px; } /* 44px wide to tap, 32px to look at */
 .say-hello-tab__img {
-  width: 28px;
-  height: 28px;
+  width: 20px;
+  height: 20px;
   border-radius: 999px;
   display: block;
 }
 @media (min-width: 768px) {
   .say-hello-tab {
-    font-size: 15px;
-    padding: 1.1rem 0.6rem;
-    border-radius: 3px 0 0 3px;
-    gap: 0.75rem;
+    right: 8px;
+    width: 36px;
+    font-size: 14px;
+    padding: 4px 0 1rem;
   }
   .say-hello-tab__img {
-    width: 34px;
-    height: 34px;
+    width: 24px;
+    height: 24px;
   }
 }
 .say-hello-tab:hover {
   background: #050b55;
-  padding-right: 0.8rem;
 }
-/* Words or pictures are underneath: step out of the way (js/say-hello.js) */
+/* Stay hidden until js/say-hello.js has looked at the page, so it never flashes on a hero */
+@media (scripting: enabled) {
+  .say-hello-tab:not(.is-ready):not(:focus-visible) { opacity: 0; pointer-events: none; }
+}
+/* The hero is on screen, or words or pictures are underneath: step out of the way (js/say-hello.js) */
 .say-hello-tab.is-tucked:not(:focus-visible) {
   opacity: 0;
   pointer-events: none;

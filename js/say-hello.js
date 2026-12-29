@@ -1,6 +1,7 @@
 /* "Say hello" tab, every screen size: fades out while words, pictures, videos,
    links or form boxes are underneath it, and comes back over empty space, so
-   it never covers anything a visitor is looking at. Loaded by the shared footer. */
+   it never covers anything a visitor is looking at. It also stays away while the
+   hero (the big picture at the top) is on screen. Loaded by the shared footer. */
 (function () {
   const tab = document.querySelector(".say-hello-tab");
   if (!tab) return;
@@ -9,6 +10,10 @@
   const pictures = /^(IMG|VIDEO|CANVAS|IFRAME|SVG)$/i;
   const boxes = /^(INPUT|TEXTAREA|SELECT)$/;
   const gap = 6;
+  /* The hero: Home and case studies, About, service pages, photo galleries. Pages without one skip this */
+  const heroPart = document.querySelector("main :is(.home-hero, .hero-bleed, .hero-text-shade, .hero-card)");
+  const hero = heroPart && (heroPart.matches(".hero-text-shade") ? heroPart.parentElement : heroPart);
+  const header = document.querySelector("header");
   let waiting = false;
 
   const overlaps = (r, t) =>
@@ -40,6 +45,13 @@
   const isShown = (el) =>
     !el.checkVisibility || el.checkVisibility({ opacityProperty: true, visibilityProperty: true });
 
+  /* Any of the hero still showing below the menu bar? */
+  function heroOnScreen() {
+    if (!hero) return false;
+    const menuBottom = header ? Math.max(0, header.getBoundingClientRect().bottom) : 0;
+    return hero.getBoundingClientRect().bottom > menuBottom + 1;
+  }
+
   function covered() {
     const t = tab.getBoundingClientRect();
     const range = document.createRange();
@@ -61,7 +73,8 @@
 
   function update() {
     waiting = false;
-    tab.classList.toggle("is-tucked", covered());
+    tab.classList.toggle("is-tucked", heroOnScreen() || covered());
+    tab.classList.add("is-ready");
   }
   function queue() {
     if (waiting) return;
