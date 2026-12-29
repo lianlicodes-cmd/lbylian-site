@@ -356,11 +356,11 @@ html { background-color: #f1f2ec; }
    "SAY HELLO" SIDE TAB (added to every page through the shared footer)
    Shown on phones, tablets and desktop; hidden on the Contact page.
    ============================================================ */
-/* A slim pill (Lian, 29 Dec 2026): same round ends as the lime buttons, just clear of the screen edge. */
+/* Attached to the side of the screen, round corners on the free side only (Lian, 29 Dec 2026). */
 .say-hello-tab {
   position: fixed;
   z-index: 45;
-  right: 6px;
+  right: 0;
   top: 50%;
   transform: translateY(-50%);
   writing-mode: vertical-rl;
@@ -368,14 +368,15 @@ html { background-color: #f1f2ec; }
   color: #fff;
   font-family: "Syne", system-ui, -apple-system, "Segoe UI", sans-serif;
   font-weight: 500;
-  font-size: 13px;
+  font-size: 16px;
   line-height: 1;
   letter-spacing: 0.04em;
   box-sizing: border-box;
-  width: 32px; /* how slim it looks */
-  padding: 4px 0 0.9rem;
-  border-radius: 999px;
+  width: 40px; /* how slim it looks */
+  padding: 0.9rem 0 1.15rem;
+  border-radius: 20px 0 0 20px;
   border: 2px solid #bff47b;
+  border-right: 0;
   transition: background-color 150ms ease-out, opacity 150ms ease-out;
   /* Drawing above the words. The tab writes text vertically, so "row" here
      runs top to bottom. */
@@ -384,23 +385,24 @@ html { background-color: #f1f2ec; }
   align-items: center;
   gap: 0.5rem;
 }
-.say-hello-tab::after { content: ""; position: absolute; inset: -2px -8px; } /* 44px wide to tap, 32px to look at */
+.say-hello-tab::after { content: ""; position: absolute; inset: -2px 0 -2px -6px; } /* at least 44px wide to tap */
 .say-hello-tab__img {
-  width: 20px;
-  height: 20px;
+  width: 26px;
+  height: 26px;
   border-radius: 999px;
   display: block;
 }
 @media (min-width: 768px) {
   .say-hello-tab {
-    right: 8px;
-    width: 36px;
-    font-size: 14px;
-    padding: 4px 0 1rem;
+    width: 48px;
+    font-size: 18px;
+    padding: 1.1rem 0 1.4rem;
+    border-radius: 24px 0 0 24px;
+    gap: 0.65rem;
   }
   .say-hello-tab__img {
-    width: 24px;
-    height: 24px;
+    width: 32px;
+    height: 32px;
   }
 }
 .say-hello-tab:hover {
