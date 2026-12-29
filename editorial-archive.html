@@ -117,84 +117,29 @@
 
       /* Styles for this page only go below. Shared styles go in css/site.css. */
 
-      /* ==== Archive book: square photo book with bending pages (js/archive-book.js) ====
-         --page is the width of ONE page. Pages are square.
-         Without the script the photos show as a plain grid. */
-      .book-stage { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1.5rem; }
-      .book-sheet { display: contents; }
-      .book-photo { display: block; max-width: 100%; height: auto; }
-      .book:not(.is-ready) .book-cover { display: none; }
-
-      .book.is-ready {
-        --page: min(calc((100vw - 7rem) / 2), 640px, calc(100svh - 185px));
-        position: relative;
-        width: calc(var(--page) * 2);
-        margin-inline: auto;
-        touch-action: pan-y;
-        cursor: grab;
-        user-select: none;
-        -webkit-user-select: none;
+      /* ==== Archive grid: 18 photos, whole pictures, edges lined up ====
+         Each photo's share of a row is its shape: --r = width divided by height.
+         Laptop: one large photo beside small ones. Phone: large photos full width, small ones in pairs.
+         --cols and --rows on a block are worked out from the photo shapes: change them if you swap a photo for a different shape. */
+      .photo-grid { --gap: 0.5rem; display: grid; gap: var(--gap); max-width: 72rem; margin-inline: auto; }
+      .photo-block { display: grid; gap: var(--gap); }
+      .photo-side, .photo-line { display: grid; gap: var(--gap); }
+      .photo-row { display: flex; gap: var(--gap); }
+      .photo-grid img { display: block; width: 100%; height: auto; }
+      .photo-row img { flex: var(--r) 1 0; width: 0; min-width: 0; height: auto; aspect-ratio: var(--r); object-fit: cover; }
+      @media (min-width: 768px) {
+        .photo-grid { --gap: 1rem; }
+        .photo-block { grid-template-columns: var(--cols); }
+        .photo-side { position: relative; min-height: 0; }
+        /* the large photo sets the height, the small ones fill it exactly */
+        .photo-side-fill { position: absolute; inset: 0; display: grid; gap: var(--gap); grid-template-rows: var(--rows, 1fr 1fr); }
+        .photo-side .photo-row { min-height: 0; }
+        .photo-side .photo-row img { height: 100%; aspect-ratio: auto; }
+        /* four in a line: both pairs share one row */
+        .photo-line { display: flex; }
+        .photo-line .photo-row { display: contents; }
       }
-      .is-ready .book-stage {
-        position: relative;
-        display: block;
-        width: calc(var(--page) * 2);
-        height: var(--page);
-        transform: translateX(-25%); /* closed book in the middle; the script moves it */
-      }
-      .is-ready .book-face {
-        position: absolute;
-        top: 0;
-        left: 50%;
-        width: 50%;
-        height: 100%;
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        padding: calc(var(--page) * 0.045);
-        background: #fefefc;
-        overflow: hidden;
-        opacity: 0;
-      }
-      .is-ready .book-back { left: 0; }
-      .is-ready .book-face.is-shown { opacity: 1; }
-      /* faint fold where the pages meet the spine */
-      .is-ready .book-face::after { content: ""; position: absolute; inset: 0; pointer-events: none; background: linear-gradient(to right, rgba(1, 1, 1, 0.09), rgba(1, 1, 1, 0) 5%); }
-      .is-ready .book-back::after { background: linear-gradient(to left, rgba(1, 1, 1, 0.09), rgba(1, 1, 1, 0) 5%); }
-
-      /* Photo sizes on the page */
-      .is-ready .book-photo { width: 100%; pointer-events: none; }
-      .is-ready .book-face:has(.book-photo-full) { padding: 0; }
-      .is-ready .book-photo-full { height: 100%; object-fit: cover; border-radius: 0; }
-      .is-ready .book-photo-small { width: auto; height: 74%; }
-      .is-ready .book-photo-small.book-photo-wide { width: 78%; height: auto; }
-
-      .is-ready .book-cover { flex-direction: column; gap: 1.1rem; background: #00063d; color: #fff; text-align: center; }
-      .book-cover-title { font-size: clamp(1.7rem, 3.4vw, 3rem); font-weight: 600; line-height: 1.15; letter-spacing: -0.02em; }
-      .book-cover-line { width: 3.5rem; height: 3px; background: #bff47b; }
-      .book-cover-place { font-size: 1.05rem; }
-
-      /* The page while it turns: made by the script, cut into strips so it can bend */
-      .book-leaf { position: absolute; top: 0; left: 50%; width: 50%; height: 100%; perspective: 2800px; perspective-origin: 0 50%; pointer-events: none; }
-      .book-strip-side { position: absolute; top: 0; left: 0; height: 100%; overflow: hidden; transform-origin: left center; backface-visibility: hidden; -webkit-backface-visibility: hidden; will-change: transform; }
-      .book-shade { position: absolute; inset: 0; }
-      .book-cast { position: absolute; top: 0; left: 50%; width: 56%; height: 100%; transform-origin: left center; background: linear-gradient(to right, rgba(1, 1, 1, 0.9) 60%, rgba(1, 1, 1, 0)); opacity: 0; pointer-events: none; }
-
-      .book-bar { display: flex; align-items: center; justify-content: center; gap: 1.25rem; margin-top: 1.25rem; }
-      .book-bar[hidden] { visibility: hidden; }
-      .book:not(.is-ready) + .book-bar { display: none; }
-      .book-count { min-width: 8.5em; margin: 0; text-align: center; font-size: 1rem; color: #00063d; }
-      @media (max-width: 639px) { .book-bar { gap: 0.5rem; } .book-count { min-width: 5.5em; } }
-      .book-arrow[aria-disabled="true"] { opacity: 0.35; cursor: default; transform: none; }
-
-      /* Phones: one page at a time, as wide as the screen allows. Turned pages leave on the left */
-      @media (max-width: 767px) {
-        .book.is-ready { --page: min(calc(100vw - 1.5rem - 2 * var(--frame)), calc(100svh - 185px)); width: var(--page); margin-inline: calc(50% - var(--page) / 2); overflow: hidden; }
-        @supports (overflow: clip) { .book.is-ready { overflow-x: clip; overflow-y: visible; } }
-        .is-ready .book-stage { transform: translateX(-50%); }
-        .is-ready .book-face { left: 50%; }
-        .is-ready .book-back::after { background: linear-gradient(to right, rgba(1, 1, 1, 0.09), rgba(1, 1, 1, 0) 5%); }
-      }
+      @media (max-width: 767px) { .photo-side-fill { display: grid; gap: var(--gap); } }
 
       /* Client list band, same as the homepage */
       .clients-band .belt-frame::before,
@@ -671,70 +616,78 @@
                 <h1 class="font-display text-3xl md:text-5xl font-semibold tracking-[-0.02em] leading-[1.1] text-brand-black">Editorial Archive</h1>
                 <p class="mt-5 text-base md:text-lg leading-relaxed text-brand-gray">Editorial and advertising photography, Paris and London.</p>
                 <!-- FEATURE: archive-garden-line | The one line that ties the old work to garden and landscape clients -->
-                <p class="mt-3 text-base md:text-lg leading-relaxed text-brand-gray">Today the same eye chooses, crops and orders the photos on websites for garden and landscape designers.</p>
+                <p class="mt-3 text-base md:text-lg leading-relaxed text-brand-gray">Today I design strategic websites for garden and landscape designers, built around their photos. I also photograph selected gardens.</p>
               </section>
 
-              <!-- SECTION: archive-book | Square photo book with bending page turns, holding the 8 photos. Styles: Archive book in the style block above. Script: js/archive-book.js -->
-              <section class="mt-10 md:mt-14" aria-label="Book of selected photographs">
-                <!-- FEATURE: archive-book-pages | One li per sheet of paper: front = right-hand page, back = left-hand page after it turns. To reorder photos, swap the img tags. A square photo can fill its page: add the class book-photo-full -->
-                <div id="archiveBook" class="book">
-                <script>/* shows the closed book straight away, before js/archive-book.js loads */ document.getElementById("archiveBook").classList.add("is-ready");</script>
-                <ol class="book-stage list-none p-0 m-0">
-                  <li class="book-sheet">
-                    <!-- FEATURE: archive-book-cover | Navy front cover. Change the words here -->
-                    <div class="book-face book-front book-cover is-shown" aria-hidden="true">
-                      <span class="book-cover-title">Photography</span>
-                      <span class="book-cover-line"></span>
-                      <span class="book-cover-place">Paris and London</span>
-                    </div>
+              <!-- SECTION: archive-grid | Grid of the 18 strongest photos, whole pictures. 31 more are kept in docs/archive-spare-photos.md. Each photo-row is a pair on phones; on laptops two pairs share a line. Styles: Archive grid in the style block above -->
+              <section class="mt-10 md:mt-14" aria-label="Selected photographs">
+                <div class="photo-grid">
+                  <div class="photo-block" style="--cols: 0.900fr 1fr">
                     <!-- FEATURE: archive-photo-clementine | Clementine with the birdcage | Swap: use a NEW file name in assets/portfolio-images/, 3 sizes (640, 1024, 1600px wide), then update src, srcset, width and height -->
-                    <div class="book-face book-back">
-                      <img class="book-photo book-photo-full" loading="eager" src="assets/portfolio-images/clementine-birdcage-editorial-archive-1024w.webp" srcset="assets/portfolio-images/clementine-birdcage-editorial-archive-640w.webp 640w, assets/portfolio-images/clementine-birdcage-editorial-archive-1024w.webp 1024w, assets/portfolio-images/clementine-birdcage-editorial-archive-1600w.webp 1600w" sizes="(max-width: 767px) 95vw, (max-width: 1400px) 47vw, 640px" alt="Clementine Dupontavice in a red headscarf, crouched on a chair beside a white birdcage in an overgrown courtyard" width="1600" height="1618" decoding="async" />
+                    <img style="--r: 0.989" loading="eager" src="assets/portfolio-images/clementine-birdcage-editorial-archive-1024w.webp" srcset="assets/portfolio-images/clementine-birdcage-editorial-archive-640w.webp 640w, assets/portfolio-images/clementine-birdcage-editorial-archive-1024w.webp 1024w, assets/portfolio-images/clementine-birdcage-editorial-archive-1600w.webp 1600w" sizes="(max-width: 767px) 92vw, (max-width: 1240px) 43vw, 538px" alt="Clementine Dupontavice in a red headscarf, crouched on a chair beside a white birdcage in an overgrown courtyard" width="1600" height="1618" decoding="async" />
+                    <div class="photo-side" style="--rows: 1.000fr 0.971fr"><div class="photo-side-fill">
+                      <div class="photo-row">
+                        <!-- FEATURE: archive-photo-martin-parr-garden-portrait | Martin Parr in his garden | To swap: use a NEW file name in each size, then update src, srcset, --r, width and height -->
+                        <img style="--r: 0.734" loading="lazy" src="assets/portfolio-images/martin-parr-garden-portrait-archive-720w.webp" srcset="assets/portfolio-images/martin-parr-garden-portrait-archive-360w.webp 360w, assets/portfolio-images/martin-parr-garden-portrait-archive-720w.webp 720w" sizes="(max-width: 767px) 31vw, (max-width: 1240px) 16vw, 197px" alt="Martin Parr standing on a lawn in front of a planted garden border, for Madame Figaro" width="720" height="981" decoding="async" />
+                        <!-- FEATURE: archive-photo-aran-islands-brown-cardigan-reportage | Aran Islands, brown cardigan (file is 500 x 348px, small) | To swap: use a NEW file name, then update src, --r, width and height -->
+                        <img style="--r: 1.437" loading="lazy" src="assets/portfolio-images/aran-islands-brown-cardigan-reportage-archive.webp" alt="Magazine reportage from the Aran Islands: a red-haired girl in a chunky brown cardigan by the sea" width="500" height="348" decoding="async" />
+                      </div>
+                      <div class="photo-row">
+                        <!-- FEATURE: archive-photo-two-women-sunflower-garden | Two women in a sunflower garden | To swap: use a NEW file name in each size, then update src, srcset, --r, width and height -->
+                        <img style="--r: 0.736" loading="lazy" src="assets/portfolio-images/two-women-sunflower-garden-archive-368w.webp" srcset="assets/portfolio-images/two-women-sunflower-garden-archive-368w.webp 368w" sizes="(max-width: 767px) 30vw, (max-width: 1240px) 15vw, 192px" alt="Two women standing among tall sunflowers in a vegetable garden, one holding a spade" width="368" height="500" decoding="async" />
+                        <!-- FEATURE: archive-photo-teatime-with-martin-parr-socks | Teatime with Martin Parr, socks | To swap: use a NEW file name in each size, then update src, srcset, --r, width and height -->
+                        <img style="--r: 1.501" loading="lazy" src="assets/portfolio-images/teatime-with-martin-parr-socks-archive-720w.webp" srcset="assets/portfolio-images/teatime-with-martin-parr-socks-archive-360w.webp 360w, assets/portfolio-images/teatime-with-martin-parr-socks-archive-720w.webp 720w" sizes="(max-width: 767px) 62vw, (max-width: 1240px) 31vw, 390px" alt="Bright patterned socks and brown shoes on a pale carpet, with the words Teatime with Martin Parr" width="720" height="480" decoding="async" />
+                      </div>
+                    </div></div>
+                  </div>
+                  <div class="photo-line">
+                    <div class="photo-row">
+                      <!-- FEATURE: archive-photo-george-davies-sewing-studio-portrait | George Davies, studio | To swap: use a NEW file name in each size, then update src, srcset, --r, width and height -->
+                      <img style="--r: 0.667" loading="lazy" src="assets/portfolio-images/george-davies-sewing-studio-portrait-archive-720w.webp" srcset="assets/portfolio-images/george-davies-sewing-studio-portrait-archive-360w.webp 360w, assets/portfolio-images/george-davies-sewing-studio-portrait-archive-720w.webp 720w" sizes="(max-width: 767px) 28vw, (max-width: 1240px) 16vw, 201px" alt="George Davies laughing with a colleague at a sewing table, with fabric across the floor" width="720" height="1080" decoding="async" />
+                      <!-- FEATURE: archive-photo-portrait-red-lamp-dark-room | Portrait with a red lamp | To swap: use a NEW file name in each size, then update src, srcset, --r, width and height -->
+                      <img style="--r: 1.499" loading="lazy" src="assets/portfolio-images/portrait-red-lamp-dark-room-archive-720w.webp" srcset="assets/portfolio-images/portrait-red-lamp-dark-room-archive-360w.webp 360w, assets/portfolio-images/portrait-red-lamp-dark-room-archive-720w.webp 720w" sizes="(max-width: 767px) 64vw, (max-width: 1240px) 36vw, 452px" alt="Portrait of a woman with short dark hair in a dark room, beside a red lamp" width="720" height="480" decoding="async" />
                     </div>
-                  </li>
-                  <li class="book-sheet">
-                    <!-- FEATURE: archive-photo-martin-parr | PLACEHOLDER, small copy (235 x 320px): Martin Parr in a garden | To swap: replace martin-parr-shoes-editorial-madame-figaro-07jpg-11-belt.webp with a version at least 1600px on its long side, under a NEW file name, and update src, width and height, and change book-photo-small to book-photo -->
-                    <div class="book-face book-front">
-                      <img class="book-photo book-photo-small" loading="eager" src="assets/portfolio-images/martin-parr-shoes-editorial-madame-figaro-07jpg-11-belt.webp" alt="Martin Parr standing on a lawn in front of a planted garden border, for Madame Figaro" width="235" height="320" decoding="async" />
+                    <div class="photo-row">
+                      <!-- FEATURE: archive-photo-matthew-truscott-spring-blossom | Matthew Truscott, blossom | To swap: use a NEW file name in each size, then update src, srcset, --r, width and height -->
+                      <img style="--r: 0.667" loading="lazy" src="assets/portfolio-images/matthew-truscott-spring-blossom-archive-720w.webp" srcset="assets/portfolio-images/matthew-truscott-spring-blossom-archive-360w.webp 360w, assets/portfolio-images/matthew-truscott-spring-blossom-archive-720w.webp 720w" sizes="(max-width: 767px) 41vw, (max-width: 1240px) 16vw, 201px" alt="Matthew Truscott walking under a tree in white blossom" width="720" height="1080" decoding="async" />
+                      <!-- FEATURE: archive-photo-london-fashion-week-satin-dresses | London Fashion Week, satin | To swap: use a NEW file name in each size, then update src, srcset, --r, width and height -->
+                      <img style="--r: 0.833" loading="lazy" src="assets/portfolio-images/london-fashion-week-satin-dresses-archive-720w.webp" srcset="assets/portfolio-images/london-fashion-week-satin-dresses-archive-360w.webp 360w, assets/portfolio-images/london-fashion-week-satin-dresses-archive-720w.webp 720w" sizes="(max-width: 767px) 51vw, (max-width: 1240px) 20vw, 251px" alt="London Fashion Week: models with blonde wigs in pale blue and pink satin dresses" width="720" height="865" decoding="async" />
                     </div>
-                    <!-- FEATURE: archive-photo-lolita-lempicka | PLACEHOLDER, small copy (320 x 320px): Lolita Lempicka group on the sofas | To swap: replace lolita-lempicka-generational-portrait-madame-figaro-01-16-belt.webp with a version at least 1600px on its long side, under a NEW file name, and update src, width and height, and change book-photo-small to book-photo -->
-                    <div class="book-face book-back">
-                      <img class="book-photo book-photo-small" loading="lazy" src="assets/portfolio-images/lolita-lempicka-generational-portrait-madame-figaro-01-16-belt.webp" alt="Lolita Lempicka group portrait of five women in an elegant sitting room, for Madame Figaro" width="320" height="320" decoding="async" />
-                    </div>
-                  </li>
-                  <li class="book-sheet">
-                    <!-- FEATURE: archive-photo-irina-volkonskii | PLACEHOLDER, small copy (241 x 320px): Irina Volkonskii, red shoes | To swap: replace irina-volkonskii-red-shoes-artist-studio-fashion-editorial-01-5-belt.webp with a version at least 1600px on its long side, under a NEW file name, and update src, width and height, and change book-photo-small to book-photo -->
-                    <div class="book-face book-front">
-                      <img class="book-photo book-photo-small" loading="lazy" src="assets/portfolio-images/irina-volkonskii-red-shoes-artist-studio-fashion-editorial-01-5-belt.webp" alt="Irina Volkonskii in red boots, holding a pair of red shoes on strings" width="241" height="320" decoding="async" />
-                    </div>
-                    <!-- FEATURE: archive-photo-peugeot | Peugeot 206 advert with the baby | Swap: use a NEW file name in assets/portfolio-images/, 3 sizes (640, 1024, 1600px wide), then update src, srcset, width and height -->
-                    <div class="book-face book-back">
-                      <img class="book-photo" loading="lazy" src="assets/portfolio-images/peugeot-206-baby-advertising-archive-1024w.webp" srcset="assets/portfolio-images/peugeot-206-baby-advertising-archive-640w.webp 640w, assets/portfolio-images/peugeot-206-baby-advertising-archive-1024w.webp 1024w, assets/portfolio-images/peugeot-206-baby-advertising-archive-1600w.webp 1600w" sizes="(max-width: 767px) 87vw, (max-width: 1400px) 43vw, 585px" alt="Peugeot 206 advert: a smiling baby held up against a blue sky, with the car showing faintly through" width="1600" height="1045" decoding="async" />
-                    </div>
-                  </li>
-                  <li class="book-sheet">
-                    <!-- FEATURE: archive-photo-nova-cover | PLACEHOLDER, small copy (241 x 320px): Nova cover, blue dress | To swap: replace nova-magazine-cover-02-29-belt.webp with a version at least 1600px on its long side, under a NEW file name, and update src, width and height, and change book-photo-small to book-photo -->
-                    <div class="book-face book-front">
-                      <img class="book-photo book-photo-small" loading="lazy" src="assets/portfolio-images/nova-magazine-cover-02-29-belt.webp" alt="Nova magazine cover: a woman in a ruffled blue dress against a blue sky" width="241" height="320" decoding="async" />
-                    </div>
-                    <!-- FEATURE: archive-photo-julia | PLACEHOLDER, small copy (320 x 318px): Julia, Nova magazine | To swap: replace julia-fashion-editorial-nova-magazine-01-15-belt.webp with a version at least 1600px on its long side, under a NEW file name, and update src, width and height, and change book-photo-small to book-photo -->
-                    <div class="book-face book-back">
-                      <img class="book-photo book-photo-small" loading="lazy" src="assets/portfolio-images/julia-fashion-editorial-nova-magazine-01-15-belt.webp" alt="Julia in a dark printed dress with a red tartan suitcase, for Nova magazine" width="320" height="318" decoding="async" />
-                    </div>
-                  </li>
-                  <li class="book-sheet">
-                    <!-- FEATURE: archive-photo-ines-fifi | PLACEHOLDER, small copy (320 x 226px): Ines de la Fressange and Fifi Chachnil, magazine spread | To swap: replace ines-de-la-fressange-fifi-chachnil-editorial-madame-figaro-03-24-belt.webp with a version at least 1600px on its long side, under a NEW file name, and update src, width and height, and change book-photo-small to book-photo -->
-                    <div class="book-face book-front">
-                      <img class="book-photo book-photo-small book-photo-wide" loading="lazy" src="assets/portfolio-images/ines-de-la-fressange-fifi-chachnil-editorial-madame-figaro-03-24-belt.webp" alt="Madame Figaro magazine spread with Ines de la Fressange and Fifi Chachnil" width="320" height="226" decoding="async" />
-                    </div>
-                  </li>
-                </ol>
-                </div>
-                <!-- FEATURE: archive-book-controls | Previous, Next and the page number under the book. Hidden until js/archive-book.js runs -->
-                <div id="archiveBookBar" class="book-bar" hidden>
-                  <button type="button" id="bookPrev" class="word-btn arrow-btn book-arrow" aria-label="Previous page">Previous</button>
-                  <p id="bookCount" class="book-count" aria-live="polite">Cover</p>
-                  <button type="button" id="bookNext" class="word-btn arrow-btn book-arrow" aria-label="Next page">Next</button>
+                  </div>
+                  <div class="photo-block" style="--cols: 1fr 1.924fr">
+                    <div class="photo-side" style="--rows: 1.000fr 1.051fr"><div class="photo-side-fill">
+                      <div class="photo-row">
+                        <!-- FEATURE: archive-photo-jenny-mannerheim-shoe-pile-portrait | Jenny Mannerheim, shoes | To swap: use a NEW file name in each size, then update src, srcset, --r, width and height -->
+                        <img style="--r: 0.651" loading="lazy" src="assets/portfolio-images/jenny-mannerheim-shoe-pile-portrait-archive-720w.webp" srcset="assets/portfolio-images/jenny-mannerheim-shoe-pile-portrait-archive-360w.webp 360w, assets/portfolio-images/jenny-mannerheim-shoe-pile-portrait-archive-720w.webp 720w" sizes="(max-width: 767px) 38vw, (max-width: 1240px) 12vw, 153px" alt="Jenny Mannerheim in a white dress, looking over her shoulder beside a tall pile of shoes" width="720" height="1106" decoding="async" />
+                        <!-- FEATURE: archive-photo-20-ans-burger-fashion-portrait | 20 Ans, burger | To swap: use a NEW file name in each size, then update src, srcset, --r, width and height -->
+                        <img style="--r: 0.932" loading="lazy" src="assets/portfolio-images/20-ans-burger-fashion-portrait-archive-720w.webp" srcset="assets/portfolio-images/20-ans-burger-fashion-portrait-archive-360w.webp 360w, assets/portfolio-images/20-ans-burger-fashion-portrait-archive-720w.webp 720w" sizes="(max-width: 767px) 54vw, (max-width: 1240px) 18vw, 219px" alt="A woman in a pale blue denim shirt eating a burger at night, for 20 Ans magazine" width="720" height="772" decoding="async" />
+                      </div>
+                      <div class="photo-row">
+                        <!-- FEATURE: archive-photo-nova-magazine-cover-baby-hooligan | Nova cover, tartan (file is 370 x 500px, small) | To swap: use a NEW file name, then update src, --r, width and height -->
+                        <img style="--r: 0.740" loading="lazy" src="assets/portfolio-images/nova-magazine-cover-baby-hooligan-archive.webp" alt="Nova magazine cover: a woman with short dark hair in a black top and red tartan" width="370" height="500" decoding="async" />
+                        <!-- FEATURE: archive-photo-natalie-massenet-luxe-sur-toute-la-ligne | Natalie Massenet, page 1 | To swap: use a NEW file name in each size, then update src, srcset, --r, width and height -->
+                        <img style="--r: 0.767" loading="lazy" src="assets/portfolio-images/natalie-massenet-luxe-sur-toute-la-ligne-archive-720w.webp" srcset="assets/portfolio-images/natalie-massenet-luxe-sur-toute-la-ligne-archive-360w.webp 360w, assets/portfolio-images/natalie-massenet-luxe-sur-toute-la-ligne-archive-720w.webp 720w" sizes="(max-width: 767px) 47vw, (max-width: 1240px) 15vw, 190px" alt="Magazine page, Luxe sur toute la ligne: Natalie Massenet standing in a bright office under round paper lamps" width="720" height="939" decoding="async" />
+                      </div>
+                    </div></div>
+                    <!-- FEATURE: archive-photo-portrait-behind-net-on-beach | Portrait behind a net | To swap: use a NEW file name in each size, then update src, srcset, --r, width and height -->
+                    <img style="--r: 1.500" loading="lazy" src="assets/portfolio-images/portrait-behind-net-on-beach-archive-960w.webp" srcset="assets/portfolio-images/portrait-behind-net-on-beach-archive-480w.webp 480w, assets/portfolio-images/portrait-behind-net-on-beach-archive-960w.webp 960w, assets/portfolio-images/portrait-behind-net-on-beach-archive-1440w.webp 1440w" sizes="(max-width: 767px) 92vw, (max-width: 1240px) 60vw, 748px" alt="A woman in a striped top looking through a net on a beach" width="1440" height="960" decoding="async" />
+                  </div>
+                  <div class="photo-block" style="--cols: 0.779fr 1fr">
+                    <!-- FEATURE: archive-photo-portrait-yellow-dress-sunlight | Portrait in a yellow dress | To swap: use a NEW file name in each size, then update src, srcset, --r, width and height -->
+                    <img style="--r: 0.667" loading="lazy" src="assets/portfolio-images/portrait-yellow-dress-sunlight-archive-960w.webp" srcset="assets/portfolio-images/portrait-yellow-dress-sunlight-archive-480w.webp 480w, assets/portfolio-images/portrait-yellow-dress-sunlight-archive-960w.webp 960w, assets/portfolio-images/portrait-yellow-dress-sunlight-archive-1440w.webp 1440w" sizes="(max-width: 767px) 92vw, (max-width: 1240px) 40vw, 497px" alt="A woman in a yellow dress lying on grass, shading her face from the sun" width="1440" height="2160" decoding="async" />
+                    <div class="photo-side" style="--rows: 1.000fr 0.751fr"><div class="photo-side-fill">
+                      <div class="photo-row">
+                        <!-- FEATURE: archive-photo-peugeot | Peugeot 206 advert with the baby | Swap: use a NEW file name in assets/portfolio-images/, 3 sizes (640, 1024, 1600px wide), then update src, srcset, width and height -->
+                        <img style="--r: 1.531" loading="lazy" src="assets/portfolio-images/peugeot-206-baby-advertising-archive-1024w.webp" srcset="assets/portfolio-images/peugeot-206-baby-advertising-archive-640w.webp 640w, assets/portfolio-images/peugeot-206-baby-advertising-archive-1024w.webp 1024w, assets/portfolio-images/peugeot-206-baby-advertising-archive-1600w.webp 1600w" sizes="(max-width: 767px) 92vw, (max-width: 1240px) 51vw, 639px" alt="Peugeot 206 advert: a smiling baby held up against a blue sky, with the car showing faintly through" width="1600" height="1045" decoding="async" />
+                      </div>
+                      <div class="photo-row">
+                        <!-- FEATURE: archive-photo-julia-nova-magazine-tartan-suitcase | Julia, Nova magazine | To swap: use a NEW file name in each size, then update src, srcset, --r, width and height -->
+                        <img style="--r: 1.005" loading="lazy" src="assets/portfolio-images/julia-nova-magazine-tartan-suitcase-archive-960w.webp" srcset="assets/portfolio-images/julia-nova-magazine-tartan-suitcase-archive-480w.webp 480w, assets/portfolio-images/julia-nova-magazine-tartan-suitcase-archive-960w.webp 960w, assets/portfolio-images/julia-nova-magazine-tartan-suitcase-archive-1440w.webp 1440w" sizes="(max-width: 767px) 46vw, (max-width: 1240px) 25vw, 315px" alt="Julia in a dark printed dress with a red tartan suitcase, for Nova magazine" width="1440" height="1433" decoding="async" />
+                        <!-- FEATURE: archive-photo-portrait-brown-hat-green-garden | Portrait in a brown hat | To swap: use a NEW file name in each size, then update src, srcset, --r, width and height -->
+                        <img style="--r: 0.984" loading="lazy" src="assets/portfolio-images/portrait-brown-hat-green-garden-archive-960w.webp" srcset="assets/portfolio-images/portrait-brown-hat-green-garden-archive-480w.webp 480w, assets/portfolio-images/portrait-brown-hat-green-garden-archive-960w.webp 960w, assets/portfolio-images/portrait-brown-hat-green-garden-archive-1440w.webp 1440w" sizes="(max-width: 767px) 46vw, (max-width: 1240px) 25vw, 308px" alt="Portrait of a woman in a brown felt hat and bronze leather coat, with green leaves behind" width="1440" height="1464" decoding="async" />
+                      </div>
+                    </div></div>
+                  </div>
                 </div>
               </section>
 
@@ -1222,8 +1175,6 @@
         }
       });
     </script>
-    <!-- SCRIPT: archive-book-file | js/archive-book.js turns the pages: arrows, clicks, dragging and arrow keys. Speed, bend and shade are set at the top of that file -->
-    <script src="js/archive-book.js" defer></script>
     <!-- SCRIPT: back-to-top-file | js/back-to-top.js shows and hides the back-to-top arrow -->
     <script src="js/back-to-top.js" defer></script>
   </body>

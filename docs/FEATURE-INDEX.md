@@ -379,25 +379,31 @@ Page title: Editorial Archive | Websites for Garden &amp; Landscape Designers
 | SECTION | `archive-intro` | Page headline and the short text under it |
 | FEATURE | `archive-h1` | Main headline |
 | FEATURE | `archive-garden-line` | The one line that ties the old work to garden and landscape clients |
-| SECTION | `archive-book` | Square photo book with bending page turns, holding the 8 photos. Styles: Archive book in the style block above. Script: js/archive-book.js |
-| FEATURE | `archive-book-pages` | One li per sheet of paper: front = right-hand page, back = left-hand page after it turns. To reorder photos, swap the img tags. A square photo can fill its page: add the class book-photo-full |
-| FEATURE | `archive-book-cover` | Navy front cover. Change the words here |
+| SECTION | `archive-grid` | Grid of the 18 strongest photos, whole pictures. 31 more are kept in docs/archive-spare-photos.md. Each photo-row is a pair on phones; on laptops two pairs share a line. Styles: Archive grid in the style block above |
 | FEATURE | `archive-photo-clementine` | Clementine with the birdcage |
-| FEATURE | `archive-photo-martin-parr` | PLACEHOLDER, small copy (235 x 320px): Martin Parr in a garden |
-| FEATURE | `archive-photo-lolita-lempicka` | PLACEHOLDER, small copy (320 x 320px): Lolita Lempicka group on the sofas |
-| FEATURE | `archive-photo-irina-volkonskii` | PLACEHOLDER, small copy (241 x 320px): Irina Volkonskii, red shoes |
+| FEATURE | `archive-photo-martin-parr-garden-portrait` | Martin Parr in his garden |
+| FEATURE | `archive-photo-aran-islands-brown-cardigan-reportage` | Aran Islands, brown cardigan (file is 500 x 348px, small) |
+| FEATURE | `archive-photo-two-women-sunflower-garden` | Two women in a sunflower garden |
+| FEATURE | `archive-photo-teatime-with-martin-parr-socks` | Teatime with Martin Parr, socks |
+| FEATURE | `archive-photo-george-davies-sewing-studio-portrait` | George Davies, studio |
+| FEATURE | `archive-photo-portrait-red-lamp-dark-room` | Portrait with a red lamp |
+| FEATURE | `archive-photo-matthew-truscott-spring-blossom` | Matthew Truscott, blossom |
+| FEATURE | `archive-photo-london-fashion-week-satin-dresses` | London Fashion Week, satin |
+| FEATURE | `archive-photo-jenny-mannerheim-shoe-pile-portrait` | Jenny Mannerheim, shoes |
+| FEATURE | `archive-photo-20-ans-burger-fashion-portrait` | 20 Ans, burger |
+| FEATURE | `archive-photo-nova-magazine-cover-baby-hooligan` | Nova cover, tartan (file is 370 x 500px, small) |
+| FEATURE | `archive-photo-natalie-massenet-luxe-sur-toute-la-ligne` | Natalie Massenet, page 1 |
+| FEATURE | `archive-photo-portrait-behind-net-on-beach` | Portrait behind a net |
+| FEATURE | `archive-photo-portrait-yellow-dress-sunlight` | Portrait in a yellow dress |
 | FEATURE | `archive-photo-peugeot` | Peugeot 206 advert with the baby |
-| FEATURE | `archive-photo-nova-cover` | PLACEHOLDER, small copy (241 x 320px): Nova cover, blue dress |
-| FEATURE | `archive-photo-julia` | PLACEHOLDER, small copy (320 x 318px): Julia, Nova magazine |
-| FEATURE | `archive-photo-ines-fifi` | PLACEHOLDER, small copy (320 x 226px): Ines de la Fressange and Fifi Chachnil, magazine spread |
-| FEATURE | `archive-book-controls` | Previous, Next and the page number under the book. Hidden until js/archive-book.js runs |
+| FEATURE | `archive-photo-julia-nova-magazine-tartan-suitcase` | Julia, Nova magazine |
+| FEATURE | `archive-photo-portrait-brown-hat-green-garden` | Portrait in a brown hat |
 | SECTION | `clients-belt` | Who I have worked with: moving strip of client names, same as the homepage (.clients-band, .clients-belt, .client-pill in css/site.css) |
 | FEATURE | `client-pills` | One pill per client name. Copy one div to add a client. The list is written TWICE so the loop has no gap: change both lists, and the homepage |
 | SECTION | `archive-next-step` | One button to the current work |
 | FEATURE | `archive-case-studies-button` | Underlined text link to web-design-case-studies.html. Style: .hl-btn in css/site.css |
 | FEATURE | `back-to-top` | The word Top in a lime circle bottom right, appears after scrolling. Script: js/back-to-top.js or the Back to top script below |
 | SCRIPT | `menu-and-helpers` | Footer year, mobile menu, dropdowns |
-| SCRIPT | `archive-book-file` | js/archive-book.js turns the pages: arrows, clicks, dragging and arrow keys. Speed, bend and shade are set at the top of that file |
 | SCRIPT | `back-to-top-file` | js/back-to-top.js shows and hides the back-to-top arrow |
 
 ### garden-case-study.html
