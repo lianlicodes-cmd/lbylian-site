@@ -6,7 +6,8 @@
    - HEADLINES: .poster (big homepage headline size), .hd1, .hd2
    - GREEN ARROW / TRIANGLE: .cta-triangle (the big arrow itself is an svg in each page)
    - TESTIMONIAL ARROWS: .quote-arrows, .arrow-btn
-   - BUTTONS: .lime-button, .ghost-button, .hl-btn, .hl-btn-lg (words with a line underneath, no box, and sizes, near the end of this file)
+   - BUTTONS: .lime-pill (every button, end of this file)
+   - LINKS: .lime-button, .ghost-button, .hl-btn, .hl-btn-lg (words with a line underneath, no box, and sizes, near the end of this file)
    - MOVING STRIPS: .belt, .belt-set, .clients-band, .clients-belt, .client-pill (moving client names)
    - GALLERY CARDS: .hero-card, .gcard, .gmedia, .gcap
    - PRICE TAGS: .price-tag, .price-tag-wrap, .price-tag__price
@@ -692,8 +693,8 @@ img, video { border-radius: 3px; }
 /* Buttons, pills, text boxes and panels: 3px corners (Lian, 17 Dec 2026). True circles stay round. */
 .r3 { border-radius: 3px; }
 
-/* Buttons: no box. Words with a line underneath, on every button site-wide
-   (Lian, 24 Dec 2026). The class is still called .hl-btn. */
+/* Links on their own: no box, words with a line underneath (Lian, 24 Dec 2026).
+   Buttons (contact, send, check) also get .lime-pill, at the end of this file. The class is still called .hl-btn. */
 .hl-btn {
   background: transparent !important;
   border: 0 !important;
@@ -905,17 +906,6 @@ input::placeholder, textarea::placeholder { color: #00063d !important; opacity: 
 /* Home hero message (hero-message in index.html and index-fr.html): what Lian offers, then one short line: whose website it is and the photo credit.
    Phones: dark blue words under the photo. Tablets and laptops: white words on the photo, bottom left. */
 .home-hero { position: relative; }
-.hl-btn.main-link { /* the ONE main action on Home: bigger and bolder than every other link (Lian, 27 Dec 2026) */
-  font-size: 1.25rem !important;
-  font-weight: 700 !important;
-  text-decoration-thickness: 3px !important;
-  white-space: nowrap;
-}
-.hl-btn.main-link:hover { text-decoration-thickness: 5px !important; }
-@media (min-width: 1024px) { .hl-btn.main-link { font-size: 1.5rem !important; } }
-/* Home closing box: the biggest link on the page (Lian, 29 Dec 2026) */
-.hl-btn.main-link-closing { font-size: clamp(1.25rem, 6.4vw, 1.625rem) !important; font-weight: 700 !important; }
-@media (min-width: 1280px) { .hl-btn.main-link-closing { font-size: 2rem !important; } }
 .hero-message { display: flex; flex-direction: column; align-items: flex-start; padding: 1rem 1.5rem 0; min-height: 8rem; color: #00063d; font-size: 16px; line-height: 1.4; }
 .hero-message.is-on-logo .hero-message__site { visibility: hidden; }
 @media (max-width: 639px) { .hero-opening__offer { display: none; } } /* phones: the offer is always right under the photo */
@@ -987,3 +977,48 @@ main .page-label { color: #fff; }
 .case-nav__link:hover .case-nav__name { text-decoration-color: #00063d; }
 .case-nav__link:focus-visible { outline: 2px solid #00063d; outline-offset: 4px; }
 @media (max-width: 639px) { .case-nav__more { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); } } /* phones show only "Previous" and "Next" */
+
+/* ==== LIME PILL: every button on the site (Lian, 29 Dec 2026) ====
+   Slim, fully rounded, lime with dark blue words. For things that DO something: contact, send, check.
+   Links that open another page to read stay as underlined words (.hl-btn).
+   !important makes it win over the older link and Tailwind classes on the same element. */
+.lime-pill {
+  position: relative;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  flex: none;
+  width: fit-content;
+  max-width: 100%;
+  height: auto !important;
+  min-height: 40px !important;
+  padding: 0.5rem 1.375rem !important;
+  border: 0 !important;
+  border-radius: 999px !important;
+  background: #bff47b !important;
+  box-shadow: none !important;
+  color: #00063d !important;
+  font-family: "Syne", system-ui, sans-serif !important;
+  font-size: 16px !important;
+  font-weight: 500 !important;
+  letter-spacing: 0 !important;
+  line-height: 1.2 !important;
+  text-align: center !important;
+  text-decoration: none !important;
+  white-space: normal !important; /* long words take a second line on small phones */
+  text-wrap: balance;
+  cursor: pointer;
+  transition: background-color 150ms ease-out, color 150ms ease-out;
+}
+@media (min-width: 640px) { .check-box-row .lime-pill, #check-form .lime-pill, #notes-bar-form .lime-pill { align-self: center; } }
+.lime-pill[hidden] { display: none !important; }
+.lime-pill::after { content: ""; position: absolute; inset: -4px 0; } /* 48px tall to tap, 40px to look at */
+.lime-pill:hover { background: #00063d !important; color: #bff47b !important; }
+.lime-pill:focus-visible { outline: 2px solid #00063d !important; outline-offset: 3px !important; }
+
+/* The one button on the Home hero: top right, lined up with "View projects" below it */
+.hero-pill { position: absolute; z-index: 30; top: 1.25rem; right: 1.5rem; }
+.hero-pill:focus-visible { outline-color: #fff !important; box-shadow: 0 0 0 7px #00063d !important; }
+.hero-pill:hover, .notes-bar .lime-pill:hover { background: #fff !important; color: #00063d !important; }
+@media (min-width: 640px) { .hero-pill { top: 2rem; right: 2rem; } }
+@media (min-width: 1024px) { .hero-pill { top: 2.5rem; right: 2.5rem; } }

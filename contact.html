@@ -174,16 +174,6 @@
       .contact-form-send-bar { width: 100%; display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
       .contact-form .check-box-input { border-color: rgba(0, 6, 61, 0.55); font-size: 16px; }
       .contact-form-note { font-size: 1rem; font-weight: 500; color: #00063d; text-wrap: balance; }
-      /* Send: the ONE boxed button on the site (Lian, 29 Dec 2026). Every other link stays underlined words, no box */
-      .contact-form-send {
-        flex: none; display: inline-flex; align-items: center; justify-content: center;
-        min-height: 3.5rem; min-width: 7.5rem; padding: 0.5rem 1.5rem;
-        background: #00063d; color: #fff; border: 0; border-radius: 3px;
-        font-family: "Syne", system-ui, sans-serif; font-size: 1.25rem; font-weight: 700; line-height: 1.15; cursor: pointer;
-      }
-      @media (min-width: 640px) { .contact-form-send { min-width: 9rem; } }
-      .contact-form-send:hover { color: #bff47b; }
-      .contact-form-send:focus-visible { outline: 3px solid #00063d; outline-offset: 3px; }
       #cf-send[disabled] { opacity: 0.6; cursor: wait; }
     </style>
 
@@ -710,8 +700,8 @@
                     <textarea id="cf-message" name="message" rows="5" required class="check-box-input contact-form-textarea"></textarea>
                     <div class="contact-form-send-bar">
                       <p class="contact-form-note">I&rsquo;ll reply within 1 working day.</p>
-                      <!-- FEATURE: contact-send-button | Dark blue boxed Send button, white words, 56px tall. The ONE boxed button on the site. Styles: .contact-form-send in this page style block. The reply-time note sits beside it -->
-                      <button id="cf-send" type="submit" class="contact-form-send">Send</button>
+                      <!-- FEATURE: contact-send-button | Lime pill Send button, same as every button on the site. Style: .lime-pill in css/site.css. The reply-time note sits beside it -->
+                      <button id="cf-send" type="submit" class="lime-pill">Send</button>
                     </div>
                   </div>
                 </div>
