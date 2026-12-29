@@ -218,7 +218,7 @@ Page title: L by Lian Case Study · Garden &amp; Landscape Designer Websites
 | FEATURE | `style-guide-panel` | Style guide: letters, colours and details, written as real words (not a picture). Style: .style-board in this page's style block |
 | SECTION | `step-3-design` | 3. Design: logo and business card, then page screenshots |
 | FEATURE | `business-card-image` | Business card and favicon picture |
-| FEATURE | `lightbox-trigger` | Clickable screenshot that opens big in the lightbox (.lb-item, data-src = the big picture) |
+| FEATURE | `new-home-full-page` | Whole new Home page in a frame that scrolls. Style: .page-scroll in css/site.css |
 | SECTION | `mid-page-cta` | Make it obvious. Make it beautiful. box with one lime pill button |
 | FEATURE | `cta-email-button` | Lime pill button that opens an email. Style: .lime-pill in css/site.css |
 | SECTION | `step-4-build-test` | 4. Build and test |
@@ -283,7 +283,8 @@ Page title: Catriona Rowbotham · Garden &amp; Landscape Designer Website
 | FEATURE | `image-seo-screenshot` | Screenshot of the alt text work |
 | SECTION | `catriona-quote` | Big centred client quote from Catriona |
 | SECTION | `step-5-result` | 5. The Result with four results |
-| FEATURE | `result-website-link` | Thumbnail of Catriona's website with a text link under it. Picture and words are one link: opens her live website in a new tab |
+| FEATURE | `result-website-link` | Text link: opens Catriona's live website in a new tab |
+| FEATURE | `new-home-full-page` | Whole new Home page in a frame that scrolls. Lian's capture of 29 Dec 2026; Kind Words comes from her own screenshot of that section, because its photos did not load in the capture |
 | FEATURE | `result-boxes` | Four results in plain text, big dark blue numbers or words |
 | SECTION | `photography-offer` | Do your photos tell your gardens story? box |
 | FEATURE | `photography-offer-button` | Underlined text link to collections-gardens.html |
@@ -748,7 +749,8 @@ Page title: Will Tomson · Garden &amp; Landscape Designer Website
 | FEATURE | `press-list` | Where Will has been featured, taken from his Press page |
 | FEATURE | `about-phone-image` | Will's About page on a phone, over the leaf print |
 | SECTION | `step-5-result` | 5. The Result, with a link to the live website and Will's quote |
-| FEATURE | `result-website-link` | Picture of Will's website with a text link under it. One link: opens his live website in a new tab |
+| FEATURE | `result-website-link` | Text link: opens Will's live website in a new tab |
+| FEATURE | `new-home-full-page` | Whole new Home page in a frame that scrolls. Lian's capture of 29 Dec 2026; the garden row and the quotes come from her earlier captures, because they moved while the page was being captured |
 | FEATURE | `result-quote` | What Will says about his website |
 | SECTION | `brand-bespoke-offer` | Closing box, links to the Brand + Bespoke price |
 | FEATURE | `brand-bespoke-link` | Underlined text link to the Brand + Bespoke section of bespoke-websites.html |
