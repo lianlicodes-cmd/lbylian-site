@@ -358,7 +358,7 @@ Page title: Contact · Web Designer for Garden &amp; Landscape Designers
 | FEATURE | `contact-email-field` | Email box (required). Replies go to this address |
 | FEATURE | `contact-website-field` | Website address box (optional) |
 | FEATURE | `contact-message-field` | Big message box (.contact-form-textarea) |
-| FEATURE | `contact-send-button` | Larger, bolder underlined Send link, same size as the main action on Home (.main-link in css/site.css). The reply-time note sits beside it |
+| FEATURE | `contact-send-button` | Dark blue boxed Send button, white words, 56px tall. The ONE boxed button on the site. Styles: .contact-form-send in this page style block. The reply-time note sits beside it |
 | FEATURE | `contact-spam-trap` | Hidden tick box that only spam robots fill in. Do not remove |
 | FEATURE | `contact-form-error` | Red error message, hidden until sending fails |
 | FEATURE | `contact-thank-you` | Thank-you message. Hidden until the form is sent, then the form disappears and only this shows (js/contact-form.js) |
