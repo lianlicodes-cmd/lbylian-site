@@ -515,7 +515,7 @@ Page title: Web Designer for Garden & Landscape Designers | L by Lian
 | FEATURE | `lian-working-video` | Looping video of Lian at her desk. File assets/lian-working-reel.mp4. Loads only when scrolled into view (Reel loop script at the bottom) |
 | FEATURE | `how-i-work-steps` | Three steps 01, 02, 03. Edit the words inside each article |
 | SECTION | `mini-contact` | Ready to make the site work harder? box with the main link and the email address |
-| FEATURE | `main-link-closing` | The main action again, same words as in the before and after section: goes to the Contact form. Size: .main-link in css/site.css |
+| FEATURE | `main-link-closing` | The main action on Home, the biggest link on the page: goes to the Contact form. Different words from the link in the before and after section. Size: .main-link-closing in css/site.css |
 | FEATURE | `mini-contact-email-address` | Email address under the main link, for people who prefer email |
 | SECTION | `clients-belt` | Who I have worked with: moving strip of client names (.clients-band, .clients-belt, .client-pill in css/site.css). |
 | FEATURE | `client-pills` | One pill per client name. The list is written TWICE so the loop has no gap: change both lists |

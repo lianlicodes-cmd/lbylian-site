@@ -913,6 +913,9 @@ input::placeholder, textarea::placeholder { color: #00063d !important; opacity: 
 }
 .hl-btn.main-link:hover { text-decoration-thickness: 5px !important; }
 @media (min-width: 1024px) { .hl-btn.main-link { font-size: 1.5rem !important; } }
+/* Home closing box: the biggest link on the page (Lian, 29 Dec 2026) */
+.hl-btn.main-link-closing { font-size: clamp(1.25rem, 6.4vw, 1.625rem) !important; font-weight: 700 !important; }
+@media (min-width: 1280px) { .hl-btn.main-link-closing { font-size: 2rem !important; } }
 .hero-message { display: flex; flex-direction: column; align-items: flex-start; padding: 1rem 1.5rem 0; min-height: 8rem; color: #00063d; font-size: 16px; line-height: 1.4; }
 .hero-message.is-on-logo .hero-message__site { visibility: hidden; }
 @media (max-width: 639px) { .hero-opening__offer { display: none; } } /* phones: the offer is always right under the photo */
