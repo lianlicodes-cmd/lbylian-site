@@ -16,6 +16,7 @@
    - SAY HELLO TAB: .say-hello-tab (side tab from the shared footer)
    - BEFORE / AFTER SLIDER: .retouch-wrapper, .retouch-range
    - CLIENT QUOTE ON OFFER CARDS: .offer-quote
+   - RECENT WORK CARDS (Home): .client-card
    - 3PX CORNERS: img/video rule, .img-corner, .img-corner-sm, .r3
    - ABOUT HERO VIDEO: .hero-bleed, .hero-16x9
    - CASE STUDY PREVIOUS / NEXT: .case-nav
@@ -772,6 +773,14 @@ img, video { border-radius: 3px; }
   margin-top: 0.4rem;
   font-size: 13px;
   color: #00063d;
+}
+
+/* RECENT WORK CARDS on Home (EN + FR): the two "Visit ... website" links sit on the same line on tablets and laptops,
+   however long the text above them is. Both cards share three rows: picture and text, link, quote (Lian, 29 Dec 2026).
+   Phones: cards are stacked, nothing changes. */
+@media (min-width: 768px) {
+  .client-card { display: grid; grid-row: span 3; grid-template-rows: subgrid; row-gap: 0; align-items: start; justify-items: start; }
+  .client-card > a.group { width: 100%; }
 }
 
 /* CLIENT NAMES BELT (English pages, and French Home through .clients-band-home). Lian asked for the moving strip back, 22 Dec 2026.
