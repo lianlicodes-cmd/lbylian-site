@@ -445,6 +445,38 @@
         ]
       }
     </script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Dois-je écrire les textes ?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Avec Identité + Sur mesure, non. J’étudie vos réseaux sociaux et vos articles de presse, puis je les écris. Avec Web design sur mesure, vous envoyez vos textes validés avant le début du projet."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Mon site m’appartiendra-t-il ?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Oui. Pas d’abonnement, et il est à vous."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Me faut-il un site entièrement nouveau ?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Pas toujours. La Remise à niveau améliore le site que vous avez déjà."
+            }
+          }
+        ]
+      }
+    </script>
     <!-- Site styles, built once from tailwind.config.js (replaces the Tailwind CDN) -->
     <link rel="stylesheet" href="css/styles.css" />
   </head>
@@ -1394,6 +1426,52 @@
                   >
                     À propos</a>.
                 </p>
+              </div>
+            </div>
+          </section>
+
+          <!-- QUESTIONS: FAQ -->
+          <section class="home-gap-top" aria-labelledby="home-faq-title">
+            <div class="edge-x">
+              <div class="wrap mx-auto grid md:grid-cols-[0.9fr_1.6fr] gap-10">
+                <h2 id="home-faq-title" class="font-display text-2xl md:text-3xl font-semibold tracking-[-0.02em] text-brand-black">
+                  Questions fréquentes
+                </h2>
+                <div class="border-t border-brand-accent">
+                    <article class="faq-item border-b border-brand-accent">
+                      <button type="button" class="faq-trigger flex w-full items-start justify-between gap-6 py-5 text-left" aria-expanded="false" aria-controls="home-faq-1">
+                        <span class="text-lg font-semibold text-brand-black">Dois-je écrire les textes&nbsp;?</span>
+                        <span class="faq-icon text-2xl text-brand-black" aria-hidden="true">+</span>
+                      </button>
+                      <div id="home-faq-1" class="faq-panel grid grid-rows-[0fr] transition-all duration-300">
+                        <div class="overflow-hidden">
+                          <div class="pb-5 pr-10 text-brand-gray">Avec Identité + Sur mesure, non. J’étudie vos réseaux sociaux et vos articles de presse, puis je les écris. Avec Web design sur mesure, vous envoyez vos textes validés avant le début du projet.</div>
+                        </div>
+                      </div>
+                    </article>
+                    <article class="faq-item border-b border-brand-accent">
+                      <button type="button" class="faq-trigger flex w-full items-start justify-between gap-6 py-5 text-left" aria-expanded="false" aria-controls="home-faq-2">
+                        <span class="text-lg font-semibold text-brand-black">Mon site m’appartiendra-t-il&nbsp;?</span>
+                        <span class="faq-icon text-2xl text-brand-black" aria-hidden="true">+</span>
+                      </button>
+                      <div id="home-faq-2" class="faq-panel grid grid-rows-[0fr] transition-all duration-300">
+                        <div class="overflow-hidden">
+                          <div class="pb-5 pr-10 text-brand-gray">Oui. Pas d’abonnement, et il est à vous.</div>
+                        </div>
+                      </div>
+                    </article>
+                    <article class="faq-item border-b border-brand-accent">
+                      <button type="button" class="faq-trigger flex w-full items-start justify-between gap-6 py-5 text-left" aria-expanded="false" aria-controls="home-faq-3">
+                        <span class="text-lg font-semibold text-brand-black">Me faut-il un site entièrement nouveau&nbsp;?</span>
+                        <span class="faq-icon text-2xl text-brand-black" aria-hidden="true">+</span>
+                      </button>
+                      <div id="home-faq-3" class="faq-panel grid grid-rows-[0fr] transition-all duration-300">
+                        <div class="overflow-hidden">
+                          <div class="pb-5 pr-10 text-brand-gray">Pas toujours. La Remise à niveau améliore le site que vous avez déjà.</div>
+                        </div>
+                      </div>
+                    </article>
+                </div>
               </div>
             </div>
           </section>
@@ -2385,6 +2463,7 @@
 
     <script src="js/website-check-core.js" defer></script>
     <script src="js/check-box.js" defer></script>
+    <script src="js/faq.js" defer></script>
       <script>
       // Reel loop: loads only when it scrolls into view, pauses when out of view,
       // and stays as a still for visitors who ask for less motion.

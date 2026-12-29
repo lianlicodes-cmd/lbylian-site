@@ -438,6 +438,39 @@
         ]
       }
     </script>
+    <!-- META: schema-faq | The three Home questions for Google. Keep in step with the home-faq section -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Do I need to write the words?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "With Brand + Bespoke, no. I research your social media and press, then write them. With Bespoke you send approved words before we start."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Will I own my website?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. No subscription, and it's yours."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do I need a whole new website?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Not always. Refresh improves the site you already have."
+            }
+          }
+        ]
+      }
+    </script>
     <!-- Site styles, built once from tailwind.config.js (replaces the Tailwind CDN) -->
     <!-- META: tailwind-css | css/styles.css is BUILT from tailwind.config.js. Never edit it by hand, rebuild it (see docs/SITE-GUIDE.md) -->
     <link rel="stylesheet" href="css/styles.css" />
@@ -1419,6 +1452,52 @@
                   >
                     About page</a>.
                 </p>
+              </div>
+            </div>
+          </section>
+
+          <!-- SECTION: home-faq | Three short questions, same style as the Bespoke page. Opens and closes with js/faq.js. If you change an answer, change it in the FAQPage data in the head too -->
+          <section class="home-gap-top" aria-labelledby="home-faq-title">
+            <div class="edge-x">
+              <div class="wrap mx-auto grid md:grid-cols-[0.9fr_1.6fr] gap-10">
+                <h2 id="home-faq-title" class="font-display text-2xl md:text-3xl font-semibold tracking-[-0.02em] text-brand-black">
+                  Frequently asked questions
+                </h2>
+                <div class="border-t border-brand-accent">
+                    <article class="faq-item border-b border-brand-accent">
+                      <button type="button" class="faq-trigger flex w-full items-start justify-between gap-6 py-5 text-left" aria-expanded="false" aria-controls="home-faq-1">
+                        <span class="text-lg font-semibold text-brand-black">Do I need to write the words?</span>
+                        <span class="faq-icon text-2xl text-brand-black" aria-hidden="true">+</span>
+                      </button>
+                      <div id="home-faq-1" class="faq-panel grid grid-rows-[0fr] transition-all duration-300">
+                        <div class="overflow-hidden">
+                          <div class="pb-5 pr-10 text-brand-gray">With Brand + Bespoke, no. I research your social media and press, then write them. With Bespoke you send approved words before we start.</div>
+                        </div>
+                      </div>
+                    </article>
+                    <article class="faq-item border-b border-brand-accent">
+                      <button type="button" class="faq-trigger flex w-full items-start justify-between gap-6 py-5 text-left" aria-expanded="false" aria-controls="home-faq-2">
+                        <span class="text-lg font-semibold text-brand-black">Will I own my website?</span>
+                        <span class="faq-icon text-2xl text-brand-black" aria-hidden="true">+</span>
+                      </button>
+                      <div id="home-faq-2" class="faq-panel grid grid-rows-[0fr] transition-all duration-300">
+                        <div class="overflow-hidden">
+                          <div class="pb-5 pr-10 text-brand-gray">Yes. No subscription, and it&rsquo;s yours.</div>
+                        </div>
+                      </div>
+                    </article>
+                    <article class="faq-item border-b border-brand-accent">
+                      <button type="button" class="faq-trigger flex w-full items-start justify-between gap-6 py-5 text-left" aria-expanded="false" aria-controls="home-faq-3">
+                        <span class="text-lg font-semibold text-brand-black">Do I need a whole new website?</span>
+                        <span class="faq-icon text-2xl text-brand-black" aria-hidden="true">+</span>
+                      </button>
+                      <div id="home-faq-3" class="faq-panel grid grid-rows-[0fr] transition-all duration-300">
+                        <div class="overflow-hidden">
+                          <div class="pb-5 pr-10 text-brand-gray">Not always. Refresh improves the site you already have.</div>
+                        </div>
+                      </div>
+                    </article>
+                </div>
               </div>
             </div>
           </section>
@@ -2409,6 +2488,8 @@
     <!-- SCRIPT: shared-js-files | js/website-check-core.js and js/check-box.js run the website check box. -->
     <script src="js/website-check-core.js" defer></script>
     <script src="js/check-box.js" defer></script>
+    <!-- SCRIPT: faq-file | js/faq.js opens and closes the Home questions -->
+    <script src="js/faq.js" defer></script>
       <!-- SCRIPT: reel-loop | Plays the How I work video only when on screen -->
       <script>
       // Reel loop: loads only when it scrolls into view, pauses when out of view,

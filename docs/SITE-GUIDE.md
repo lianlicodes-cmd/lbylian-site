@@ -86,6 +86,7 @@ All pages sit in the main folder. French pages (`index-fr.html`, `about-fr.html`
 | `templates/starter-page.html` | Starting point for a new page. |
 | `js/back-to-top.js` | Back-to-top arrow. |
 | `js/archive-book.js` | Turns the pages of the book on the Editorial Archive page. |
+| `js/faq.js` | Opens and closes the questions on Home (EN + FR). |
 | `js/check-box.js` | Small "Is your website losing leads?" boxes. Sends visitors to website-check.html. |
 | `js/website-check-core.js` | The website check itself. |
 | `js/website-check-page.js` | The website check page and the email notes bar. |
