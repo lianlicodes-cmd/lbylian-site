@@ -166,6 +166,7 @@ Page title: Bespoke Websites: Garden & Landscape Designers | L by Lian
 | FEATURE | `price-tag-brand-bespoke` | Brand plus Bespoke price tag. Its id brand-bespoke lets links jump here (bespoke-websites.html#brand-bespoke) |
 | FEATURE | `offer-quote-brand-bespoke` | Short client quote on the Brand plus Bespoke tag |
 | FEATURE | `price-button-brand-bespoke` | Underlined text link to contact.html. Big card button: 64px, 20px text on desktop; 52px, 17px on phone (.hl-btn-card in css/site.css) |
+| FEATURE | `bespoke-price-and-support` | What can raise the price, and support after launch. Edit the words inside each li |
 | SECTION | `bespoke-selected-work` | Three photos: Nelly Blumenthal, Creative Cultivation, L by Lian. On phones only the middle one shows (hidden sm:block) |
 | SECTION | `bespoke-how-i-work` | How I work: six numbered steps |
 | FEATURE | `bespoke-steps` | Six step cards 01 to 06. Edit the words inside each article |
@@ -517,6 +518,7 @@ Page title: Web Designer for Garden & Landscape Designers | L by Lian
 | FEATURE | `offer-quote-garden-case-study` | Short client quote on the Garden Case Study tag |
 | FEATURE | `price-button-garden-case-study` | Underlined text link to garden-case-study.html. Big card button: 64px, 20px text on desktop; 52px, 17px on phone (.hl-btn-card in css/site.css) |
 | FEATURE | `aftercare-link` | Underlined link to aftercare.html under the price tags |
+| FEATURE | `home-price-and-support` | One line: what can raise a From price, and support after launch |
 | SECTION | `how-i-work` | How I work: video of Lian plus three numbered steps |
 | FEATURE | `lian-working-video` | Looping video of Lian at her desk. File assets/lian-working-reel.mp4. Loads only when scrolled into view (Reel loop script at the bottom) |
 | FEATURE | `how-i-work-steps` | Three steps 01, 02, 03. Edit the words inside each article |
@@ -810,6 +812,7 @@ Page title: Garden & Landscape Designer Website Redesign | L by Lian
 | FEATURE | `price-tag-refresh-restructure` | Refresh plus Restructure price tag |
 | FEATURE | `offer-quote-refresh-restructure` | Short client quote on the Refresh plus Restructure tag |
 | FEATURE | `price-button-refresh-restructure` | Underlined text link to contact.html. Big card button: 64px, 20px text on desktop; 52px, 17px on phone (.hl-btn-card in css/site.css) |
+| FEATURE | `refresh-price-and-support` | What can raise the price, and support after launch. Edit the words inside each li |
 | FEATURE | `refresh-fixed-price-note` | A fixed price, in writing. Note on organised files, plus links to Bespoke and the Squarespace or bespoke article |
 | FEATURE | `refresh-to-bespoke-button` | Underlined text link to bespoke-websites.html |
 | SECTION | `refresh-how-i-work` | How I work: six service cards (.services-grid, .service-card in the page style block) |
