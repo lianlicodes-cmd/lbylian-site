@@ -1179,18 +1179,18 @@ img, video { border-radius: 3px; }
   color: #00063d;
 }
 
-/* CLIENT NAMES BELT (English pages). Lian asked for the moving strip back, 22 Dec 2026.
+/* CLIENT NAMES BELT (English pages, and French Home through .clients-band-home). Lian asked for the moving strip back, 22 Dec 2026.
    Speed: a bigger number of seconds is slower. Phones get 16px names and a slower strip, so they can be read. */
-html[lang^="en"] .clients-belt .marquee-track { width: max-content; animation: marquee 50s linear infinite; }
+:is(html[lang^="en"], .clients-band-home) .clients-belt .marquee-track { width: max-content; animation: marquee 50s linear infinite; }
 @media (max-width: 767px) {
-  html[lang^="en"] .clients-belt .marquee-track { animation-duration: 80s; }
-  html[lang^="en"] .client-pill { font-size: 16px; letter-spacing: 0.06em; padding: 0.5rem 0.9rem; }
+  :is(html[lang^="en"], .clients-band-home) .clients-belt .marquee-track { animation-duration: 80s; }
+  :is(html[lang^="en"], .clients-band-home) .client-pill { font-size: 16px; letter-spacing: 0.06em; padding: 0.5rem 0.9rem; }
 }
 /* Visitors who switch off motion see every name, standing still and wrapped onto lines. */
 @media (prefers-reduced-motion: reduce) {
-  html[lang^="en"] .clients-belt .marquee-track { animation: none; width: auto; }
-  html[lang^="en"] .clients-belt .marquee-track > div { flex-wrap: wrap; flex-shrink: 1; gap: 0.75rem; padding-right: 0; }
-  html[lang^="en"] .clients-belt .marquee-track > div[aria-hidden="true"] { display: none; }
+  :is(html[lang^="en"], .clients-band-home) .clients-belt .marquee-track { animation: none; width: auto; }
+  :is(html[lang^="en"], .clients-band-home) .clients-belt .marquee-track > div { flex-wrap: wrap; flex-shrink: 1; gap: 0.75rem; padding-right: 0; }
+  :is(html[lang^="en"], .clients-band-home) .clients-belt .marquee-track > div[aria-hidden="true"] { display: none; }
 }
 
 /* SMALL TEXT ON PHONES: 16px (Lian, 22 Dec 2026). Laptop sizes are unchanged. */
