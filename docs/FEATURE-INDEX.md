@@ -703,6 +703,7 @@ Page title: Case Studies: Websites for Garden &amp; Landscape Designers
 | FEATURE | `card-scrolling-homepage` | Whole homepage in a short frame that scrolls. A click on it opens the case study. Style: .card-scroll in this page's style block |
 | FEATURE | `card-photo-credit` | Who took the photo on the card |
 | FEATURE | `card-parisian-illustrator` | Parisian Illustrator concept card (Nelly) |
+| FEATURE | `card-scrolling-homepage` | Whole concept homepage in a short frame that scrolls. Not a link: there is no page for this project yet. Style: .card-scroll in this page's style block |
 | FEATURE | `card-coming-soon` | Plain words, not a link: there is no page for this project yet |
 | SECTION | `also-photography` | Garden and landscape photography card, links to the galleries |
 | FEATURE | `card-gardens-photography` | Gardens collections and projects card (Giverny water lily image) |
