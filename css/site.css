@@ -1018,7 +1018,13 @@ main .page-label { color: #fff; }
 
 /* The one button on the Home hero: top right, lined up with "View projects" below it */
 .hero-pill { position: absolute; z-index: 30; top: 1.25rem; right: 1.5rem; }
-.hero-pill:focus-visible { outline-color: #fff !important; box-shadow: 0 0 0 7px #00063d !important; }
-.hero-pill:hover, .notes-bar .lime-pill:hover { background: #fff !important; color: #00063d !important; }
+.hero-pill:focus-visible, .hero-pill-words:focus-visible { outline-color: #fff !important; box-shadow: 0 0 0 7px #00063d !important; }
+.hero-pill:hover, .hero-pill-words:hover, .notes-bar .lime-pill:hover { background: #fff !important; color: #00063d !important; }
 @media (min-width: 640px) { .hero-pill { top: 2rem; right: 2rem; } }
 @media (min-width: 1024px) { .hero-pill { top: 2.5rem; right: 2.5rem; } }
+
+/* Refresh and Bespoke heroes (EN + FR): the words sit top left, so on phones the button goes under them.
+   Tablets and laptops: top right, same place as the button on Home */
+.hero-pill-words { margin-top: 1.25rem; }
+@media (min-width: 768px) { .hero-pill-words { position: absolute; z-index: 30; top: 2rem; right: 2rem; margin-top: 0; } }
+@media (min-width: 1024px) { .hero-pill-words { top: 2.5rem; right: 2.5rem; } }
