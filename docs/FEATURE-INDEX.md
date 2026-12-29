@@ -691,12 +691,16 @@ Page title: Case Studies: Websites for Garden &amp; Landscape Designers
 | SECTION | `case-studies-intro` | Headline Web design for garden and landscape designers, subheading and intro |
 | FEATURE | `case-studies-h1` | Main headline |
 | SECTION | `case-study-cards` | Grid of four project cards (3px corners: .img-corner-sm in css/site.css) |
+| FEATURE | `card-scroll-hint` | One line telling visitors the pictures scroll |
 | FEATURE | `card-creative-cultivation` | Creative Cultivation card: links to his case study |
+| FEATURE | `card-scrolling-homepage` | Whole homepage in a short frame that scrolls. A click on it opens the case study. Style: .card-scroll in this page's style block |
 | FEATURE | `card-photo-credit` | Who took the photo on the card |
 | FEATURE | `card-catriona` | Catriona Rowbotham Garden Design card, links to her case study |
+| FEATURE | `card-scrolling-homepage` | Whole homepage in a short frame that scrolls. A click on it opens the case study. Style: .card-scroll in this page's style block |
 | FEATURE | `card-photo-credit` | Who took the photo on the card |
 | FEATURE | `card-tag-button` | Small underlined label on the card (.hl-btn on a span) |
 | FEATURE | `card-l-by-lian` | L by Lian studio redesign card, links to case-study-l-by-lian.html |
+| FEATURE | `card-scrolling-homepage` | Whole homepage in a short frame that scrolls. A click on it opens the case study. Style: .card-scroll in this page's style block |
 | FEATURE | `card-photo-credit` | Who took the photo on the card |
 | FEATURE | `card-parisian-illustrator` | Parisian Illustrator concept card (Nelly) |
 | FEATURE | `card-coming-soon` | Plain words, not a link: there is no page for this project yet |
