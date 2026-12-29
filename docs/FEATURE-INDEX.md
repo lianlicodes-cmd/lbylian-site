@@ -157,8 +157,8 @@ Page title: Bespoke Websites: Garden & Landscape Designers | L by Lian
 | FEATURE | `bespoke-hero-image` | Hero photo. Swap the file in assets/portfolio-images/ with a NEW file name |
 | FEATURE | `bespoke-h1` | White headline: Bespoke websites for garden and landscape designers |
 | FEATURE | `bespoke-hero-credit` | Photo credit under the hero photo, same style as the homepage |
-| SECTION | `bespoke-offers` | Your work is already good intro and the two wide price tags (wide price tags, .price-tag-wrap plus the wide modifier class, in css/site.css) |
-| FEATURE | `bespoke-intro-heading` | Your work is already good. I make it easier to see. plus the three promises |
+| SECTION | `bespoke-offers` | Show the quality of your work intro and the two wide price tags (wide price tags, .price-tag-wrap plus the wide modifier class, in css/site.css) |
+| FEATURE | `bespoke-intro-heading` | Show the quality of your work. Attract the clients who appreciate it. plus the three promises |
 | FEATURE | `price-tag-bespoke` | Bespoke Website price tag: garden metaphor line, what is included, price, quote, button |
 | FEATURE | `client-provides` | What the client gives Lian before the start. No ticks on purpose: ticks mean "included". Same on bespoke-websitesfr.html |
 | FEATURE | `offer-quote-bespoke` | Short client quote on the Bespoke tag (.offer-quote in css/site.css) |
@@ -474,9 +474,9 @@ Page title: Web Designer for Garden & Landscape Designers | L by Lian
 | FEATURE | `hero-slideshow` | Empty box the hero slideshow script fills with slides. Script: Hero slideshow, near the bottom of this page |
 | FEATURE | `hero-projects-link` | Underlined text link on the hero slideshow, bottom right: goes to the Case Studies page. Style: .hl-btn in css/site.css |
 | FEATURE | `hero-message` | Stays while the photos change: what Lian offers, then whose website is on screen. On the logo slide only the link stays (plus the offer on phones). Names: hero-slide-list in the Hero slideshow script. Style: .hero-message in css/site.css |
-| SECTION | `home-headline` | Big headline band: Your work is already good, subline, where I work |
+| SECTION | `home-headline` | Big headline band: Show the quality of your work, subline, where I work |
 | FEATURE | `home-h1` | Main headline. The hidden sr-only words are for Google and screen readers only. Font: .font-headline and .poster |
-| FEATURE | `home-subline` | I make it easier to see plus the short intro. Fades in on scroll (Subline fade-in script at the bottom) |
+| FEATURE | `home-subline` | Attract the clients who appreciate it plus the short intro. Fades in on scroll (Subline fade-in script at the bottom) |
 | SECTION | `sound-familiar` | Sound familiar? Three real client problems. Bullets styled by .dot-list |
 | SECTION | `selected-clients` | Catriona and Will: a picture of each website and one line on what was done |
 | FEATURE | `selected-clients-cards` | Two clickable cards: Catriona and Creative Cultivation, link to their case studies |
