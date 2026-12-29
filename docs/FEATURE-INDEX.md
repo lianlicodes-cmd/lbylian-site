@@ -134,9 +134,9 @@ Page title: Website Aftercare: Garden &amp; Landscape Designers | L by Lian
 | SECTION | `aftercare-offers` | Tending your online garden intro and the two wide price tags |
 | FEATURE | `aftercare-intro` | Tending your online garden heading and text |
 | FEATURE | `price-tag-aftercare` | Aftercare price tag: seasonal visit metaphor, what is included, price |
-| FEATURE | `price-button-aftercare` | Underlined text link to contact.html. Big card button: 64px, 20px text on desktop; 52px, 17px on phone (.hl-btn-card in css/site.css) |
+| FEATURE | `price-button-aftercare` | Lime pill button to contact.html. Style: .lime-pill in css/site.css |
 | FEATURE | `price-tag-extra` | Extra price tag: bigger jobs, by quote |
-| FEATURE | `price-button-extra` | Underlined text link to contact.html. Big card button: 64px, 20px text on desktop; 52px, 17px on phone (.hl-btn-card in css/site.css) |
+| FEATURE | `price-button-extra` | Lime pill button to contact.html. Style: .lime-pill in css/site.css |
 | SECTION | `aftercare-website-check` | Free website check box |
 | FEATURE | `website-check-box` | Address box and button. Script js/check-box.js, style .check-box in css/site.css |
 | FEATURE | `back-to-top` | The word Top in a lime circle bottom right, appears after scrolling. Script: js/back-to-top.js or the Back to top script below |
@@ -162,10 +162,10 @@ Page title: Bespoke Websites: Garden & Landscape Designers | L by Lian
 | FEATURE | `price-tag-bespoke` | Bespoke Website price tag: garden metaphor line, what is included, price, quote, button |
 | FEATURE | `client-provides` | What the client gives Lian before the start. No ticks on purpose: ticks mean "included". Same on bespoke-websitesfr.html |
 | FEATURE | `offer-quote-bespoke` | Short client quote on the Bespoke tag (.offer-quote in css/site.css) |
-| FEATURE | `price-button-bespoke` | Underlined text link to contact.html. Big card button: 64px, 20px text on desktop; 52px, 17px on phone (.hl-btn-card in css/site.css) |
+| FEATURE | `price-button-bespoke` | Lime pill button to contact.html. Style: .lime-pill in css/site.css |
 | FEATURE | `price-tag-brand-bespoke` | Brand plus Bespoke price tag. Its id brand-bespoke lets links jump here (bespoke-websites.html#brand-bespoke) |
 | FEATURE | `offer-quote-brand-bespoke` | Short client quote on the Brand plus Bespoke tag |
-| FEATURE | `price-button-brand-bespoke` | Underlined text link to contact.html. Big card button: 64px, 20px text on desktop; 52px, 17px on phone (.hl-btn-card in css/site.css) |
+| FEATURE | `price-button-brand-bespoke` | Lime pill button to contact.html. Style: .lime-pill in css/site.css |
 | FEATURE | `bespoke-price-and-support` | What can raise the price, and support after launch. Edit the words inside each li |
 | SECTION | `bespoke-selected-work` | Three photos: Nelly Blumenthal, Creative Cultivation, L by Lian. On phones only the middle one shows (hidden sm:block) |
 | SECTION | `bespoke-how-i-work` | How I work: six numbered steps |
@@ -218,9 +218,9 @@ Page title: L by Lian Case Study · Garden &amp; Landscape Designer Websites
 | SECTION | `step-3-design` | 3. Design: logo and business card, then page screenshots |
 | FEATURE | `business-card-image` | Business card and favicon picture |
 | FEATURE | `lightbox-trigger` | Clickable screenshot that opens big in the lightbox (.lb-item, data-src = the big picture) |
-| SECTION | `mid-page-cta` | Make it obvious. Make it beautiful. box with two underlined text links |
-| FEATURE | `cta-email-button` | Underlined text link that opens an email |
-| FEATURE | `cta-contact-button` | Underlined text link to contact.html |
+| SECTION | `mid-page-cta` | Make it obvious. Make it beautiful. box with two lime pill buttons |
+| FEATURE | `cta-email-button` | Lime pill button that opens an email. Style: .lime-pill in css/site.css |
+| FEATURE | `cta-contact-button` | Lime pill button to contact.html. Style: .lime-pill in css/site.css |
 | SECTION | `step-4-build-test` | 4. Build and test |
 | SECTION | `step-5-result` | 5. The Result |
 | FEATURE | `lightbox` | Dark full-screen picture viewer, hidden until a screenshot is clicked |
@@ -359,7 +359,7 @@ Page title: Contact · Web Designer for Garden &amp; Landscape Designers
 | FEATURE | `contact-email-field` | Email box (required). Replies go to this address |
 | FEATURE | `contact-website-field` | Website address box (optional) |
 | FEATURE | `contact-message-field` | Big message box (.contact-form-textarea) |
-| FEATURE | `contact-send-button` | Dark blue boxed Send button, white words, 56px tall. The ONE boxed button on the site. Styles: .contact-form-send in this page style block. The reply-time note sits beside it |
+| FEATURE | `contact-send-button` | Lime pill Send button, same as every button on the site. Style: .lime-pill in css/site.css. The reply-time note sits beside it |
 | FEATURE | `contact-spam-trap` | Hidden tick box that only spam robots fill in. Do not remove |
 | FEATURE | `contact-form-error` | Red error message, hidden until sending fails |
 | FEATURE | `contact-thank-you` | Thank-you message. Hidden until the form is sent, then the form disappears and only this shows (js/contact-form.js) |
@@ -422,9 +422,9 @@ Page title: Garden Case Study Pages: Garden &amp; Landscape Designers | L by Lia
 | SECTION | `case-study-offers` | Send me the photos intro, the two wide price tags and the extras line |
 | FEATURE | `case-study-offer-intro` | Send me the photos. I will handle the rest. Heading and text |
 | FEATURE | `price-tag-one-garden` | One garden price tag: garden metaphor line, what is included, price |
-| FEATURE | `price-button-one-garden` | Underlined text link to contact.html. Big card button: 64px, 20px text on desktop; 52px, 17px on phone (.hl-btn-card in css/site.css) |
+| FEATURE | `price-button-one-garden` | Lime pill button to contact.html. Style: .lime-pill in css/site.css |
 | FEATURE | `price-tag-several-gardens` | Several gardens price tag: bundle prices (3 for £495, 5 for £775) |
-| FEATURE | `price-button-several-gardens` | Underlined text link to contact.html. Big card button: 64px, 20px text on desktop; 52px, 17px on phone (.hl-btn-card in css/site.css) |
+| FEATURE | `price-button-several-gardens` | Lime pill button to contact.html. Style: .lime-pill in css/site.css |
 | FEATURE | `case-study-offer-extras` | Line under the price tags: photography and writing, by quote |
 | SECTION | `case-study-offer-website-check` | Free website check box |
 | FEATURE | `website-check-box` | Address box and button. Script js/check-box.js, style .check-box in css/site.css |
@@ -475,10 +475,11 @@ Page title: Web Designer for Garden & Landscape Designers | L by Lian
 | FEATURE | `home-mobile-services-list` | Services list in the mobile menu, opens and closes when tapped |
 | FEATURE | `menu-overlay` | Dark see-through layer behind the open mobile menu. Tap it to close the menu |
 | SECTION | `main-content` | Everything between the header and the footer |
-| SECTION | `home-hero` | Big slideshow at the top with one link to the case studies |
+| SECTION | `home-hero` | Big slideshow at the top with one lime button (contact) and one link to the case studies / Laptops and desktops: fills the screen inside the lime line (.home-hero-photo in css/site.css). Phone: same shape as a phone screenshot. Tablet: sm:h-[70svh] md:h-[76svh] |
 | FEATURE | `hero-dot-grid` | Faint dotted background behind the hero while the image loads (.dot-grid in the page style block) |
 | FEATURE | `hero-opening` | Opening slide: logo, lime line, Lian drawing and one sentence. The slideshow script shows a copy of it. Words: change them here. Style: .hero-opening in css/site.css |
 | FEATURE | `hero-slideshow` | Empty box the hero slideshow script fills with slides. Script: Hero slideshow, near the bottom of this page |
+| FEATURE | `hero-button` | The ONE button on the hero: lime pill, top right, goes to the Contact form. Stays while the photos change. Style: .lime-pill and .hero-pill in css/site.css |
 | FEATURE | `hero-projects-link` | Underlined text link on the hero slideshow, bottom right: goes to the Case Studies page. Style: .hl-btn in css/site.css |
 | FEATURE | `hero-message` | Stays while the photos change: what Lian offers, then whose website is on screen. On the logo slide only the link stays (plus the offer on phones). Names: hero-slide-list in the Hero slideshow script. Style: .hero-message in css/site.css |
 | SECTION | `home-headline` | Big headline band: Show the quality of your work, subline, where I work |
@@ -493,7 +494,7 @@ Page title: Web Designer for Garden & Landscape Designers | L by Lian
 | FEATURE | `will-card-line` | One line under Will's picture saying what was made for him |
 | FEATURE | `will-website-link` | Link to the client's own live website, opens in a new tab |
 | FEATURE | `website-check-box` | Free website check: type a web address, button sends visitors to website-check.html. Script: js/check-box.js. Style: .check-box in css/site.css |
-| FEATURE | `website-check-button` | Underlined text link inside the check box (.check-box-button .hl-btn) |
+| FEATURE | `website-check-button` | Lime pill button inside the check box. Style: .lime-pill in css/site.css |
 | SECTION | `before-after` | Will Tomson old and new Home page side by side, same layout as step 3 of his case study |
 | FEATURE | `before-after-label` | Small label above the two pages: whose website it is |
 | FEATURE | `before-after-old-home` | Whole old Home page in a frame that scrolls |
@@ -501,7 +502,7 @@ Page title: Web Designer for Garden & Landscape Designers | L by Lian
 | FEATURE | `before-after-what-i-did` | Taster: three things Lian did for Will, the rest is on his case study |
 | FEATURE | `before-after-case-study` | Link to the full case study |
 | FEATURE | `before-after-will-website` | Link to Will's own website, opens in a new tab |
-| FEATURE | `before-after-button` | Underlined text link under the before/after pages, goes to contact.html |
+| FEATURE | `before-after-button` | Lime pill button under the before/after pages, goes to contact.html. Style: .lime-pill in css/site.css |
 | SECTION | `testimonials` | Client quotes carousel with arrows. Quotes are written in the TESTIMONIALS script near the bottom of this page, not here |
 | FEATURE | `testimonials-heading` | Heading above the client quotes |
 | FEATURE | `testimonial-text` | Box the quote text is put into by JS. Edit the quotes in the TESTIMONIALS script |
@@ -526,7 +527,7 @@ Page title: Web Designer for Garden & Landscape Designers | L by Lian
 | FEATURE | `lian-working-video` | Looping video of Lian at her desk. File assets/lian-working-reel.mp4. Loads only when scrolled into view (Reel loop script at the bottom) |
 | FEATURE | `how-i-work-steps` | Three steps 01, 02, 03. Edit the words inside each article |
 | SECTION | `mini-contact` | Ready to make the site work harder? box with the main link and the email address |
-| FEATURE | `main-link-closing` | The main action on Home, the biggest link on the page: goes to the Contact form. Different words from the link in the before and after section. Size: .main-link-closing in css/site.css |
+| FEATURE | `main-link-closing` | The main action at the end of Home: lime pill button to the Contact form. Same words as the button on the hero. Style: .lime-pill in css/site.css |
 | FEATURE | `mini-contact-email-address` | Email address under the main link, for people who prefer email |
 | SECTION | `clients-belt` | Who I have worked with: moving strip of client names (.clients-band, .clients-belt, .client-pill in css/site.css). |
 | FEATURE | `client-pills` | One pill per client name. The list is written TWICE so the loop has no gap: change both lists |
@@ -616,7 +617,7 @@ Page title: Squarespace or Bespoke? Garden &amp; Landscape Designers
 | SECTION | `side-by-side` | Comparison table of the three options, plus the Catriona iMac picture and case study link |
 | FEATURE | `comparison-table` | Side by side table. Each tr is one row, each td one cell |
 | FEATURE | `article-catriona-image` | Catriona site on an iMac |
-| SECTION | `still-not-sure` | Still not sure? with an underlined text link to contact.html |
+| SECTION | `still-not-sure` | Still not sure? with a lime pill button to contact.html |
 | FEATURE | `back-to-top` | The word Top in a lime circle bottom right, appears after scrolling. Script: js/back-to-top.js or the Back to top script below |
 | SCRIPT | `menu-and-helpers` | Footer year, mobile menu, dropdowns |
 | SCRIPT | `back-to-top-file` | js/back-to-top.js shows and hides the back-to-top arrow |
@@ -776,7 +777,7 @@ Page title: Free Website Check for Garden &amp; Landscape Designers
 | SECTION | `main-content` | Everything between the header and the footer |
 | FEATURE | `check-h1` | Headline of the free website check page |
 | FEATURE | `check-form` | Address box and Check button. A link like website-check.html?url=SITE fills it in and runs it (js/website-check-page.js) |
-| FEATURE | `check-button` | Underlined text link that starts the check |
+| FEATURE | `check-button` | Lime pill button that starts the check. Style: .lime-pill in css/site.css |
 | FEATURE | `check-progress-squares` | Little squares that light up while the check runs (.check-squares in this page style block) |
 | FEATURE | `check-status` | Status text while checking, and errors |
 | FEATURE | `check-retry-button` | Try again button, shown only if the check fails |
@@ -811,10 +812,10 @@ Page title: Garden & Landscape Designer Website Redesign | L by Lian
 | SECTION | `refresh-offers` | Not a rebuild. A Squarespace reset. and the two wide price tags (wide price tags, .price-tag-wrap plus the wide modifier class, in css/site.css) |
 | FEATURE | `price-tag-refresh` | Website Refresh price tag: garden metaphor line, what is included, price, quote, button |
 | FEATURE | `offer-quote-refresh` | Short client quote on the Refresh tag (.offer-quote) |
-| FEATURE | `price-button-refresh` | Underlined text link to contact.html. Big card button: 64px, 20px text on desktop; 52px, 17px on phone (.hl-btn-card in css/site.css) |
+| FEATURE | `price-button-refresh` | Lime pill button to contact.html. Style: .lime-pill in css/site.css |
 | FEATURE | `price-tag-refresh-restructure` | Refresh plus Restructure price tag |
 | FEATURE | `offer-quote-refresh-restructure` | Short client quote on the Refresh plus Restructure tag |
-| FEATURE | `price-button-refresh-restructure` | Underlined text link to contact.html. Big card button: 64px, 20px text on desktop; 52px, 17px on phone (.hl-btn-card in css/site.css) |
+| FEATURE | `price-button-refresh-restructure` | Lime pill button to contact.html. Style: .lime-pill in css/site.css |
 | FEATURE | `refresh-price-and-support` | What can raise the price, and support after launch. Edit the words inside each li |
 | FEATURE | `refresh-fixed-price-note` | A fixed price, in writing. Note on organised files, plus links to Bespoke and the Squarespace or bespoke article |
 | FEATURE | `refresh-to-bespoke-button` | Underlined text link to bespoke-websites.html |

@@ -85,20 +85,6 @@
         flex: none;
       }
       .notes-bar-close:focus-visible { outline: 2px solid #bff47b; outline-offset: 2px; }
-      .notes-bar-send {
-        height: 2.75rem;
-        padding: 0 0.5rem;
-        color: #fff;
-        font-family: "Syne", system-ui, sans-serif;
-        font-size: 16px;
-        font-weight: 600;
-        text-decoration: underline;
-        text-decoration-color: #bff47b;
-        text-decoration-thickness: 2px;
-        text-underline-offset: 0.35em;
-      }
-      .notes-bar-send:hover { text-decoration-thickness: 4px; }
-      .notes-bar-send:focus-visible { outline: 2px solid #bff47b; outline-offset: 3px; }
 
       /* "Your results" heading once the check is done */
       #check-status.is-results {
@@ -709,11 +695,11 @@
                   placeholder="yourgardens.co.uk"
                   class="w-full sm:flex-1 h-12 r3 bg-white px-5 text-[15px] text-brand-black ring-1 ring-brand-black/20 focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-navy"
                 />
-                <!-- FEATURE: check-button | Underlined text link that starts the check -->
+                <!-- FEATURE: check-button | Lime pill button that starts the check. Style: .lime-pill in css/site.css -->
                 <button
                   id="check-button"
                   type="submit"
-                  class="hl-btn h-12 px-6 r3 bg-brand-accent text-brand-black font-display text-[15px] whitespace-nowrap hover:bg-brand-accent/90 active:translate-y-[1px] focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-navy transition"
+                  class="lime-pill h-12 px-6 r3 bg-brand-accent text-brand-black font-display text-[15px] whitespace-nowrap hover:bg-brand-accent/90 active:translate-y-[1px] focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-navy transition"
                 >
                   Check it in 30 seconds
                 </button>
@@ -736,7 +722,7 @@
                 id="check-retry"
                 type="button"
                 hidden
-                class="hl-btn mt-4 h-11 px-5 r3 ring-1 ring-brand-black text-brand-black font-display text-[14px] hover:bg-white/60 focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-navy"
+                class="lime-pill mt-4 h-11 px-5 r3 ring-1 ring-brand-black text-brand-black font-display text-[14px] hover:bg-white/60 focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-navy"
               >
                 Try again
               </button>
@@ -833,7 +819,7 @@
               />
               <!-- FEATURE: notes-bar-spam-trap | Hidden tick box that only spam robots fill in. Do not remove -->
               <input type="checkbox" name="botcheck" class="hidden" tabindex="-1" autocomplete="off" />
-              <button type="submit" class="notes-bar-send">Send</button>
+              <button type="submit" class="lime-pill">Send</button>
             </form>
             <p id="notes-bar-error" class="mt-2 text-sm text-white" role="alert"></p>
             <p id="notes-bar-note" class="mt-1 text-xs text-white/70">I&rsquo;ll only use your email to send your notes.</p>

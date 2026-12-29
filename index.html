@@ -913,7 +913,7 @@
         <!-- SECTION: main-content | Everything between the header and the footer -->
         <main id="main">
           <!-- HERO -->
-          <!-- SECTION: home-hero | Big slideshow at the top with one link to the case studies | Laptops and desktops: fills the screen inside the lime line (.home-hero-photo in css/site.css). Phone: same shape as a phone screenshot. Tablet: sm:h-[70svh] md:h-[76svh] -->
+          <!-- SECTION: home-hero | Big slideshow at the top with one lime button (contact) and one link to the case studies | Laptops and desktops: fills the screen inside the lime line (.home-hero-photo in css/site.css). Phone: same shape as a phone screenshot. Tablet: sm:h-[70svh] md:h-[76svh] -->
           <section class="home-hero mb-0">
             <div
               class="relative isolate w-full aspect-[527/770] max-h-[calc(100svh-17rem)] min-h-[21.5rem] sm:min-h-0 sm:aspect-auto sm:max-h-none sm:h-[70svh] md:h-[76svh] lg:h-[78svh] home-hero-photo overflow-hidden"
@@ -943,6 +943,8 @@
                 id="heroStage"
                 class="hero-animates absolute inset-0 z-20"
               ></div>
+              <!-- FEATURE: hero-button | The ONE button on the hero: lime pill, top right, goes to the Contact form. Stays while the photos change. Style: .lime-pill and .hero-pill in css/site.css -->
+              <a href="contact.html" class="lime-pill hero-pill">Discuss your website</a>
               <div class="photo-link-shade photo-link-shade--home flex items-center gap-7 absolute right-6 bottom-5 sm:right-8 sm:bottom-8 lg:right-10 lg:bottom-10 z-30">
                 <!-- FEATURE: hero-projects-link | Underlined text link on the hero slideshow, bottom right: goes to the Case Studies page. Style: .hl-btn in css/site.css -->
                 <a id="heroProjects" href="web-design-case-studies.html" class="hl-btn hl-btn-lg inline-flex items-center font-display leading-none whitespace-nowrap">View projects</a>
@@ -1096,8 +1098,8 @@
                 <div class="check-box-row">
                   <label for="check-url-home" class="sr-only">Your website address</label>
                   <input id="check-url-home" name="url" type="text" inputmode="url" autocomplete="url" placeholder="yourgardens.co.uk" class="check-box-input" />
-                  <!-- FEATURE: website-check-button | Underlined text link inside the check box (.check-box-button .hl-btn) -->
-                  <button type="submit" class="check-box-button hl-btn">Check it in 30 seconds</button>
+                  <!-- FEATURE: website-check-button | Lime pill button inside the check box. Style: .lime-pill in css/site.css -->
+                  <button type="submit" class="lime-pill check-box-button">Check it in 30 seconds</button>
                 </div>
                 <p class="check-box-note">Free. No email needed to see your scores.</p>
                 <p class="check-box-error" role="alert"></p>
@@ -1169,8 +1171,8 @@
                   <a href="https://creativecultivation.co.uk/" target="_blank" rel="noopener" class="hl-btn">Visit Will&rsquo;s website</a>
                 </div>
               </div>
-              <!-- FEATURE: before-after-button | Underlined text link under the before/after pages, goes to contact.html -->
-              <a href="contact.html" class="hl-btn main-link will-pages-link font-display">Let&rsquo;s make yours</a>
+              <!-- FEATURE: before-after-button | Lime pill button under the before/after pages, goes to contact.html. Style: .lime-pill in css/site.css -->
+              <a href="contact.html" class="lime-pill will-pages-link font-display">Let&rsquo;s make yours</a>
               </div>
             </div>
           </section>
@@ -1480,8 +1482,8 @@
                   <div
                     class="flex flex-col items-start md:items-end gap-3 w-full md:w-auto md:shrink-0"
                   >
-                    <!-- FEATURE: main-link-closing | The main action on Home, the biggest link on the page: goes to the Contact form. Different words from the link in the before and after section. Size: .main-link-closing in css/site.css -->
-                    <a href="contact.html" class="hl-btn main-link main-link-closing font-display">Discuss your website</a>
+                    <!-- FEATURE: main-link-closing | The main action at the end of Home: lime pill button to the Contact form. Same words as the button on the hero. Style: .lime-pill in css/site.css -->
+                    <a href="contact.html" class="lime-pill font-display">Discuss your website</a>
 
                     <!-- FEATURE: mini-contact-email-address | Email address under the main link, for people who prefer email -->
                     <p class="text-base md:text-sm text-brand-gray md:text-right">
