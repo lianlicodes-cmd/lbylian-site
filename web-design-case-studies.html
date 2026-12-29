@@ -186,7 +186,12 @@
       
 
       
-    </style>
+    
+      /* Whole homepages in the cards: same size as the still pictures, scroll inside */
+      .card-scroll { overflow-x: hidden; overflow-y: auto; }
+      .card-scroll img { display: block; width: 100%; height: auto; border-radius: 0; }
+      .card-scroll:focus-visible { outline: 2px solid #00063d; outline-offset: 3px; }
+</style>
 
     <!-- ==================== JSON-LD: CollectionPage ==================== -->
     <!-- META: schema-json-ld | Hidden data for Google about this page and the business. Not visible on the page -->
@@ -700,32 +705,23 @@
               <hr class="my-8 md:my-12 border-0 border-t border-brand-accent" />
 
               <!-- SECTION: case-study-cards | Grid of four project cards (3px corners: .img-corner-sm in css/site.css) -->
+              <!-- FEATURE: card-scroll-hint | One line telling visitors the pictures scroll -->
+              <p class="mb-6 text-brand-gray">Scroll inside a picture to see the whole homepage.</p>
               <div class="grid md:grid-cols-2 gap-8 items-stretch">
                 <!-- Will Tomson -->
                 <!-- FEATURE: card-creative-cultivation | Creative Cultivation card: links to his case study -->
                 <article
                   class="group img-corner-sm overflow-hidden bg-white h-full"
                 >
-                  <a
-                    href="will-tomson-garden-design-case-study.html"
-                    class="block h-full"
-                    aria-label="View case study: Creative Cultivation, brand and website"
-                  >
-                    <div class="flex flex-col h-full">
-                      <div
-                        class="relative aspect-[17/10] overflow-hidden img-corner"
-                      >
-                        <img
-                          src="assets/home-hero-creative-cultivation-website-as-is.webp"
-                          width="1451" height="846"
-                          alt="The Creative Cultivation website by garden designer Will Tomson: a natural swimming pond among wildflowers, seen from above"
-                          class="h-full w-full object-cover object-top transition-transform duration-300 group-hover:scale-[1.03]"
-                          loading="lazy"
-                          decoding="async"
-                        />
-                      </div>
+                  <div class="flex flex-col h-full">
+                    <!-- FEATURE: card-scrolling-homepage | Whole homepage in a short frame that scrolls. A click on it opens the case study. Style: .card-scroll in this page's style block -->
+                    <div class="relative aspect-[17/10] card-scroll img-corner" tabindex="0" role="region" aria-label="Will Tomson's homepage, scroll to see all of it">
+                      <a href="will-tomson-garden-design-case-study.html" tabindex="-1" class="block" aria-label="View case study: Creative Cultivation, brand and website">
+                        <img src="assets/will-new-home-29-dec-card-960w.webp" width="960" height="5802" alt="Will Tomson's homepage from top to bottom: his leaf logo over a wildflower garden, his gardens by name, a drawing of a garden, his portrait and what his clients say" loading="lazy" decoding="async" />
+                      </a>
+                    </div>
 
-                      <div class="p-4 flex flex-col flex-1">
+                    <a href="will-tomson-garden-design-case-study.html" class="p-4 flex flex-col flex-1" aria-label="View case study: Creative Cultivation, brand and website">
                         <h3 class="text-brand-black font-display text-base">
                           Creative Cultivation | Garden Design Studio
                         </h3>
@@ -736,7 +732,7 @@
                           himself.
                         </p>
                         <!-- FEATURE: card-photo-credit | Who took the photo on the card -->
-                        <p class="mt-2 text-sm text-brand-gray">Photo: John Campbell.</p>
+                        <p class="mt-2 text-sm text-brand-gray">Photos: John Campbell, Eva Nemeth, Hanne Hjorth and Will Tomson.</p>
 
                         <div class="mt-auto pt-4">
                           <span
@@ -746,35 +742,23 @@
                             View Case Study
                           </span>
                         </div>
-                      </div>
-                    </div>
-                  </a>
+                    </a>
+                  </div>
                 </article>
                 <!-- Catriona -->
                 <!-- FEATURE: card-catriona | Catriona Rowbotham Garden Design card, links to her case study -->
                 <article
                   class="group img-corner-sm overflow-hidden bg-white h-full"
                 >
-                  <a
-                    href="catriona-rowbotham-garden-design-case-study.html"
-                    class="block h-full"
-                    aria-label="View case study: Garden Designer’s Studio Website"
-                  >
-                    <div class="flex flex-col h-full">
-                      <div
-                        class="relative aspect-[17/10] overflow-hidden img-corner"
-                      >
-                        <img
-                          src="assets/home-hero-catriona-website-as-is.webp"
-                          width="1392" height="858"
-                          alt="Catriona Rowbotham Garden Design's website: her name in white over one of her gardens"
-                          class="h-full w-full object-cover object-top transition-transform duration-300 group-hover:scale-[1.03]"
-                          loading="lazy"
-                          decoding="async"
-                        />
-                      </div>
+                  <div class="flex flex-col h-full">
+                    <!-- FEATURE: card-scrolling-homepage | Whole homepage in a short frame that scrolls. A click on it opens the case study. Style: .card-scroll in this page's style block -->
+                    <div class="relative aspect-[17/10] card-scroll img-corner" tabindex="0" role="region" aria-label="Catriona Rowbotham's homepage, scroll to see all of it">
+                      <a href="catriona-rowbotham-garden-design-case-study.html" tabindex="-1" class="block" aria-label="View case study: Garden Designer’s Studio Website">
+                        <img src="assets/catriona-new-home-card-960w.webp" width="960" height="3929" alt="Catriona Rowbotham's homepage from top to bottom: her name over a sunny planted garden, a row of her gardens, two drawings, then kind words shown under photos of the gardens" loading="lazy" decoding="async" />
+                      </a>
+                    </div>
 
-                      <div class="p-4 flex flex-col flex-1">
+                    <a href="catriona-rowbotham-garden-design-case-study.html" class="p-4 flex flex-col flex-1" aria-label="View case study: Garden Designer’s Studio Website">
                         <h3 class="text-brand-black font-display text-base">
                           Catriona Rowbotham Garden Design
                         </h3>
@@ -785,7 +769,7 @@
                           clients' words beside the gardens she made for them.
                         </p>
                         <!-- FEATURE: card-photo-credit | Who took the photo on the card -->
-                        <p class="mt-2 text-sm text-brand-gray">Photo: Lian Li.</p>
+                        <p class="mt-2 text-sm text-brand-gray">Photos: Lian Li.</p>
 
                         <div class="mt-auto pt-4">
                           <!-- FEATURE: card-tag-button | Small underlined label on the card (.hl-btn on a span) -->
@@ -796,35 +780,23 @@
                             View Case Study
                           </span>
                         </div>
-                      </div>
-                    </div>
-                  </a>
+                    </a>
+                  </div>
                 </article>
                 <!-- L by Lian -->
                 <!-- FEATURE: card-l-by-lian | L by Lian studio redesign card, links to case-study-l-by-lian.html -->
                 <article
                   class="group img-corner-sm overflow-hidden bg-white h-full"
                 >
-                  <a
-                    href="case-study-l-by-lian.html"
-                    class="block h-full"
-                    aria-label="View case study: L by Lian: Creative Studio Redesign"
-                  >
-                    <div class="flex flex-col h-full">
-                      <div
-                        class="relative aspect-[17/10] overflow-hidden border-2 border-brand-sulu/80 img-corner"
-                      >
-                        <img
-                          src="assets/l-by-lian-logo-card-short-caption-1440w.webp"
-                          width="1440" height="940"
-                          alt="The L by Lian homepage: the logo and Lian’s ink self-portrait on dark blue, with the words Fresh, Artful, Authentic"
-                          class="h-full w-full object-cover object-top transition-transform duration-500 ease-out group-hover:scale-[1.02] motion-reduce:transition-none"
-                          loading="lazy"
-                          decoding="async"
-                        />
-                      </div>
+                  <div class="flex flex-col h-full">
+                    <!-- FEATURE: card-scrolling-homepage | Whole homepage in a short frame that scrolls. A click on it opens the case study. Style: .card-scroll in this page's style block -->
+                    <div class="relative aspect-[17/10] card-scroll border-2 border-brand-sulu/80 img-corner" tabindex="0" role="region" aria-label="L by Lian homepage, scroll to see all of it">
+                      <a href="case-study-l-by-lian.html" tabindex="-1" class="block" aria-label="View case study: L by Lian: Creative Studio Redesign">
+                        <img src="assets/l-by-lian-home-29-dec-card-960w.webp" width="960" height="5953" alt="The L by Lian homepage from top to bottom: the logo on dark blue, the headline Show the quality of your work, two client websites, client quotes, four prices and how Lian works" loading="lazy" decoding="async" />
+                      </a>
+                    </div>
 
-                      <div class="p-4 flex flex-col flex-1">
+                    <a href="case-study-l-by-lian.html" class="p-4 flex flex-col flex-1" aria-label="View case study: L by Lian: Creative Studio Redesign">
                         <h3 class="text-brand-black font-display text-base">
                           L by Lian | Creative Studio Redesign
                         </h3>
@@ -842,9 +814,8 @@
                             View Case Study
                           </span>
                         </div>
-                      </div>
-                    </div>
-                  </a>
+                    </a>
+                  </div>
                 </article>
                 <!-- Coming Soon -->
                 <!-- FEATURE: card-parisian-illustrator | Parisian Illustrator concept card (Nelly) -->
@@ -856,17 +827,9 @@
                     aria-label="Concept design: Parisian Illustrator Portfolio Site"
                   >
                     <div class="flex flex-col h-full">
-                      <div
-                        class="relative aspect-[17/10] overflow-hidden img-corner"
-                      >
-                        <img
-                          src="assets/nelly-blumenthal-concept-website-1352w.webp"
-                          width="1352" height="1014"
-                          alt="Concept design for the website of Nelly Blumenthal, a Paris author and illustrator: a girl and a cat standing on two painted planets in space"
-                          class="h-full w-full object-cover object-top transition-transform duration-300 group-hover:scale-[1.03]"
-                          loading="lazy"
-                          decoding="async"
-                        />
+                      <!-- FEATURE: card-scrolling-homepage | Whole concept homepage in a short frame that scrolls. Not a link: there is no page for this project yet. Style: .card-scroll in this page's style block -->
+                      <div class="relative aspect-[17/10] card-scroll img-corner" tabindex="0" role="region" aria-label="Concept homepage for Nelly Blumenthal, scroll to see all of it">
+                        <img src="assets/nelly-blumenthal-concept-home-card-960w.webp" width="960" height="5697" alt="Concept homepage for Nelly Blumenthal, a Paris author and illustrator, from top to bottom: a girl and a cat on two painted planets, then planets with faces, a pirate girl on the moon and a girl riding a comet" loading="lazy" decoding="async" />
                       </div>
 
                       <div class="p-4 flex flex-col flex-1">
