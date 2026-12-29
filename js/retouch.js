@@ -1,5 +1,5 @@
 // Before/after slider: drag the range to reveal the "before" image.
-// Used on the homepage and the Catriona case study. Same behaviour as before it moved here.
+// Used on the Catriona case study.
 document.querySelectorAll("[data-retouch]").forEach((wrap) => {
   const range = wrap.querySelector(".retouch-range");
   const overlay = wrap.querySelector(".retouch-overlay");

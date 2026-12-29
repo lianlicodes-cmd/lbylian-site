@@ -217,17 +217,9 @@
       
 
       /* ============================================================
-   ANIMATIONS & MOTION (marquee, reduced-motion overrides)
+   ANIMATIONS & MOTION (reduced-motion overrides)
    ============================================================ */
       
-      .marquee-track {
-        animation: marquee 12s linear infinite;
-      }
-      @media (prefers-reduced-motion: reduce) {
-        .marquee-track {
-          animation: none;
-        }
-      }
 
       /* ============================================================
    TESTIMONIALS / QUOTES SECTION STYLES
@@ -539,7 +531,7 @@
                     <ul class="py-1 text-[13.5px]">
                       <li>
                         <a
-                            href="https://lbylian.com/web-design-case-studies.html"
+                            href="web-design-case-studies.html"
                           class="block px-2.5 py-[6px] text-brand-black hover:bg-brand-accent/10 r3 text-center tracking-[0.01em]"
                           role="menuitem"
                         >
@@ -548,7 +540,7 @@
                       </li>
                       <li>
                         <a
-                           href="https://lbylian.com/collections-gardens.html"
+                           href="collections-gardens.html"
                           class="block px-2.5 py-[6px] text-brand-black hover:bg-brand-accent/10 r3 text-center tracking-[0.01em]"
                           role="menuitem"
                         >
@@ -779,7 +771,7 @@
                   >
                     <li>
                       <a
-                       href="https://lbylian.com/web-design-case-studies.html"
+                       href="web-design-case-studies.html"
                         class="block py-1.5 text-brand-black hover:underline decoration-brand-sulu decoration-2 underline-offset-4"
                       >
                         Design web
@@ -787,7 +779,7 @@
                     </li>
                     <li>
                       <a
-                           href="https://lbylian.com/collections-gardens.html"
+                           href="collections-gardens.html"
                         class="block py-1.5 text-brand-black hover:underline decoration-brand-sulu decoration-2 underline-offset-4"
                       >
                         Photographie
@@ -1000,7 +992,7 @@
               <p
                 class="text-base uppercase tracking-[0.1em] text-brand-gray"
               >
-                Clients
+                Travaux récents
               </p>
 
               <!-- FEATURE: selected-clients-cards | Two clickable cards: Catriona and Creative Cultivation, link to their case studies -->
@@ -1083,47 +1075,10 @@
           <!-- BEFORE / AFTER: a website, not a photo -->
           <section class="home-gap-both" aria-label="Avant et après">
             <div class="edge-x">
-              <div class="wrap mx-auto case-box grid lg:grid-cols-12 gap-y-12 lg:gap-x-12 lg:gap-y-0">
-                <div class="lg:col-span-7 lg:col-start-6 lg:row-start-1 lg:self-start">
-                  <div class="retouch-wrapper retouch-lg retouch-tall" data-retouch>
-                    <img
-                      src="assets/catriona-new-portfolio-page-after.webp"
-                      srcset="assets/catriona-new-portfolio-page-after-700w.webp 700w, assets/catriona-new-portfolio-page-after.webp 1200w"
-                      sizes="(min-width: 1024px) 55vw, 100vw"
-                      alt="Après : la page portfolio de Catriona Rowbotham s&rsquo;ouvre sur l&rsquo;un de ses jardins, éclairé au crépuscule."
-                      width="1200"
-                      height="795"
-                      loading="lazy"
-                      decoding="async"
-                    />
-                    <div class="retouch-overlay">
-                      <img
-                        src="assets/catriona-old-portfolio-page-before.webp"
-                        srcset="assets/catriona-old-portfolio-page-before-700w.webp 700w, assets/catriona-old-portfolio-page-before.webp 1200w"
-                        sizes="(min-width: 1024px) 55vw, 100vw"
-                        alt=""
-                        width="1200"
-                        height="795"
-                        loading="lazy"
-                        decoding="async"
-                      />
-                    </div>
-                    <span class="retouch-label before">Avant</span>
-                    <span class="retouch-label after">Après</span>
-                    <input
-                      class="retouch-range"
-                      type="range"
-                      min="0"
-                      max="100"
-                      value="50"
-                      aria-label="Révéler l’avant ou l’après"
-                    />
-                  </div>
-                  <p class="mt-2 text-base md:text-sm text-brand-gray">La page portfolio de Catriona Rowbotham&nbsp;: un simple bandeau avant, son propre jardin après.</p>
-                </div>
-                <div class="lg:col-span-5 lg:col-start-1 lg:row-start-1">
+              <div class="wrap mx-auto case-box will-pages">
+                <div>
                 <h3 class="font-display text-2xl md:text-3xl font-semibold tracking-[-0.02em] text-brand-black max-w-2xl">
-                  Votre travail, vu comme il le mérite.
+                  Votre travail est-il vu comme il le mérite&nbsp;?
                 </h3>
                 <p class="mt-7 text-brand-gray text-base md:text-lg leading-[1.8] max-w-prose">
                   Votre travail mérite d’être facile à lire, à parcourir et à
@@ -1139,18 +1094,56 @@
                 <p class="mt-7 text-brand-gray text-base md:text-lg leading-[1.8] max-w-prose">
                   C’est ce que j’apporte à votre site.
                 </p>
-                <a href="contact.html" class="hl-btn main-link mt-8 font-display">Parlez-moi de votre site</a>
                 </div>
+              <p class="will-pages-label text-base uppercase tracking-[0.1em] text-brand-black">Étude de cas&nbsp;: Will Tomson</p>
+              <div class="before-after-pair page-pair">
+                <figure>
+                  <p class="page-label">Avant</p>
+                  <div class="page-scroll" tabindex="0" role="region" aria-label="Ancienne page d’accueil, à faire défiler">
+                    <img src="assets/will-old-home-full-page-1092w.webp" width="1092" height="2234" alt="L’ancienne page d’accueil de Will, de haut en bas : les mots Gardens for Nature sur une photo de jardin, une courte introduction et deux photos de jardin (capture d’écran)" loading="lazy" decoding="async" />
+                  </div>
+                  <figcaption class="figcap-bleed">Son nom en simples lettres, en haut de la page.</figcaption>
+                </figure>
+                <figure>
+                  <p class="page-label">Après</p>
+                  <div class="page-scroll" tabindex="0" role="region" aria-label="Nouvelle page d’accueil, à faire défiler">
+                    <img src="assets/will-new-home-full-page-1092w.webp" width="1092" height="5367" alt="La nouvelle page d’accueil de Will, de haut en bas : un étang vu du ciel, son logo feuille, ses jardins par leur nom, un dessin de jardin, son portrait et les mots de ses clients (capture d’écran)" loading="lazy" decoding="async" />
+                  </div>
+                  <figcaption class="figcap-bleed">Son logo feuille, ses jardins par leur nom et les mots de ses clients. Photos&nbsp;: John Campbell, Eva Nemeth, Hanne Hjorth et Will Tomson.</figcaption>
+                </figure>
+              </div>
+              <div class="will-pages-roles">
+                <h4 class="font-display text-lg md:text-xl font-semibold text-brand-black">Ce que j&rsquo;ai fait pour Will Tomson</h4>
+                <ul class="mt-4 text-brand-gray text-base md:text-lg dot-list">
+                  <li>Positionnement, ton et stratégie de conversion</li>
+                  <li>Logo feuille en noir, en blanc et en icône de navigateur</li>
+                  <li>Un guide des couleurs et des polices, qu&rsquo;il garde</li>
+                  <li>Photos choisies et triées, avec l&rsquo;accord des photographes</li>
+                  <li>Retouche des photos prises par Will avec son téléphone</li>
+                  <li>Textes du site, tirés de ses publications Instagram</li>
+                  <li>Conception et création du site</li>
+                  <li>Un CMS simple, pour qu&rsquo;il puisse le mettre à jour lui-même</li>
+                  <li>Le passage de Squarespace à son propre nom de domaine, avec e-mail</li>
+                  <li>SEO de base et configuration de Google Search Console</li>
+                  <li>Des comptes à son nom&nbsp;: le site lui appartient entièrement</li>
+                </ul>
+                <a href="https://creativecultivation.co.uk/" target="_blank" rel="noopener" class="hl-btn">Voir le site de Will</a>
+              </div>
+              <a href="contact.html" class="hl-btn main-link will-pages-link font-display">Parlez-moi de votre site</a>
               </div>
             </div>
           </section>
 
           <!-- TESTIMONIALS -->
           <section
+            aria-labelledby="testimonials-title"
             class="relative isolate home-gap-both band-carrara bg-white/40 border-y border-brand-accent"
           >
             <div class="edge-x">
               <div class="wrap mx-auto">
+                <h2 id="testimonials-title" class="font-display text-2xl md:text-3xl font-semibold tracking-[-0.02em] text-brand-black">
+                  Avec leurs mots
+                </h2>
                 <div class="belt-frame">
                   <div
                     id="quotes"
@@ -1456,7 +1449,7 @@
           <!-- CLIENTS BELT -->
           <section
             aria-label="Clients"
-            class="clients-band bg-white/40"
+            class="clients-band clients-band-home bg-white/40"
           >
             <div class="edge-x">
               <div
@@ -1481,7 +1474,7 @@
 
                 <div class="clients-belt">
                   <div
-                    class="marquee-track flex gap-4 md:gap-6 whitespace-nowrap"
+                    class="marquee-track flex whitespace-nowrap"
                   >
                     <div class="flex gap-4 md:gap-6 shrink-0 pr-6">
                       <div class="client-pill"><span>BETC · Paris</span></div>
@@ -1548,7 +1541,7 @@
                   </div>
 
                   <p
-                    class="mt-3 text-[12px] text-brand-gray tracking-[0.16em] uppercase"
+                    class="mt-3 text-base md:text-[12px] text-brand-gray md:tracking-[0.16em] md:uppercase"
                   >
                     Commandes éditoriales, publicitaires et digitales
                   </p>
@@ -2401,7 +2394,6 @@
 
     <script src="js/website-check-core.js" defer></script>
     <script src="js/check-box.js" defer></script>
-      <script src="js/retouch.js" defer></script>
       <script>
       // Reel loop: loads only when it scrolls into view, pauses when out of view,
       // and stays as a still for visitors who ask for less motion.

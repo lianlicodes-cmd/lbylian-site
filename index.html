@@ -1017,7 +1017,7 @@
               <p
                 class="text-base uppercase tracking-[0.1em] text-brand-gray"
               >
-                Clients
+                Recent Work
               </p>
 
               <!-- FEATURE: selected-clients-cards | Two clickable cards: Catriona and Creative Cultivation, link to their case studies -->
@@ -1098,53 +1098,13 @@
           />
 
           <!-- BEFORE / AFTER: a website, not a photo -->
-          <!-- SECTION: before-after | Drag slider comparing Catriona old and new portfolio page. Script: js/retouch.js -->
+          <!-- SECTION: before-after | Will Tomson old and new Home page side by side, same layout as step 3 of his case study -->
           <section class="home-gap-both" aria-label="Before and after">
             <div class="edge-x">
-              <div class="wrap mx-auto case-box grid lg:grid-cols-12 gap-y-12 lg:gap-x-12 lg:gap-y-0">
-                <div class="lg:col-span-7 lg:col-start-6 lg:row-start-1 lg:self-start">
-                  <div class="retouch-wrapper retouch-lg retouch-tall" data-retouch>
-                    <!-- FEATURE: before-after-after-image | The AFTER picture (new site) -->
-                    <img
-                      src="assets/catriona-new-portfolio-page-after.webp"
-                      srcset="assets/catriona-new-portfolio-page-after-700w.webp 700w, assets/catriona-new-portfolio-page-after.webp 1200w"
-                      sizes="(min-width: 1024px) 55vw, 100vw"
-                      alt="After: Catriona Rowbotham&rsquo;s portfolio page opens on one of her gardens, lit at dusk."
-                      width="1200"
-                      height="795"
-                      loading="lazy"
-                      decoding="async"
-                    />
-                    <div class="retouch-overlay">
-                      <!-- FEATURE: before-after-before-image | The BEFORE picture (old site), revealed by the slider -->
-                      <img
-                        src="assets/catriona-old-portfolio-page-before.webp"
-                        srcset="assets/catriona-old-portfolio-page-before-700w.webp 700w, assets/catriona-old-portfolio-page-before.webp 1200w"
-                        sizes="(min-width: 1024px) 55vw, 100vw"
-                        alt=""
-                        width="1200"
-                        height="795"
-                        loading="lazy"
-                        decoding="async"
-                      />
-                    </div>
-                    <span class="retouch-label before">Before</span>
-                    <span class="retouch-label after">After</span>
-                    <!-- FEATURE: before-after-slider | The drag handle (input type range, .retouch-range). Script: js/retouch.js -->
-                    <input
-                      class="retouch-range"
-                      type="range"
-                      min="0"
-                      max="100"
-                      value="50"
-                      aria-label="Reveal before or after"
-                    />
-                  </div>
-                  <p class="mt-2 text-base md:text-sm text-brand-gray">Catriona Rowbotham&rsquo;s portfolio page: a plain banner before, her own garden after.</p>
-                </div>
-                <div class="lg:col-span-5 lg:col-start-1 lg:row-start-1">
+              <div class="wrap mx-auto case-box will-pages">
+                <div>
                 <h3 class="font-display text-2xl md:text-3xl font-semibold tracking-[-0.02em] text-brand-black max-w-2xl">
-                  Your work, landing as it should.
+                  Is your work, landing as it should?
                 </h3>
                 <p class="mt-7 text-brand-gray text-base md:text-lg leading-[1.8] max-w-prose">
                   Your work deserves to be easy to read, to move through and to
@@ -1160,9 +1120,48 @@
                 <p class="mt-7 text-brand-gray text-base md:text-lg leading-[1.8] max-w-prose">
                   That&rsquo;s what I bring to your site.
                 </p>
-                <!-- FEATURE: before-after-button | Underlined text link under the before/after text, goes to contact.html -->
-                <a href="contact.html" class="hl-btn main-link mt-8 font-display">Tell me about your site</a>
                 </div>
+              <!-- FEATURE: before-after-label | Small label above the two pages: whose website it is -->
+              <p class="will-pages-label text-base uppercase tracking-[0.1em] text-brand-black">Case study: Will Tomson</p>
+              <div class="before-after-pair page-pair">
+                <figure>
+                  <!-- FEATURE: before-after-old-home | Whole old Home page in a frame that scrolls -->
+                  <p class="page-label">Before</p>
+                  <div class="page-scroll" tabindex="0" role="region" aria-label="Old home page, scroll to see all of it">
+                    <img src="assets/will-old-home-full-page-1092w.webp" width="1092" height="2234" alt="Will's old homepage from top to bottom: the words Gardens for Nature over a garden photo, a short introduction and two garden photos (screenshot)" loading="lazy" decoding="async" />
+                  </div>
+                  <figcaption class="figcap-bleed">His name in plain letters at the top.</figcaption>
+                </figure>
+                <figure>
+                  <!-- FEATURE: before-after-new-home | Whole new Home page in a frame that scrolls -->
+                  <p class="page-label">After</p>
+                  <div class="page-scroll" tabindex="0" role="region" aria-label="New home page, scroll to see all of it">
+                    <img src="assets/will-new-home-full-page-1092w.webp" width="1092" height="5367" alt="Will's new homepage from top to bottom: a pond seen from above, his leaf logo, his gardens by name, a drawing of a garden, his portrait and what his clients say (screenshot)" loading="lazy" decoding="async" />
+                  </div>
+                  <figcaption class="figcap-bleed">His leaf logo, his gardens by name and his clients&rsquo; words. Photos: John Campbell, Eva Nemeth, Hanne Hjorth and Will Tomson.</figcaption>
+                </figure>
+              </div>
+              <!-- FEATURE: before-after-what-i-did | Short list: what Lian did for Will. Only his own phone photos were edited, never the professional photographers' photos -->
+              <div class="will-pages-roles">
+                <h4 class="font-display text-lg md:text-xl font-semibold text-brand-black">What I did for Will Tomson</h4>
+                <ul class="mt-4 text-brand-gray text-base md:text-lg dot-list">
+                  <li>Positioning, tone of voice and strategy for conversion</li>
+                  <li>Leaf logo in black, white and as a browser icon</li>
+                  <li>A style sheet of colours and fonts for him to keep</li>
+                  <li>Curated and sorted photos, used with the photographers&rsquo; permission</li>
+                  <li>Edits to his own phone photos</li>
+                  <li>Website text, shaped from his Instagram posts</li>
+                  <li>Website design and build</li>
+                  <li>A simple CMS, so he can update it himself</li>
+                  <li>The move from Squarespace to his own domain, with email</li>
+                  <li>Basic SEO, and Google Search Console set up</li>
+                  <li>Accounts in his own name, so he owns the site outright</li>
+                </ul>
+                <!-- FEATURE: before-after-will-website | Link to Will's own website, opens in a new tab -->
+                <a href="https://creativecultivation.co.uk/" target="_blank" rel="noopener" class="hl-btn">Visit Will&rsquo;s website</a>
+              </div>
+              <!-- FEATURE: before-after-button | Underlined text link under the before/after pages, goes to contact.html -->
+              <a href="contact.html" class="hl-btn main-link will-pages-link font-display">Tell me about your site</a>
               </div>
             </div>
           </section>
@@ -1171,10 +1170,15 @@
           <!-- TESTIMONIALS -->
           <!-- SECTION: testimonials | Client quotes carousel with arrows. Quotes are written in the TESTIMONIALS script near the bottom of this page, not here -->
           <section
+            aria-labelledby="testimonials-title"
             class="relative isolate home-gap-both band-carrara bg-white/40 border-y border-brand-accent"
           >
             <div class="edge-x">
               <div class="wrap mx-auto">
+                <!-- FEATURE: testimonials-heading | Heading above the client quotes -->
+                <h2 id="testimonials-title" class="font-display text-2xl md:text-3xl font-semibold tracking-[-0.02em] text-brand-black">
+                  In their words
+                </h2>
                 <div class="belt-frame">
                   <!-- FEATURE: testimonial-text | Box the quote text is put into by JS. Edit the quotes in the TESTIMONIALS script -->
                   <div
@@ -2422,10 +2426,9 @@
     </div>
 
 
-    <!-- SCRIPT: shared-js-files | js/website-check-core.js and js/check-box.js run the website check box. js/retouch.js runs the before/after slider -->
+    <!-- SCRIPT: shared-js-files | js/website-check-core.js and js/check-box.js run the website check box. -->
     <script src="js/website-check-core.js" defer></script>
     <script src="js/check-box.js" defer></script>
-      <script src="js/retouch.js" defer></script>
       <!-- SCRIPT: reel-loop | Plays the How I work video only when on screen -->
       <script>
       // Reel loop: loads only when it scrolls into view, pauses when out of view,

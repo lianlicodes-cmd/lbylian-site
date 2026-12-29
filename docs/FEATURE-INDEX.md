@@ -484,12 +484,15 @@ Page title: Web Designer for Garden & Landscape Designers | L by Lian
 | FEATURE | `will-card-line` | One line under Will's picture saying what was made for him |
 | FEATURE | `website-check-box` | Free website check: type a web address, button sends visitors to website-check.html. Script: js/check-box.js. Style: .check-box in css/site.css |
 | FEATURE | `website-check-button` | Underlined text link inside the check box (.check-box-button .hl-btn) |
-| SECTION | `before-after` | Drag slider comparing Catriona old and new portfolio page. Script: js/retouch.js |
-| FEATURE | `before-after-after-image` | The AFTER picture (new site) |
-| FEATURE | `before-after-before-image` | The BEFORE picture (old site), revealed by the slider |
-| FEATURE | `before-after-slider` | The drag handle (input type range, .retouch-range). Script: js/retouch.js |
-| FEATURE | `before-after-button` | Underlined text link under the before/after text, goes to contact.html |
+| SECTION | `before-after` | Will Tomson old and new Home page side by side, same layout as step 3 of his case study |
+| FEATURE | `before-after-label` | Small label above the two pages: whose website it is |
+| FEATURE | `before-after-old-home` | Whole old Home page in a frame that scrolls |
+| FEATURE | `before-after-new-home` | Whole new Home page in a frame that scrolls |
+| FEATURE | `before-after-what-i-did` | Short list: what Lian did for Will |
+| FEATURE | `before-after-will-website` | Link to Will's own website, opens in a new tab |
+| FEATURE | `before-after-button` | Underlined text link under the before/after pages, goes to contact.html |
 | SECTION | `testimonials` | Client quotes carousel with arrows. Quotes are written in the TESTIMONIALS script near the bottom of this page, not here |
+| FEATURE | `testimonials-heading` | Heading above the client quotes |
 | FEATURE | `testimonial-text` | Box the quote text is put into by JS. Edit the quotes in the TESTIMONIALS script |
 | FEATURE | `testimonial-arrows` | The words Previous and Next (.arrow-btn, .word-btn, .quote-arrows in css/site.css) |
 | SECTION | `pricing` | Four ways to work together: four hanging price tags. One row on laptops, two by two on tablets and phones (phones hide the grey line and the quote to keep text at 16px). Styles: .price-tag, .price-tag-wrap in css/site.css |
@@ -525,7 +528,7 @@ Page title: Web Designer for Garden & Landscape Designers | L by Lian
 | FEATURE | `hero-shutter` | How each new photo opens over the last one. The slideshow takes turns through this list. Words you can use: "middle", "down", "across" |
 | FEATURE | `hero-slide-list` | EDIT HERO SLIDES HERE. One entry per slide in the homepage hero slideshow |
 | FEATURE | `hero-less-motion` | Visitors who ask their device for less motion see the logo slide only. For everyone else the slideshow runs by itself |
-| SCRIPT | `shared-js-files` | js/website-check-core.js and js/check-box.js run the website check box. js/retouch.js runs the before/after slider |
+| SCRIPT | `shared-js-files` | js/website-check-core.js and js/check-box.js run the website check box. |
 | SCRIPT | `reel-loop` | Plays the How I work video only when on screen |
 
 ### london-garden-photography.html
