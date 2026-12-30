@@ -913,7 +913,7 @@
         <!-- SECTION: main-content | Everything between the header and the footer -->
         <main id="main">
           <!-- HERO -->
-          <!-- SECTION: home-hero | Big slideshow at the top with one lime button (contact) and one link to the case studies | Laptops and desktops: fills the screen inside the lime line (.home-hero-photo in css/site.css). Phone: same shape as a phone screenshot. Tablet: sm:h-[70svh] md:h-[76svh] -->
+          <!-- SECTION: home-hero | Big slideshow at the top with one lime button (contact) | Laptops and desktops: fills the screen inside the lime line (.home-hero-photo in css/site.css). Phone: same shape as a phone screenshot. Tablet: sm:h-[70svh] md:h-[76svh] -->
           <section class="home-hero mb-0">
             <div
               class="relative isolate w-full aspect-[527/770] max-h-[calc(100svh-17rem)] min-h-[21.5rem] sm:min-h-0 sm:aspect-auto sm:max-h-none sm:h-[70svh] md:h-[76svh] lg:h-[78svh] home-hero-photo overflow-hidden"
@@ -943,12 +943,8 @@
                 id="heroStage"
                 class="hero-animates absolute inset-0 z-20"
               ></div>
-              <!-- FEATURE: hero-button | The ONE button on the hero: lime pill, top right, goes to the Contact form. Stays while the photos change. Style: .lime-pill and .hero-pill in css/site.css -->
+              <!-- FEATURE: hero-button | The ONE button on the hero: lime pill, bottom right corner, goes to the Contact form. Stays while the photos change. Style: .lime-pill and .hero-pill in css/site.css -->
               <a href="contact.html" class="lime-pill hero-pill">Discuss your website</a>
-              <div class="photo-link-shade photo-link-shade--home flex items-center gap-7 absolute right-6 bottom-5 sm:right-8 sm:bottom-8 lg:right-10 lg:bottom-10 z-30">
-                <!-- FEATURE: hero-projects-link | Underlined text link on the hero slideshow, bottom right: goes to the Case Studies page. Style: .hl-btn in css/site.css -->
-                <a id="heroProjects" href="web-design-case-studies.html" class="hl-btn hl-btn-lg inline-flex items-center font-display leading-none whitespace-nowrap">View projects</a>
-              </div>
             </div>
             <!-- FEATURE: hero-message | Stays while the photos change: what Lian offers, then one short line: whose website it is and who took the photo. On the photo on tablets and laptops, just under it on phones. On the logo slide it is hidden (phones keep the offer), because the slide says it already. Offer: change it here. Short line: caption in hero-slide-list in the Hero slideshow script. Style: .hero-message in css/site.css -->
             <div id="heroMessage" class="hero-message is-on-logo">
@@ -1016,11 +1012,15 @@
           <!-- SECTION: selected-clients | Catriona and Will: a picture of each website and one line on what was done -->
           <div class="edge-x home-gap-half">
             <div class="wrap mx-auto">
+              <div class="recent-work-head">
               <p
                 class="text-base uppercase tracking-[0.1em] text-brand-gray"
               >
                 Recent Work
               </p>
+              <!-- FEATURE: recent-work-projects-link | Underlined link on the same line as the Recent Work label: goes to the Case Studies page. Style: .recent-work-head and .hl-btn in css/site.css -->
+              <a href="web-design-case-studies.html" class="hl-btn inline-flex items-center whitespace-nowrap">View projects</a>
+              </div>
 
               <!-- FEATURE: selected-clients-cards | Two clickable cards: Catriona and Creative Cultivation, link to their case studies. Tablets and laptops: both website links sit on one line (.client-card in css/site.css) -->
               <div class="mt-4 grid grid-cols-1 md:grid-cols-2 gap-x-6 gap-y-12">
