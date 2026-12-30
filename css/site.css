@@ -794,7 +794,7 @@ img, video { border-radius: 3px; }
   color: #00063d;
 }
 
-/* RECENT WORK CARDS on Home (EN + FR): the two "Visit ... website" links sit on the same line on tablets and laptops,
+/* RECENT WORK CARDS on Home (EN + FR): the two case study buttons sit on the same line on tablets and laptops,
    however long the text above them is. Both cards share three rows: picture and text, link, quote (Lian, 29 Dec 2026).
    Phones: cards are stacked, nothing changes. */
 @media (min-width: 768px) {
