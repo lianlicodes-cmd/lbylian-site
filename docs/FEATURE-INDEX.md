@@ -690,6 +690,7 @@ Page title: Case Studies: Websites for Garden &amp; Landscape Designers
 | SECTION | `main-content` | Everything between the header and the footer |
 | SECTION | `case-studies-intro` | Headline Web design for garden and landscape designers, subheading and intro |
 | FEATURE | `case-studies-h1` | Main headline |
+| FEATURE | `enquiry-line` | Planning a new website? line with the email link, larger, with space above and below |
 | SECTION | `case-study-cards` | Grid of four project cards (3px corners: .img-corner-sm in css/site.css) |
 | FEATURE | `card-scroll-hint` | One line telling visitors the pictures scroll |
 | FEATURE | `card-creative-cultivation` | Creative Cultivation card: links to his case study |
