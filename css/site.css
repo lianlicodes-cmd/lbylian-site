@@ -194,10 +194,20 @@ html { background-color: #f1f2ec; }
   .bg-brand-sulu.p-\[var\(--frame\)\] header.sticky { border-top: var(--frame) solid #bff47b; }
 }
 
-/* Lime line: top, bottom and left only, on every page and screen (Lian, 24 Dec 2026). No line on the
-   right, so things that sat against it (mobile menu, dark layer, Say hello tab) go to the screen edge. */
-.bg-brand-sulu.p-\[var\(--frame\)\] { padding-right: 0; }
-#siteMenu, #menuOverlay { right: 0; }
+/* Lime line, tablets and laptops: top, bottom and left only (Lian, 24 Dec 2026). No line on the right,
+   so things that sat against it (menu, dark layer, Say hello tab) go to the screen edge. */
+@media (min-width: 768px) {
+  .bg-brand-sulu.p-\[var\(--frame\)\] { padding-right: 0; }
+  #siteMenu, #menuOverlay { right: 0; }
+}
+/* Lime line, phones: the same on all four sides (Lian, 30 Dec 2026). A whole 4px, because phones
+   round 1mm (3.78px) differently on each side: 3px along the top, 4px on the left. */
+@media (max-width: 767px) {
+  html:root { --frame: 4px; }
+  .say-hello-tab { right: var(--frame) !important; } /* sits against the line, never over it */
+  /* Pages with no header (404): the top line is drawn on the page itself */
+  .bg-brand-sulu.p-\[var\(--frame\)\]:not(:has(header.sticky)) > main { border-top: var(--frame) solid #bff47b; min-height: calc(100dvh - var(--frame)); }
+}
 
 /* Mobile menu: when closed it slid only as far as its own width, so a
    sliver of it (plus its shadow) still showed along the right edge on top
