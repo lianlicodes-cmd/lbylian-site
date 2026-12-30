@@ -1058,6 +1058,5 @@ main .page-label { color: #fff; }
 @media (min-width: 640px) { .hero-pill--about { bottom: max(2rem, calc(56.25vw + 5rem + 1.5rem - 100svh)); } }
 @media (min-width: 1024px) { .hero-pill--about { bottom: max(2.5rem, calc(56.25vw + 5rem + 1.5rem - 100svh)); } }
 
-/* Home: "Recent Work" label on the left, "View projects" link on the right, same line (very small phones: link on the line below) */
+/* Home: "Recent Work" label on the left, "View projects" lime pill on the right, same line (very small phones: pill on the line below) */
 .recent-work-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 0 1.5rem; }
-.recent-work-head .hl-btn { flex: none; }
