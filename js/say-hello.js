@@ -60,7 +60,7 @@
     for (const el of document.querySelectorAll(things)) {
       if (tab.contains(el)) continue; // the tab's own words and drawing
       if (!overlaps(el.getBoundingClientRect(), t)) continue;
-      if (boxes.test(el.tagName)) return true;
+      if (boxes.test(el.tagName) || el.matches(".lime-pill")) return true; // the whole lime button, not only its words
       if (pictures.test(el.tagName) && isShown(el) && overlaps(visiblePart(el), t)) return true;
       for (const node of el.childNodes) {
         if (node.nodeType !== 3 || !node.data.trim()) continue;
