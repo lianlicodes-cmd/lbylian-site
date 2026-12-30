@@ -439,7 +439,7 @@ html:has(link[rel="canonical"][href$="/contact.html"]) .say-hello-tab {
 }
 
 /* Catriona's slide: the same vignette, only where her bright daytime photo shows (phones and wide desktops, same
-   sizes as phoneSrc and wide in the slide list), so the "View projects" link reads. Her night photo is dark enough already */
+   sizes as phoneSrc and wide in the slide list), so white words on it read. Her night photo is dark enough already */
 @media (max-width: 639px), (min-width: 1024px) and (min-aspect-ratio: 17/10) {
   #heroStage figure:has(> .hero-site-catriona)::after {
     content: ""; position: absolute; inset: auto 0 0; height: 38%; pointer-events: none;
@@ -736,8 +736,8 @@ img, video { border-radius: 3px; }
 }
 /* Words and links ON hero photos: plain white. NO grey patch behind them and NO outline or shadow round the letters (Lian, 28 Dec 2026) */
 
-/* One link size everywhere (Lian, 24 Dec 2026): every text link matches View projects on the
-   Home hero. 16px, medium, on every page and screen, English and French.
+/* One link size everywhere (Lian, 24 Dec 2026): every text link is the same.
+   16px, medium, on every page and screen, English and French.
    !important makes this win over the Tailwind text-* and h-* classes on each link. */
 .hl-btn {
   height: auto !important;
@@ -1047,11 +1047,6 @@ main .page-label { color: #fff; }
 @media (min-width: 640px) { .hero-pill--about { bottom: max(2rem, calc(56.25vw + 5rem + 1.5rem - 100svh)); } }
 @media (min-width: 1024px) { .hero-pill--about { bottom: max(2.5rem, calc(56.25vw + 5rem + 1.5rem - 100svh)); } }
 
-/* Home: "View projects" and the button together, bottom right. Phones and tablets: link above the button. Laptops: link to the left of it */
-.hero-actions { position: absolute; z-index: 30; right: 1.5rem; bottom: 1.25rem; display: flex; flex-direction: column; align-items: flex-end; gap: 1rem; }
-.hero-actions .hero-pill { position: relative; right: auto; bottom: auto; }
-@media (min-width: 640px) { .hero-actions { right: 2rem; bottom: 2rem; } }
-@media (min-width: 1024px) {
-  .hero-actions { right: 2.5rem; bottom: 2.5rem; flex-direction: row; align-items: center; gap: 1.75rem; }
-  .home-hero .hero-message { max-width: min(40rem, calc(100% - 30rem)); } /* room for the link and the button */
-}
+/* Home: "Recent Work" label on the left, "View projects" link on the right, same line (very small phones: link on the line below) */
+.recent-work-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 0 1.5rem; }
+.recent-work-head .hl-btn { flex: none; }
