@@ -1271,7 +1271,7 @@
               <div class="leaf-pair">
                 <figure>
                   <!-- FEATURE: leaf-print-video | Video of Lian's sketchbook of leaf prints. No sound. The logo leaf is near the end -->
-                  <video class="leaf-video" src="assets/will-leaf-print-sketchbook.mp4" poster="assets/will-leaf-print-sketchbook-poster.webp" width="576" height="1024" autoplay muted loop playsinline controls preload="metadata" aria-label="Pages turning in Lian's sketchbook of hand-printed leaves, including the leaf that became Will's logo"></video>
+                  <video class="leaf-video" src="assets/will-leaf-print-sketchbook.mp4" poster="assets/will-leaf-print-sketchbook-poster.webp" width="576" height="1024" data-lazy-video muted loop playsinline controls preload="none" aria-label="Pages turning in Lian's sketchbook of hand-printed leaves, including the leaf that became Will's logo"></video>
                   <figcaption class="figcap-bleed">Lian's sketchbook. The logo leaf is near the end.</figcaption>
                 </figure>
                 <figure>
@@ -1874,6 +1874,8 @@
         </script>
 
         <!-- ==================== STEPPER JS ==================== -->
+        <!-- SCRIPT: lazy-video-file | js/lazy-video.js loads and plays the video only when the visitor scrolls near it -->
+        <script src="js/lazy-video.js" defer></script>
         <!-- SCRIPT: stepper | Shows the sticky step bar when the page steps scroll away and highlights the current step -->
         <script>
           document.addEventListener("DOMContentLoaded", () => {

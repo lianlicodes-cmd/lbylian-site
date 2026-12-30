@@ -293,6 +293,7 @@ Page title: Catriona Rowbotham · Garden &amp; Landscape Designer Website
 | FEATURE | `back-to-top` | The word Top in a lime circle bottom right, appears after scrolling. Script: js/back-to-top.js or the Back to top script below |
 | SCRIPT | `menu-and-helpers` | Footer year, mobile menu, dropdowns, back to top |
 | SCRIPT | `retouch-file` | js/retouch.js runs the before/after drag slider |
+| SCRIPT | `lazy-video-file` | js/lazy-video.js loads and plays the video only when the visitor scrolls near it |
 | SCRIPT | `stepper` | Shows the sticky step bar when the page steps scroll away and highlights the current step |
 
 ### collections-gardens.html
@@ -773,6 +774,7 @@ Page title: Will Tomson · Garden &amp; Landscape Designer Website
 | FEATURE | `say-hello-tab` | "Say hello" side tab with Lian drawing: fades out while words or pictures are under it, then comes back (js/say-hello.js), hidden on the Contact page (css/site.css .say-hello-tab) |
 | FEATURE | `back-to-top` | The word Top in a lime circle bottom right, appears after scrolling. Script: js/back-to-top.js or the Back to top script below |
 | SCRIPT | `menu-and-helpers` | Footer year, mobile menu, dropdowns, back to top |
+| SCRIPT | `lazy-video-file` | js/lazy-video.js loads and plays the video only when the visitor scrolls near it |
 | SCRIPT | `stepper` | Shows the sticky step bar when the page steps scroll away and highlights the current step |
 
 ### website-check.html

@@ -1252,7 +1252,7 @@
                   <video
                     src="assets/catriona-homepage-carousel-light.mp4"
                     poster="assets/catriona-homepage-carousel-poster-light.webp"
-                    autoplay muted loop playsinline preload="metadata"
+                    data-lazy-video muted loop playsinline preload="none"
                     aria-label="Catriona's new homepage: a full-width carousel showing four of her gardens"
                     style="width:100%;height:auto;border-radius:3px;display:block"
                   ></video>
@@ -2197,6 +2197,8 @@
         <script src="js/retouch.js" defer></script>
 
         <!-- ==================== STEPPER JS ==================== -->
+        <!-- SCRIPT: lazy-video-file | js/lazy-video.js loads and plays the video only when the visitor scrolls near it -->
+        <script src="js/lazy-video.js" defer></script>
         <!-- SCRIPT: stepper | Shows the sticky step bar when the page steps scroll away and highlights the current step -->
         <script>
           document.addEventListener("DOMContentLoaded", () => {
