@@ -499,8 +499,8 @@ Page title: Web Designer for Garden & Landscape Designers | L by Lian
 | FEATURE | `website-check-button` | Lime pill button inside the check box. Style: .lime-pill in css/site.css |
 | SECTION | `before-after` | Will Tomson old and new Home page side by side, same layout as step 3 of his case study |
 | FEATURE | `before-after-label` | Small label above the two pages: whose website it is |
-| FEATURE | `before-after-old-home` | Whole old Home page in a frame that scrolls |
-| FEATURE | `before-after-new-home` | Whole new Home page in a frame that scrolls |
+| FEATURE | `before-after-old-home` | Whole old Home page in a frame that scrolls. Phones load the smaller phone-480w copy, so replace both files together |
+| FEATURE | `before-after-new-home` | Whole new Home page in a frame that scrolls. Phones load the smaller phone-480w copy, so replace both files together |
 | FEATURE | `before-after-what-i-did` | Taster: three things Lian did for Will, the rest is on his case study |
 | FEATURE | `before-after-case-study` | Link to the full case study |
 | FEATURE | `before-after-will-website` | Link to Will's own website, opens in a new tab |

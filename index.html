@@ -1140,18 +1140,24 @@
               <p class="will-pages-label text-base uppercase tracking-[0.1em] text-brand-black">Case study: Will Tomson</p>
               <div class="before-after-pair page-pair">
                 <figure>
-                  <!-- FEATURE: before-after-old-home | Whole old Home page in a frame that scrolls -->
+                  <!-- FEATURE: before-after-old-home | Whole old Home page in a frame that scrolls. Phones load the smaller phone-480w copy, so replace both files together -->
                   <p class="page-label">Before</p>
                   <div class="page-scroll" tabindex="0" role="region" aria-label="Old home page, scroll to see all of it">
-                    <img src="assets/will-old-home-full-page-1092w.webp" width="1092" height="2234" alt="Will's old homepage from top to bottom: the words Gardens for Nature over a garden photo, a short introduction and two garden photos (screenshot)" loading="lazy" decoding="async" />
+                    <picture>
+                      <source media="(max-width: 480px)" srcset="assets/will-old-home-full-page-phone-480w.webp" width="480" height="982" />
+                      <img src="assets/will-old-home-full-page-1092w.webp" width="1092" height="2234" alt="Will's old homepage from top to bottom: the words Gardens for Nature over a garden photo, a short introduction and two garden photos (screenshot)" loading="lazy" decoding="async" />
+                    </picture>
                   </div>
                   <figcaption class="figcap-bleed">His name in plain letters at the top.</figcaption>
                 </figure>
                 <figure>
-                  <!-- FEATURE: before-after-new-home | Whole new Home page in a frame that scrolls -->
+                  <!-- FEATURE: before-after-new-home | Whole new Home page in a frame that scrolls. Phones load the smaller phone-480w copy, so replace both files together -->
                   <p class="page-label">After</p>
                   <div class="page-scroll" tabindex="0" role="region" aria-label="New home page, scroll to see all of it">
-                    <img src="assets/will-new-home-full-page-1092w.webp" width="1092" height="5367" alt="Will's new homepage from top to bottom: a pond seen from above, his leaf logo, his gardens by name, a drawing of a garden, his portrait and what his clients say (screenshot)" loading="lazy" decoding="async" />
+                    <picture>
+                      <source media="(max-width: 480px)" srcset="assets/will-new-home-full-page-phone-480w.webp" width="480" height="2359" />
+                      <img src="assets/will-new-home-full-page-1092w.webp" width="1092" height="5367" alt="Will's new homepage from top to bottom: a pond seen from above, his leaf logo, his gardens by name, a drawing of a garden, his portrait and what his clients say (screenshot)" loading="lazy" decoding="async" />
+                    </picture>
                   </div>
                   <figcaption class="figcap-bleed">His leaf logo, his gardens by name and his clients&rsquo; words. Photos: John Campbell, Eva Nemeth, Hanne Hjorth and Will Tomson.</figcaption>
                 </figure>
