@@ -90,6 +90,7 @@ All pages sit in the main folder. French pages (`index-fr.html`, `about-fr.html`
 | `js/website-check-page.js` | The website check page and the email notes bar. |
 | `js/contact-form.js` | Contact form: sends it, shows the thank-you message. |
 | `js/retouch.js` | Before/after drag sliders. |
+| `js/lazy-video.js` | Loads the two case study videos only when a visitor scrolls near them. |
 | `assets/` | All images and videos. Gallery photos are in `assets/portfolio-images/`. |
 | `fonts/` | Tschichold logo font. |
 | `sitemap.xml` | List of pages for Google. |
