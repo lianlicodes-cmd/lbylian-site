@@ -1034,16 +1034,24 @@ main .page-label { color: #fff; }
 .lime-pill:hover { background: #00063d !important; color: #bff47b !important; }
 .lime-pill:focus-visible { outline: 2px solid #00063d !important; outline-offset: 3px !important; }
 
-/* The one button on the Home and About heroes (EN + FR): top right. On Home it lines up with "View projects" below it */
-.hero-pill { position: absolute; z-index: 30; top: 1.25rem; right: 1.5rem; }
+/* The one button on every hero (EN + FR): bottom right corner (Lian, 30 Dec 2026).
+   .hero-pill = Home and About, .hero-pill-words = Refresh, Bespoke, Aftercare, Garden Case Study */
+.hero-pill, .hero-pill-words { position: absolute; z-index: 30; right: 1.5rem; bottom: 1.25rem; }
+@media (min-width: 640px) { .hero-pill, .hero-pill-words { right: 2rem; bottom: 2rem; } }
+@media (min-width: 1024px) { .hero-pill, .hero-pill-words { right: 2.5rem; bottom: 2.5rem; } }
 .hero-pill:focus-visible, .hero-pill-words:focus-visible { outline-color: #fff !important; box-shadow: 0 0 0 7px #00063d !important; }
 .hero-pill:hover, .hero-pill-words:hover, .notes-bar .lime-pill:hover { background: #fff !important; color: #00063d !important; }
-/* About on phones: the video is small, so the button sits bottom left, clear of Lian's face */
-@media (max-width: 639px) { .hero-bleed > .hero-pill--about { top: auto; right: auto; bottom: 1rem; left: 1rem; } }
-@media (min-width: 640px) { .hero-pill { top: 2rem; right: 2rem; } }
-@media (min-width: 1024px) { .hero-pill { top: 2.5rem; right: 2.5rem; } }
 
-/* Service page heroes (Refresh and Bespoke EN + FR, Aftercare, Garden Case Study): the words sit top left, so on phones and tablets the button goes under them.
-   Laptops: top right, same place as the button on Home */
-.hero-pill-words { margin-top: 1.25rem; }
-@media (min-width: 1024px) { .hero-pill-words { position: absolute; z-index: 30; top: 2.5rem; right: 2.5rem; margin-top: 0; } }
+/* About: the video can be taller than the screen (its height follows its width), so on wide, short screens the button moves up to stay on the first screen.
+   56.25vw = video height, 5rem = menu bar */
+@media (min-width: 640px) { .hero-pill--about { bottom: max(2rem, calc(56.25vw + 5rem + 1.5rem - 100svh)); } }
+@media (min-width: 1024px) { .hero-pill--about { bottom: max(2.5rem, calc(56.25vw + 5rem + 1.5rem - 100svh)); } }
+
+/* Home: "View projects" and the button together, bottom right. Phones and tablets: link above the button. Laptops: link to the left of it */
+.hero-actions { position: absolute; z-index: 30; right: 1.5rem; bottom: 1.25rem; display: flex; flex-direction: column; align-items: flex-end; gap: 1rem; }
+.hero-actions .hero-pill { position: relative; right: auto; bottom: auto; }
+@media (min-width: 640px) { .hero-actions { right: 2rem; bottom: 2rem; } }
+@media (min-width: 1024px) {
+  .hero-actions { right: 2.5rem; bottom: 2.5rem; flex-direction: row; align-items: center; gap: 1.75rem; }
+  .home-hero .hero-message { max-width: min(40rem, calc(100% - 30rem)); } /* room for the link and the button */
+}
