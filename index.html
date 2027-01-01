@@ -2069,7 +2069,7 @@
             const nextBtn = document.getElementById("quoteNext");
             if (!quotesEl || !prevBtn || !nextBtn) return;
 
-            // FEATURE: testimonial-list | EDIT CLIENT QUOTES HERE. One entry per quote in the homepage carousel
+            // FEATURE: testimonial-list | EDIT CLIENT QUOTES HERE. One entry per quote in the homepage carousel. Leave out img if there is no photo
             const testimonials = [
    {
   quote: "Lian's background in photography means she has a keen eye for what looks good. I had little to do except let her get on with the updates she proposed, and I never had to chase for progress. I'm delighted with the new look, and the SEO work has had real impact. … If you want someone creative, visually astute, and technically skilled, I'd highly recommend giving Lian a call!",
@@ -2090,6 +2090,15 @@
                 role: "Creative Cultivation",
                 img: "assets/will-tomson.webp",
                 alt: "Portrait of Will Tomson",
+                noFrame: false,
+              },
+              {
+                quote:
+                  "I asked Lian to rebuild my 8-page Wix site so it could be hosted independently, and she completed the whole job in about five hours. The best part was how little disruption there was. My site was back online quickly and everything worked exactly as before. Lian kept me updated throughout and made sure I understood what was happening, so I never had to worry about the site going down. There was no design work involved, just a straight rebuild of the existing site on new hosting, and Lian kept it simple and stress-free from start to finish. I'd happily recommend her to anyone needing a fast, reliable website rebuild and migration.",
+                author: "Michael Dennis",
+                role: "Ready Steady Play",
+                img: "assets/michael-dennis.webp",
+                alt: "Portrait of Michael Dennis",
                 noFrame: false,
               },
               {
@@ -2196,13 +2205,13 @@
                 ${statInline ? "" : statMarkup}
 
                 <figcaption class="mt-6 flex items-center gap-4 text-brand-gray text-base">
-                  <img
+                  ${t.img ? `<img
                     src="${escapeHtml(t.img)}"
                     alt="${escapeHtml(t.alt)}"
                     loading="lazy"
                     decoding="async"
                     class="${imgClass}"${fallbackAttr}
-                  />
+                  />` : ""}
                   <div>
                     <span class="font-semibold text-brand-black">${escapeHtml(
                       t.author

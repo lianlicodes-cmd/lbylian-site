@@ -537,7 +537,7 @@ Page title: Web Designer for Garden & Landscape Designers | L by Lian
 | SCRIPT | `menu-and-helpers` | Opens and closes the mobile menu and dropdowns, sets the footer year, image fallbacks |
 | SCRIPT | `back-to-top` | Shows the back-to-top arrow after 400px of scrolling |
 | SCRIPT | `testimonials` | EDIT CLIENT QUOTES HERE. Runs the quote carousel and its arrows |
-| FEATURE | `testimonial-list` | EDIT CLIENT QUOTES HERE. One entry per quote in the homepage carousel |
+| FEATURE | `testimonial-list` | EDIT CLIENT QUOTES HERE. One entry per quote in the homepage carousel. Leave out img if there is no photo |
 | SCRIPT | `subline-fade` | Fades the subline in when it scrolls into view |
 | SCRIPT | `hero-slideshow` | EDIT HERO SLIDES HERE. Builds the hero slideshow inside #heroStage |
 | FEATURE | `hero-shutter` | How each new photo opens over the last one. The slideshow takes turns through this list. Words you can use: "middle", "down", "across" |
